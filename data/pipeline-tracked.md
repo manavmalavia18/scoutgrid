@@ -2433,4 +2433,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/Clera/153c509a-3507-412f-bbe8-6c8649354905 | Clera | Automation Engineer, Dealership Integrations (Software Engineer) | San Francisco | posted: 2026-11-28
 
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/69059 | Ford Motor Company | Full Stack Software Engineer - Ford Pro | Dearborn, MI, United States | posted: 2026-11-28
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/73608 | Ford Motor Company | Data Engineer - Product AI | Palo Alto, CA, United States | posted: 2026-11-28
+
 ## Processed
