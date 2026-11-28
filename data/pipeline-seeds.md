@@ -2309,4 +2309,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/terac/9b04262b-2b03-4705-97af-d5bd6e84ac20 | terac | Software Engineers: Interview on AI Coding Tools | United States · Remote | posted: 2026-11-28
 - [ ] https://job-boards.greenhouse.io/lilasciences/jobs/4477299009 | lilasciences | ML Scientist, Retrieval & RAG for Scientific Literature | Cambridge, MA USA; San Francisco, CA USA | posted: 2026-11-25
 
+- [ ] https://job-boards.greenhouse.io/vestwell/jobs/8209363003 | vestwell | Associate, Software Engineer | New York, NY / Austin, TX / King of Prussia, PA / Scottsdale, AZ | posted: 2026-11-25
+- [ ] https://job-boards.greenhouse.io/vestwell/jobs/8209319003 | vestwell | Software Engineer | New York, NY / Austin, TX / King of Prussia, PA / Scottsdale, AZ | posted: 2026-11-25
+- [ ] https://job-boards.greenhouse.io/wurljobs/jobs/4731759006 | wurljobs | Software Engineer I | Remote - United States | posted: 2026-11-24
+- [ ] https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4509499009 | voyagertechnologiesinc | Software Engineer – Agentic Computational Engineering | Remote · Remote - United States | posted: 2026-11-23
+
 ## Processed
