@@ -2431,4 +2431,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://verizon.wd12.myworkdayjobs.com/frontier_career_site/job/Basking-Ridge-New-Jersey/Business-Intelligence-Assoc-Dir_R-1104273 | Verizon | Business Intelligence-Assoc Dir | 3 Locations | posted: 2026-11-27
 - [ ] https://jobs.ashbyhq.com/terac/9b04262b-2b03-4705-97af-d5bd6e84ac20 | Terac | Software Engineers: Interview on AI Coding Tools | United States · Remote | posted: 2026-11-28
 
+- [ ] https://jobs.ashbyhq.com/Clera/153c509a-3507-412f-bbe8-6c8649354905 | Clera | Automation Engineer, Dealership Integrations (Software Engineer) | San Francisco | posted: 2026-11-28
+
 ## Processed
