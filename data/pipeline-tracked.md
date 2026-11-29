@@ -2436,4 +2436,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/69059 | Ford Motor Company | Full Stack Software Engineer - Ford Pro | Dearborn, MI, United States | posted: 2026-11-28
 - [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/73608 | Ford Motor Company | Data Engineer - Product AI | Palo Alto, CA, United States | posted: 2026-11-28
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439 | Salesforce | Machine Learning Engineer - MTS | 3 Locations | posted: 2026-11-29
+- [ ] https://jobs.smartrecruiters.com/AbbVie/3743990017120936 | AbbVie | Site Reliability Engineer | Remote | posted: 2026-11-29
+
 ## Processed
