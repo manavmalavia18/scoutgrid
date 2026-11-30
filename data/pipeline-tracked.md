@@ -2445,4 +2445,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/rfsmart/jobs/5491496008 | RF-SMART | Software Developer | Jacksonville, Florida, United States | posted: 2026-11-30
 
+- [ ] https://fiserv.wd5.myworkdayjobs.com/ext/job/Alpharetta-Georgia/Software-Development-Engineering---Professional-II_R-10407128 | Fiserv | Software Development Engineering - Professional II | 2 Locations | posted: 2026-11-30
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210790526 | JPMorgan Chase | AWS Software Engineer II - Full Stack/Java/React | Jersey City, NJ, United States | posted: 2026-11-30
+- [ ] https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Davidson-North-Carolina/Digital-Marketing-Data-Analyst_JR-20651 | Trane Technologies | Digital Marketing Data Analyst | Davidson, North Carolina | posted: 2026-11-30
+- [ ] https://aaaie.wd1.myworkdayjobs.com/csaacareers/job/Arizona---Home-Teleworkers/AI-ML-Engineer---Remote_R8078 | CSAA Insurance Group | AI/ML Engineer - Remote | 47 Locations | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/nevis/15aeb908-83bc-4ab9-a5ed-fc31169c8e23 | Nevis | Analytics Engineer — Finance | Remote – UK | posted: 2026-11-30
+- [ ] https://interpublic.wd5.myworkdayjobs.com/OMC/job/New-York-New-York-United-States-of-America/Fullstack-Developer_R18636 | Interpublic Group | Fullstack Developer | New York, New York, United States of America | posted: 2026-11-30
+
 ## Processed
