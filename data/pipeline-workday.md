@@ -1524,4 +1524,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://brambles.wd5.myworkdayjobs.com/brambles_careers/job/Santa-Clara-California-USA/Software-Developer---Applications_JR25540 | brambles | Software Developer – Applications | Santa Clara, California, USA | posted: 2026-11-27
 
+- [ ] https://harriscomputer.wd3.myworkdayjobs.com/siv/job/Remote---Bulgaria/Linux---Platform-Engineer--Cloud-Transformation---f-m-d-_R0475096 | harriscomputer | Linux & Platform Engineer (Cloud Transformation) (f/m/d) | Remote - Bulgaria | posted: 2026-11-30
+
 ## Processed
