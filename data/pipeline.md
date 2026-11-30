@@ -2706,3 +2706,5 @@
 - [ ] https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523 | finni-health | Full-Stack Software Developer 2 | US Remote | posted: 2026-11-30
 
 - [ ] https://jobs.ashbyhq.com/skydio/ab1c85e7-569a-46b4-9de1-c74d48f6aa7f | skydio | Autonomy Software Engineer - Radar | San Mateo, California, United States | posted: 2026-11-30
+
+- [ ] https://jobs.ashbyhq.com/Skydropx/06cd67d9-c011-4c2f-9bac-43f4f79b3b1a | skydropx | DevOps Engineer | Argentina · Venezuela · México · MX · Mexico · Panamá · Panama · Perú · Peru · Colombia · Remote | posted: 2026-11-30
