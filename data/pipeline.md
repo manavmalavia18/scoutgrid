@@ -2698,3 +2698,6 @@
 - [ ] https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479 | openai | Software Engineer, Businesses on ChatGPT | San Francisco | posted: 2026-11-30
 
 - [ ] https://job-boards.greenhouse.io/aevexaerospace/jobs/5491601008 | aevexaerospace | Software Engineer 3 | Tampa, Florida, United States | posted: 2026-11-30
+
+- [ ] https://boards.greenhouse.io/accenturefederalservices/jobs/4732874006?gh_jid=4732874006 | accenturefederalservices | Pega Application Developer | Washington, DC | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/helius/b021b28c-916f-4cbd-b95c-7944a95484f5 | helius | Full Stack Engineer, Data Platform | North America · Remote | posted: 2026-11-30
