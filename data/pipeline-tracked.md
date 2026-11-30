@@ -2452,4 +2452,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/nevis/15aeb908-83bc-4ab9-a5ed-fc31169c8e23 | Nevis | Analytics Engineer — Finance | Remote – UK | posted: 2026-11-30
 - [ ] https://interpublic.wd5.myworkdayjobs.com/OMC/job/New-York-New-York-United-States-of-America/Fullstack-Developer_R18636 | Interpublic Group | Fullstack Developer | New York, New York, United States of America | posted: 2026-11-30
 
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/73946 | Ford Motor Company | Security Platform Engineer | United States | posted: 2026-11-30
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/349015 | Oracle | Application Software Engineer 2 | Kansas City, MO, United States | posted: 2026-11-30
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/350402 | Oracle | Business Intelligence Analyst 1 | Columbia, MO, United States | posted: 2026-11-30
+- [ ] https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/USA---IL-Remote/AI-Software-Engineer_R34190 | Allstate | AI Software Engineer | USA - IL (Remote) | posted: 2026-11-30
+- [ ] https://comcast.wd115.myworkdayjobs.com/comcast_careers/job/NY---New-York-1407-Broadway-Floor-12/Machine-Learning-Engineer-1_R445311 | Comcast | Machine Learning Engineer 1 | NY - New York, 1407 Broadway Floor 12 | posted: 2026-11-30
+- [ ] https://job-boards.greenhouse.io/chaosindustries/jobs/5311607007 | CHAOS Industries | Software Engineer, Numerical Computing | Washington, District of Columbia, United States | posted: 2026-11-30
+- [ ] https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4526002009 | Industrial Electric Manufacturing | Analytics Engineer | US - Remote | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/mistral.ai/b7384773-a966-48ef-a92c-b64b6f70fd90 | Mistral Ai | Applied AI Engineer, Prototyping, New York | New York | posted: 2026-11-30
+- [ ] https://job-boards.greenhouse.io/soundexchangeinc/jobs/5289191007 | SoundExchange | Software Engineer (New Business/New Tech) | United States | posted: 2026-11-30
+- [ ] https://openlane.wd115.myworkdayjobs.com/openlane_careers/job/Remote-United-States/Senior-Full-Stack-Developer_R-254352 | OPENLANE | Software Engineer (AI First) | 2 Locations | posted: 2026-11-30
+- [ ] https://resmed.wd3.myworkdayjobs.com/resmed_external_careers/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-1 | ResMed | Software Engineer | Peachtree Corners, GA, United States | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/scope-labs/54df754a-ab31-418b-9758-04fcdf0ac9e7 | Scope Labs | Software Engineer (FanFeed) | New York City | posted: 2026-11-30
+
 ## Processed
