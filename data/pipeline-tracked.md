@@ -2498,4 +2498,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Full-stack-Engineer-4--Shopping-Tech--Remote---Eligible-_R1006647-1 | Capital One | Full-stack Engineer 4, Shopping Tech (Remote - Eligible) | 2 Locations | posted: 2026-11-30
 - [ ] https://resmed.wd3.myworkdayjobs.com/brightree_external_careers/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-2 | Brightree | Software Engineer | Peachtree Corners, GA, United States | posted: 2026-11-30
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210805892 | JPMorgan Chase | Software Engineer III (Full-Stack Java/AWS) | NY, United States | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854 | Skydio | Autonomy Software Engineer | San Mateo, California, United States | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/skydio/ab1c85e7-569a-46b4-9de1-c74d48f6aa7f | Skydio | Autonomy Software Engineer - Radar | San Mateo, California, United States | posted: 2026-11-30
+- [ ] https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---San-Mateo-CA/Software-Engineer-III---Cloud-Platform_JR_15501 | Guidewire Software | Software Engineer III - Cloud Platform | United States - San Mateo, CA | posted: 2026-11-30
+- [ ] https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Vancouver-Washington-United-States-of-America/Data-Analyst-4_3170815-1 | HP Inc. | Data Analyst 4 | Vancouver, Washington, United States of America | posted: 2026-11-30
+- [ ] https://visa.wd5.myworkdayjobs.com/visa/job/US---Austin-TX/Data-Engineer_REF090714W-1 | Visa | Data Engineer | US - Austin, TX | posted: 2026-11-30
+- [ ] https://visa.wd5.myworkdayjobs.com/visa/job/BR---Remote---Brazil/Associate-Software-Engineer--PWD_REF090491W | Visa | Associate Software Engineer, PWD | BR - Remote - Brazil | posted: 2026-11-30
+- [ ] https://job-boards.greenhouse.io/braze/jobs/8400152 | Braze | People Data Analyst | New York City | posted: 2026-11-30
+
 ## Processed
