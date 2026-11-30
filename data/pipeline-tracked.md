@@ -2476,4 +2476,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://servicetitan.wd1.myworkdayjobs.com/servicetitan/job/Canada-Ontario-Remote/Web-Developer_JR116386 | ServiceTitan | Web Developer | Canada Ontario Remote | posted: 2026-11-30
 - [ ] https://texascapitalbank.wd12.myworkdayjobs.com/careers/job/Remote---Minnesota/Software-Engineer-Master_JR106400 | Texas Capital Bank | Software Engineer Master | Remote - Minnesota | posted: 2026-11-30
 
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/Cleared-Financial-Data-Analyst_46678 | Guidehouse | Cleared Financial Data Analyst | US - DC, Washington | posted: 2026-11-30
+
 ## Processed
