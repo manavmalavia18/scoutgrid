@@ -2314,4 +2314,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/wurljobs/jobs/4731759006 | wurljobs | Software Engineer I | Remote - United States | posted: 2026-11-24
 - [ ] https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4509499009 | voyagertechnologiesinc | Software Engineer – Agentic Computational Engineering | Remote · Remote - United States | posted: 2026-11-23
 
+- [ ] https://jobs.ashbyhq.com/mirage/a540a037-4306-45de-b2be-968df8ca6b8d | mirage | Software Engineer, AI Developer Platform | Union Square, New York City | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/mirage/460a7848-c833-49a9-b8dc-5c0fb8243ad9 | mirage | Software Engineer, Agents | Union Square, New York City | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/mirage/4c48d0d7-65be-40b9-a394-be0a8df955fa | mirage | Software Engineer, Backend | Union Square, New York City | posted: 2026-11-30
+
 ## Processed
