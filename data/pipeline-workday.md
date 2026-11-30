@@ -1526,4 +1526,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://harriscomputer.wd3.myworkdayjobs.com/siv/job/Remote---Bulgaria/Linux---Platform-Engineer--Cloud-Transformation---f-m-d-_R0475096 | harriscomputer | Linux & Platform Engineer (Cloud Transformation) (f/m/d) | Remote - Bulgaria | posted: 2026-11-30
 
+- [ ] https://openlane.wd115.myworkdayjobs.com/openlane_careers/job/Remote-United-States/Senior-Full-Stack-Developer_R-254352 | openlane | Software Engineer (AI First) | 2 Locations | posted: 2026-11-30
+
 ## Processed
