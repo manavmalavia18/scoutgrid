@@ -2320,4 +2320,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479 | openai | Software Engineer, Businesses on ChatGPT | San Francisco | posted: 2026-11-30
 
+- [ ] https://jobs.ashbyhq.com/Skydropx/06cd67d9-c011-4c2f-9bac-43f4f79b3b1a | skydropx | DevOps Engineer | Argentina · Venezuela · México · MX · Mexico · Panamá · Panama · Perú · Peru · Colombia · Remote | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/skydio/ab1c85e7-569a-46b4-9de1-c74d48f6aa7f | skydio | Autonomy Software Engineer - Radar | San Mateo, California, United States | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854 | skydio | Autonomy Software Engineer | San Mateo, California, United States | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523 | finni-health | Full-Stack Software Developer 2 | US Remote | posted: 2026-11-30
+- [ ] https://boards.greenhouse.io/accenturefederalservices/jobs/4732874006?gh_jid=4732874006 | accenturefederalservices | Pega Application Developer | Washington, DC | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/helius/b021b28c-916f-4cbd-b95c-7944a95484f5 | helius | Full Stack Engineer, Data Platform | North America · Remote | posted: 2026-11-30
+- [ ] https://job-boards.greenhouse.io/aevexaerospace/jobs/5491601008 | aevexaerospace | Software Engineer 3 | Tampa, Florida, United States | posted: 2026-11-30
+
 ## Processed
