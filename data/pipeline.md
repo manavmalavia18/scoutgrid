@@ -2708,3 +2708,6 @@
 - [ ] https://jobs.ashbyhq.com/skydio/ab1c85e7-569a-46b4-9de1-c74d48f6aa7f | skydio | Autonomy Software Engineer - Radar | San Mateo, California, United States | posted: 2026-11-30
 
 - [ ] https://jobs.ashbyhq.com/Skydropx/06cd67d9-c011-4c2f-9bac-43f4f79b3b1a | skydropx | DevOps Engineer | Argentina · Venezuela · México · MX · Mexico · Panamá · Panama · Perú · Peru · Colombia · Remote | posted: 2026-11-30
+
+- [ ] https://job-boards.greenhouse.io/altentechnologyusa/jobs/5312353007 | altentechnologyusa | Machine Learning Engineer, Perception Computer Vision | Foster City, California, United States | posted: 2026-11-30
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5311861007?gh_jid=5311861007 | andurilindustries | Multinational Digital Infrastructure - Full Stack SW Eng. (US) | Boston, Massachusetts, United States | posted: 2026-11-30
