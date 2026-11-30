@@ -2478,4 +2478,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/Cleared-Financial-Data-Analyst_46678 | Guidehouse | Cleared Financial Data Analyst | US - DC, Washington | posted: 2026-11-30
 
+- [ ] https://workday.wd5.myworkdayjobs.com/workday/job/USAVAReston/Senior-Site-Reliability-Engineer--US-Federal-_JR-0105509-1 | Workday | Site Reliability Engineer (US Federal) | USA.VA.Reston | posted: 2026-11-30
+- [ ] https://creditacceptance.wd5.myworkdayjobs.com/credit_acceptance/job/Michigan---Southfield-Office---Hybrid/Software-Engineer-II_R14268 | Credit Acceptance | Software Engineer II | 2 Locations | posted: 2026-11-30
+
 ## Processed
