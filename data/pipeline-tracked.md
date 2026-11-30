@@ -2486,4 +2486,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/83e68366-1ffe-401e-a494-c8ee4802e0bf | Superhuman | Software Engineer, Backend - GPTZero (NYC) | Hub - New York | posted: 2026-11-29
 - [ ] https://job-boards.greenhouse.io/vividseatsllc/jobs/5309738007?gh_jid=5309738007 | Vivid Seats | Software Engineer II (Web) | Chicago, IL | posted: 2026-11-30
 
+- [ ] https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002 | SpaceX | Software Engineer, Training/Inference (C++) | Seattle, WA | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/wayve/aa533a2a-5875-48cf-a44b-ed615b47dc69 | Wayve | Machine Learning Engineer | Vancouver, Canada · Sunnyvale, California USA · Sunnyvale · United States | posted: 2026-11-30
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Utah-Roy/Data-Engineer-2-3--_R10261785 | Northrop Grumman | Data Engineer 2/3 * | United States-Utah-Roy | posted: 2026-11-30
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Virginia-Dulles/XMLNAME-2027-Software-Engineer-Dulles-VA_R10256306 | Northrop Grumman | 2027 Software Engineer Dulles VA | 2 Locations | posted: 2026-11-30
+
 ## Processed
