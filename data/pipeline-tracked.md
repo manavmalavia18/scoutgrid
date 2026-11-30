@@ -2465,4 +2465,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://resmed.wd3.myworkdayjobs.com/resmed_external_careers/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-1 | ResMed | Software Engineer | Peachtree Corners, GA, United States | posted: 2026-11-30
 - [ ] https://jobs.ashbyhq.com/scope-labs/54df754a-ab31-418b-9758-04fcdf0ac9e7 | Scope Labs | Software Engineer (FanFeed) | New York City | posted: 2026-11-30
 
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8950620002 | Gitlab | Intermediate Backend Engineer | Remote, Canada | posted: 2026-11-30
+- [ ] https://fiserv.wd5.myworkdayjobs.com/ext/job/Alpharetta-Georgia/Data---ML-Engineer_R-10407614 | Fiserv | Data & ML Engineer | Alpharetta, Georgia | posted: 2026-11-30
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210785708 | JPMorgan Chase | Quant Analytics Associate I - Regulatory Operations | Columbus, OH, United States | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479 | OpenAI | Software Engineer, Businesses on ChatGPT | San Francisco | posted: 2026-11-30
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Real-Time-Software-Engineer---Simulation--Associate-or-Experienced-_JR2026530798 | Boeing | Real-Time Software Engineer - Simulation (Associate or Experienced) | USA - Richardson, TX | posted: 2026-11-30
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5311861007?gh_jid=5311861007 | Anduril Industries | Multinational Digital Infrastructure - Full Stack SW Eng. (US) | Boston, Massachusetts, United States | posted: 2026-11-30
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Digital-Software-Engineer---Mobile-Development_261005605-1 | Citi | Digital Software Engineer - Mobile Development | Irving Texas United States | posted: 2026-11-30
+- [ ] https://woodmac.wd3.myworkdayjobs.com/woodmaccareers/job/Boston-US/Data-Analyst---Data-Center-Intelligence_JR3572 | Wood Mackenzie | Data Analyst - Data Center Intelligence | 2 Locations | posted: 2026-11-30
+- [ ] https://servicetitan.wd1.myworkdayjobs.com/servicetitan/job/Canada-Ontario-Remote/Web-Developer_JR116386 | ServiceTitan | Web Developer | Canada Ontario Remote | posted: 2026-11-30
+- [ ] https://texascapitalbank.wd12.myworkdayjobs.com/careers/job/Remote---Minnesota/Software-Engineer-Master_JR106400 | Texas Capital Bank | Software Engineer Master | Remote - Minnesota | posted: 2026-11-30
+
 ## Processed
