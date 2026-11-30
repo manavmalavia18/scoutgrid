@@ -2491,4 +2491,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Utah-Roy/Data-Engineer-2-3--_R10261785 | Northrop Grumman | Data Engineer 2/3 * | United States-Utah-Roy | posted: 2026-11-30
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Virginia-Dulles/XMLNAME-2027-Software-Engineer-Dulles-VA_R10256306 | Northrop Grumman | 2027 Software Engineer Dulles VA | 2 Locations | posted: 2026-11-30
 
+- [ ] https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002 | SpaceX | Software Engineer, Kernels/CUDA (C++) | Seattle, WA | posted: 2026-11-30
+- [ ] https://boards.greenhouse.io/spacex/jobs/8946077002?gh_jid=8946077002 | SpaceX | Software Engineer, Linux Kernel | Seattle, WA | posted: 2026-11-30
+- [ ] https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002 | SpaceX | Software Engineer, Network (C++) | Seattle, WA | posted: 2026-11-30
+- [ ] https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/requisitions/preview/99124886 | Honeywell International | Advanced Software Engineer - Test Systems | Phoenix, AZ, United States | posted: 2026-11-30
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Full-stack-Engineer-4--Shopping-Tech--Remote---Eligible-_R1006647-1 | Capital One | Full-stack Engineer 4, Shopping Tech (Remote - Eligible) | 2 Locations | posted: 2026-11-30
+- [ ] https://resmed.wd3.myworkdayjobs.com/brightree_external_careers/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-2 | Brightree | Software Engineer | Peachtree Corners, GA, United States | posted: 2026-11-30
+
 ## Processed
