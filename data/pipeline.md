@@ -2694,3 +2694,5 @@
 - [ ] https://jobs.ashbyhq.com/mirage/4c48d0d7-65be-40b9-a394-be0a8df955fa | mirage | Software Engineer, Backend | Union Square, New York City | posted: 2026-11-30
 
 - [ ] https://jobs.ashbyhq.com/opengov/3605bac9-3791-4778-a338-8d8beaa4a270 | opengov | Software Engineer I | US / Massachusetts / Boston | posted: 2026-11-30
+
+- [ ] https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479 | openai | Software Engineer, Businesses on ChatGPT | San Francisco | posted: 2026-11-30
