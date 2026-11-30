@@ -2688,3 +2688,7 @@
 - [ ] https://jobs.ashbyhq.com/terac/9b04262b-2b03-4705-97af-d5bd6e84ac20 | terac | Software Engineers: Interview on AI Coding Tools | United States · Remote | posted: 2026-11-28
 
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5309020007?gh_jid=5309020007 | andurilindustries | Flight Software Engineer | Atlanta, Georgia, United States | posted: 2026-11-25
+
+- [ ] https://jobs.ashbyhq.com/mirage/a540a037-4306-45de-b2be-968df8ca6b8d | mirage | Software Engineer, AI Developer Platform | Union Square, New York City | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/mirage/460a7848-c833-49a9-b8dc-5c0fb8243ad9 | mirage | Software Engineer, Agents | Union Square, New York City | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/mirage/4c48d0d7-65be-40b9-a394-be0a8df955fa | mirage | Software Engineer, Backend | Union Square, New York City | posted: 2026-11-30
