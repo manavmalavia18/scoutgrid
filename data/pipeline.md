@@ -2704,3 +2704,5 @@
 
 - [ ] https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854 | skydio | Autonomy Software Engineer | San Mateo, California, United States | posted: 2026-11-30
 - [ ] https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523 | finni-health | Full-Stack Software Developer 2 | US Remote | posted: 2026-11-30
+
+- [ ] https://jobs.ashbyhq.com/skydio/ab1c85e7-569a-46b4-9de1-c74d48f6aa7f | skydio | Autonomy Software Engineer - Radar | San Mateo, California, United States | posted: 2026-11-30
