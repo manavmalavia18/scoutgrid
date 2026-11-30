@@ -2443,4 +2443,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Hazelwood-MO/Vehicle-Management-System-Software-Engineer_JR2026526855-1 | Boeing | Vehicle Management System Software Engineer | USA - Hazelwood, MO | posted: 2026-11-30
 
+- [ ] https://job-boards.greenhouse.io/rfsmart/jobs/5491496008 | RF-SMART | Software Developer | Jacksonville, Florida, United States | posted: 2026-11-30
+
 ## Processed
