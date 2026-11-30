@@ -2439,4 +2439,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439 | Salesforce | Machine Learning Engineer - MTS | 3 Locations | posted: 2026-11-29
 - [ ] https://jobs.smartrecruiters.com/AbbVie/3743990017120936 | AbbVie | Site Reliability Engineer | Remote | posted: 2026-11-29
 
+- [ ] https://job-boards.greenhouse.io/togetherai/jobs/5309022007 | Togetherai | GTM Data Analytics Engineer | San Francisco | posted: 2026-11-30
+
 ## Processed
