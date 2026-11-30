@@ -2481,4 +2481,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://workday.wd5.myworkdayjobs.com/workday/job/USAVAReston/Senior-Site-Reliability-Engineer--US-Federal-_JR-0105509-1 | Workday | Site Reliability Engineer (US Federal) | USA.VA.Reston | posted: 2026-11-30
 - [ ] https://creditacceptance.wd5.myworkdayjobs.com/credit_acceptance/job/Michigan---Southfield-Office---Hybrid/Software-Engineer-II_R14268 | Credit Acceptance | Software Engineer II | 2 Locations | posted: 2026-11-30
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210747513 | JPMorgan Chase | Site Reliability Engineer II | Chicago, IL, United States | posted: 2026-11-30
+- [ ] https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/26608 | Pearson | Software Engineer II | Boston, MA, United States | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/83e68366-1ffe-401e-a494-c8ee4802e0bf | Superhuman | Software Engineer, Backend - GPTZero (NYC) | Hub - New York | posted: 2026-11-29
+- [ ] https://job-boards.greenhouse.io/vividseatsllc/jobs/5309738007?gh_jid=5309738007 | Vivid Seats | Software Engineer II (Web) | Chicago, IL | posted: 2026-11-30
+
 ## Processed
