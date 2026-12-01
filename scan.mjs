@@ -1763,6 +1763,20 @@ export function appendScanRunSummary(c, filePath = SCAN_RUNS_PATH) {
 
 const PORTAL_HEALTH_PATH = 'data/portal-health.tsv';
 export const PORTAL_HEALTH_HEADER = 'timestamp\tcompany\tstatus\n';
+// STREAK_THRESHOLD (below) is 3 by default and the full streak logic only
+// ever needs to look back to the most recent 'reachable'/'empty' row per
+// company -- it has never needed more than a few days of history. But this
+// file only ever grows (appendFileSync, no trimming) at ~2MB/day, and
+// confirmed live 2026-12-01: it reached 104,821,497 bytes, just under
+// GitHub's exact 104,857,600-byte (100 MiB) per-file push limit, and the
+// very next append pushed it over -- "File data/portal-health.tsv is
+// 100.20 MB; this exceeds GitHub's file size limit of 100.00 MB", which
+// permanently fails EVERY subsequent push (not flaky -- it never recovers
+// on retry, since the file never shrinks on its own) and silently discards
+// otherwise-successful tracked-boards scan results. 14 days is >4x the
+// default streak threshold's realistic lookback and keeps the file around
+// ~30MB, far from the cliff.
+const PORTAL_HEALTH_MAX_AGE_DAYS = 14;
 
 // Locked (portal-health-lock.mjs) so a concurrent read-modify-write of this
 // same file — e.g. tests/portal-health-guard.mjs's regression-cleanup path —
@@ -1776,7 +1790,35 @@ export async function appendPortalHealth(healthRecords, filePath = PORTAL_HEALTH
       lines += [r.timestamp, r.company, r.status].join('\t') + '\n';
     }
     if (lines) appendFileSync(filePath, lines, 'utf-8');
+    trimPortalHealth(filePath, { maxAgeDays: PORTAL_HEALTH_MAX_AGE_DAYS });
   });
+}
+
+/**
+ * Drop rows older than `maxAgeDays` so the file can never grow unbounded.
+ * A row with an unparseable timestamp is kept rather than dropped (fails
+ * safe: never silently discard data we can't confidently date). No-op if
+ * the file doesn't exist.
+ *
+ * Called from inside withPortalHealthLock() by appendPortalHealth() above,
+ * so the normal self-trimming path is already lock-protected. Calling this
+ * directly/standalone (e.g. a one-off manual trim) is NOT itself locked —
+ * only safe when nothing else could be appending concurrently.
+ */
+export function trimPortalHealth(filePath = PORTAL_HEALTH_PATH, { maxAgeDays = PORTAL_HEALTH_MAX_AGE_DAYS, now = Date.now() } = {}) {
+  if (!existsSync(filePath)) return;
+  const cutoff = now - maxAgeDays * 86400000;
+  const lines = readFileSync(filePath, 'utf-8').split('\n');
+  const kept = [];
+  for (let i = 1; i < lines.length; i++) {
+    const line = lines[i];
+    if (!line.trim()) continue;
+    const ts = line.split('\t')[0];
+    const ms = Date.parse(ts);
+    if (Number.isFinite(ms) && ms < cutoff) continue;
+    kept.push(line);
+  }
+  writeFileSync(filePath, PORTAL_HEALTH_HEADER + kept.map((l) => `${l}\n`).join(''), 'utf-8');
 }
 
 export function loadPortalHealth(filePath = PORTAL_HEALTH_PATH) {
