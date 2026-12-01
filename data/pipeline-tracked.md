@@ -2580,4 +2580,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/topsort/jobs/5497900008 | Topsort | Software Engineer - Integrations | Somerville, Massachusetts, United States | posted: 2026-12-01
 - [ ] https://caci.wd1.myworkdayjobs.com/external/job/Washington-DC-US/DHS-HSI---Data-Analyst_335588 | CACI | DHS HSI – Data Analyst | Washington, DC, US | posted: 2026-12-01
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528 | Salesforce | Software Engineering MTS- Public Cloud | Washington - Bellevue | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/hadrian-automation/a4dd4748-9825-4090-885c-a79e475f8952 | Hadrian | Machine Learning Engineer | Los Angeles, CA · San Francisco Bay Area, CA · San Francisco Bay Area · United States | posted: 2026-12-01
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-PA/Data-Analyst-IV--Healthcare-Quality_1678391 | Centene Corporation | Data Analyst IV, Healthcare Quality | 23 Locations | posted: 2026-12-01
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-FL/Data-Analyst-I-SQL_1674825-1 | Centene Corporation | Data Analyst I SQL | 3 Locations | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/newrelic/jobs/5489472008 | New Relic | Software Engineer- NET Infra | Atlanta, Georgia, USA; Austin, Texas, USA; Baltimore, Maryland, USA; Chicago, Illinois, USA; Cincinnati, Ohio, USA; Dallas, Texas, USA; Detroit, Michigan, USA; Miami, Florida, USA; Milwaukee, Wisconsin, USA; Orlando, Florida, USA; Pittsburgh, Pennsylvania, USA; Portland, Oregon, USA; San Diego, California, USA; Seattle, Washington, USA | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/sentilink/0ccde7e2-654c-4a86-ab82-d74eb445582c | Sentilink | Founding Mobile Software Engineer | United States · Remote | posted: 2026-12-01
+
 ## Processed
