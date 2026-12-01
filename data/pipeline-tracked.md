@@ -2566,4 +2566,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Remote-Illinois/Mobile-Software-Engineer_REQ-2026-2598-1 | Direct Supply | Software Engineer | Remote Illinois | posted: 2026-12-01
 - [ ] https://job-boards.greenhouse.io/otter/jobs/8728737002 | Otter | Analytics Engineer | Seattle, WA | posted: 2026-12-01
 
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4528894009 | GRVTY | Backend Developer | McLean, Virginia, United States | posted: 2026-12-01
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/352220 | Oracle | Software Developer 3 | Seattle, WA, United States | posted: 2026-12-01
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5312937007?gh_jid=5312937007 | Anduril Industries | Site Reliability Engineer 2 - Production Engineering | Costa Mesa, California, United States | posted: 2026-12-01
+- [ ] https://cree.wd108.myworkdayjobs.com/ext/job/Marcy-New-York/Manufacturing-Technician--Front-End-Night-Shift--Sun---Tue-e-o-Sat-_26-1001 | Wolfspeed | Manufacturing Technician (Front End Night Shift: Sun - Tue e/o Sat) | Marcy, New York | posted: 2026-12-01
+- [ ] https://deluxe.wd5.myworkdayjobs.com/usa_can/job/Fort-Worth-TX-USA-100-Throckmorton-St/Database-Administrator_261398WD | Deluxe | Database Administrator | Fort Worth-TX-USA-100 Throckmorton St | posted: 2026-12-01
+
 ## Processed
