@@ -2711,3 +2711,6 @@
 
 - [ ] https://job-boards.greenhouse.io/altentechnologyusa/jobs/5312353007 | altentechnologyusa | Machine Learning Engineer, Perception Computer Vision | Foster City, California, United States | posted: 2026-11-30
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5311861007?gh_jid=5311861007 | andurilindustries | Multinational Digital Infrastructure - Full Stack SW Eng. (US) | Boston, Massachusetts, United States | posted: 2026-11-30
+
+- [ ] https://jobs.ashbyhq.com/hadrian-automation/cdb97066-9500-4a90-ba5e-e985c2f7dc91 | hadrian-automation | Software Engineer, Machine Interfaces | San Francisco Bay Area, CA · Los Angeles, CA · Torrance · United States | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/hadrian-automation/38df792d-73c5-494e-8ad4-c51618614e1b | hadrian-automation | Software Engineer, Cell Orchestration | San Francisco Bay Area, CA · Los Angeles, CA · Torrance · United States | posted: 2026-12-01
