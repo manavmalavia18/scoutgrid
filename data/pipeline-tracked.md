@@ -2553,4 +2553,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://phigroup.wd12.myworkdayjobs.com/phiaviationcareers/job/Lafayette-LA/Associate-AI-Engineer_REQ002559 | PHI Aviation | Associate AI Engineer | Lafayette, LA | posted: 2026-11-30
 - [ ] https://oxy.wd5.myworkdayjobs.com/universityrelations/job/Houston-Texas/Full-Stack-Software-Engineer--University-Relations-_JR111543 | Occidental Petroleum | Full-Stack Software Engineer (University Relations) | 4 Locations | posted: 2026-11-30
 
+- [ ] https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Fridley-Minnesota-United-States-of-America/Software-Engineer_R83165 | Medtronic | Software Engineer | Fridley, Minnesota, United States of America | posted: 2026-12-01
+- [ ] https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-II-in-Test--SDET-_R77571 | Medtronic | Software Development Engineer II in Test (SDET) | Fridley, Minnesota, United States of America | posted: 2026-11-30
+- [ ] https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-DC-Washington/Statistician-Data-Analyst_RQ226086-2 | General Dynamics Information Technology | Statistician/Data Analyst | USA DC Washington | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/e2b/ad6febd3-7e17-403a-9449-fef78a8bb163 | E2B | Back End Software Engineer - Product | San Francisco | posted: 2026-12-01
+- [ ] https://unitytech.wd1.myworkdayjobs.com/unity/job/Bellevue-WA-USA/Machine-Learning-Engineer---Attribution_JOBREQ-2616627 | Unity | Machine Learning Engineer - Attribution | Bellevue, WA, USA | posted: 2026-12-01
+
 ## Processed
