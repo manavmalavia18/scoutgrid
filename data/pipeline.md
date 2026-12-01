@@ -2741,3 +2741,6 @@
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5300415007?gh_jid=5300415007 | andurilindustries | Realtime Software Engineer | Waltham, Massachusetts, United States | posted: 2026-12-01
 
 - [ ] https://jobs.ashbyhq.com/span/6e69eb2a-5697-43d2-8ddc-ba21d37e5371 | span | Cloud Software Engineer, XFRA | San Francisco | posted: 2026-11-30
+
+- [ ] https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d | supabase | Software Engineer - Pipelines | Remote, Global | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/slash-financial/4867bcc7-e437-40f5-ab33-3b75869cca52 | slash-financial | Software Engineer, Product | San Francisco Office | posted: 2026-12-01
