@@ -2336,4 +2336,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5311861007?gh_jid=5311861007 | andurilindustries | Multinational Digital Infrastructure - Full Stack SW Eng. (US) | Boston, Massachusetts, United States | posted: 2026-11-30
 - [ ] https://jobs.lever.co/veeva/48dd28f0-4bb2-4c20-bab5-d5e1ba61ef22 | veeva | Software Engineer in Test | California - Pleasanton | posted: 2026-11-24
 
+- [ ] https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8 | plantingspace | Backend Software Engineering | Remote | posted: 2026-12-01
+
 ## Processed
