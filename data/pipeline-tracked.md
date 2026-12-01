@@ -2559,4 +2559,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/e2b/ad6febd3-7e17-403a-9449-fef78a8bb163 | E2B | Back End Software Engineer - Product | San Francisco | posted: 2026-12-01
 - [ ] https://unitytech.wd1.myworkdayjobs.com/unity/job/Bellevue-WA-USA/Machine-Learning-Engineer---Attribution_JOBREQ-2616627 | Unity | Machine Learning Engineer - Attribution | Bellevue, WA, USA | posted: 2026-12-01
 
+- [ ] https://job-boards.greenhouse.io/cssmerge/jobs/8967076002 | Cssmerge | Analytics Engineer | Seattle, WA | posted: 2026-12-01
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210796116 | JPMorgan Chase | Software Engineer III - Data & Python | Chicago, IL, United States | posted: 2026-12-01
+- [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Colorado-Springs-CO/Computer-Vision-AI-Engineer_R0254515 | Booz Allen Hamilton | Computer Vision AI Engineer | 4 Locations | posted: 2026-12-01
+- [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Data-Analyst_R0250873 | Booz Allen Hamilton | Data Analyst | Washington, DC | posted: 2026-12-01
+- [ ] https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Remote-Illinois/Mobile-Software-Engineer_REQ-2026-2598-1 | Direct Supply | Software Engineer | Remote Illinois | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/otter/jobs/8728737002 | Otter | Analytics Engineer | Seattle, WA | posted: 2026-12-01
+
 ## Processed
