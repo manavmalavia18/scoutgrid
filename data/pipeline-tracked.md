@@ -2577,4 +2577,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Milford-Michigan-United-States-of-America/Application---Data-Engineer---GM-Defense_JR-202624520-1 | General Motors | Application & Data Engineer - GM Defense | 2 Locations | posted: 2026-12-01
 - [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/Software-Developer---Manufacturing-Applications_JR-202618702 | General Motors | Software Developer - Manufacturing Applications | Warren, Michigan, United States of America | posted: 2026-12-01
 
+- [ ] https://job-boards.greenhouse.io/topsort/jobs/5497900008 | Topsort | Software Engineer - Integrations | Somerville, Massachusetts, United States | posted: 2026-12-01
+- [ ] https://caci.wd1.myworkdayjobs.com/external/job/Washington-DC-US/DHS-HSI---Data-Analyst_335588 | CACI | DHS HSI – Data Analyst | Washington, DC, US | posted: 2026-12-01
+
 ## Processed
