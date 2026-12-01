@@ -2733,3 +2733,5 @@
 - [ ] https://jobs.ashbyhq.com/sentilink/0ccde7e2-654c-4a86-ab82-d74eb445582c | sentilink | Founding Mobile Software Engineer | United States · Remote | posted: 2026-12-01
 
 - [ ] https://jobs.lever.co/makpar/87bb5293-5cb6-46de-8f6f-03ac8eb79ccc | makpar | Front End Developer | Remote, US-Based | posted: 2026-12-01
+
+- [ ] https://ast-science.com/company/careers/?gh_jid=4758334005 | astspacemobile | ATE Associate Software Engineer | Midland, Texas, United States | posted: 2026-12-01
