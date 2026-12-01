@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T00:24:31.073Z",
+  "fetchedAt": "2026-12-01T13:51:21.926Z",
   "provider": "hiringcafe",
   "window": "96h",
   "hcDaysRequested": 2,
@@ -19,24 +19,550 @@
     "product analyst"
   ],
   "days": 2,
-  "pagesFetched": 10,
+  "pagesFetched": 11,
   "truncated": false,
   "transport": "patchright",
   "hcTotals": {
     "data analyst": null,
-    "data scientist": null,
-    "etl developer": 14,
-    "power bi developer": 8,
-    "database administrator": 12,
+    "data scientist": 0,
+    "etl developer": 15,
+    "power bi developer": 10,
+    "database administrator": 19,
     "business intelligence engineer": 1,
-    "business intelligence analyst": 4,
-    "analytics engineer": 84,
-    "ai ml engineer": 19,
-    "data warehouse engineer": 2,
-    "product analyst": 8
+    "business intelligence analyst": 3,
+    "analytics engineer": 103,
+    "ai ml engineer": 26,
+    "data warehouse engineer": 4,
+    "product analyst": 9
   },
-  "count": 182,
+  "count": 242,
   "jobs": [
+    {
+      "title": "GIS Administrator",
+      "url": "https://secure7.saashr.com/ta/6221409.careers?ShowJob=621253781",
+      "company": "City of Venice",
+      "location": "Venice, Florida, United States",
+      "postedAt": 1796131219646,
+      "salary": "$77k-$112k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "4+ YOE",
+      "summary": "Associate's degree with 6 years GIS experience or Bachelor's in GIS/IT/Geography with 4 years; Esri Technical certification or ability to obtain within 6 months; valid Florida driver's license; proficiency in ArcGIS, SQL, Python, and Microsoft Office.",
+      "tools": [
+        "ArcGIS",
+        "Microsoft SQL Server",
+        "SQL",
+        "Python",
+        "Microsoft Office",
+        "Microsoft Word",
+        "Microsoft Excel",
+        "Microsoft Outlook",
+        "Microsoft Windows",
+        "Microsoft Visio",
+        "Visual Basic .NET",
+        "JavaScript"
+      ],
+      "company_tagline": "A city government providing public services and maintaining essential city infrastructure.",
+      "ats_source": "saashr",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Software Engineer, Developer Acceleration AI, Geo",
+      "url": "https://careers.google.com/jobs/results/112852655100830406-software-engineer/",
+      "company": "Google",
+      "location": "Mountain View, California, United States",
+      "postedAt": 1796112575876,
+      "salary": "$147k-$210k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Bachelor's degree or equivalent practical experience; 2 years software development experience or 1 year with advanced degree; 2 years building developer tools; 2 years AI/ML projects; US work authorization required.",
+      "tools": [],
+      "company_tagline": "A technology company developing next-generation products and services that connect users with information.",
+      "ats_source": "google",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Research Software Engineer III, AI/ML",
+      "url": "https://careers.google.com/jobs/results/124422815959917254-research-software-engineer-iii/",
+      "company": "Google",
+      "location": "Mountain View, California, United States",
+      "postedAt": 1796112575350,
+      "salary": "$147k-$210k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Bachelor's degree or equivalent practical experience; 2 years software development experience or 1 year with advanced degree; 1 year ML experience; 1 year end-to-end ML experience; US work authorization required.",
+      "tools": [],
+      "company_tagline": "A technology company developing next-generation products and conducting research that impacts billions of users.",
+      "ats_source": "google",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "GTM Systems Engineer",
+      "url": "https://jobs.ashbyhq.com/exa/36daa8de-b491-4053-ace7-dfda7717fe55",
+      "company": "Exa",
+      "location": "San Francisco, California, United States",
+      "postedAt": 1796110351857,
+      "salary": "$175k-$225k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Production Python or TypeScript and SQL; experience moving data between warehouse and CRM; built or owned a production system; experience with coding agents and LLM-built tools; careful with production data.",
+      "tools": [
+        "Python",
+        "TypeScript",
+        "SQL",
+        "Salesforce",
+        "MCP",
+        "LLM"
+      ],
+      "company_tagline": "An applied AI lab building a search engine and powering search for developers and companies.",
+      "ats_source": "ashby",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Machine Learning Engineer Specialist",
+      "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164465279-machine-learning-engineer-specialist",
+      "company": "SAP",
+      "location": "Palo Alto, California, United States",
+      "postedAt": 1796099591196,
+      "salary": "$90k-$199k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Solid ML engineering experience building production-grade solutions; strong Python and SQL; hands-on with PyTorch, TensorFlow, or scikit-learn; big data infrastructure with Databricks, PySpark, and a major cloud platform; degree in CS, ML, Data Science or equivalent; comfortable using AI tools.",
+      "tools": [
+        "Python",
+        "SQL",
+        "PyTorch",
+        "TensorFlow",
+        "scikit-learn",
+        "Databricks",
+        "PySpark",
+        "AWS",
+        "Azure",
+        "GCP",
+        "SAP Datasphere",
+        "SAP HANA Cloud"
+      ],
+      "company_tagline": "A leader in enterprise applications and business AI, helping organizations run better and improve people's lives.",
+      "ats_source": "smartrecruiters",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Application Support Analyst - New York, United States",
+      "url": "https://careers.societegenerale.com/en/job-offers/application-support-analyst-26000MME-en",
+      "company": "Societe Generale",
+      "location": "New York City, New York, United States",
+      "postedAt": 1796099249367,
+      "salary": "$76k-$160k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "2-5+ years financial industry experience, quantitative knowledge of financial products, C#/.NET, SQL, Linux scripting, Git, CI/CD, root cause analysis, agile practices, bachelor's degree in computer science or equivalent, fluent English.",
+      "tools": [
+        "C#",
+        ".NET",
+        "SQL",
+        "Oracle",
+        "MySQL",
+        "Linux",
+        "PowerShell",
+        "Python",
+        "Git",
+        "CI/CD",
+        "GitHub",
+        "GitHub Copilot"
+      ],
+      "company_tagline": "A global financial services group providing risk and finance platforms, valuation, and risk analysis.",
+      "ats_source": "taleo_careersection",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Associate Product Engineer - PFG R&D",
+      "url": "https://jobs.bbraun.com/job/USAAllentown-Associate-Product-Engineer-PFG-R&D-PA-18109/1461968533/",
+      "company": "B. Braun",
+      "location": "Allentown, Pennsylvania, United States",
+      "postedAt": 1796095306212,
+      "salary": "$63k-$79k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Bachelor of Science in Engineering; up to 3 years related engineering experience; basic engineering principles; strong analytical, documentation, communication and organizational skills; ability to work onsite in Allentown, PA and travel on a limited basis.",
+      "tools": [],
+      "company_tagline": "A medical technology company developing and manufacturing innovative healthcare products and services.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Nuclear Safety Engineering Intern",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2f202184-451c-4a14-845d-4c49cb73912c&ccId=19000101_000001&jobId=576403&lang=en_US",
+      "company": "UCOR",
+      "location": "Oak Ridge, Tennessee, United States",
+      "postedAt": 1796094758328,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Internship",
+      "yoe": "",
+      "summary": "Pursuing Bachelor's or Master's in Chemical or Nuclear Engineering; strong communication, critical thinking, and analytical skills; ability to work in industrial/radiological environments with PPE; proficiency in Microsoft Office; 12-week onsite summer internship.",
+      "tools": [
+        "Microsoft Word",
+        "Microsoft Excel",
+        "Microsoft PowerPoint",
+        "Microsoft Outlook"
+      ],
+      "company_tagline": "A nuclear and criticality safety organization supporting environmental cleanup operations.",
+      "ats_source": "adp",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Process engineer",
+      "url": "https://mycareers.frieslandcampina.com/job/Darlington-Wisconsin-Process-engineer-WI-53530/1378872657/",
+      "company": "FrieslandCampina",
+      "location": "Darlington or Turtle Lake",
+      "postedAt": 1796094690935,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "Bachelor's degree in chemical, mechanical, or food process engineering or related field; 3+ years manufacturing experience; understanding of process engineering principles; strong analytical skills; continuous improvement exposure preferred.",
+      "tools": [],
+      "company_tagline": "A dairy cooperative producing ingredients and cheese products.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Process Engineer - Turtle Lake",
+      "url": "https://mycareers.frieslandcampina.com/job/Turtle-Lake-Wisconsin-Process-Engineer-Turtle-Lake-WI-54889/1378869157/",
+      "company": "FrieslandCampina",
+      "location": "Turtle Lake or Darlington",
+      "postedAt": 1796094685340,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "Bachelor's degree in chemical, mechanical, or food process engineering or related field; 3+ years manufacturing experience; process engineering knowledge; analytical and problem-solving skills; Lean/Six Sigma preferred.",
+      "tools": [],
+      "company_tagline": "A dairy company producing ingredients and cheese products.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Process Engineer - Turtle Lake",
+      "url": "https://mycareers.frieslandcampina.com/job/Turtle-Lake-Wisconsin-Process-Engineer-Turtle-Lake-WI-54889/1378868857/",
+      "company": "FrieslandCampina",
+      "location": "Turtle Lake or Darlington",
+      "postedAt": 1796094685340,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "Bachelor's degree in chemical, mechanical, food process engineering, dairy technology or related; 3+ years manufacturing experience; process engineering principles; analytical and problem-solving skills; Lean/Six Sigma/RCA/OEE preferred.",
+      "tools": [],
+      "company_tagline": "A dairy company providing better nutrition and improving manufacturing processes.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Application Developer – AI & Data Products",
+      "url": "https://southerncompany.jobs/atlanta-ga/application-developer-ai-data-products/A4E0DA5367544AE8BDB571CE9B07E1F3/job/",
+      "company": "Southern Company",
+      "location": "Birmingham or Atlanta",
+      "postedAt": 1796093485000,
+      "salary": "",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Bachelor of Science in computer science, engineering, mathematics or related field; advanced knowledge of C#/.NET, SQL Server or Oracle; experience with web development, APIs, and data products; Git, CI/CD; AI/ML experience preferred.",
+      "tools": [
+        "Microsoft C#",
+        ".NET",
+        "Entity Framework",
+        "MVC",
+        "Microsoft SQL Server",
+        "Oracle",
+        "Git",
+        "Azure DevOps",
+        "Databricks",
+        "Python",
+        "Angular",
+        "SSIS"
+      ],
+      "company_tagline": "A leading energy provider serving 9 million customers across the Southeast through its family of companies.",
+      "ats_source": "adhoc",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Engineer- Aircraft Systems",
+      "url": "https://careers.united.com/us/en/job/WHQ00027159/Engineer-Aircraft-Systems",
+      "company": "United Airlines",
+      "location": "Chicago, Illinois, United States",
+      "postedAt": 1796091841000,
+      "salary": "$84k-$109k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "0+ YOE",
+      "summary": "Bachelor's degree in engineering (mechanical, aerospace, electrical) or equivalent; entry-level to 5 years engineering experience; legal authorization to work in the U.S. without sponsorship; strong analytical, problem-solving, and project management skills.",
+      "tools": [
+        "CATIA",
+        "MATLAB",
+        "CAD"
+      ],
+      "company_tagline": "A global airline operating a large fleet and providing comprehensive travel services.",
+      "ats_source": "phenompeople",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Product Support Engineer",
+      "url": "https://jobs.workable.com/view/hfVrGZtTKnowfVwx7BGM7t/remote-product-support-engineer-in-united-states-at-immortals",
+      "company": "Immortals",
+      "location": "United States",
+      "postedAt": 1796090228843,
+      "salary": "$70k-$100k/yr",
+      "workplace": "Remote",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Experience in technical support, application support, product operations, software engineering, or data analytics; strong technical foundation with CS degree or equivalent; SQL proficiency; ability to read code, work with APIs, debug, and write scripts.",
+      "tools": [
+        "SQL",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "Stripe",
+        "Segment",
+        "PostHog",
+        "Amplitude",
+        "GitHub",
+        "Linear"
+      ],
+      "company_tagline": "A health technology company building an autonomous health platform that uses measurement, scientific evidence, and personalization to help people live healthier lives.",
+      "ats_source": "workable",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Intern/Co-op – Site/Civil Engineering (Spring 2027)",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4526713009",
+      "company": "Langan Engineering & Environmental Services",
+      "location": "Parsippany, New Jersey, United States",
+      "postedAt": 1796087191000,
+      "salary": "$50k-$64k/yr",
+      "workplace": "Onsite",
+      "commitment": "Internship",
+      "yoe": "",
+      "summary": "Pursuing a four-year or advanced degree in civil engineering; working knowledge of AutoCAD or Civil 3D and Microsoft Office; strong communication and analytical skills; travel may be required.",
+      "tools": [
+        "AutoCAD",
+        "Civil 3D",
+        "Microsoft Office"
+      ],
+      "company_tagline": "A land development engineering and environmental consulting firm serving major developers and energy companies.",
+      "ats_source": "grnhse",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Senior ERP Specialist (197412)",
+      "url": "https://career55.sapsf.eu/career?career_ns=job_listing&company=HCLPRD&career_job_req_id=197412",
+      "company": "HCLTech",
+      "location": "United States",
+      "postedAt": 1796084839000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Python development, workflow engines, SQL/Python ETL, BI dashboards (Looker Studio, Tableau, Power BI), Jira, ServiceNow, RBAC, Markdown, AI-assisted workflows.",
+      "tools": [
+        "Python",
+        "Protobuf",
+        "YAML",
+        "JSON",
+        "SQL",
+        "Looker Studio",
+        "Tableau",
+        "Power BI",
+        "Jira",
+        "ServiceNow",
+        "Markdown",
+        "Cider"
+      ],
+      "company_tagline": "A global technology company providing IT services and digital solutions.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Infrastructure Security Engineer, Bare Metal & Platform",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8956994002?gh_jid=8956994002",
+      "company": "SpaceX",
+      "location": "Seattle or Austin or New York City or Palo Alto",
+      "postedAt": 1796084219000,
+      "salary": "$100k-$198k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "Bachelor's degree in computer science, cybersecurity, or related field; 3+ years infrastructure security experience; experience securing bare-metal, data-center, or private-cloud environments; experience securing AI/ML and GPU workloads; must be located in SF Bay Area, Austin, New York, Palo Alto, or Seattle; ITAR comp",
+      "tools": [
+        "Puppet",
+        "Terraform",
+        "Python",
+        "Bash",
+        "Golang",
+        "Kubernetes",
+        "GitHub Actions",
+        "Prometheus",
+        "Grafana",
+        "CloudWatch",
+        "Karma",
+        "Wazuh"
+      ],
+      "company_tagline": "A company developing technologies for space exploration and building super intelligence to help humanity understand the universe.",
+      "ats_source": "grnhse",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "AUTOMATION AND SECURITY ADMINISTRATOR",
+      "url": "https://cityofsantafenm.tylerportico.com/tess/citizen/jobs/job-list/613%7C3",
+      "company": "City of Santa Fe",
+      "location": "Santa Fe, New Mexico, United States",
+      "postedAt": 1796083200000,
+      "salary": "$67k-$97k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Evaluate, coordinate, troubleshoot, and oversee hardware/software for the city's water system, including SCADA, networks, databases, security, telemetry, and radio communications.",
+      "tools": [
+        "SCADA"
+      ],
+      "company_tagline": "A municipal government managing the city's water system and public utilities.",
+      "ats_source": "tylertechnologies",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Project Engineer",
+      "url": "https://careers.cdmig.com/Summit/job/Meridian-Project-Engineer-IDAH-83642/1454638000/",
+      "company": "CDM Service Group",
+      "location": "Meridian, Idaho, United States",
+      "postedAt": 1796083200000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Knowledge of construction materials and industry practices; commercial construction experience or education preferred; strong analytical, communication, organization, and time-management skills.",
+      "tools": [],
+      "company_tagline": "A construction company managing commercial metal framing and drywall projects.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Intern, Electrical Engineer, Electronic Hardware",
+      "url": "https://careers.yazaki.com/job/Canton-Intern%2C-Electrical-Engineer%2C-Electronic-Hardware-MI/1379152355/",
+      "company": "Yazaki",
+      "location": "Canton, Michigan, United States",
+      "postedAt": 1796083200000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Internship · Full Time",
+      "yoe": "",
+      "summary": "Enrollment in a 4-year degree program (BSEE/BSEET preferred), minimum 3.0 GPA, full-time availability for 10 weeks, strong analytical skills, experience with P-Spice, Ansys HFSS, Xpedition preferred.",
+      "tools": [
+        "P-Spice",
+        "Ansys HFSS",
+        "Xpedition"
+      ],
+      "company_tagline": "A global leader in the research, development, and delivery of vehicle power and data solutions.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "AI Software Engineer Intern",
+      "url": "https://jobs.smartrecruiters.com/Solidigm/744000164417609-ai-software-engineer-intern",
+      "company": "Solidigm",
+      "location": "San Jose, California, United States",
+      "postedAt": 1796082644033,
+      "salary": "$67k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time · Internship",
+      "yoe": "",
+      "summary": "Pursuing bachelor's degree in computer science, electrical engineering, computer engineering, or related field; strong ML/DL background; hands-on RL and LLM experience; Python and C/C++ or Rust; ML frameworks like PyTorch, TensorFlow, or JAX.",
+      "tools": [
+        "Python",
+        "C",
+        "C++",
+        "Rust",
+        "PyTorch",
+        "TensorFlow",
+        "JAX"
+      ],
+      "company_tagline": "A multibillion-dollar global company innovating memory technologies and data storage solutions.",
+      "ats_source": "smartrecruiters",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Gen AI Developer (Korean Bilingual)",
+      "url": "https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017144116-gen-ai-developer-korean-bilingual-",
+      "company": "SBT Global, Inc.",
+      "location": "Plano, Texas, United States",
+      "postedAt": 1796081773634,
+      "salary": "$104k/yr",
+      "workplace": "Onsite",
+      "commitment": "Contract · Full Time",
+      "yoe": "3+ YOE",
+      "summary": "BS/BA in Computer Science, Data Science, AI or related field; 3-5 years AI/ML experience or 5+ years software engineering with 2+ years LLM; Python or Java; Vibe platform; networking basics; English fluency; Korean preferred.",
+      "tools": [
+        "Python",
+        "Java",
+        "Vibe"
+      ],
+      "company_tagline": "A technology company developing generative AI solutions and software services.",
+      "ats_source": "smartrecruiters",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Software Developer (ServiceNow)",
+      "url": "https://jobs.workable.com/view/chEo1oAC64UifbKox5h95e/software-developer-(servicenow)-in-chantilly-at-leading-path-consulting",
+      "company": "Leading Path Consulting",
+      "location": "Chantilly, Virginia, United States",
+      "postedAt": 1796081109594,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Experience with JavaScript, web technologies (XML, HTML, CSS), relational databases, ServiceNow implementation, customization, administration, troubleshooting, and integration support.",
+      "tools": [
+        "JavaScript",
+        "XML",
+        "HTML",
+        "CSS",
+        "ServiceNow"
+      ],
+      "company_tagline": "An award-winning IT and management consulting firm providing solutions to government and Fortune 500 clients.",
+      "ats_source": "workable",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
     {
       "title": "Data Engineer",
       "url": "https://ibegin.tcsapps.com/candidate/next/en-US/jobs/440691J",
@@ -61,7 +587,7 @@
       "company_tagline": "A global IT services and consulting company providing technology solutions.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T23:41:30.706Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Electrical Engineering Associate – Healthcare",
@@ -83,7 +609,7 @@
       "company_tagline": "A consulting engineering firm specializing in facility infrastructure design and performance.",
       "ats_source": "adp",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Criticality Safety Intern",
@@ -105,7 +631,7 @@
       "company_tagline": "A nuclear and criticality safety organization supporting facilities and projects at Oak Ridge.",
       "ats_source": "adp",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Nuclear Safety Engineer Intern",
@@ -127,7 +653,7 @@
       "company_tagline": "A nuclear safety engineering organization supporting DOE facilities.",
       "ats_source": "adp",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Nuclear Safety Engineering Intern",
@@ -223,7 +749,7 @@
       "company_tagline": "A ministry organization leveraging technology to expand its digital capabilities and impact.",
       "ats_source": "paylocity",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "GIS Analyst - Photogrammetrist",
@@ -248,7 +774,24 @@
       "company_tagline": "A technology-enabled engineering, consulting, and geospatial solutions company.",
       "ats_source": "icims2",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Ford Racing Feature Systems Engineer",
+      "url": "https://ford.eightfold.ai/careers/job/563568454235741",
+      "company": "Ford",
+      "location": "Allen Park, Michigan, United States",
+      "postedAt": 1796074061000,
+      "salary": "$87k-$166k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Bachelor's degree in electrical or computer engineering or related field; 2-5 years experience with vehicle electrical systems or features; strong systems thinking, analytical, and communication skills; ability to lead cross-functional teams; legally authorized to work in the US.",
+      "tools": [],
+      "company_tagline": "An iconic automotive company that engineers and builds vehicles, with a racing division that develops track-tested features.",
+      "ats_source": "eightfold",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Ford Racing Feature Systems Engineer",
@@ -292,7 +835,7 @@
       "company_tagline": "An energy company dedicated to safely delivering America's energy.",
       "ats_source": "taleo_selectminds",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Data Governance Engineer Intern",
@@ -313,7 +856,7 @@
       "company_tagline": "A leading digital health company transforming the healthcare experience through behavior-changing content at critical moments of care.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "SILICON VERIFICATION INFRASTRUCTURE ENGINEER",
@@ -343,7 +886,24 @@
       "company_tagline": "A technology company that designs and develops processors and related software.",
       "ats_source": "icims2",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Business Systems Analyst (23173)",
+      "url": "https://career2.successfactors.eu/career?career_ns=job_listing&company=Schlumberger&career_job_req_id=23173",
+      "company": "SLB",
+      "location": "United States",
+      "postedAt": 1796071871000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Support business systems, IT services, and database administration; ensure compliance with CMMC, NIST; provide functional and technical support; manage backups, security, and system monitoring.",
+      "tools": [],
+      "company_tagline": "An energy technology company providing IT and business systems support.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Engineer I",
@@ -362,7 +922,7 @@
       "company_tagline": "A leading engineering and technology company delivering innovative energy solutions.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "BIM Coordinator",
@@ -383,7 +943,7 @@
       "company_tagline": "A family of construction companies providing design-build services.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Machine Learning Engineer",
@@ -404,7 +964,7 @@
       "company_tagline": "An AI company building an end-to-end autonomous driving platform that enables vehicles to learn from real-world experience.",
       "ats_source": "ashby",
       "discoveredAt": "2026-11-30T22:19:50.760Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Entry Level Civil/Water Resources Engineer",
@@ -434,7 +994,102 @@
       "company_tagline": "An employee-owned multidisciplinary engineering consulting firm providing innovative solutions to improve the natural and built environments.",
       "ats_source": "ultipro",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Business Information Developer Senior",
+      "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Business-Information-Developer-Senior_JR214005/apply",
+      "company": "Elevance Health",
+      "location": "Richmond or Lake Mary or Miami or Tampa or Atlanta or Indianapolis or Cincinnati or Mason or Norfolk",
+      "postedAt": 1796066541000,
+      "salary": "$84k-$126k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Requires a BS/BA degree and 2+ years analytical experience or equivalent; strong SQL Server and SSMS skills; hybrid work in office 1-2 days per week; no visa sponsorship.",
+      "tools": [
+        "Microsoft SQL Server",
+        "SQL Server Management Studio (SSMS)"
+      ],
+      "company_tagline": "A health company dedicated to improving lives and communities and making healthcare simpler.",
+      "ats_source": "paradox",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Machine Learning Engineer, Sensor Simulation",
+      "url": "https://nuro.ai/careersitem?gh_jid=8430558",
+      "company": "Nuro",
+      "location": "Mountain View, California, United States",
+      "postedAt": 1796065955000,
+      "salary": "$160k-$241k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Bachelor's, master's, or PhD in machine learning, computer science, electrical engineering, robotics, or related field; deep ML fundamentals; strong Python and deep learning framework experience (PyTorch preferred).",
+      "tools": [
+        "Python",
+        "PyTorch"
+      ],
+      "company_tagline": "A physical AI company developing Level 4 autonomous driving technology for a wide range of vehicles and markets.",
+      "ats_source": "grnhse",
+      "discoveredAt": "2026-12-01T00:39:00.771Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Data Engineer II (Remote)",
+      "url": "https://careers.homedepot.com/job/24268508/data-engineer-ii-remote-remote/",
+      "company": "The Home Depot",
+      "location": "United States",
+      "postedAt": 1796065623018,
+      "salary": "$100k-$150k/yr",
+      "workplace": "Remote",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Must be 18+, legally permitted to work in the US, proficient in SQL and Python, experienced with data warehouse platforms (BigQuery, Snowflake, Synapse), version control (Git), and software engineering fundamentals.",
+      "tools": [
+        "SQL",
+        "Python",
+        "Google Cloud Platform",
+        "BigQuery",
+        "Snowflake",
+        "Synapse",
+        "Git",
+        "Jenkins",
+        "Cloud Composer",
+        "Cloud Functions",
+        "Dataproc"
+      ],
+      "company_tagline": "The world's largest home improvement specialty retailer operating more than 2,200 retail stores across North America.",
+      "ats_source": "adhoc",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "AI/ML Engineer Intern",
+      "url": "https://careers.intuitive.com/en/jobs/744000164381059/JOB221925/aiml-engineer-intern/",
+      "company": "Intuitive",
+      "location": "Sunnyvale, California, United States",
+      "postedAt": 1796065270418,
+      "salary": "$87k-$135k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Internship",
+      "yoe": "",
+      "summary": "Currently enrolled in a Bachelor's or Master's degree program in Computer Science, Data Science, Computer Engineering or related; proficiency in Python, SQL, machine learning concepts; available full-time for 10-12 weeks starting May or June.",
+      "tools": [
+        "Python",
+        "SQL",
+        "OpenAI",
+        "Anthropic",
+        "Azure OpenAI",
+        "Snowflake",
+        "R",
+        "scikit-learn"
+      ],
+      "company_tagline": "A global leader in robotic-assisted surgery and minimally invasive care, transforming how care is delivered for millions of patients worldwide.",
+      "ats_source": "adhoc",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "AI/ML Engineer Intern",
@@ -460,7 +1115,7 @@
       "company_tagline": "A global leader in robotic-assisted surgery and minimally invasive care, transforming how care is delivered worldwide.",
       "ats_source": "smartrecruiters",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "AI/ML Engineer",
@@ -483,7 +1138,7 @@
       "company_tagline": "A top-ranked healthcare provider dedicated to patient care, research, and education.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Associate AI/ML Engineer",
@@ -506,7 +1161,7 @@
       "company_tagline": "A top-ranked healthcare provider dedicated to patient care and innovation.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Technical Business Analyst",
@@ -546,7 +1201,7 @@
       "company_tagline": "A top-ranked healthcare provider dedicated to patient care, research, and education.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-11-30T22:20:17.320Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Associate AI/ML Engineer",
@@ -569,7 +1224,7 @@
       "company_tagline": "A top-ranked healthcare provider dedicated to patient care and employee development.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-11-30T22:20:17.320Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Technical Business Analyst",
@@ -586,7 +1241,7 @@
       "company_tagline": "A top-ranked healthcare provider dedicated to patient care and employee development.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-11-30T22:20:17.320Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Systems Engineer, Information Security",
@@ -611,7 +1266,7 @@
       "company_tagline": "A leading retailer and distributor of automotive parts and accessories across the Americas.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-11-30T22:20:17.320Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Systems and Business Analyst",
@@ -641,7 +1296,7 @@
       "company_tagline": "A 100-year-old family-owned company transforming recycled products into construction materials and providing steel mill services, road building, logistics, and more.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-11-30T22:20:17.320Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Engineering Intern",
@@ -661,7 +1316,7 @@
       "company_tagline": "A designer and manufacturer of market-leading brands that improve everyday lives by elevating spaces and experiences.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-11-30T22:20:17.320Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Systems Engineering Intern - Edge AI",
@@ -682,7 +1337,7 @@
       "company_tagline": "A global semiconductor company designing and manufacturing analog and embedded processing chips.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Software Analyst",
@@ -707,7 +1362,7 @@
       "company_tagline": "A large city government serving over one million residents with a focus on customer experience, diversity, and continuous improvement.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "IT APPLICATIONS ENGINEER",
@@ -726,7 +1381,7 @@
       "company_tagline": "A city government providing public services and administration.",
       "ats_source": "governmentjobs",
       "discoveredAt": "2026-11-30T21:35:00.647Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "System Infrastructure Mgr. / Sr. System Infrastructure Mrg.",
@@ -746,7 +1401,7 @@
       "company_tagline": "A tribal organization providing financial assistance and support services to the Alaska Native community.",
       "ats_source": "saashr",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "ML Engineer Internship",
@@ -768,7 +1423,7 @@
       "company_tagline": "A robotics company building autonomous delivery robots powered by physical AI.",
       "ats_source": "ashby",
       "discoveredAt": "2026-11-30T22:19:50.760Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "2027 Internship Program - Americas",
@@ -787,7 +1442,7 @@
       "company_tagline": "A leading engineering and technology company delivering innovative solutions across LNG, hydrogen, petrochemicals, sustainable chemistry, carbon management, and the energy transiti",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Learning System Specialist (AUSTIN, TX, US, 78751)",
@@ -813,7 +1468,37 @@
       "company_tagline": "A state agency providing health and human services to Texans.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-11-30T21:20:07.948Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "2027 Business Systems Engineer Intern - AES",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
+      "company": "Anduril Industries",
+      "location": "Costa Mesa, California, United States",
+      "postedAt": 1796061297000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Internship",
+      "yoe": "",
+      "summary": "Currently pursuing a degree in Computer Science, Information Systems, Software Engineering, or related field; proficiency in Python, JavaScript, or TypeScript; experience with dashboards (Tableau, Power BI, Grafana); familiarity with REST APIs and structured data (SQL, JSON, CSV).",
+      "tools": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "Tableau",
+        "Power BI",
+        "Grafana",
+        "REST APIs",
+        "SQL",
+        "JSON",
+        "CSV",
+        "Retool",
+        "AppSmith"
+      ],
+      "company_tagline": "A defense technology company transforming military capabilities with advanced technology and AI-powered systems.",
+      "ats_source": "grnhse",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "AI Specialist Intern",
@@ -837,7 +1522,7 @@
       "company_tagline": "A manufacturer of toughened glass insulators for high-voltage power lines, operating an AI-driven factory.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Project Controls Engineer Intern",
@@ -856,7 +1541,7 @@
       "company_tagline": "A DOE contractor providing environmental cleanup and project management services.",
       "ats_source": "adp",
       "discoveredAt": "2026-11-30T18:15:48.101Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Production Engineer - Electrical",
@@ -921,7 +1606,7 @@
       "company_tagline": "An energy infrastructure company with over 100 years of experience, leading in innovative energy solutions and Energy-as-a-Service.",
       "ats_source": "icims2",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "R&D Software Engineer (AI Developer Tooling), Intern",
@@ -951,7 +1636,7 @@
       "company_tagline": "A technology company delivering breakthroughs in electronic design, simulation, prototyping, test, manufacturing, and optimization.",
       "ats_source": "icims2",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "AI Security Engineer III",
@@ -977,7 +1662,7 @@
       "company_tagline": "A travel intelligence company with the world's largest global airline ticket dataset, accelerating the growth of global air travel.",
       "ats_source": "icims2",
       "discoveredAt": "2026-11-30T18:31:03.850Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Senior Operations Engineering Analyst",
@@ -1005,7 +1690,7 @@
       "company_tagline": "A company developing next-generation space stations and space infrastructure.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Learning System Specialist (23747)",
@@ -1055,7 +1740,7 @@
       "company_tagline": "A technology company developing next-generation products and cloud services.",
       "ats_source": "google",
       "discoveredAt": "2026-11-30T21:49:50.432Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Applied AI Engineer, Prototyping, New York",
@@ -1077,7 +1762,7 @@
       "company_tagline": "A company providing full-stack AI solutions from frontier models to developer tools, applications, and compute.",
       "ats_source": "ashby",
       "discoveredAt": "2026-11-30T22:19:50.760Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Solution Development Engineer",
@@ -1098,7 +1783,7 @@
       "company_tagline": "A trusted material handling automation integrator supporting distribution and manufacturing operations.",
       "ats_source": "adprecruiting",
       "discoveredAt": "2026-11-30T17:15:21.030Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "System Infrastructure Mgr. / Sr. System Infrastructure Mrg.",
@@ -1172,7 +1857,7 @@
       "company_tagline": "Accenture's global capital projects business delivering data centers, power grids, rail networks, and public infrastructure.",
       "ats_source": "lever",
       "discoveredAt": "2026-11-30T17:30:30.717Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Data Engineer III",
@@ -1202,7 +1887,7 @@
       "company_tagline": "A global transportation and logistics company providing data engineering and technology services.",
       "ats_source": "paradox",
       "discoveredAt": "2026-11-30T18:15:48.101Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Production Engineer",
@@ -1221,7 +1906,7 @@
       "company_tagline": "A global technology company providing engineering and manufacturing solutions for the energy industry.",
       "ats_source": "lever",
       "discoveredAt": "2026-11-30T17:30:30.717Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Business Analyst",
@@ -1251,7 +1936,7 @@
       "company_tagline": "A Jesuit university in New York offering education across multiple campuses and colleges.",
       "ats_source": "peopleadmin",
       "discoveredAt": "2026-11-30T17:15:21.030Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Mechanical RCA Engineer - Machine Head",
@@ -1268,7 +1953,7 @@
       "company_tagline": "An energy company building and servicing wind turbines and power generation equipment.",
       "ats_source": "paradox",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Data Integration Specialist (Junior)",
@@ -1298,7 +1983,7 @@
       "company_tagline": "A HUBZone and Service Disabled Veteran Owned Small Business providing cybersecurity and IT solutions to government and commercial clients.",
       "ats_source": "appone_api",
       "discoveredAt": "2026-11-30T18:31:03.850Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "M365 ENGINEER INTEGRATIONS AND AI",
@@ -1328,7 +2013,7 @@
       "company_tagline": "A global leader in the humanitarian and development sector delivering support and services to millions of people.",
       "ats_source": "taleo_rss",
       "discoveredAt": "2026-11-30T17:30:30.717Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Engineering Tools & Analytics Engineer",
@@ -1349,7 +2034,7 @@
       "company_tagline": "A solar energy company developing power electronics and manufacturing solutions.",
       "ats_source": "betterteam",
       "discoveredAt": "2026-11-30T18:46:06.977Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "AI Platform Engineer",
@@ -1379,7 +2064,7 @@
       "company_tagline": "An engineering and consulting firm providing professional services and ranked among the best companies to work for.",
       "ats_source": "icims2",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "IT Server Maintenance Administrator",
@@ -1404,7 +2089,7 @@
       "company_tagline": "A credit union providing financial services and community-focused banking.",
       "ats_source": "icims2",
       "discoveredAt": "2026-11-30T15:14:51.970Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Associate AI/ML Engineer",
@@ -1434,7 +2119,7 @@
       "company_tagline": "A global healthcare technology organization delivering care aided by technology to improve health outcomes.",
       "ats_source": "taleo_careersection",
       "discoveredAt": "2026-11-30T13:58:17.773Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Process Engineer",
@@ -1453,7 +2138,144 @@
       "company_tagline": "A market leader in manufacturing large, complex structural investment castings, airfoil castings, forged components, aerostructures and critical fasteners for aerospace application",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T13:58:17.773Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Senior Specialist Business Systems Analyst",
+      "url": "https://www.schwabjobs.com/job/southlake/senior-specialist-business-systems-analyst/33727/104007070864",
+      "company": "Charles Schwab",
+      "location": "Southlake, Texas, United States",
+      "postedAt": 1796040000000,
+      "salary": "$98k-$117k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "BA/BS degree or equivalent experience; 3+ years in analytics, business intelligence, data, or technology; experience with Power BI, Tableau, Alteryx or similar tools; strong analytical, problem-solving, and communication skills.",
+      "tools": [
+        "Power BI",
+        "Tableau",
+        "Alteryx",
+        "SQL"
+      ],
+      "company_tagline": "A financial services company empowering clients through innovative technology and data-driven insights.",
+      "ats_source": "talentbrew",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Engineer II, R&D Sustaining & Value Engineering",
+      "url": "https://jobs.bd.com/en/job/irvine/engineer-ii-r-and-d-sustaining-and-value-engineering/159/101581550576",
+      "company": "BD",
+      "location": "Irvine, California, United States",
+      "postedAt": 1796040000000,
+      "salary": "$106k-$169k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "Bachelor's degree in Engineering or related field; 3-5 years engineering experience, preferably in medical device industry; strong analytical and problem-solving skills; proven VAVE project background; excellent communication; adherence to regulatory standards.",
+      "tools": [],
+      "company_tagline": "A global medical technology company advancing the world of health through transformative solutions.",
+      "ats_source": "talentbrew",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Software Development Engineer, AWS Analytics Engineering",
+      "url": "https://www.amazon.jobs/en/jobs/10606480/software-development-engineer-aws-analytics-engineering",
+      "company": "Amazon",
+      "location": "Seattle, Washington, United States",
+      "postedAt": 1796040000000,
+      "salary": "$144k-$194k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "3+ years non-internship software development experience, 2+ years design/architecture, 1+ years large-scale distributed systems, object-oriented design, Bachelor's degree in computer science or related field, programming experience.",
+      "tools": [
+        "C#",
+        "C++",
+        "Java",
+        "Perl",
+        "AWS",
+        "Hadoop",
+        "Spark",
+        "Pig",
+        "Hive",
+        "S3",
+        "Redshift",
+        "Sagemaker"
+      ],
+      "company_tagline": "A technology company building and operating data platforms and cloud services.",
+      "ats_source": "adhoc",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "AI/ML Engineer",
+      "url": "https://jobs.mayoclinic.org/job/rochester/ai-ml-engineer/33647/104010722304",
+      "company": "Mayo Clinic",
+      "location": "United States",
+      "postedAt": 1796040000000,
+      "salary": "$116k-$168k/yr",
+      "workplace": "Remote",
+      "commitment": "Full Time",
+      "yoe": "1+ YOE",
+      "summary": "Master's in engineering, computer science, mathematics, health science or related field with 1 year experience, or bachelor's with 3 years; experience applying AI/ML in production; cloud infrastructure and software development skills; must live within the US.",
+      "tools": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "scikit-learn",
+        "Keras"
+      ],
+      "company_tagline": "A top-ranked healthcare provider investing in patient care, employee development, and comprehensive benefits.",
+      "ats_source": "talentbrew",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Associate AI/ML Engineer",
+      "url": "https://jobs.mayoclinic.org/job/rochester/associate-ai-ml-engineer/33647/104010722256",
+      "company": "Mayo Clinic",
+      "location": "United States",
+      "postedAt": 1796040000000,
+      "salary": "$93k-$130k/yr",
+      "workplace": "Remote",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Bachelor's degree in engineering, computer science, health science, or related field; knowledge of AI/ML in production, cloud infrastructure, and software development tools; must live within the US; no visa sponsorship.",
+      "tools": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "scikit-learn",
+        "Keras"
+      ],
+      "company_tagline": "A top-ranked healthcare provider dedicated to patient care and employee development.",
+      "ats_source": "talentbrew",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Machine Learning Engineer, Applied AI",
+      "url": "https://www.whatnot.com/careers/roles/855df054-467b-4271-b7cc-5b73521960d1",
+      "company": "Whatnot",
+      "location": "New York City or San Francisco or Los Angeles or Seattle",
+      "postedAt": 1796040000000,
+      "salary": "$180k-$200k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "3+ years industry experience building and shipping ML models (or PhD plus 1+ year), hands-on experience in recommendation/search/representation/sequence modeling, A/B testing analysis, strong Python and PyTorch, working SQL, GPU training, and daily use of coding agents.",
+      "tools": [
+        "Python",
+        "PyTorch",
+        "SQL",
+        "GPU"
+      ],
+      "company_tagline": "A live shopping platform enabling sellers to build businesses across hundreds of categories.",
+      "ats_source": "adhoc",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Senior Epic HIM Analyst (Senior Product Services & Management Analyst)",
@@ -1472,7 +2294,7 @@
       "company_tagline": "A comprehensive healthcare network providing medical services and digital solutions.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Machine Learning Engineer 1",
@@ -1502,7 +2324,7 @@
       "company_tagline": "A Comcast company providing comprehensive ad platforms for publishers, advertisers, and media buyers.",
       "ats_source": "talentbrew",
       "discoveredAt": "2026-11-30T20:34:08.742Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Supply Chain Data & AI Intern",
@@ -1531,7 +2353,7 @@
       "company_tagline": "A large retailer applying data and AI to supply chain operations.",
       "ats_source": "talentbrew",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Senior Associate AI Engineer",
@@ -1561,7 +2383,7 @@
       "company_tagline": "A global payment technology company providing intelligent solutions and services.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Traction Systems Engineering Intern",
@@ -1578,7 +2400,7 @@
       "company_tagline": "A provider of railroad products, services, and technologies, part of Caterpillar Inc.",
       "ats_source": "brassring",
       "discoveredAt": "2026-11-30T17:15:21.030Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Software Engineer II | ML & AI",
@@ -1608,7 +2430,7 @@
       "company_tagline": "The world's largest home improvement specialty retailer operating more than 2,200 retail stores across North America.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T18:31:03.850Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Technology Lead - Tableau Analytics",
@@ -1635,7 +2457,27 @@
       "company_tagline": "A technology company delivering enterprise business intelligence and analytics solutions.",
       "ats_source": "taleo_careersection",
       "discoveredAt": "2026-12-01T00:09:20.453Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "SME - Cisco Identity Services Engine (ISE) (199539)",
+      "url": "https://career55.sapsf.eu/career?career_ns=job_listing&company=HCLPRD&career_job_req_id=199539",
+      "company": "HCLTech",
+      "location": "United States",
+      "postedAt": 1796029931000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Proficiency in Cisco ISE and Palo Alto technologies, strong analytical skills, excellent communication and mentoring abilities, familiarity with change management and capacity planning.",
+      "tools": [
+        "Cisco ISE",
+        "Palo Alto"
+      ],
+      "company_tagline": "A global technology company providing IT services and support operations.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Senior Software Engineer - ETL - Data Integration Engineering",
@@ -1665,7 +2507,7 @@
       "company_tagline": "A global healthcare technology organization delivering care and data solutions to improve health outcomes.",
       "ats_source": "taleo_careersection",
       "discoveredAt": "2026-11-30T13:58:17.773Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "GIS Developer",
@@ -1695,7 +2537,51 @@
       "company_tagline": "A global commercial real estate services firm.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Technology - Database Administrator - 239 Days",
+      "url": "https://hiretrue-prod.com/hiretrue/ce3/job-board/e64590f9-2bf7-449a-83a5-2e87b4bbf959/3f3e0861-a14f-4d95-938c-949abd064dcb?jb=1",
+      "company": "Hoover City Schools",
+      "location": "Hoover, Alabama, United States",
+      "postedAt": 1796018400000,
+      "salary": "$91k-$105k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "High school diploma or equivalent; 2+ years network support experience; high-level skill in supporting end users, software training, project coordination, teamwork, communication; ability to lift 50 pounds; meet Alabama Child Protection Act suitability criteria.",
+      "tools": [
+        "Microsoft Word",
+        "Microsoft Excel",
+        "Microsoft Access",
+        "SQL Server",
+        "Student Information Software"
+      ],
+      "company_tagline": "Government K–12 public school district serving more than 13,000 students in Hoover, Alabama.",
+      "ats_source": "hiretrue",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Sr. BI Developer",
+      "url": "https://careers-piedmont.icims.com/jobs/32420/sr.-bi-developer/job?in_iframe=1",
+      "company": "Piedmont Healthcare",
+      "location": "Atlanta, Georgia, United States",
+      "postedAt": 1796014800000,
+      "salary": "",
+      "workplace": "Remote",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "Bachelor's degree in Business, Finance, Accounting, IT or related field; 3 years progressive experience in data visualization/modeling; advanced skills in Tableau, SQL Server, ETL, and decision support systems; basic statistical knowledge.",
+      "tools": [
+        "Tableau",
+        "SQL Server",
+        "ETL"
+      ],
+      "company_tagline": "A healthcare organization providing comprehensive total benefits and rewards to support employee success.",
+      "ats_source": "icims2",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Manager, Business Systems Analyst",
@@ -1715,7 +2601,7 @@
       "company_tagline": "A financial services company that empowers clients to manage their money through innovative technology products and services.",
       "ats_source": "icims2",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Senior Specialist Business Systems Analyst",
@@ -1761,7 +2647,7 @@
       "company_tagline": "A manufacturing company that designs and builds check fixtures and quality products for automotive customers.",
       "ats_source": "dayforce",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Engineering Intern - Emerging Technologies",
@@ -1897,7 +2783,7 @@
       "company_tagline": "A values-driven bank focused on relationships, flexibility, and community.",
       "ats_source": "paradox",
       "discoveredAt": "2026-11-28T15:18:02.729Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Administrator, Database, II",
@@ -1919,7 +2805,583 @@
       "company_tagline": "A holding company whose primary businesses include asset management, mortgages, real estate transactions and real estate logistics.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-11-30T13:58:17.773Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Data Engineer",
+      "url": "https://chghealthcare.phenompro.com/us/en/job/JR104704/Data-Engineer",
+      "company": "CHG Healthcare",
+      "location": "Midvale, Utah, United States",
+      "postedAt": 1795996800000,
+      "salary": "$85k-$165k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "1+ YOE",
+      "summary": "1-2 years ELT/ETL and cloud data warehousing experience with Fivetran, Snowflake, dbt, Dagster; basic SQL; bachelor's degree or equivalent technical experience; familiarity with APIs, relational databases, and data-driven reporting.",
+      "tools": [
+        "Fivetran",
+        "Snowflake",
+        "dbt",
+        "Dagster",
+        "SQL",
+        "Python",
+        "React"
+      ],
+      "company_tagline": "A healthcare staffing firm that connects doctors with patients and provides locum tenens services.",
+      "ats_source": "phenompeople",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Industrial Engineer",
+      "url": "https://foxconnassemblyllc.applytojob.com/apply/K8wheGiKdU/Industrial-Engineer",
+      "company": "Foxconn Industrial Internet",
+      "location": "Sunnyvale, California, United States",
+      "postedAt": 1795996800000,
+      "salary": "$85k-$115k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "0+ YOE",
+      "summary": "Bachelor's degree in Industrial Engineering, Industrial Design, Architecture, or equivalent experience; 0-5 years industrial engineering experience; strong data analysis skills (Excel, SQL, Power BI); knowledge of manufacturing KPIs and methodologies.",
+      "tools": [
+        "Microsoft Excel",
+        "SQL",
+        "Power BI",
+        "CAD"
+      ],
+      "company_tagline": "A manufacturing company focused on optimizing production processes and operational efficiency.",
+      "ats_source": "jazzhr",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "UniVerse Database Administrator",
+      "url": "https://career.sonepar.com/job/Hamilton-UniVerse-Database-Administrator-NJ-08690/1461940333/",
+      "company": "Sonepar",
+      "location": "Hamilton or Philadelphia or Broomfield",
+      "postedAt": 1795996800000,
+      "salary": "",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "1+ YOE",
+      "summary": "1-2+ years Rocket UniVerse or MultiValue database administration; 1-2+ years Linux/UNIX administration; Bachelor's degree in CS/IT preferred; experience with Pick-style query languages, database security, backups, and troubleshooting.",
+      "tools": [
+        "Rocket UniVerse",
+        "UniData",
+        "D3",
+        "Linux",
+        "UNIX",
+        "Java",
+        "HTML",
+        "Python"
+      ],
+      "company_tagline": "A global B-to-B distributor of electrical products, solutions, and related services.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Manager, Solution Engineer, Integrative Biology Solutions",
+      "url": "https://pfizer.wd1.myworkdayjobs.com/pfizercareers/job/United-States---New-York---New-York-City/Manager--Solution-Engineer--Integrative-Biology-Solutions_4966530-2",
+      "company": "Pfizer",
+      "location": "New York City or San Diego or Walton Oaks or Sandwich or Groton or Thessaloniki or Collegeville or Newbridge or Tampa or Cambridge or Ringaskiddy or Berlin or Ringsend",
+      "postedAt": 1795996800000,
+      "salary": "$99k-$165k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "4+ YOE",
+      "summary": "Bachelor's degree in computer science, data science, bioinformatics, or engineering; 4+ years platform engineering/DevOps experience; AWS, GCP, or Azure; Terraform, Ansible, GitHub; Kubernetes, Docker; scripting in Bash, Python, TypeScript; Linux/Unix; networking, security, database administration; fluent English; perm",
+      "tools": [
+        "AWS",
+        "GCP",
+        "Azure",
+        "Terraform",
+        "Ansible",
+        "GitHub",
+        "Kubernetes",
+        "Docker",
+        "Bash",
+        "Python",
+        "TypeScript",
+        "Linux"
+      ],
+      "company_tagline": "A global pharmaceutical company building digital tools to advance healthcare and transform lives.",
+      "ats_source": "workday",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Intern, Electric Engineer, Electronic Hardware",
+      "url": "https://careers.yazaki.com/job/Canton-Intern%2C-Electric-Engineer%2C-Electronic-Hardware-MI/1379131455/",
+      "company": "Yazaki",
+      "location": "Canton, Michigan, United States",
+      "postedAt": 1795996800000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Internship · Full Time",
+      "yoe": "",
+      "summary": "Enrollment in a 4-year degree program in electrical engineering or related field; minimum 3.0 GPA; full-time availability for 10 weeks; strong analytical and critical-thinking skills.",
+      "tools": [
+        "P-Spice",
+        "Ansys HFSS",
+        "Xpedition"
+      ],
+      "company_tagline": "A global leader in the research, development, and delivery of vehicle power and data solutions.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Intern, General Engineer, TPNO Honda",
+      "url": "https://careers.yazaki.com/job/Columbus-Intern%2C-General-Engineer%2C-TPNO-Honda-OH-43085/1379140255/",
+      "company": "Yazaki",
+      "location": "Columbus, Ohio, United States",
+      "postedAt": 1795996800000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Internship · Full Time",
+      "yoe": "",
+      "summary": "Enrolled in a 4-year degree program in electrical or mechanical engineering; minimum GPA 3.0; full-time availability for 10 weeks; strong analytical and critical-thinking skills; willingness to present to medium audiences.",
+      "tools": [
+        "Microsoft Office"
+      ],
+      "company_tagline": "A global leader in the research, development, and delivery of vehicle power and data solutions.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Intern, Computer Science Engineer, Ford Business Unit",
+      "url": "https://careers.yazaki.com/job/Canton-Intern%2C-Computer-Science-Engineer%2C-Ford-Business-Unit-MI/1379135655/",
+      "company": "Yazaki",
+      "location": "Canton, Michigan, United States",
+      "postedAt": 1795996800000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Internship · Full Time",
+      "yoe": "",
+      "summary": "Enrolled in a 4-year degree program in AI or computer science; minimum 3.0 GPA; full-time availability for 10 weeks; proficiency in Excel, Outlook, Teams, and AI; strong analytical skills.",
+      "tools": [
+        "Microsoft Excel",
+        "Microsoft Outlook",
+        "Microsoft Teams",
+        "AI"
+      ],
+      "company_tagline": "A global leader in the research, development, and delivery of vehicle power and data solutions.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Engineering Intern",
+      "url": "https://jobs.ametek.com/job/New-Bedford-Engineering-Intern-MA-02745/1454432100/",
+      "company": "AMETEK",
+      "location": "New Bedford or Rosemead or Wallingford or Waukegan or Montevideo or Jackson or Eden Prairie or Montvale or Cincinnati or Collegeville or Eighty-Four or Lancaster or Westerly",
+      "postedAt": 1795996800000,
+      "salary": "$40k-$45k/yr",
+      "workplace": "Onsite",
+      "commitment": "Internship",
+      "yoe": "",
+      "summary": "Currently enrolled in a 4-year college or university pursuing a bachelor's degree in Engineering; unrestricted US work authorization; strong quantitative, analytical, and problem-solving skills; related work or internship experience preferred.",
+      "tools": [],
+      "company_tagline": "A leading global provider of industrial technology solutions serving diverse niche markets.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Standards Engineer",
+      "url": "https://ameren.wd1.myworkdayjobs.com/external/job/St-Louis-MO/Standards-Engineer_034075",
+      "company": "Ameren",
+      "location": "St. Louis, Missouri, United States",
+      "postedAt": 1795996800000,
+      "salary": "$71k-$172k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Bachelor of Science in Civil, Electrical, or Mechanical Engineering; PE license preferred; 3+ years utility distribution engineering experience preferred; strong analytical, communication, and teamwork skills.",
+      "tools": [],
+      "company_tagline": "A regional energy company providing electric service and supporting community infrastructure.",
+      "ats_source": "workday",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Industrial Engineer",
+      "url": "https://canadiansolar.wd5.myworkdayjobs.com/canadiansolar/job/Mesquite-TX/IE-Engineer_10001453",
+      "company": "Canadian Solar",
+      "location": "Mesquite, Texas, United States",
+      "postedAt": 1795996800000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Industrial engineering major, excellent AutoCAD ability, 2+ years manufacturing IE experience, familiarity with photovoltaic/electronic manufacturing processes, strong communication and analytical skills.",
+      "tools": [
+        "AutoCAD"
+      ],
+      "company_tagline": "A global leader in manufacturing high-performance solar panels, inverters, and advanced energy storage solutions.",
+      "ats_source": "workday",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Performance Engineer I",
+      "url": "https://solvenergy.wd1.myworkdayjobs.com/solv_external_career/job/Remote---CA/Performance-Engineer-I_J14338",
+      "company": "Solv Energy",
+      "location": "California or Arizona or Arkansas or Colorado or Connecticut or Delaware or Florida or Georgia or Idaho or Illinois or Indiana or Iowa or Kansas or Kentucky or Louisiana or Maine or Maryland or Massachusetts or Michigan or Minnesota or Mississippi or Missouri or Montana or Nebraska or Nevada or New Hampshire or New Jersey or New Mexico or New York or North Carolina or North Dakota or Ohio or Oklahoma or Oregon or Pennsylvania or Rhode Island or South Carolina or South Dakota or Tennessee or Utah or Vermont or Virginia or Washington or West Virginia or Wisconsin or Wyoming or Texas or Alabama or San Diego or Bend",
+      "postedAt": 1795996800000,
+      "salary": "$94k-$129k/yr",
+      "workplace": "Remote",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Bachelor's degree in engineering, physics, science or related technical discipline; 2+ years PV performance engineering or data analytics experience; proficiency in MS Excel, Word, PowerPoint, Outlook; U.S. work authorization without sponsorship.",
+      "tools": [
+        "Microsoft Excel",
+        "Microsoft Word",
+        "Microsoft PowerPoint",
+        "Microsoft Outlook",
+        "Python",
+        "VBA",
+        "MATLAB",
+        "Java",
+        "PVsyst"
+      ],
+      "company_tagline": "A leading provider of infrastructure services to the power industry, designing, building and maintaining utility scale solar, battery storage and high voltage substation facilities",
+      "ats_source": "workday",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Civil Engineer (PE/EIT)",
+      "url": "https://bhico.applicantpro.com/jobs/4290825",
+      "company": "BHI",
+      "location": "North Salt Lake City or Logan",
+      "postedAt": 1795996800000,
+      "salary": "$90k-$120k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "1+ YOE",
+      "summary": "Bachelor's degree in Engineering (Civil, Mechanical, or Electrical); 1-2 years hands-on engineering experience; EIT or PE license preferred; proficiency in engineering design software; strong analytical and communication skills; US work authorization required.",
+      "tools": [
+        "AutoCAD Civil 3D",
+        "Revit",
+        "Risa 3D",
+        "Enercalc",
+        "Autodesk Storm & Sanitary Analysis"
+      ],
+      "company_tagline": "A multi-faceted construction company offering instrumentation, electrical, civil, facilities, pipeline, construction management, wireless, communications, and engineering services.",
+      "ats_source": "applicantpro",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Automation & Controls Engineer",
+      "url": "https://jobs.lubrizol.com/job/Gastonia-Automation-&-Controls-Engineer-NC-28056/1454423900/",
+      "company": "The Lubrizol Corporation",
+      "location": "Gastonia, North Carolina, United States",
+      "postedAt": 1795996800000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "Bachelor's degree in electrical, chemical, or automation engineering; 3+ years process controls/automation experience; DCS, PLC, instrumentation, SIS, and industrial network knowledge; strong analytical and project management skills.",
+      "tools": [
+        "DCS",
+        "PLC",
+        "HMI",
+        "DeltaV",
+        "ABB",
+        "Siemens",
+        "Rockwell"
+      ],
+      "company_tagline": "A specialty chemistry company providing solutions for clean water, efficient transportation, and reliable infrastructure.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Structural Engineer in Training - HME (Dallas, TX)",
+      "url": "https://hmeinc-hff.viewpointforcloud.com/careers/jobdetails/b2e00895-d901-4a40-84cd-fb2086ac1974?openModal=N",
+      "company": "HME, Inc.",
+      "location": "Dallas, Texas, United States",
+      "postedAt": 1795996800000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Bachelor's degree in civil or architectural engineering, passed FE exam, strong communication, attention to detail, problem-solving and analytical skills.",
+      "tools": [
+        "Tekla Structures",
+        "RISA",
+        "Revit",
+        "Bluebeam"
+      ],
+      "company_tagline": "A structural steel design, fabrication, and erection company serving jobsites across America.",
+      "ats_source": "adhoc",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Customer Service Engineer - IL",
+      "url": "https://www.domino-printing.com/en-gb/careers/vacancy-details.aspx?vacancyNum=VN2281",
+      "company": "Domino Amjet Inc.",
+      "location": "Gurnee, Illinois, United States",
+      "postedAt": 1795996800000,
+      "salary": "$60k-$70k/yr",
+      "workplace": "Field",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Associates degree in electronics or equivalent military experience required; 2+ years field service experience preferred; valid driver's license required; excellent communication, time management, analytical and problem-solving skills; ability to work independently.",
+      "tools": [],
+      "company_tagline": "A global expert in industrial printers and traceability solutions, operating through a network of subsidiaries and distributors worldwide.",
+      "ats_source": "adhoc",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Infrastructure Engineer II, Cisco Network",
+      "url": "https://jobs.sutterhealth.org/us/en/job/R-147722/Infrastructure-Engineer-II-Cisco-Network",
+      "company": "Sutter Health",
+      "location": "Soquel, California, United States",
+      "postedAt": 1795996800000,
+      "salary": "$112k-$167k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "1+ YOE",
+      "summary": "Associate's degree in Information Systems or equivalent experience; 1 year recent relevant experience; knowledge of storage, SAN, load balancing, Cisco/Aruba wireless troubleshooting; strong communication and analytical skills.",
+      "tools": [
+        "Cisco",
+        "Aruba",
+        "SAN"
+      ],
+      "company_tagline": "A healthcare system providing comprehensive medical services and technology solutions.",
+      "ats_source": "phenompeople",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "IT Systems & Infrastructure Engineer I",
+      "url": "https://css-idaho-prd.tam.inforgov.com/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D(LUMA,28185,1).JobPostingDisplayNav?csk.HROrganization=LUMA&csk.JobBoard=STATEOFIDAHO",
+      "company": "State of Idaho",
+      "location": "Boise, Idaho, United States",
+      "postedAt": 1795996800000,
+      "salary": "$58k-$69k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Bachelor's degree in IT, Computer Science or related field or equivalent experience; basic understanding of ITIL/ITSM; strong analytical and communication skills; on-call rotation required.",
+      "tools": [
+        "ServiceNow",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "company_tagline": "A state government providing public services and employment opportunities.",
+      "ats_source": "inforhcm",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Airport Engineering Internship- Summer 2027",
+      "url": "https://slcgov.wd115.myworkdayjobs.com/slc/job/Airport/Airport-Engineering-Internship--Summer-2027_JR6491",
+      "company": "Salt Lake City Corporation",
+      "location": "Salt Lake City, Utah, United States",
+      "postedAt": 1795996800000,
+      "salary": "$40k/yr",
+      "workplace": "Onsite",
+      "commitment": "Part Time · Internship",
+      "yoe": "",
+      "summary": "Enrolled in an accredited college or university; pursuing Bachelor's or Master's in Civil Engineering or Construction Management; valid driver's license; strong communication, organizational, analytical, and computer skills.",
+      "tools": [
+        "Microsoft Office",
+        "Microsoft Excel",
+        "Microsoft Word"
+      ],
+      "company_tagline": "A city department managing airport capital projects and construction.",
+      "ats_source": "workday",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Business Systems Analyst",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/jobs/ViewJobDetails?job=215554&clientkey=2A545CC3789F15A77FC0C36226935FC1",
+      "company": "Stahmanns Pecans",
+      "location": "La Mesa, New Mexico, United States",
+      "postedAt": 1795996800000,
+      "salary": "$50k-$60k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Bachelor's degree in data analytics, computer science, information systems, business analytics, mathematics, statistics, engineering, actuarial science, or related field; working knowledge of SQL; experience or coursework with R, Python, Power BI, Excel, or similar tools.",
+      "tools": [
+        "SQL",
+        "Microsoft Excel",
+        "Power BI",
+        "R",
+        "Python"
+      ],
+      "company_tagline": "A family-owned pecan farm producing and cracking millions of pounds of pecans per year.",
+      "ats_source": "paycom",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Knowledge Writer",
+      "url": "https://oshkoshcorporation.phenompro.com/us/en/job/R50188/Knowledge-Writer",
+      "company": "Oshkosh Corporation",
+      "location": "McConnellsburg, Pennsylvania, United States",
+      "postedAt": 1795996800000,
+      "salary": "$65k-$104k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "Bachelor's degree in engineering, information systems, data science, or related field; 3+ years experience in knowledge management or technical writing in equipment manufacturing; proficiency in knowledge management systems, data analysis, and technical writing.",
+      "tools": [
+        "knowledge management systems",
+        "content management tools",
+        "data analytics tools"
+      ],
+      "company_tagline": "A global manufacturer of access equipment, telehandlers, utility vehicles, and accessories.",
+      "ats_source": "phenompeople",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Intern - Security Architecture, Engineering and Operations",
+      "url": "https://autonation.phenompro.com/us/en/job/JR2026153034/Intern-Security-Architecture-Engineering-and-Operations",
+      "company": "AutoNation",
+      "location": "Fort Lauderdale, Florida, United States",
+      "postedAt": 1795996800000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time · Internship",
+      "yoe": "",
+      "summary": "Currently enrolled in a 4-year degree program (Master's accepted) in cybersecurity, computer science, information systems, IT, cloud computing, software engineering, or data analytics; minimum GPA 2.5; Microsoft Excel proficiency; eligible to work in the US without sponsorship.",
+      "tools": [
+        "Microsoft Excel"
+      ],
+      "company_tagline": "One of the nation's largest automotive retailers, offering new and used vehicles, financing, parts, and maintenance services.",
+      "ats_source": "phenompeople",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Intern, Electrical Engineer, Systems Engineering",
+      "url": "https://careers.yazaki.com/job/Canton-Intern%2C-Electrical-Engineer%2C-Systems-Engineering-MI/1379131955/",
+      "company": "Yazaki",
+      "location": "Canton, Michigan, United States",
+      "postedAt": 1795996800000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Internship · Full Time",
+      "yoe": "",
+      "summary": "Enrolled in a 4-year degree program in electrical engineering, electrical technology, systems engineering, or AI/ML; minimum 3.0 GPA; full-time availability for 10 weeks; basic Python and electrical systems knowledge.",
+      "tools": [
+        "Python",
+        "MATLAB",
+        "CAN",
+        "CAN FD"
+      ],
+      "company_tagline": "A global leader in the research, development, and delivery of vehicle power and data solutions.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027",
+      "url": "https://nvidia.eightfold.ai/careers/job/893398589438",
+      "company": "NVIDIA",
+      "location": "Santa Clara, California, United States",
+      "postedAt": 1795996800000,
+      "salary": "$42k-$148k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time · Internship",
+      "yoe": "",
+      "summary": "Pursuing BS or MS in STEM or MBA with technical background; Python programming in Linux; experience with ML, generative AI, or computer vision; understanding of autonomous driving stacks; strong communication and leadership skills.",
+      "tools": [
+        "Python",
+        "Linux"
+      ],
+      "company_tagline": "A technology company powering the next era of computing with AI and GPU technology.",
+      "ats_source": "eightfold",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399034628",
+      "company": "NVIDIA",
+      "location": "Santa Clara or United States",
+      "postedAt": 1795996800000,
+      "salary": "$120k-$299k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Masters, PhD, or equivalent in Computer Science, AI, Applied Math, or related field; 2+ years deep learning experience; strong Python, PyTorch, and ML tools proficiency; excellent software design and communication skills.",
+      "tools": [
+        "PyTorch",
+        "HuggingFace",
+        "CUDA",
+        "TRT-LLM",
+        "Triton",
+        "TensorRT",
+        "JAX",
+        "CUTLASS",
+        "TorchDynamo",
+        "torch.export",
+        "torch.compile"
+      ],
+      "company_tagline": "A technology company at the forefront of the generative AI revolution, developing AI computing platforms and software.",
+      "ats_source": "eightfold",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Product Analyst",
+      "url": "https://huntington-careers.com/search/jobdetails/product-analyst/1b6c9b78-c3f5-44a6-b1df-29622b86028b",
+      "company": "Huntington Bank",
+      "location": "Columbus, Ohio, United States",
+      "postedAt": 1795996800000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "0+ YOE",
+      "summary": "Bachelor's degree in a technical field or equivalent experience; 0-2 years technical experience; understanding of Agile/Waterfall; programming experience; database knowledge; technical writing; MS Office proficiency.",
+      "tools": [
+        "Java",
+        "Python",
+        "React",
+        ".Net",
+        "Visio",
+        "Microsoft PowerPoint",
+        "Microsoft Excel",
+        "Microsoft Word"
+      ],
+      "company_tagline": "A financial services company offering banking and investment products.",
+      "ats_source": "adhoc",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
+    },
+    {
+      "title": "Senior Analyst(Development) (199297)",
+      "url": "https://career55.sapsf.eu/career?career_ns=job_listing&company=HCLPRD&career_job_req_id=199297",
+      "company": "HCLTech",
+      "location": "United States",
+      "postedAt": 1795996800000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Engineering degree required; 2-5 years medical device experience; product design and development, structured testing, technical data analysis, documentation; knowledge of ASME GD&T, manufacturing processes, materials science.",
+      "tools": [
+        "NX/Unigraphics",
+        "CAD"
+      ],
+      "company_tagline": "A technology company providing engineering and product development services.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-01T13:51:21.915Z",
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Data Engineer",
@@ -1949,7 +3411,7 @@
       "company_tagline": "A privately held financial services company making financial expertise broadly accessible and effective.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-01T00:09:20.453Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Senior Security Engineer I",
@@ -1979,7 +3441,7 @@
       "company_tagline": "A global provider of information-based analytics and decision tools for professional and business customers.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-01T00:09:20.453Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Software Engineer III",
@@ -2004,7 +3466,7 @@
       "company_tagline": "A global provider of information-based analytics and decision tools for professional and business customers.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-01T00:09:20.453Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "April 2027 - Leap Software Engineer",
@@ -2025,7 +3487,7 @@
       "company_tagline": "A privately held financial services company making financial expertise accessible and effective.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-01T00:09:20.453Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "April 2027 - Leap Systems Analyst",
@@ -2046,7 +3508,7 @@
       "company_tagline": "A privately held financial services company making financial expertise broadly accessible and effective.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-01T00:09:20.453Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "GIS Developer",
@@ -2106,7 +3568,7 @@
       "company_tagline": "A provider of medical-surgical products and supply chain solutions serving all points of care.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-01T00:09:20.453Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Data Engineer I (Intern) - United States",
@@ -2123,7 +3585,7 @@
       "company_tagline": "A technology company that connects and protects organizations through innovative networking and data solutions.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T23:53:36.266Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Software Engineer II",
@@ -2183,7 +3645,7 @@
       "company_tagline": "A financial institution helping customers and businesses make better financial decisions.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Data Engineer",
@@ -2208,7 +3670,7 @@
       "company_tagline": "A healthcare staffing firm that connects physicians with patients and provides staffing solutions.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Senior Software Engineer - Workday",
@@ -2238,7 +3700,7 @@
       "company_tagline": "A Fortune 25 company expanding access to housing across America through innovative products and services.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "2027 - Business Intelligence Developer Intern (2 Positions)",
@@ -2261,7 +3723,7 @@
       "company_tagline": "A regional government agency providing transit, environmental, and community development services for the Twin Cities metropolitan area.",
       "ats_source": "governmentjobs",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Senior Finance Systems Analyst",
@@ -2284,7 +3746,7 @@
       "company_tagline": "A world-renowned biomedical research institution advancing research and education in the biological and biomedical sciences.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Controls Engineer",
@@ -2305,7 +3767,7 @@
       "company_tagline": "A leading manufacturer of private label packaged foods and beverages.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Engineer II, R&D Sustaining & Value Engineering",
@@ -2344,7 +3806,7 @@
       "company_tagline": "A technology company providing advanced inspection tools, metrology systems, and process solutions for the electronics industry.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Field Service Engineer - GC/GCMS",
@@ -2364,7 +3826,7 @@
       "company_tagline": "A global leader in laboratory and clinical technologies, passionate about bringing great science to life.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Associate Cloud Engineer",
@@ -2414,7 +3876,7 @@
       "company_tagline": "A technology division within the Auto Club Enterprises federation, focused on cloud automation and optimization.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Software Engineer, Black Diamond",
@@ -2444,7 +3906,7 @@
       "company_tagline": "A leading provider of mission-critical, AI-powered technology and services for financial services and healthcare organizations.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Business Information Developer Senior",
@@ -2488,7 +3950,7 @@
       "company_tagline": "A global company shaping the future through innovation, sustainability, and collaboration with trusted brands and cutting-edge technologies.",
       "ats_source": "csod",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Engineering Technician",
@@ -2516,7 +3978,7 @@
       "company_tagline": "A leading provider of essential test and measurement technologies along the full semiconductor product life cycle.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Knowledge Writer",
@@ -2563,7 +4025,7 @@
       "company_tagline": "A premier financial services employer providing banking, investment, and insurance services throughout Texas.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Software Engineer Intern",
@@ -2588,7 +4050,7 @@
       "company_tagline": "A global commerce platform that helps businesses solve operational complexities like employee benefits, fleet management, and payments.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Data Engineer",
@@ -2616,7 +4078,7 @@
       "company_tagline": "A Fortune 500 company specializing in supply chain management and distribution of electrical components, equipment, and materials.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T23:41:58.137Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Product Analyst",
@@ -2672,7 +4134,7 @@
       "company_tagline": "A company that builds video communication and collaboration products for enterprises and individuals.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T23:41:30.706Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Redshift Engineer",
@@ -2696,7 +4158,7 @@
       "company_tagline": "A technology consulting and software development company delivering enterprise solutions across the United States.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-11-30T22:20:17.320Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Software Engineer II",
@@ -2726,7 +4188,7 @@
       "company_tagline": "An online retailer of pet food, supplies, and other pet-related products.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-11-30T22:20:17.320Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "BigQuery Developer",
@@ -2748,7 +4210,7 @@
       "company_tagline": "A technology consulting and software development company delivering enterprise solutions across the United States.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-11-30T22:20:17.320Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Master Data Management Engineer",
@@ -2771,7 +4233,7 @@
       "company_tagline": "A technology consulting and software development company delivering enterprise solutions across the United States.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-11-30T22:20:17.320Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Field Engineer Intern",
@@ -2788,7 +4250,7 @@
       "company_tagline": "An electric cooperative offering electric and fiber utility services.",
       "ats_source": "applicantpro",
       "discoveredAt": "2026-11-30T22:20:17.320Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Machine Learning Engineer, Applied AI",
@@ -2809,7 +4271,7 @@
       "company_tagline": "The largest live shopping platform in North America and Europe to buy, sell, and discover products.",
       "ats_source": "ashby",
       "discoveredAt": "2026-11-30T22:20:17.320Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Enterprise Applications Business Analyst",
@@ -2826,7 +4288,7 @@
       "company_tagline": "A technology consulting and software development company delivering enterprise solutions across the United States.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-11-30T22:20:17.320Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Supply Chain Solutions Engineer",
@@ -2849,7 +4311,7 @@
       "company_tagline": "A global innovator in glass, ceramic, and materials science, providing optical solutions across the communications industry.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-11-30T21:20:07.948Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "DATABASE ADMINISTRATOR 1",
@@ -2870,7 +4332,7 @@
       "company_tagline": "America's largest shipbuilder delivering naval vessels, unmanned systems, and all-domain defense technologies.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-11-30T21:20:07.948Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "AI & Analytics Intern",
@@ -2900,7 +4362,7 @@
       "company_tagline": "A global provider of industrial technology solutions serving diverse niche markets.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-11-30T21:20:07.948Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Engineer Mining",
@@ -2922,7 +4384,7 @@
       "company_tagline": "A mining company producing commodities critical for a low-carbon world.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-11-30T21:20:07.948Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Intern, General Engineer, Advanced Engineering",
@@ -2939,7 +4401,7 @@
       "company_tagline": "A global leader in the research, development, and delivery of vehicle power and data solutions.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-11-30T21:20:07.948Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Intern, General Engineer - Testing Center",
@@ -2956,7 +4418,7 @@
       "company_tagline": "A global leader in the research, development, and delivery of vehicle power and data solutions.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-11-30T21:20:07.948Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Intern, General Engineer, Core ENG",
@@ -2976,7 +4438,7 @@
       "company_tagline": "A global leader in the research, development, and delivery of vehicle power and data solutions.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-11-30T21:20:07.948Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Intern, General Engineer - Stellantis Business Unit",
@@ -2993,7 +4455,7 @@
       "company_tagline": "A global leader in the research, development, and delivery of vehicle power and data solutions.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-11-30T21:20:07.948Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Intern, General Engineer - Testing Center",
@@ -3027,7 +4489,7 @@
       "company_tagline": "A global leader in the research, development, and delivery of vehicle power and data solutions.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-11-30T21:20:07.948Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Modeling Engineer Summer/Fall Co-Op (June-Dec",
@@ -3046,7 +4508,7 @@
       "company_tagline": "An innovator of high-performance analog semiconductors powering the wireless networking revolution.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-11-30T21:20:07.948Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Hydraulic Systems Engineer (Indefinite US Work Authorization Required)",
@@ -3068,7 +4530,7 @@
       "company_tagline": "One of the world's largest material handling companies, known for award-winning product design and advanced engineering.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-11-30T21:20:07.948Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "SAP Analytics Cloud Developer",
@@ -3089,7 +4551,7 @@
       "company_tagline": "A technology consulting and software development company delivering enterprise solutions across the United States.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Backup and Recovery Engineer",
@@ -3109,7 +4571,7 @@
       "company_tagline": "A technology consulting and software development company delivering enterprise solutions across the United States.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Oracle Fusion Technical Developer",
@@ -3128,7 +4590,7 @@
       "company_tagline": "A technology consulting and software development company delivering enterprise solutions across the United States.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Oracle Integration Cloud Developer",
@@ -3149,7 +4611,7 @@
       "company_tagline": "A technology consulting and software development company delivering enterprise solutions across the United States.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Structural Engineer in Training - HME (Denver, CO)",
@@ -3171,7 +4633,7 @@
       "company_tagline": "A structural steel design, fabrication, and erection company serving jobsites across America.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Structural Engineer in Training - HME (Overland Park, KS)",
@@ -3193,7 +4655,7 @@
       "company_tagline": "A structural steel design, fabrication, and erection company serving jobsites across America.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Mechanical - Electrical Engineer in Training - HME (Topeka, KS)",
@@ -3216,7 +4678,7 @@
       "company_tagline": "A structural steel design, fabrication, and erection company serving jobsites across America.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Professional Surveyor & Metrology Specialist - HME",
@@ -3246,7 +4708,7 @@
       "company_tagline": "A structural steel design, fabrication, and erection company providing services across America.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Senior Detailer - HME (Dallas, TX)",
@@ -3266,7 +4728,7 @@
       "company_tagline": "A structural steel design, fabrication, and erection company serving jobsites across America.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Senior Detailer - HME (Overland Park, KS)",
@@ -3286,7 +4748,7 @@
       "company_tagline": "A structural steel design, fabrication, and erection company serving jobsites across America.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Detailer - Haas Group (Manhattan, KS)",
@@ -3305,7 +4767,7 @@
       "company_tagline": "A structural steel solutions provider offering preconstruction, engineering, fabrication, delivery, and erection services nationwide.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Detailer - Haas Group (Denver, CO)",
@@ -3324,7 +4786,7 @@
       "company_tagline": "A structural steel solutions provider offering preconstruction, engineering, fabrication, delivery, and erection services nationwide.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T19:49:27.206Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Data Engineer I (Intern) - United States",
@@ -3346,7 +4808,7 @@
       "company_tagline": "A global technology company revolutionizing how data and infrastructure connect and protect organizations.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-11-30T19:48:59.517Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Mechanical RCA Engineer - Machine Head",
@@ -3393,7 +4855,7 @@
       "company_tagline": "A global healthcare company uniting caring with discovery to make life better for people around the world.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T18:46:06.977Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Senior Associate AI Engineer",
@@ -3478,7 +4940,7 @@
       "company_tagline": "A global technology company developing AI and machine-learning capabilities for X-ray microscopy products.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T18:45:37.370Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Machine Learning Engineer 1",
@@ -3508,7 +4970,7 @@
       "company_tagline": "A technology company providing comprehensive ad platforms for publishers, advertisers, and media buyers.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T18:45:37.370Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Sr. Engineer I (II)",
@@ -3527,7 +4989,7 @@
       "company_tagline": "An organization that maintains the reliability of North America's largest centrally dispatched electric grid and operates a competitive wholesale electricity market.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T18:31:03.850Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Acoustic and Audiovisual Consultant Intern | Indianapolis, IN",
@@ -3557,7 +5019,7 @@
       "company_tagline": "A people-centered, employee-owned engineering firm providing consulting and design services.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T18:31:03.850Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "AI Product Builder",
@@ -3608,7 +5070,7 @@
       "company_tagline": "A healthcare company building a connected, convenient and compassionate health experience.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-11-30T18:31:03.850Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Associate AI Engineer",
@@ -3634,7 +5096,7 @@
       "company_tagline": "An aviation company developing AI-driven solutions for business process automation and decision support.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T18:30:39.336Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Programmer/Analyst",
@@ -3664,7 +5126,7 @@
       "company_tagline": "A New York State entity dedicated to facilitating and expediting construction and improvement of SUNY academic building and infrastructure assets.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T18:15:48.101Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "IT Power Platform Developer (Onsite Orlando, FL)",
@@ -3694,7 +5156,7 @@
       "company_tagline": "A hospitality company with over 3,000 associates, offering diverse and friendly workplaces.",
       "ats_source": "inforhcm",
       "discoveredAt": "2026-11-30T17:30:30.717Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Snowflake Developer",
@@ -3717,7 +5179,7 @@
       "company_tagline": "A technology consulting and software development company delivering cloud, AI, data, and enterprise solutions.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-11-30T14:42:19.034Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Software Engineer (multiple positions) in Gresham, OR.",
@@ -3777,7 +5239,7 @@
       "company_tagline": "Louisiana's flagship university offering academic programs across science, engineering, humanities, arts, and social sciences.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T13:58:17.773Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Sr. Manufacturing Engineer",
@@ -3802,7 +5264,7 @@
       "company_tagline": "A global automotive manufacturer leading the future of mobility through innovative, high-quality solutions.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T13:58:17.773Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Energy & Sustainability Engineer",
@@ -3824,7 +5286,7 @@
       "company_tagline": "A leading provider of custom engineered industrial refrigeration and process cooling solutions using natural refrigerants.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T13:58:17.773Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "AI Cybersecurity Specialist , Assistant Vice President",
@@ -3854,7 +5316,7 @@
       "company_tagline": "A global financial services firm advising, originating, trading, managing and distributing capital for clients.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T13:58:17.773Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Software Engineer (Hybrid)",
@@ -3907,7 +5369,7 @@
       "company_tagline": "A global financial services firm offering investment banking, asset management, and wealth management services.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-11-30T13:58:17.773Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Applied AI Engineer",
@@ -3927,7 +5389,7 @@
       "company_tagline": "A company modernizing the relationship between schools and families through a platform for admission, financial aid, enrollment, and billing.",
       "ats_source": "gem",
       "discoveredAt": "2026-11-30T13:58:48.058Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Production Service Engineer II",
@@ -4039,7 +5501,7 @@
       "company_tagline": "The Customer Company, inspiring the future of business with AI, Data, and CRM.",
       "ats_source": "workday",
       "discoveredAt": "2026-11-30T13:58:48.058Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "AI Associate",
@@ -4087,7 +5549,7 @@
       "company_tagline": "A technology company that helps organizations transform maintenance and operations through connected insights and AI-powered solutions.",
       "ats_source": "avature",
       "discoveredAt": "2026-11-28T15:17:22.104Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Industrial-Digitalization Engineer - Rolling Stock",
@@ -4167,7 +5629,7 @@
       "company_tagline": "A full-service revenue recovery firm specializing in utilities, government, and healthcare markets.",
       "ats_source": "adp",
       "discoveredAt": "2026-11-28T15:18:02.729Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Software Engineer, Reporting Platform",
@@ -4244,32 +5706,6 @@
       "lastSeenAt": "2026-11-28T19:31:17.095Z"
     },
     {
-      "title": "Business Applications Support Specialist",
-      "url": "https://jobs.smartrecruiters.com/Mirantis/744000164033897-business-applications-support-specialist",
-      "company": "Mirantis",
-      "location": "Campbell, California, United States",
-      "postedAt": 1795786683680,
-      "salary": "",
-      "workplace": "Hybrid",
-      "commitment": "Full Time",
-      "yoe": "2+ YOE",
-      "summary": "Bachelor's degree in Information Systems, Business Administration, or related field or equivalent experience; 2+ years supporting business applications (ERP/CRM); admin-level SaaS experience; strong documentation and stakeholder management; ticketing system experience; excellent English communication; US-based with EME",
-      "tools": [
-        "ERP",
-        "CRM",
-        "Jira Service Management",
-        "Confluence",
-        "ServiceNow",
-        "Zendesk",
-        "SQL",
-        "Claude"
-      ],
-      "company_tagline": "A Kubernetes-native AI infrastructure company enabling scalable, secure, and sovereign infrastructure for modern AI and data-intensive applications.",
-      "ats_source": "smartrecruiters",
-      "discoveredAt": "2026-11-27T21:16:34.379Z",
-      "lastSeenAt": "2026-11-28T19:31:17.095Z"
-    },
-    {
       "title": "IT Data Engineer II",
       "url": "https://cdcn.avature.net/careers/JobDetail/IT-Data-Engineer-II/9979",
       "company": "Consumer Direct Care Network",
@@ -4297,90 +5733,7 @@
       "company_tagline": "A home and community-based services provider supporting individuals with disabilities and older adults.",
       "ats_source": "avature",
       "discoveredAt": "2026-11-27T21:16:34.379Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
-    },
-    {
-      "title": "Report Writer",
-      "url": "https://jackhenry.avature.net/careers/JobDetail/Report-Writer/17753",
-      "company": "Jack Henry & Associates",
-      "location": "Monett or Allen or Birmingham or Charlotte or Louisville or Overland Park or Springfield",
-      "postedAt": 1795780800000,
-      "salary": "",
-      "workplace": "Remote",
-      "commitment": "Full Time",
-      "yoe": "4+ YOE",
-      "summary": "Bachelor's degree in Information Systems, Computer Science, Business Analytics, Data Analytics, Finance or related field; 4+ years experience developing business reports and dashboards; SQL query writing; reporting tools like SSRS, Power BI, Cognos, Crystal Reports, Tableau.",
-      "tools": [
-        "Microsoft SSRS",
-        "Power BI",
-        "Cognos",
-        "Crystal Reports",
-        "Tableau",
-        "SQL",
-        "Microsoft Excel"
-      ],
-      "company_tagline": "A technology company providing digital banking and payment solutions for community banks and credit unions.",
-      "ats_source": "avature",
-      "discoveredAt": "2026-11-27T21:16:34.379Z",
-      "lastSeenAt": "2026-11-28T19:31:17.095Z"
-    },
-    {
-      "title": "Research Engineer",
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91186510-f89c-431c-a1b3-0c8e2a7caac0&ccId=19000101_000001&jobId=617538&lang=en_US",
-      "company": "QED Technologies",
-      "location": "Rochester, New York, United States",
-      "postedAt": 1795772575924,
-      "salary": "$110k-$130k/yr",
-      "workplace": "Onsite",
-      "commitment": "Full Time",
-      "yoe": "",
-      "summary": "Bachelor's degree in optical engineering, physics, mechanical engineering, materials science, or related field; demonstrated experimental research experience; hands-on technical system development; strong analytical and communication skills; U.S. work authorization without sponsorship.",
-      "tools": [
-        "PTC Creo",
-        "SolidWorks",
-        "Zemax",
-        "MATLAB",
-        "Python",
-        "JMP",
-        "Minitab",
-        "PLM",
-        "ERP",
-        "MRP"
-      ],
-      "company_tagline": "A company developing advanced fabrication and metrology technologies for precision optics.",
-      "ats_source": "adp",
-      "discoveredAt": "2026-11-27T15:15:36.886Z",
-      "lastSeenAt": "2026-11-28T19:31:17.095Z"
-    },
-    {
-      "title": "Senior Software Engineer",
-      "url": "https://hczw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/job/17109",
-      "company": "CSC",
-      "location": "Wilmington or Annapolis",
-      "postedAt": 1795771808000,
-      "salary": "",
-      "workplace": "Hybrid",
-      "commitment": "Full Time",
-      "yoe": "1+ YOE",
-      "summary": "Strong Python and SQL; experience with data engineering, ETL/ELT, ML models, AWS services (S3, Glue, Athena, Lambda, SageMaker, IAM, CloudWatch), APIs, Docker, Git, CI/CD.",
-      "tools": [
-        "Python",
-        "SQL",
-        "Pandas",
-        "Polars",
-        "scikit-learn",
-        "XGBoost",
-        "LightGBM",
-        "AWS S3",
-        "AWS Glue",
-        "AWS Athena",
-        "AWS Lambda",
-        "AWS SageMaker"
-      ],
-      "company_tagline": "A global business, legal, and financial services company providing knowledge-based solutions to clients worldwide.",
-      "ats_source": "oraclecloud",
-      "discoveredAt": "2026-11-27T15:15:36.886Z",
-      "lastSeenAt": "2026-11-28T19:31:17.095Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     },
     {
       "title": "Moveworks AI Engineer (1725)",
@@ -4410,26 +5763,7 @@
       "company_tagline": "A technology company building enterprise AI agents and automation solutions.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-11-27T21:16:05.806Z",
-      "lastSeenAt": "2026-12-01T00:24:31.064Z"
-    },
-    {
-      "title": "Member of Technical Staff, Product Engineer",
-      "url": "https://jobs.ashbyhq.com/odysseyml/1936a33c-ce61-462a-a063-3b4cb16ff969",
-      "company": "Odyssey",
-      "location": "Palo Alto or Zurich or London",
-      "postedAt": 1795751953507,
-      "salary": "$132k-$411k/yr",
-      "workplace": "Hybrid",
-      "commitment": "Full Time",
-      "yoe": "",
-      "summary": "Strong full-stack engineer with solid Python, production service experience, and experience building products on modern AI systems; comfortable with deep ML environments; robotics, simulation, or real-time systems a plus.",
-      "tools": [
-        "Python"
-      ],
-      "company_tagline": "An AI lab pioneering general world models for robotics, science, healthcare, education, gaming, and defense.",
-      "ats_source": "ashby",
-      "discoveredAt": "2026-11-27T15:15:36.886Z",
-      "lastSeenAt": "2026-11-28T19:31:17.095Z"
+      "lastSeenAt": "2026-12-01T13:51:21.915Z"
     }
   ]
 }
