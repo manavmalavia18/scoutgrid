@@ -2532,4 +2532,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523 | Finni Health | Full-Stack Software Developer 2 | US Remote | posted: 2026-11-30
 - [ ] https://job-boards.greenhouse.io/globaldimensionsllc/jobs/4526404009 | Global Dimensions | AI Software Developer | Fredericksburg, Virginia | posted: 2026-11-30
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineering-LMTS_JR366707 | Salesforce | Software Engineering LMTS, Workday | 4 Locations | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2 | Alan | Security Software Engineer (x/f/m) - Tech Foundations | Anywhere in France, Belgium, Spain | posted: 2026-12-01
+- [ ] https://servicetitan.wd1.myworkdayjobs.com/servicetitan/job/US-Remote/Software-Engineer_JR116177 | ServiceTitan | Software Engineer | US Remote | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64 | Coco | System Software Engineer | Palo Alto · San Francisco · US · LA · los angeles · United States | posted: 2026-12-01
+
 ## Processed
