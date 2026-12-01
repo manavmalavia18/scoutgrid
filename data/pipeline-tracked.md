@@ -2630,4 +2630,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/worldengine/5b720473-3a98-4ca5-b03a-09c69d065089 | WorldEngine AI | Software Engineer, GPU Compute Platform | SF Bay Area | posted: 2026-12-01
 - [ ] https://jobs.ashbyhq.com/indigo/5f93a669-4826-4ade-8f1b-01fd9a816fa1 | Indigo Technologies | Software Engineer, Applied AI/Product | San Francisco · San Mateo · United States | posted: 2026-12-01
 
+- [ ] https://kcura.wd1.myworkdayjobs.com/external_career_site/job/Illinois/Advanced-AI-Engineer_26-0536 | Relativity | Advanced AI Engineer | Illinois | posted: 2026-12-01
+- [ ] https://brighthorizons.wd5.myworkdayjobs.com/external-northamerica/job/Newton-Massachusetts-02459/Product-Analyst_JR-145053 | Bright Horizons | Product Analyst | Newton Massachusetts 02459 | posted: 2026-12-01
+- [ ] https://aristocrat.wd3.myworkdayjobs.com/aristocratexternalcareerssite/job/Austin-TX-US/AI-ML-Engineer_R0023331 | Aristocrat | AI/ML Engineer | Austin, TX, US | posted: 2026-12-01
+- [ ] https://hancockwhitney.wd5.myworkdayjobs.com/careers/job/Hancock-Whitney-Center---New-Orleans-LA/Business-Information-Analyst---Credit-Risk-Analytics--On-site-_R017551 | Hancock Whitney | Business Information Analyst - Credit Risk Analytics (On-site) | Hancock Whitney Center - New Orleans, LA | posted: 2026-12-01
+- [ ] https://csiweb.wd1.myworkdayjobs.com/csi_careers/job/Remote-USA/Software-Engineer-III_R-100786 | CSI | Software Engineer III | Remote, USA | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/pasito/f25d070d-747f-4be9-8f6b-2141619b46f2 | Pasito | Full stack engineer | Argentina · Brazil · Rio de Janeiro · Colombia · Bogota · Peru · Lima · US · United States · Mexico · Mexico DF · Chile · Santiago de Chile · Remote | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/pasito/3c277d7f-6486-43ce-89d7-fb21ffa88a04 | Pasito | Fullstack Engineer - UI | Argentina · Brazil · Rio de Janeiro · Colombia · Bogota · Peru · Lima · US · United States · Mexico · Mexico DF · Remote | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/try-picnic/jobs/8853203002 | Picnic | Backend Engineer | San Francisco, CA | posted: 2026-12-01
+- [ ] https://ancestry.wd501.myworkdayjobs.com/careers/job/Remote/Data-Engineer_R003501 | Ancestry.com | Data Engineer | Remote | posted: 2026-12-01
+
 ## Processed
