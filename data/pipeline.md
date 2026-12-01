@@ -2735,3 +2735,7 @@
 - [ ] https://jobs.lever.co/makpar/87bb5293-5cb6-46de-8f6f-03ac8eb79ccc | makpar | Front End Developer | Remote, US-Based | posted: 2026-12-01
 
 - [ ] https://ast-science.com/company/careers/?gh_jid=4758334005 | astspacemobile | ATE Associate Software Engineer | Midland, Texas, United States | posted: 2026-12-01
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5313377007?gh_jid=5313377007 | andurilindustries | Mission Systems Software Engineer | Costa Mesa, California, United States | posted: 2026-12-01
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5312937007?gh_jid=5312937007 | andurilindustries | Site Reliability Engineer 2 - Production Engineering | Costa Mesa, California, United States | posted: 2026-12-01
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5300415007?gh_jid=5300415007 | andurilindustries | Realtime Software Engineer | Waltham, Massachusetts, United States | posted: 2026-12-01
