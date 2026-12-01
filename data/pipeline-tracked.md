@@ -2621,4 +2621,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/slash-financial/4867bcc7-e437-40f5-ab33-3b75869cca52 | Slash | Software Engineer, Product | San Francisco Office | posted: 2026-12-01
 - [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/California-MD/Devops-Engineer_R0254543 | Booz Allen Hamilton | Devops Engineer | 2 Locations | posted: 2026-12-01
 
+- [ ] https://careers.withwaymo.com/jobs?gh_jid=8435392 | Waymo | Machine Learning Engineer, DRV, Scenes | Mountain View, California, United States, San Francisco, California, United States | posted: 2026-12-01
+- [ ] https://job-boards.eu.greenhouse.io/imc/jobs/5039502101 | IMC | 2027 Launchpad Software Engineer Program | Chicago, United States | posted: 2026-12-01
+- [ ] https://pfizer.wd1.myworkdayjobs.com/pfizercareers/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708-1 | Pfizer | Data Science Associate, Global Commercial Analytics | United States - New York - New York City | posted: 2026-12-01
+- [ ] https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Engineer---Software-Development-Engineering_10340953 | Toyota Motor Corporation | Engineer – Software Development Engineering | Plano, Texas | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/worldengine/5a0d3d27-a316-4581-968a-519248f13066 | WorldEngine AI | Software Engineer, Robotics Data Platform | SF Bay Area | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/worldengine/e21a9397-606d-4800-94f9-56b983820a21 | WorldEngine AI | Software Engineer, Robotics System and Fleet Reliability | SF Bay Area | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/worldengine/5b720473-3a98-4ca5-b03a-09c69d065089 | WorldEngine AI | Software Engineer, GPU Compute Platform | SF Bay Area | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/indigo/5f93a669-4826-4ade-8f1b-01fd9a816fa1 | Indigo Technologies | Software Engineer, Applied AI/Product | San Francisco · San Mateo · United States | posted: 2026-12-01
+
 ## Processed
