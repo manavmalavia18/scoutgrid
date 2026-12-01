@@ -2727,3 +2727,5 @@
 - [ ] https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64 | cocodelivery | System Software Engineer | Palo Alto · San Francisco · US · LA · los angeles · United States | posted: 2026-12-01
 
 - [ ] https://job-boards.greenhouse.io/boxinc/jobs/8351020 | boxinc | Software Engineer III, Metadata Platform | Redwood City, CA, United States | posted: 2026-12-01
+
+- [ ] https://jobs.ashbyhq.com/Silver/284da88a-0ded-4af7-9745-0d9afed3c0a3 | silver | Niva - Software Engineer | Argentina · Brazil · Remote | posted: 2026-12-01
