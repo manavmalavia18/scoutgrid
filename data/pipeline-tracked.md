@@ -2587,4 +2587,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/newrelic/jobs/5489472008 | New Relic | Software Engineer- NET Infra | Atlanta, Georgia, USA; Austin, Texas, USA; Baltimore, Maryland, USA; Chicago, Illinois, USA; Cincinnati, Ohio, USA; Dallas, Texas, USA; Detroit, Michigan, USA; Miami, Florida, USA; Milwaukee, Wisconsin, USA; Orlando, Florida, USA; Pittsburgh, Pennsylvania, USA; Portland, Oregon, USA; San Diego, California, USA; Seattle, Washington, USA | posted: 2026-12-01
 - [ ] https://jobs.ashbyhq.com/sentilink/0ccde7e2-654c-4a86-ab82-d74eb445582c | Sentilink | Founding Mobile Software Engineer | United States · Remote | posted: 2026-12-01
 
+- [ ] https://fiserv.wd5.myworkdayjobs.com/ext/job/Alpharetta-Georgia/Business-Intelligence---Analytics-Advisor_R-10400824-1 | Fiserv | Business Intelligence & Analytics Advisor | 2 Locations | posted: 2026-12-01
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210809157 | JPMorgan Chase | Software Engineer II – Java/Spring, React | Chicago, IL, United States | posted: 2026-12-01
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/352187 | Oracle | Software Developer – Oracle Health CCL / SQL | United States | posted: 2026-12-01
+
 ## Processed
