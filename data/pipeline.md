@@ -2729,3 +2729,5 @@
 - [ ] https://job-boards.greenhouse.io/boxinc/jobs/8351020 | boxinc | Software Engineer III, Metadata Platform | Redwood City, CA, United States | posted: 2026-12-01
 
 - [ ] https://jobs.ashbyhq.com/Silver/284da88a-0ded-4af7-9745-0d9afed3c0a3 | silver | Niva - Software Engineer | Argentina · Brazil · Remote | posted: 2026-12-01
+
+- [ ] https://jobs.ashbyhq.com/sentilink/0ccde7e2-654c-4a86-ab82-d74eb445582c | sentilink | Founding Mobile Software Engineer | United States · Remote | posted: 2026-12-01
