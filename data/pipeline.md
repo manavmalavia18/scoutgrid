@@ -2717,3 +2717,5 @@
 
 - [ ] https://jobs.ashbyhq.com/openrouter/13d6e707-57b9-4381-a716-0cdd9d26b4a0 | openrouter | Software Engineer, Provider Ecosystem | Remote (US) | posted: 2026-12-01
 - [ ] https://jobs.ashbyhq.com/k-ID/61b14dc0-d61a-4cc2-9727-d8446ba38e7a | k-id | Full Stack Engineer | Seattle · Remote | posted: 2026-12-01
+
+- [ ] https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8 | plantingspace | Backend Software Engineering | Remote | posted: 2026-12-01
