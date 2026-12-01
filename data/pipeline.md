@@ -2723,3 +2723,5 @@
 - [ ] https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2 | alan | Security Software Engineer (x/f/m) - Tech Foundations | Anywhere in France, Belgium, Spain | posted: 2026-12-01
 
 - [ ] https://jobs.ashbyhq.com/griffin/4c417ad4-4095-4871-8842-e7051d70e437 | griffin | Software Engineer, Infrastructure | London or remote within the UK | posted: 2026-12-01
+
+- [ ] https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64 | cocodelivery | System Software Engineer | Palo Alto · San Francisco · US · LA · los angeles · United States | posted: 2026-12-01
