@@ -2591,4 +2591,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210809157 | JPMorgan Chase | Software Engineer II – Java/Spring, React | Chicago, IL, United States | posted: 2026-12-01
 - [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/352187 | Oracle | Software Developer – Oracle Health CCL / SQL | United States | posted: 2026-12-01
 
+- [ ] https://boards.greenhouse.io/spacex/jobs/8946048002?gh_jid=8946048002 | SpaceX | Data Engineer, Marketing | San Francisco, CA | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4529274009 | GRVTY | Big Data Analyst | Herndon, Virginia, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4529295009 | GRVTY | DevSecOps/Software Development Engineer | Herndon, Virginia, United States | posted: 2026-12-01
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5313377007?gh_jid=5313377007 | Anduril Industries | Mission Systems Software Engineer | Costa Mesa, California, United States | posted: 2026-12-01
+- [ ] https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/Madison-WI/DevOps-Engineer_JR10016029 | Universities of Wisconsin | DevOps Engineer | University of Wisconsin Madison | posted: 2026-12-01
+- [ ] https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/Madison-WI/HPC-DevOps-Engineer_JR10016033 | Universities of Wisconsin | HPC DevOps Engineer | University of Wisconsin Madison | posted: 2026-12-01
+- [ ] https://jobs.lever.co/makpar/87bb5293-5cb6-46de-8f6f-03ac8eb79ccc | Makpar | Front End Developer | Remote, US-Based | posted: 2026-12-01
+
 ## Processed
