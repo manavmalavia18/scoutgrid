@@ -2714,3 +2714,6 @@
 
 - [ ] https://jobs.ashbyhq.com/hadrian-automation/cdb97066-9500-4a90-ba5e-e985c2f7dc91 | hadrian-automation | Software Engineer, Machine Interfaces | San Francisco Bay Area, CA · Los Angeles, CA · Torrance · United States | posted: 2026-12-01
 - [ ] https://jobs.ashbyhq.com/hadrian-automation/38df792d-73c5-494e-8ad4-c51618614e1b | hadrian-automation | Software Engineer, Cell Orchestration | San Francisco Bay Area, CA · Los Angeles, CA · Torrance · United States | posted: 2026-12-01
+
+- [ ] https://jobs.ashbyhq.com/openrouter/13d6e707-57b9-4381-a716-0cdd9d26b4a0 | openrouter | Software Engineer, Provider Ecosystem | Remote (US) | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/k-ID/61b14dc0-d61a-4cc2-9727-d8446ba38e7a | k-id | Full Stack Engineer | Seattle · Remote | posted: 2026-12-01
