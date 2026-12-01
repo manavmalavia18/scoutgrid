@@ -2615,4 +2615,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/75130 | Ford Motor Company | Software Engineer | Dearborn, MI, United States | posted: 2026-12-01
 - [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/75134 | Ford Motor Company | HPC Platform Engineer | Dearborn, MI, United States | posted: 2026-12-01
 
+- [ ] https://job-boards.greenhouse.io/twilio/jobs/8405831 | Twilio | Machine Learning Engineer 4 | Remote - US | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/twilio/jobs/8405803 | Twilio | Software Development Engineer 3 | Remote - US | posted: 2026-12-01
+- [ ] https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/requisitions/preview/130274 | Honeywell International | Advanced Software Engineer | Phoenix, AZ, United States | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/slash-financial/4867bcc7-e437-40f5-ab33-3b75869cca52 | Slash | Software Engineer, Product | San Francisco Office | posted: 2026-12-01
+- [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/California-MD/Devops-Engineer_R0254543 | Booz Allen Hamilton | Devops Engineer | 2 Locations | posted: 2026-12-01
+
 ## Processed
