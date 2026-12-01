@@ -2537,4 +2537,20 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://servicetitan.wd1.myworkdayjobs.com/servicetitan/job/US-Remote/Software-Engineer_JR116177 | ServiceTitan | Software Engineer | US Remote | posted: 2026-11-30
 - [ ] https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64 | Coco | System Software Engineer | Palo Alto · San Francisco · US · LA · los angeles · United States | posted: 2026-12-01
 
+- [ ] https://job-boards.greenhouse.io/boxinc/jobs/8351020 | Boxinc | Software Engineer III, Metadata Platform | Redwood City, CA, United States | posted: 2026-12-01
+- [ ] https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/AIML-Product-Management_1218602-2 | Hewlett Packard Enterprise | AIML Product Management | Sunnyvale, California, United States of America | posted: 2026-11-30
+- [ ] https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214909 | Hewlett Packard Enterprise | Systems Software Engineer | Ft. Collins, Colorado, United States of America | posted: 2026-11-30
+- [ ] https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Ontario-Remote-Work/Data-Analyst_R70437 | Motorola Solutions | Data Analyst | Ontario Remote Work | posted: 2026-11-30
+- [ ] https://visa.wd5.myworkdayjobs.com/visa/job/US---Austin-TX/Product-Analyst--Generative-AI-Platform_REF090295W-1 | Visa | Product Analyst, Generative AI Platform | US - Austin, TX | posted: 2026-12-01
+- [ ] https://mdtkangaroo.wd108.myworkdayjobs.com/minimedcareers/job/Northridge-California-United-States-of-America/Software-Development-Engineer-in-Test-I_R-802547 | Medtronic | Software Development Engineer in Test I | Northridge, California, United States of America | posted: 2026-12-01
+- [ ] https://gaig.wd1.myworkdayjobs.com/gaig_external/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1 | Great American Insurance Group | Software Engineer – APIs & Integrations | Cincinnati, OH (USA) | posted: 2026-11-30
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Ohio-Beavercreek/Database-Administrator--AHT-_R10262443 | Northrop Grumman | Database Administrator (AHT) | United States-Ohio-Beavercreek | posted: 2026-12-01
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Colorado-Colorado-Springs/Software-Engineer-3----26-452-_R10262426 | Northrop Grumman | Software Engineer 3 (26-452) | United States-Colorado-Colorado Springs | posted: 2026-11-30
+- [ ] https://musc.wd1.myworkdayjobs.com/musc/job/Remote---Georgia/Digital-Analytics-Specialist_R-0000068352 | Medical University of South Carolina | Digital Analytics Specialist | Remote - Georgia
+- [ ] https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Senior-Software-Development-Engineer---Verity-Solutions---Remote_26011119 | The Cigna Group | Software Development Engineer - Verity Solutions - Remote | United States Work at Home | posted: 2026-11-30
+- [ ] https://csiweb.wd1.myworkdayjobs.com/csi_careers/job/Remote-USA/Software-Engineer--Qolo_R-100750 | CSI | Software Engineer, Qolo | Remote, USA | posted: 2026-12-01
+- [ ] https://csiweb.wd1.myworkdayjobs.com/csi_careers/job/Remote-USA/Software-Engineer-II_R-100785 | CSI | Software Engineer II | Remote, USA | posted: 2026-11-30
+- [ ] https://phigroup.wd12.myworkdayjobs.com/phiaviationcareers/job/Lafayette-LA/Associate-AI-Engineer_REQ002559 | PHI Aviation | Associate AI Engineer | Lafayette, LA | posted: 2026-11-30
+- [ ] https://oxy.wd5.myworkdayjobs.com/universityrelations/job/Houston-Texas/Full-Stack-Software-Engineer--University-Relations-_JR111543 | Occidental Petroleum | Full-Stack Software Engineer (University Relations) | 4 Locations | posted: 2026-11-30
+
 ## Processed
