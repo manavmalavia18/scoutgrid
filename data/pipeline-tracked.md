@@ -2599,4 +2599,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/Madison-WI/HPC-DevOps-Engineer_JR10016033 | Universities of Wisconsin | HPC DevOps Engineer | University of Wisconsin Madison | posted: 2026-12-01
 - [ ] https://jobs.lever.co/makpar/87bb5293-5cb6-46de-8f6f-03ac8eb79ccc | Makpar | Front End Developer | Remote, US-Based | posted: 2026-12-01
 
+- [ ] https://job-boards.greenhouse.io/cssmerge/jobs/8967463002 | Cssmerge | Backend Engineer | San Francisco, CA | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4529348009 | GRVTY | Full Stack Software Engineer | Herndon, Virginia, United States | posted: 2026-12-01
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210811047 | JPMorgan Chase | Software Engineer III (Java/Telecom) | Jersey City, NJ, United States | posted: 2026-12-01
+
 ## Processed
