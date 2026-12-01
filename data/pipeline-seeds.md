@@ -2338,4 +2338,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8 | plantingspace | Backend Software Engineering | Remote | posted: 2026-12-01
 
+- [ ] https://jobs.ashbyhq.com/Silver/284da88a-0ded-4af7-9745-0d9afed3c0a3 | silver | Niva - Software Engineer | Argentina · Brazil · Remote | posted: 2026-12-01
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5312937007?gh_jid=5312937007 | andurilindustries | Site Reliability Engineer 2 - Production Engineering | Costa Mesa, California, United States | posted: 2026-12-01
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5300415007?gh_jid=5300415007 | andurilindustries | Realtime Software Engineer | Waltham, Massachusetts, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/boxinc/jobs/8351020 | boxinc | Software Engineer III, Metadata Platform | Redwood City, CA, United States | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64 | cocodelivery | System Software Engineer | Palo Alto · San Francisco · US · LA · los angeles · United States | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/griffin/4c417ad4-4095-4871-8842-e7051d70e437 | griffin | Software Engineer, Infrastructure | London or remote within the UK | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2 | alan | Security Software Engineer (x/f/m) - Tech Foundations | Anywhere in France, Belgium, Spain | posted: 2026-12-01
+
 ## Processed
