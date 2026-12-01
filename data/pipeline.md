@@ -2719,3 +2719,5 @@
 - [ ] https://jobs.ashbyhq.com/k-ID/61b14dc0-d61a-4cc2-9727-d8446ba38e7a | k-id | Full Stack Engineer | Seattle · Remote | posted: 2026-12-01
 
 - [ ] https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8 | plantingspace | Backend Software Engineering | Remote | posted: 2026-12-01
+
+- [ ] https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2 | alan | Security Software Engineer (x/f/m) - Tech Foundations | Anywhere in France, Belgium, Spain | posted: 2026-12-01
