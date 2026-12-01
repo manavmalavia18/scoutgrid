@@ -2603,4 +2603,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/grvty/jobs/4529348009 | GRVTY | Full Stack Software Engineer | Herndon, Virginia, United States | posted: 2026-12-01
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210811047 | JPMorgan Chase | Software Engineer III (Java/Telecom) | Jersey City, NJ, United States | posted: 2026-12-01
 
+- [ ] https://comcast.wd115.myworkdayjobs.com/comcast_careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1---FreeWheel_R449695 | Comcast | Software Engineer 1 - FreeWheel | NY - New York, 1407 Broadway Floor 12 | posted: 2026-12-01
+- [ ] https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Hillsboro-Oregon-USA/Operations-BI-Analyst-III_R-01374892-1 | Thermo Fisher Scientific | Operations BI Analyst III | Hillsboro, Oregon, USA | posted: 2026-12-01
+- [ ] https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5048778101 | StubHub | Software Engineer II - Active Support | New York, New York, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/talkdesk2/jobs/8400416 | Talkdesk | Applied AI Engineer | Remote - United States | posted: 2026-12-01
+
 ## Processed
