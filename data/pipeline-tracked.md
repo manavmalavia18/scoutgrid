@@ -2507,4 +2507,29 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://visa.wd5.myworkdayjobs.com/visa/job/BR---Remote---Brazil/Associate-Software-Engineer--PWD_REF090491W | Visa | Associate Software Engineer, PWD | BR - Remote - Brazil | posted: 2026-11-30
 - [ ] https://job-boards.greenhouse.io/braze/jobs/8400152 | Braze | People Data Analyst | New York City | posted: 2026-11-30
 
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8962191002 | Gitlab | Backend Engineer (Go), Primitives: Workflow Engine | Remote, United Kingdom | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/whoop/66384960-0795-4311-a805-c5cc17c1280c | Whoop | Business Analyst II, Commercial Analytics (Wholesale) | Boston, MA | posted: 2026-11-30
+- [ ] https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Sunnyvale-California-United-States-of-America/AIML-Product-Management_1218602-3 | Hpe | AIML Product Management | Sunnyvale, California, United States of America | posted: 2026-11-30
+- [ ] https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164566197 | Bertelsmann Jobs | Data Analyst | Pleasant-Prairie, Wisconsin (WI), United States | posted: 2026-12-01
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210810347 | JPMorgan Chase | Software Engineer \[Multiple Positions Available\] | Palo Alto, CA, United States | posted: 2026-12-01
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210810760 | JPMorgan Chase | Software Engineer III-Full Stack Java Trading Platform | Jersey City, NJ, United States | posted: 2026-12-01
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210812308 | JPMorgan Chase | Analytics Solutions Associate - Data Curation | Columbus, OH, United States | posted: 2026-11-30
+- [ ] https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/26800 | Pearson | Software Engineer III | Durham, NC, United States | posted: 2026-12-01
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/342043 | Oracle | Platform Software Engineer - Agentic AI Project | Nashville, TN, United States | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/hadrian-automation/38df792d-73c5-494e-8ad4-c51618614e1b | Hadrian | Software Engineer, Cell Orchestration | San Francisco Bay Area, CA · Los Angeles, CA · Torrance · United States | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/hadrian-automation/cdb97066-9500-4a90-ba5e-e985c2f7dc91 | Hadrian | Software Engineer, Machine Interfaces | San Francisco Bay Area, CA · Los Angeles, CA · Torrance · United States | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/numeral/7d78cf68-6480-47bb-9f88-bd0968cb5581 | Numeral | Software Engineer, Platform | San Francisco (HQ) · New York · United States | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/openrouter/13d6e707-57b9-4381-a716-0cdd9d26b4a0 | OpenRouter | Software Engineer, Provider Ecosystem | Remote (US) | posted: 2026-12-01
+- [ ] https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/27604 | Photon | Software Engineer – Generative AI RAG Engineering / Onsite | United States | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/airspace-intelligence.com/77960f3f-d131-40b7-93ba-e50fcc608262 | Airspace Intelligence | Fullstack Engineer | Boston, US | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/k-ID/61b14dc0-d61a-4cc2-9727-d8446ba38e7a | K Id | Full Stack Engineer | Seattle · Remote | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/plaid/a4957047-cdb0-4cfc-86f4-635c8bfcf764 | Plaid | Technical Sourcer - Data Science/Machine Learning | Remote United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/nerostechnologies/jobs/5309700007 | Neros Technologies | Software Engineer, Backend | Torrance, California, United States | posted: 2026-11-30
+- [ ] https://jobs.lever.co/jobgether/031c1e6b-e5c8-4587-a5f7-74f3141e21ad | Jobgether | Supervisor, Data Analytics & Reporting (SQL & Power BI) Remote (Chicago) | Chicago | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/TerraFirma-Inc/66372e1b-b8b4-433b-98ce-44bfb30e7c9a | TerraFirma | Mission Control Software Engineer | Robot Ranch (Austin, TX) | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/TerraFirma-Inc/be226bb6-662e-4385-a210-4ee60f5c73d9 | TerraFirma | Full-Stack Software Engineer | Robot Ranch (Austin, TX) | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/TerraFirma-Inc/6e59c41d-a9f5-4b47-97da-221674dd2e56 | TerraFirma | Robotics Software Engineer - Motion Planning, State Estimation, & Control | Robot Ranch (Austin, TX) | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523 | Finni Health | Full-Stack Software Developer 2 | US Remote | posted: 2026-11-30
+- [ ] https://job-boards.greenhouse.io/globaldimensionsllc/jobs/4526404009 | Global Dimensions | AI Software Developer | Fredericksburg, Virginia | posted: 2026-11-30
+
 ## Processed
