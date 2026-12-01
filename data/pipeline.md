@@ -2739,3 +2739,5 @@
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5313377007?gh_jid=5313377007 | andurilindustries | Mission Systems Software Engineer | Costa Mesa, California, United States | posted: 2026-12-01
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5312937007?gh_jid=5312937007 | andurilindustries | Site Reliability Engineer 2 - Production Engineering | Costa Mesa, California, United States | posted: 2026-12-01
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5300415007?gh_jid=5300415007 | andurilindustries | Realtime Software Engineer | Waltham, Massachusetts, United States | posted: 2026-12-01
+
+- [ ] https://jobs.ashbyhq.com/span/6e69eb2a-5697-43d2-8ddc-ba21d37e5371 | span | Cloud Software Engineer, XFRA | San Francisco | posted: 2026-11-30
