@@ -2608,4 +2608,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5048778101 | StubHub | Software Engineer II - Active Support | New York, New York, United States | posted: 2026-12-01
 - [ ] https://job-boards.greenhouse.io/talkdesk2/jobs/8400416 | Talkdesk | Applied AI Engineer | Remote - United States | posted: 2026-12-01
 
+- [ ] https://job-boards.greenhouse.io/twilio/jobs/8419044 | Twilio | Software Engineer Platform Access L3 | Remote - US | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/span/6e69eb2a-5697-43d2-8ddc-ba21d37e5371 | SPAN | Cloud Software Engineer, XFRA | San Francisco | posted: 2026-11-30
+- [ ] https://harriscomputer.wd3.myworkdayjobs.com/1/job/Remote-Pune-Baroda-India/Expert-Software-Engineer_R0043878 | Harris Computer | Expert Software Engineer (Sunrise Product Experience) | Remote Pune-Baroda, India | posted: 2026-12-01
+
 ## Processed
