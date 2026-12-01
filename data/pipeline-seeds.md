@@ -2328,4 +2328,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/helius/b021b28c-916f-4cbd-b95c-7944a95484f5 | helius | Full Stack Engineer, Data Platform | North America · Remote | posted: 2026-11-30
 - [ ] https://job-boards.greenhouse.io/aevexaerospace/jobs/5491601008 | aevexaerospace | Software Engineer 3 | Tampa, Florida, United States | posted: 2026-11-30
 
+- [ ] https://jobs.ashbyhq.com/openrouter/13d6e707-57b9-4381-a716-0cdd9d26b4a0 | openrouter | Software Engineer, Provider Ecosystem | Remote (US) | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/k-ID/61b14dc0-d61a-4cc2-9727-d8446ba38e7a | k-id | Full Stack Engineer | Seattle · Remote | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/hadrian-automation/cdb97066-9500-4a90-ba5e-e985c2f7dc91 | hadrian-automation | Software Engineer, Machine Interfaces | San Francisco Bay Area, CA · Los Angeles, CA · Torrance · United States | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/hadrian-automation/38df792d-73c5-494e-8ad4-c51618614e1b | hadrian-automation | Software Engineer, Cell Orchestration | San Francisco Bay Area, CA · Los Angeles, CA · Torrance · United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/altentechnologyusa/jobs/5312353007 | altentechnologyusa | Machine Learning Engineer, Perception Computer Vision | Foster City, California, United States | posted: 2026-11-30
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5311861007?gh_jid=5311861007 | andurilindustries | Multinational Digital Infrastructure - Full Stack SW Eng. (US) | Boston, Massachusetts, United States | posted: 2026-11-30
+- [ ] https://jobs.lever.co/veeva/48dd28f0-4bb2-4c20-bab5-d5e1ba61ef22 | veeva | Software Engineer in Test | California - Pleasanton | posted: 2026-11-24
+
 ## Processed
