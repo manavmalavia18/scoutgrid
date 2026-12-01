@@ -2721,3 +2721,5 @@
 - [ ] https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8 | plantingspace | Backend Software Engineering | Remote | posted: 2026-12-01
 
 - [ ] https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2 | alan | Security Software Engineer (x/f/m) - Tech Foundations | Anywhere in France, Belgium, Spain | posted: 2026-12-01
+
+- [ ] https://jobs.ashbyhq.com/griffin/4c417ad4-4095-4871-8842-e7051d70e437 | griffin | Software Engineer, Infrastructure | London or remote within the UK | posted: 2026-12-01
