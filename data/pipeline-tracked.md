@@ -2612,4 +2612,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/span/6e69eb2a-5697-43d2-8ddc-ba21d37e5371 | SPAN | Cloud Software Engineer, XFRA | San Francisco | posted: 2026-11-30
 - [ ] https://harriscomputer.wd3.myworkdayjobs.com/1/job/Remote-Pune-Baroda-India/Expert-Software-Engineer_R0043878 | Harris Computer | Expert Software Engineer (Sunrise Product Experience) | Remote Pune-Baroda, India | posted: 2026-12-01
 
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/75130 | Ford Motor Company | Software Engineer | Dearborn, MI, United States | posted: 2026-12-01
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/75134 | Ford Motor Company | HPC Platform Engineer | Dearborn, MI, United States | posted: 2026-12-01
+
 ## Processed
