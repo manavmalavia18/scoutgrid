@@ -2572,4 +2572,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://cree.wd108.myworkdayjobs.com/ext/job/Marcy-New-York/Manufacturing-Technician--Front-End-Night-Shift--Sun---Tue-e-o-Sat-_26-1001 | Wolfspeed | Manufacturing Technician (Front End Night Shift: Sun - Tue e/o Sat) | Marcy, New York | posted: 2026-12-01
 - [ ] https://deluxe.wd5.myworkdayjobs.com/usa_can/job/Fort-Worth-TX-USA-100-Throckmorton-St/Database-Administrator_261398WD | Deluxe | Database Administrator | Fort Worth-TX-USA-100 Throckmorton St | posted: 2026-12-01
 
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/74690 | Ford Motor Company | Machine Learning Software Developer | Dearborn, MI, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/lilasciences/jobs/4505107009 | Lila Sciences | Machine Learning Scientist, Protein Design | San Francisco, CA USA | posted: 2026-12-01
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Milford-Michigan-United-States-of-America/Application---Data-Engineer---GM-Defense_JR-202624520-1 | General Motors | Application & Data Engineer - GM Defense | 2 Locations | posted: 2026-12-01
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/Software-Developer---Manufacturing-Applications_JR-202618702 | General Motors | Software Developer - Manufacturing Applications | Warren, Michigan, United States of America | posted: 2026-12-01
+
 ## Processed
