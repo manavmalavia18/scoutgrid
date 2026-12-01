@@ -2346,4 +2346,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/griffin/4c417ad4-4095-4871-8842-e7051d70e437 | griffin | Software Engineer, Infrastructure | London or remote within the UK | posted: 2026-12-01
 - [ ] https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2 | alan | Security Software Engineer (x/f/m) - Tech Foundations | Anywhere in France, Belgium, Spain | posted: 2026-12-01
 
+- [ ] https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d | supabase | Software Engineer - Pipelines | Remote, Global | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/slash-financial/4867bcc7-e437-40f5-ab33-3b75869cca52 | slash-financial | Software Engineer, Product | San Francisco Office | posted: 2026-12-01
+- [ ] https://ast-science.com/company/careers/?gh_jid=4758334005 | astspacemobile | ATE Associate Software Engineer | Midland, Texas, United States | posted: 2026-12-01
+- [ ] https://jobs.lever.co/makpar/87bb5293-5cb6-46de-8f6f-03ac8eb79ccc | makpar | Front End Developer | Remote, US-Based | posted: 2026-12-01
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5313377007?gh_jid=5313377007 | andurilindustries | Mission Systems Software Engineer | Costa Mesa, California, United States | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/sentilink/0ccde7e2-654c-4a86-ab82-d74eb445582c | sentilink | Founding Mobile Software Engineer | United States · Remote | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/span/6e69eb2a-5697-43d2-8ddc-ba21d37e5371 | span | Cloud Software Engineer, XFRA | San Francisco | posted: 2026-11-30
+
 ## Processed
