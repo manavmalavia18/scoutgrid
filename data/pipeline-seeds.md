@@ -2375,4 +2375,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/provectus/cf338d1c-6eff-4d47-af24-d7a784f47b5d | provectus | AI Engineer (Claude, AWS) | New York; New Jersey; Connecticut; Pennsylvania | posted: 2026-12-02
 - [ ] https://jobs.lever.co/provectus/d5260164-aae0-481c-9bff-03c4243ae944 | provectus | AI Engineer (Claude, AWS) | New York; New Jersey; Connecticut; Pennsylvania | posted: 2026-12-02
 
+- [ ] https://jobs.ashbyhq.com/sfcompute/a0e769eb-48d9-4a34-95e2-c15d69a821a1 | sfcompute | Network Software Engineer | San Francisco, CA | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6 | revenuecat | Site Reliability Engineer - SWE | EMEA · Americas (EST only) · United States · APAC · Japan · Remote | posted: 2026-12-02
+
 ## Processed
