@@ -2737,4 +2737,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-II_R-51973 | Bcbst | Associate Data Engineer II | USA, TN, Chattanooga, Remote | posted: 2026-12-02
 - [ ] https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961944002?gh_jid=8961944002 | Flagship Pioneering | Scientist, Mass Spectrometry Data Science and Machine Learning | Cambridge, MA USA | posted: 2026-12-02
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210803468 | JPMorgan Chase | Software Engineer III - DevOps/Release Engineer | Chicago, IL, United States | posted: 2026-12-02
+- [ ] https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---Tiny-Homes-Platform-Engineering--Remote-_Req200274 | The Home Depot | Software Engineer II - Tiny Homes Platform Engineering (Remote) | GEORGIA - VIRTUAL - GA01 | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/alarmcom/jobs/8936184002 | Alarm.com | DevOps Engineer | Tysons, Virginia | posted: 2026-12-02
+- [ ] https://workday.wd5.myworkdayjobs.com/workday/job/USAVAReston/Software-Engineer---DevOps--US-Federal-_JR-0111914 | Workday | Software Engineer - DevOps (US Federal) | USA.VA.Reston | posted: 2026-12-02
+- [ ] https://workday.wd5.myworkdayjobs.com/workday/job/USAVAReston/Software-Development-Engineer---ML-Ops--US-Federal-_JR-0111897 | Workday | Software Development Engineer - ML Ops (US Federal) | USA.VA.Reston | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/rowspace/c1dc8243-f96e-4b32-8c83-9d993c648efb | Rowspace | Platform Engineer | San Francisco | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004 | Carrot Fertility | Software Engineer | Remote · Remote | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/kairospower/jobs/6240950004 | Kairos Power | Software Engineer, Modeling and Simulation | Alameda, CA or Remote | posted: 2026-12-02
+
 ## Processed
