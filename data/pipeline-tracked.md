@@ -2681,4 +2681,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://statestreet.wd1.myworkdayjobs.com/global/job/New-York-New-York/Front-Office---Buyside-Post-Production-Technical-Support-Specialist----API--ETL-tool-usage--Java-and-or-C--programming--Investment-Trading-Software-Fixed-Income-and-Equities---Charles-River-Development_R-783187 | Statestreet | Front-Office Software Technical Trading Engineers AVP (API, ETL, Java, C#), AVP - Charles River Development | 3 Locations | posted: 2026-12-01
 
+- [ ] https://omnissa.wd501.myworkdayjobs.com/omnissa_external_career_site/job/USA-CA-Office-Mountain-View/Software-Engineering---Professional-5_R-102561 | Omnissa | Software Engineering - Professional 5 | USA-CA-Office-Mountain View | posted: 2026-12-02
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5312030007?gh_jid=5312030007 | Anduril Industries | Mission Software Engineer, Intelligence Systems | Reston, Virginia, United States | posted: 2026-12-02
+- [ ] https://epiqsystems.wd503.myworkdayjobs.com/epiq_careers/job/POL---Poland-Remote-Office/Software-Engineer_R0035112 | Epiq | Software Engineer | POL - Poland Remote Office | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/griffin/4c417ad4-4095-4871-8842-e7051d70e437 | Griffin | Software Engineer, Infrastructure | London or remote within the UK | posted: 2026-12-01
+
 ## Processed
