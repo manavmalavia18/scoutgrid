@@ -2698,4 +2698,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://victaulic.wd1.myworkdayjobs.com/victaulic_careers/job/Easton-Pennsylvania/Spend-Analytics---BI-Specialist_R0006309 | Victaulic | Spend Analytics & BI Specialist | Easton, Pennsylvania | posted: 2026-12-02
 - [ ] https://relx.wd3.myworkdayjobs.com/ElsevierJobs/job/New-York/Applied-AI-Engineer--Software-Modernization_R121393 | Elsevier | Applied AI Engineer: Software Modernization | 2 Locations | posted: 2026-12-02
 
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/74639 | Ford Motor Company | Data Engineer | Dearborn, MI, United States | posted: 2026-12-02
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210810097 | JPMorgan Chase | Software Engineer III - Python/PySpark/Databricks/AWS | Wilmington, DE, United States | posted: 2026-12-02
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210810268 | JPMorgan Chase | Software Engineer III – Data, AI, ML | Plano, TX, United States | posted: 2026-12-02
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210811344 | JPMorgan Chase | Software Engineer III – Data & AI | Plano, TX, United States | posted: 2026-12-02
+- [ ] https://myhrabc.wd5.myworkdayjobs.com/global/job/Remote-Pennsylvania/Engineer-I--AI-Engineering--Applied-GenAI-_R2613668 | Cencora | Engineer I, AI Engineering (Applied/GenAI) | Remote, Pennsylvania | posted: 2026-12-02
+
 ## Processed
