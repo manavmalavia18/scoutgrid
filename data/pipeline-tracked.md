@@ -2668,4 +2668,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/sfcompute/d700d817-875e-4152-940f-1132d9883210 | San Francisco Compute | Software Engineer - Billing | San Francisco, CA | posted: 2026-12-02
 
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/352259 | Oracle | \[Remote\] Machine Learning Engineer | United States | posted: 2026-12-01
+- [ ] https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Irving-Texas/Omniverse-Platform-Engineer_R0000397520 | Caterpillar Inc. | Omniverse Platform Engineer | Irving, Texas | posted: 2026-12-02
+
 ## Processed
