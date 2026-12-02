@@ -2753,3 +2753,5 @@
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8207833003 | affirm | Software Engineer II, Fullstack (Zero to One Labs) | Remote US | posted: 2026-12-01
 
 - [ ] https://jobs.ashbyhq.com/method/9ea67f86-38b0-4761-ab28-62052b68eab8 | method | Software Engineer | New York, NY · Washington D.C. · Washington · USA · Austin, TX · Austin | posted: 2026-12-02
+
+- [ ] https://jobs.ashbyhq.com/brainco/4c9f8f00-0caf-4927-80da-02a3e53cb0cd | brainco | Machine Learning Engineer, 2027 New Grad | San Francisco Bay Area | posted: 2026-12-02
