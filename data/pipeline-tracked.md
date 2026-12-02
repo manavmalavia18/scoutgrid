@@ -2675,4 +2675,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/Stic/7d0cb9aa-286a-4638-a100-3ed9a3cea46b | Stic | Full Stack Engineer | Los Angeles | posted: 2026-12-02
 
+- [ ] https://jobs.smartrecruiters.com/Experian/744000164755529 | Experian | Engenheiro(a) Fullstack Java & Angular Júnior | Remote | posted: 2026-12-02
+
 ## Processed
