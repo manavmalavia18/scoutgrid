@@ -2640,4 +2640,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/try-picnic/jobs/8853203002 | Picnic | Backend Engineer | San Francisco, CA | posted: 2026-12-01
 - [ ] https://ancestry.wd501.myworkdayjobs.com/careers/job/Remote/Data-Engineer_R003501 | Ancestry.com | Data Engineer | Remote | posted: 2026-12-01
 
+- [ ] https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Sylmar/Cloud-and-DevOps-Engineer-II---Medical-Devices_31162032-1 | Abbott | Cloud and DevOps Engineer II - Medical Devices | United States - California - Sylmar | posted: 2026-12-01
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/74521 | Ford Motor Company | Analytics Scientist | Dearborn, MI, United States | posted: 2026-12-01
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210813115 | JPMorgan Chase | Software Engineer II - Python | Plano, TX, United States | posted: 2026-12-01
+- [ ] https://taxwell.wd1.myworkdayjobs.com/taxwell/job/Remote-Location---All-States/Software-Engineer-II_R0003901 | Taxwell | Software Engineer II | Remote Location - All States | posted: 2026-12-02
+- [ ] https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/Remote-Colorado/EverPro---Software-Engineer-II--PaySimple_R-106729-1 | EverCommerce | EverPro - Software Engineer II, PaySimple | Remote (Colorado) | posted: 2026-12-02
+- [ ] https://exactcare.wd1.myworkdayjobs.com/anewhealth_career_site/job/NJ---Remote/Software-Engineer-II_R-109151 | AnewHealth | Software Engineer II | NJ - Remote | posted: 2026-12-02
+
 ## Processed
