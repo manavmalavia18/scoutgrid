@@ -2679,4 +2679,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://boards.greenhouse.io/pathrobotics/jobs/8968350002?gh_jid=8968350002 | Pathrobotics | Machine Learning Engineer (World Models, Robot Learning, Reinforcement Learning) | Columbus, OH / San Francisco, CA | posted: 2026-12-02
 
+- [ ] https://statestreet.wd1.myworkdayjobs.com/global/job/New-York-New-York/Front-Office---Buyside-Post-Production-Technical-Support-Specialist----API--ETL-tool-usage--Java-and-or-C--programming--Investment-Trading-Software-Fixed-Income-and-Equities---Charles-River-Development_R-783187 | Statestreet | Front-Office Software Technical Trading Engineers AVP (API, ETL, Java, C#), AVP - Charles River Development | 3 Locations | posted: 2026-12-01
+
 ## Processed
