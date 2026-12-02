@@ -2782,3 +2782,5 @@
 
 - [ ] https://jobs.ashbyhq.com/horizon3ai/1ef345da-358f-44fd-af01-88ef76a4e6da | horizon3ai | Backend Engineer | US, Remote | posted: 2026-12-02
 - [ ] https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004 | carrotfertility | Software Engineer | Remote · Remote | posted: 2026-12-02
+
+- [ ] https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703 | openai | Software Engineer, Workload Validation | San Francisco | posted: 2026-12-02
