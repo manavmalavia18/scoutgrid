@@ -2671,4 +2671,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/352259 | Oracle | \[Remote\] Machine Learning Engineer | United States | posted: 2026-12-01
 - [ ] https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Irving-Texas/Omniverse-Platform-Engineer_R0000397520 | Caterpillar Inc. | Omniverse Platform Engineer | Irving, Texas | posted: 2026-12-02
 
+- [ ] https://wexinc.wd5.myworkdayjobs.com/wexinc/job/US---Remote/Data-Analyst--Product-Analytics_R23385 | WEX | Data Analyst, Product Analytics | US - Remote | posted: 2026-12-02
+
 ## Processed
