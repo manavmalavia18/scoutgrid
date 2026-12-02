@@ -2779,3 +2779,6 @@
 - [ ] https://careers.cargurus.com/us/en/job/8380589?gh_jid=8380589 | cargurus | DevOps Engineer I | Boston, Massachusetts, United States | posted: 2026-12-02
 
 - [ ] https://jobs.ashbyhq.com/sfcompute/a0e769eb-48d9-4a34-95e2-c15d69a821a1 | sfcompute | Network Software Engineer | San Francisco, CA | posted: 2026-12-02
+
+- [ ] https://jobs.ashbyhq.com/horizon3ai/1ef345da-358f-44fd-af01-88ef76a4e6da | horizon3ai | Backend Engineer | US, Remote | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004 | carrotfertility | Software Engineer | Remote · Remote | posted: 2026-12-02
