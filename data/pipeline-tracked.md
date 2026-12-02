@@ -2725,4 +2725,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/energyimpactpartnerslp/jobs/4529567009 | Energy Impact Partners | Claude Application Developer | New York City, NY | posted: 2026-12-02
 - [ ] https://job-boards.greenhouse.io/heraldapi/jobs/5497505008 | Herald | AI Engineer | Remote (anywhere in the world) or on site in Brussels, New York or Boston | posted: 2026-12-02
 
+- [ ] https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/requisitions/preview/129960 | Honeywell International | Software Engineer I | Minneapolis, MN, United States | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/navapbc/jobs/4530459009 | Nava | Software Engineer (JS/Node) | Remote · Remote US | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/substack/c03094d4-9164-4cec-98d2-04d3e22da07d | Substack | Full Stack Software Engineer - Enterprise | New York | posted: 2026-12-02
+- [ ] https://verizon.wd12.myworkdayjobs.com/frontier_career_site/job/Irving-Texas/AI-Engineer---AI-Platform-Engineering_R-1104556 | Verizon | AI Engineer — AI Platform Engineering | 2 Locations | posted: 2026-12-02
+
 ## Processed
