@@ -2673,4 +2673,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://wexinc.wd5.myworkdayjobs.com/wexinc/job/US---Remote/Data-Analyst--Product-Analytics_R23385 | WEX | Data Analyst, Product Analytics | US - Remote | posted: 2026-12-02
 
+- [ ] https://jobs.ashbyhq.com/Stic/7d0cb9aa-286a-4638-a100-3ed9a3cea46b | Stic | Full Stack Engineer | Los Angeles | posted: 2026-12-02
+
 ## Processed
