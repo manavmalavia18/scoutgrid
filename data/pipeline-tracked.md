@@ -2746,4 +2746,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004 | Carrot Fertility | Software Engineer | Remote · Remote | posted: 2026-12-02
 - [ ] https://job-boards.greenhouse.io/kairospower/jobs/6240950004 | Kairos Power | Software Engineer, Modeling and Simulation | Alameda, CA or Remote | posted: 2026-12-02
 
+- [ ] https://tsys.wd1.myworkdayjobs.com/tsys/job/ATLANTA-GEORGIA/Software-Engineer-V_R0078822 | Global Payments | Software Engineer V | ATLANTA, GEORGIA | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/air/jobs/4531343009 | AIR Communities | Data Engineer | Pittsburgh, Pennsylvania, United States | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/agentio/f94d9651-dfc3-4dae-b7a7-d380fc4c3177 | Agentio | Software Engineer, Infrastructure | New York, NY | posted: 2026-12-02
+
 ## Processed
