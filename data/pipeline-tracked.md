@@ -2716,4 +2716,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703 | OpenAI | Software Engineer, Workload Validation | San Francisco | posted: 2026-12-02
 - [ ] https://jobs.ashbyhq.com/etude/afd2e2b6-c456-4ad0-8a19-c6d812fc5e96 | Etude Capital | Full Stack Software Engineer (NYC) | NYC (Hybrid) | posted: 2026-12-02
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210802085 | JPMorgan Chase | Analytics Solutions Associate - Commercial Bank Analytics & Reporting team | Plano, TX, United States | posted: 2026-12-02
+- [ ] https://relx.wd3.myworkdayjobs.com/relx/job/New-York/Applied-AI-Engineer--Software-Modernization_R121393-1 | RELX | Applied AI Engineer: Software Modernization | 2 Locations | posted: 2026-12-02
+
 ## Processed
