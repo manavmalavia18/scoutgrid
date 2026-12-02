@@ -2647,4 +2647,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/Remote-Colorado/EverPro---Software-Engineer-II--PaySimple_R-106729-1 | EverCommerce | EverPro - Software Engineer II, PaySimple | Remote (Colorado) | posted: 2026-12-02
 - [ ] https://exactcare.wd1.myworkdayjobs.com/anewhealth_career_site/job/NJ---Remote/Software-Engineer-II_R-109151 | AnewHealth | Software Engineer II | NJ - Remote | posted: 2026-12-02
 
+- [ ] https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/requisitions/preview/154689 | Uber | Application Developer – Atlassian | San Francisco, CA, United States | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/arena/7b61e56d-d50e-418e-a295-99787f0f8f2b | Arena | Cloud Infrastructure Security SWE | SF Bay Area | posted: 2026-12-01
+- [ ] https://cambridgeassociates.wd5.myworkdayjobs.com/handshake/job/Boston/Applied-AI-Data-Science-Engineer_JR0000440-1 | Cambridge Associates | Applied AI Data Science Engineer | 2 Locations | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/quanta/bdbee896-e05d-4e0c-b2f1-996dd01db800 | QUANTA | Software Engineer (Implementation) | San Francisco, CA | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/pathward/jobs/6267628004 | Pathward | Software Engineer II | Remote · Remote · USA | posted: 2026-12-01
+
 ## Processed
