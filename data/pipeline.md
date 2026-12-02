@@ -2751,3 +2751,5 @@
 
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8207835003 | affirm | Software Engineer II, Fullstack (Zero to One Labs) | Remote Canada | posted: 2026-12-02
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8207833003 | affirm | Software Engineer II, Fullstack (Zero to One Labs) | Remote US | posted: 2026-12-01
+
+- [ ] https://jobs.ashbyhq.com/method/9ea67f86-38b0-4761-ab28-62052b68eab8 | method | Software Engineer | New York, NY · Washington D.C. · Washington · USA · Austin, TX · Austin | posted: 2026-12-02
