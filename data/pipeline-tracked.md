@@ -2730,4 +2730,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/substack/c03094d4-9164-4cec-98d2-04d3e22da07d | Substack | Full Stack Software Engineer - Enterprise | New York | posted: 2026-12-02
 - [ ] https://verizon.wd12.myworkdayjobs.com/frontier_career_site/job/Irving-Texas/AI-Engineer---AI-Platform-Engineering_R-1104556 | Verizon | AI Engineer — AI Platform Engineering | 2 Locations | posted: 2026-12-02
 
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/73967 | Ford Motor Company | Software Engineer, Real-Time Data and Streaming | Redford, MI, United States | posted: 2026-12-02
+- [ ] https://wexinc.wd5.myworkdayjobs.com/wexinc/job/Brazil-Sao-Paulo---Remote/Jr-Software-Engineer--C--_R23364 | WEX | Jr. Software Engineer (C#) | Brazil Sao Paulo - Remote | posted: 2026-12-02
+- [ ] https://boards.greenhouse.io/robinhood/jobs/8406591?t=gh_src=&gh_jid=8406591 | Robinhood | Software Engineer, Agentic Trading | Menlo Park, CA; New York, NY | posted: 2026-12-02
+
 ## Processed
