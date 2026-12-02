@@ -2750,4 +2750,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/air/jobs/4531343009 | AIR Communities | Data Engineer | Pittsburgh, Pennsylvania, United States | posted: 2026-12-02
 - [ ] https://jobs.ashbyhq.com/agentio/f94d9651-dfc3-4dae-b7a7-d380fc4c3177 | Agentio | Software Engineer, Infrastructure | New York, NY | posted: 2026-12-02
 
+- [ ] https://job-boards.greenhouse.io/gelbergroup/jobs/4733502006 | Gelber Group | Associate Software Engineer / Software Engineer - Trading Applications Team | Chicago, IL | posted: 2026-12-02
+- [ ] https://baldwin.wd1.myworkdayjobs.com/baldwin/job/Remote-US/Data-Analyst---Obie-Insurance_JR110129 | The Baldwin Group | Data Analyst - Obie Insurance | Remote US | posted: 2026-12-02
+- [ ] https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Software-Engineer--ML-Infrastructure--Core-Inference--Level-3_R0047660-2 | Snap Inc. | Software Engineer, ML Infrastructure, Core Inference, Level 3 | 2 Locations | posted: 2026-12-02
+
 ## Processed
