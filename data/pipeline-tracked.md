@@ -2713,4 +2713,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://uw.wd5.myworkdayjobs.com/uwhires/job/Seattle-WA/Database-and-Software-Developer---Temporary_REQ-0000137336 | University of Washington | Database and Software Developer - Temporary | Seattle, WA | posted: 2026-12-02
 - [ ] https://job-boards.greenhouse.io/pathward/jobs/6276414004 | Pathward | Data Platform Analyst Mgr. | Remote · Remote · USA | posted: 2026-12-02
 
+- [ ] https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703 | OpenAI | Software Engineer, Workload Validation | San Francisco | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/etude/afd2e2b6-c456-4ad0-8a19-c6d812fc5e96 | Etude Capital | Full Stack Software Engineer (NYC) | NYC (Hybrid) | posted: 2026-12-02
+
 ## Processed
