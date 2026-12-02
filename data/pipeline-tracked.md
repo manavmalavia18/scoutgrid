@@ -2734,4 +2734,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://wexinc.wd5.myworkdayjobs.com/wexinc/job/Brazil-Sao-Paulo---Remote/Jr-Software-Engineer--C--_R23364 | WEX | Jr. Software Engineer (C#) | Brazil Sao Paulo - Remote | posted: 2026-12-02
 - [ ] https://boards.greenhouse.io/robinhood/jobs/8406591?t=gh_src=&gh_jid=8406591 | Robinhood | Software Engineer, Agentic Trading | Menlo Park, CA; New York, NY | posted: 2026-12-02
 
+- [ ] https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-II_R-51973 | Bcbst | Associate Data Engineer II | USA, TN, Chattanooga, Remote | posted: 2026-12-02
+- [ ] https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961944002?gh_jid=8961944002 | Flagship Pioneering | Scientist, Mass Spectrometry Data Science and Machine Learning | Cambridge, MA USA | posted: 2026-12-02
+
 ## Processed
