@@ -2378,4 +2378,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/sfcompute/a0e769eb-48d9-4a34-95e2-c15d69a821a1 | sfcompute | Network Software Engineer | San Francisco, CA | posted: 2026-12-02
 - [ ] https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6 | revenuecat | Site Reliability Engineer - SWE | EMEA · Americas (EST only) · United States · APAC · Japan · Remote | posted: 2026-12-02
 
+- [ ] https://jobs.ashbyhq.com/substack/c03094d4-9164-4cec-98d2-04d3e22da07d | substack | Full Stack Software Engineer - Enterprise | New York | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703 | openai | Software Engineer, Workload Validation | San Francisco | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/horizon3ai/1ef345da-358f-44fd-af01-88ef76a4e6da | horizon3ai | Backend Engineer | US, Remote | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004 | carrotfertility | Software Engineer | Remote · Remote | posted: 2026-12-02
+
 ## Processed
