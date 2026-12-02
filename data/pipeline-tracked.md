@@ -2677,4 +2677,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.smartrecruiters.com/Experian/744000164755529 | Experian | Engenheiro(a) Fullstack Java & Angular Júnior | Remote | posted: 2026-12-02
 
+- [ ] https://boards.greenhouse.io/pathrobotics/jobs/8968350002?gh_jid=8968350002 | Pathrobotics | Machine Learning Engineer (World Models, Robot Learning, Reinforcement Learning) | Columbus, OH / San Francisco, CA | posted: 2026-12-02
+
 ## Processed
