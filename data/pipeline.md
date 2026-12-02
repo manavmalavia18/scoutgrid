@@ -2775,3 +2775,5 @@
 - [ ] https://jobs.lever.co/provectus/de5969f3-e7e3-4799-8933-e6e617e40272 | provectus | AI Engineer (Claude, AWS) | New York; New Jersey; Connecticut; Pennsylvania | posted: 2026-12-02
 
 - [ ] https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6 | revenuecat | Site Reliability Engineer - SWE | EMEA · Americas (EST only) · United States · APAC · Japan · Remote | posted: 2026-12-02
+
+- [ ] https://careers.cargurus.com/us/en/job/8380589?gh_jid=8380589 | cargurus | DevOps Engineer I | Boston, Massachusetts, United States | posted: 2026-12-02
