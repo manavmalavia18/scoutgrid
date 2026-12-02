@@ -2784,3 +2784,7 @@
 - [ ] https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004 | carrotfertility | Software Engineer | Remote · Remote | posted: 2026-12-02
 
 - [ ] https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703 | openai | Software Engineer, Workload Validation | San Francisco | posted: 2026-12-02
+
+- [ ] https://jobs.ashbyhq.com/substack/c03094d4-9164-4cec-98d2-04d3e22da07d | substack | Full Stack Software Engineer - Enterprise | New York | posted: 2026-12-02
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5314337007?gh_jid=5314337007 | andurilindustries | Mission Software Engineer | Waltham, Massachusetts, United States | posted: 2026-12-02
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5312030007?gh_jid=5312030007 | andurilindustries | Mission Software Engineer, Intelligence Systems | Reston, Virginia, United States | posted: 2026-12-02
