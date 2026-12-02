@@ -2719,4 +2719,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210802085 | JPMorgan Chase | Analytics Solutions Associate - Commercial Bank Analytics & Reporting team | Plano, TX, United States | posted: 2026-12-02
 - [ ] https://relx.wd3.myworkdayjobs.com/relx/job/New-York/Applied-AI-Engineer--Software-Modernization_R121393-1 | RELX | Applied AI Engineer: Software Modernization | 2 Locations | posted: 2026-12-02
 
+- [ ] https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/requisitions/preview/305660 | Uber | Software Engineer II — Streaming Platform | San Francisco, CA, United States | posted: 2026-12-02
+- [ ] https://jobs.eu.lever.co/cirrus/35c7c8a9-384e-48b7-acb4-a73f45774bcb | Cirrus Logic | Full‑Stack Software Developer (FC-50024371) | Austin, Texas | posted: 2026-12-02
+- [ ] https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Pittsburgh-Pennsylvania-USA/Data-Analyst-III_R-01376356 | Thermo Fisher Scientific | Data Analyst III | 2 Locations | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/energyimpactpartnerslp/jobs/4529567009 | Energy Impact Partners | Claude Application Developer | New York City, NY | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/heraldapi/jobs/5497505008 | Herald | AI Engineer | Remote (anywhere in the world) or on site in Brussels, New York or Boston | posted: 2026-12-02
+
 ## Processed
