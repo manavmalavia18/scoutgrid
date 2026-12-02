@@ -2689,4 +2689,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://omnissa.wd501.myworkdayjobs.com/omnissa_external_career_site/job/USA-CA-Office-Mountain-View/Software-Engineering---Professional-4_R-102566 | Omnissa | Software Engineering - Professional 4 | USA-CA-Office-Mountain View | posted: 2026-12-02
 - [ ] https://omnissa.wd501.myworkdayjobs.com/omnissa_external_career_site/job/USA-CA-Office-Mountain-View/Software-Engineering---Professional-3_R-102564 | Omnissa | Software Engineering - Professional 3 | USA-CA-Office-Mountain View | posted: 2026-12-02
 
+- [ ] https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/requisitions/preview/303402 | Uber | Software Engineer II (Backend) - Fulfillment Shopping | New York City, NY, United States | posted: 2026-12-02
+- [ ] https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/NY7---50-Hudson-Yards-New-York/Associate-Data-Engineer--Data-Management---Data-Office_R266266 | BlackRock | Associate Data Engineer, Data Management – Data Office | NY7 - 50 Hudson Yards, New York | posted: 2026-12-02
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-IL/Business-Analyst-III-Provider-Operations-Analytics_1676690-1 | Centene Corporation | Business Analyst III Provider Operations Analytics | 2 Locations | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/sfcompute/a0e769eb-48d9-4a34-95e2-c15d69a821a1 | San Francisco Compute | Network Software Engineer | San Francisco, CA | posted: 2026-12-02
+
 ## Processed
