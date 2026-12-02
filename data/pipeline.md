@@ -2748,3 +2748,6 @@
 - [ ] https://jobs.ashbyhq.com/arena/7b61e56d-d50e-418e-a295-99787f0f8f2b | arena | Cloud Infrastructure Security SWE | SF Bay Area | posted: 2026-12-01
 
 - [ ] https://jobs.ashbyhq.com/quanta/bdbee896-e05d-4e0c-b2f1-996dd01db800 | quanta | Software Engineer (Implementation) | San Francisco, CA | posted: 2026-12-02
+
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8207835003 | affirm | Software Engineer II, Fullstack (Zero to One Labs) | Remote Canada | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8207833003 | affirm | Software Engineer II, Fullstack (Zero to One Labs) | Remote US | posted: 2026-12-01
