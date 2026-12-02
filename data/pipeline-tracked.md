@@ -2694,4 +2694,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-IL/Business-Analyst-III-Provider-Operations-Analytics_1676690-1 | Centene Corporation | Business Analyst III Provider Operations Analytics | 2 Locations | posted: 2026-12-02
 - [ ] https://jobs.ashbyhq.com/sfcompute/a0e769eb-48d9-4a34-95e2-c15d69a821a1 | San Francisco Compute | Network Software Engineer | San Francisco, CA | posted: 2026-12-02
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210808094 | JPMorgan Chase | Financial Analysis - Card Finance Analytics - Associate | Wilmington, DE, United States | posted: 2026-12-02
+- [ ] https://victaulic.wd1.myworkdayjobs.com/victaulic_careers/job/Easton-Pennsylvania/Spend-Analytics---BI-Specialist_R0006309 | Victaulic | Spend Analytics & BI Specialist | Easton, Pennsylvania | posted: 2026-12-02
+- [ ] https://relx.wd3.myworkdayjobs.com/ElsevierJobs/job/New-York/Applied-AI-Engineer--Software-Modernization_R121393 | Elsevier | Applied AI Engineer: Software Modernization | 2 Locations | posted: 2026-12-02
+
 ## Processed
