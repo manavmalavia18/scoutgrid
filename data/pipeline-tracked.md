@@ -2658,4 +2658,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Maryland-Hollywood/Associate-Software-Engineer_R10262654 | Northrop Grumman | Associate Software Engineer | United States-Maryland-Hollywood | posted: 2026-12-02
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Colorado-Boulder/Algorithms-Software-Engineer---Level-2-or-3----AHT-_R10255362 | Northrop Grumman | Algorithms Software Engineer - Level 2 or 3 - (AHT) | United States-Colorado-Boulder | posted: 2026-12-02
 
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8207835003 | Affirm | Software Engineer II, Fullstack (Zero to One Labs) | Remote Canada | posted: 2026-12-02
+- [ ] https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Software-Engineer-III--Cloud----Platform-Autonomy--Hybrid-_R30741 | CrowdStrike | Software Engineer III, Cloud – Platform Autonomy (Hybrid) | USA - Sunnyvale, CA | posted: 2026-12-02
+- [ ] https://abb.wd3.myworkdayjobs.com/external_career_page/job/Pinetops-North-Carolina-United-States-of-America/Software-Developer_JR00054543 | ABB | Software Developer | Pinetops, North Carolina, United States of America | posted: 2026-12-02
+
 ## Processed
