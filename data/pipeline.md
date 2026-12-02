@@ -2757,3 +2757,5 @@
 - [ ] https://jobs.ashbyhq.com/brainco/4c9f8f00-0caf-4927-80da-02a3e53cb0cd | brainco | Machine Learning Engineer, 2027 New Grad | San Francisco Bay Area | posted: 2026-12-02
 
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8221921003 | affirm | Software Engineer I, Fullstack (Disputes Platform) | Remote US | posted: 2026-12-02
+
+- [ ] https://jobs.ashbyhq.com/sfcompute/d700d817-875e-4152-940f-1132d9883210 | sfcompute | Software Engineer - Billing | San Francisco, CA | posted: 2026-12-02
