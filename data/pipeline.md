@@ -2768,3 +2768,8 @@
 
 - [ ] https://jobs.lever.co/provectus/cf338d1c-6eff-4d47-af24-d7a784f47b5d | provectus | AI Engineer (Claude, AWS) | New York; New Jersey; Connecticut; Pennsylvania | posted: 2026-12-02
 - [ ] https://jobs.lever.co/provectus/d5260164-aae0-481c-9bff-03c4243ae944 | provectus | AI Engineer (Claude, AWS) | New York; New Jersey; Connecticut; Pennsylvania | posted: 2026-12-02
+
+- [ ] https://jobs.lever.co/provectus/2165f0df-0215-4abf-81f0-72d44e059e34 | provectus | AI Engineer (Claude, AWS) | New York; New Jersey; Connecticut; Pennsylvania | posted: 2026-12-02
+- [ ] https://jobs.lever.co/provectus/938b69c4-e477-4fdd-9a76-1b14acc7228c | provectus | AI Engineer (Claude, AWS) | New York; New Jersey; Connecticut; Pennsylvania | posted: 2026-12-02
+- [ ] https://jobs.lever.co/provectus/bfad1b13-9677-4b8b-8547-d81ee0b3f4a3 | provectus | AI Engineer (Claude, AWS) | New York; New Jersey; Connecticut; Pennsylvania | posted: 2026-12-02
+- [ ] https://jobs.lever.co/provectus/de5969f3-e7e3-4799-8933-e6e617e40272 | provectus | AI Engineer (Claude, AWS) | New York; New Jersey; Connecticut; Pennsylvania | posted: 2026-12-02
