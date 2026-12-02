@@ -2792,3 +2792,5 @@
 - [ ] https://job-boards.greenhouse.io/beaconbiosignals/jobs/4531199009 | beaconbiosignals | Software Engineer | Boston, MA / Remote | posted: 2026-12-02
 
 - [ ] https://job-boards.greenhouse.io/alarmcom/jobs/8936184002 | alarmcom | DevOps Engineer | Tysons, Virginia | posted: 2026-12-02
+
+- [ ] https://jobs.ashbyhq.com/agentio/f94d9651-dfc3-4dae-b7a7-d380fc4c3177 | agentio | Software Engineer, Infrastructure | New York, NY | posted: 2026-12-02
