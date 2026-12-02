@@ -2765,3 +2765,6 @@
 - [ ] https://jobs.ashbyhq.com/bjakcareer/91d1eff2-5941-4842-be80-568701debc16 | bjakcareer | Backend Developer | India · Remote | posted: 2026-12-01
 - [ ] https://jobs.ashbyhq.com/bjakcareer/416c3505-bc04-4b6e-8c60-fae0ea8b947e | bjakcareer | Applied AI Engineer | India · Remote | posted: 2026-11-30
 - [ ] https://jobs.ashbyhq.com/bjakcareer/e8406b78-3cb3-436c-8a22-6e1d44cf8816 | bjakcareer | Applied AI Engineer - AI Finance Agent | India · Remote | posted: 2026-11-30
+
+- [ ] https://jobs.lever.co/provectus/cf338d1c-6eff-4d47-af24-d7a784f47b5d | provectus | AI Engineer (Claude, AWS) | New York; New Jersey; Connecticut; Pennsylvania | posted: 2026-12-02
+- [ ] https://jobs.lever.co/provectus/d5260164-aae0-481c-9bff-03c4243ae944 | provectus | AI Engineer (Claude, AWS) | New York; New Jersey; Connecticut; Pennsylvania | posted: 2026-12-02
