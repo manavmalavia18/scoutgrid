@@ -2754,4 +2754,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://baldwin.wd1.myworkdayjobs.com/baldwin/job/Remote-US/Data-Analyst---Obie-Insurance_JR110129 | The Baldwin Group | Data Analyst - Obie Insurance | Remote US | posted: 2026-12-02
 - [ ] https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Software-Engineer--ML-Infrastructure--Core-Inference--Level-3_R0047660-2 | Snap Inc. | Software Engineer, ML Infrastructure, Core Inference, Level 3 | 2 Locations | posted: 2026-12-02
 
+- [ ] https://swift.wd3.myworkdayjobs.com/join-swift/job/Manassas-United-States/Oracle-DevOps-Engineer_2026-16595 | SWIFT | Oracle DevOps Engineer | Manassas, United States | posted: 2026-12-02
+- [ ] https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/requisitions/preview/304215 | Uber | Software Engineer II - Matching Platform | San Francisco, CA, United States | posted: 2026-12-02
+- [ ] https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/East-Peoria-Illinois/Business-Intelligence-Analyst_R0000407971 | Caterpillar Inc. | Business Intelligence Analyst | East Peoria, Illinois | posted: 2026-12-02
+- [ ] https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/Data-Engineer_202611-130270 | Roche | Data Engineer | 2 Locations | posted: 2026-12-02
+- [ ] https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Cloud-Native-Software-Engineer-SME_RQ230479 | General Dynamics Information Technology | Cloud Native Software Engineer SME | Any Location / Remote | posted: 2026-12-02
+
 ## Processed
