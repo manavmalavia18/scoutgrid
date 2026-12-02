@@ -2704,4 +2704,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210811344 | JPMorgan Chase | Software Engineer III – Data & AI | Plano, TX, United States | posted: 2026-12-02
 - [ ] https://myhrabc.wd5.myworkdayjobs.com/global/job/Remote-Pennsylvania/Engineer-I--AI-Engineering--Applied-GenAI-_R2613668 | Cencora | Engineer I, AI Engineering (Applied/GenAI) | Remote, Pennsylvania | posted: 2026-12-02
 
+- [ ] https://jobs.smartrecruiters.com/Afficiency/744000164845165 | Afficiency | DAC AI engineer | New York, NY, United States | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/navapbc/jobs/4529586009 | Nava | Software Engineer | Remote · Remote US | posted: 2026-12-02
+- [ ] https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Mossville-Illinois/Software-Development-Engineer_R0000405344 | Caterpillar Inc. | Software Development Engineer | Mossville, Illinois | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/horizon3ai/1ef345da-358f-44fd-af01-88ef76a4e6da | Horizon3.ai | Backend Engineer | US, Remote | posted: 2026-12-02
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/Cleared-Data-Analyst_46010 | Guidehouse | Cleared Data Analyst | US - DC, Washington | posted: 2026-12-02
+- [ ] https://jci.wd5.myworkdayjobs.com/jci/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30279369 | Johnson Controls | NextGen Software Engineer | Westford-Massachusetts-United States of America | posted: 2026-12-02
+- [ ] https://uw.wd5.myworkdayjobs.com/uwhires/job/Seattle-WA/Database-and-Software-Developer---Temporary_REQ-0000137336 | University of Washington | Database and Software Developer - Temporary | Seattle, WA | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/pathward/jobs/6276414004 | Pathward | Data Platform Analyst Mgr. | Remote · Remote · USA | posted: 2026-12-02
+
 ## Processed
