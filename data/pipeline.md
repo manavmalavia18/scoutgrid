@@ -2744,3 +2744,5 @@
 
 - [ ] https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d | supabase | Software Engineer - Pipelines | Remote, Global | posted: 2026-12-01
 - [ ] https://jobs.ashbyhq.com/slash-financial/4867bcc7-e437-40f5-ab33-3b75869cca52 | slash-financial | Software Engineer, Product | San Francisco Office | posted: 2026-12-01
+
+- [ ] https://jobs.ashbyhq.com/arena/7b61e56d-d50e-418e-a295-99787f0f8f2b | arena | Cloud Infrastructure Security SWE | SF Bay Area | posted: 2026-12-01
