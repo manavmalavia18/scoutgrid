@@ -2759,3 +2759,9 @@
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8221921003 | affirm | Software Engineer I, Fullstack (Disputes Platform) | Remote US | posted: 2026-12-02
 
 - [ ] https://jobs.ashbyhq.com/sfcompute/d700d817-875e-4152-940f-1132d9883210 | sfcompute | Software Engineer - Billing | San Francisco, CA | posted: 2026-12-02
+
+- [ ] https://jobs.ashbyhq.com/bjakcareer/8999725a-64ae-4645-adbc-b7e9e8806f4d | bjakcareer | Mobile Application Developer - AI Finance Agent | India · Remote | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/bjakcareer/38dec656-2a11-42c6-b904-5f353d2c84e2 | bjakcareer | Full Stack Engineer | India · Remote | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/bjakcareer/91d1eff2-5941-4842-be80-568701debc16 | bjakcareer | Backend Developer | India · Remote | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/bjakcareer/416c3505-bc04-4b6e-8c60-fae0ea8b947e | bjakcareer | Applied AI Engineer | India · Remote | posted: 2026-11-30
+- [ ] https://jobs.ashbyhq.com/bjakcareer/e8406b78-3cb3-436c-8a22-6e1d44cf8816 | bjakcareer | Applied AI Engineer - AI Finance Agent | India · Remote | posted: 2026-11-30
