@@ -2354,4 +2354,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/sentilink/0ccde7e2-654c-4a86-ab82-d74eb445582c | sentilink | Founding Mobile Software Engineer | United States · Remote | posted: 2026-12-01
 - [ ] https://jobs.ashbyhq.com/span/6e69eb2a-5697-43d2-8ddc-ba21d37e5371 | span | Cloud Software Engineer, XFRA | San Francisco | posted: 2026-11-30
 
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8221921003 | affirm | Software Engineer I, Fullstack (Disputes Platform) | Remote US | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/brainco/4c9f8f00-0caf-4927-80da-02a3e53cb0cd | brainco | Machine Learning Engineer, 2027 New Grad | San Francisco Bay Area | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/method/9ea67f86-38b0-4761-ab28-62052b68eab8 | method | Software Engineer | New York, NY · Washington D.C. · Washington · USA · Austin, TX · Austin | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8207835003 | affirm | Software Engineer II, Fullstack (Zero to One Labs) | Remote Canada | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/quanta/bdbee896-e05d-4e0c-b2f1-996dd01db800 | quanta | Software Engineer (Implementation) | San Francisco, CA | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/arena/7b61e56d-d50e-418e-a295-99787f0f8f2b | arena | Cloud Infrastructure Security SWE | SF Bay Area | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8207833003 | affirm | Software Engineer II, Fullstack (Zero to One Labs) | Remote US | posted: 2026-12-01
+
 ## Processed
