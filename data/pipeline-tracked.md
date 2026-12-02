@@ -2662,4 +2662,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Software-Engineer-III--Cloud----Platform-Autonomy--Hybrid-_R30741 | CrowdStrike | Software Engineer III, Cloud – Platform Autonomy (Hybrid) | USA - Sunnyvale, CA | posted: 2026-12-02
 - [ ] https://abb.wd3.myworkdayjobs.com/external_career_page/job/Pinetops-North-Carolina-United-States-of-America/Software-Developer_JR00054543 | ABB | Software Developer | Pinetops, North Carolina, United States of America | posted: 2026-12-02
 
+- [ ] https://jobs.ashbyhq.com/brainco/4c9f8f00-0caf-4927-80da-02a3e53cb0cd | Brain Co. | Machine Learning Engineer, 2027 New Grad | San Francisco Bay Area | posted: 2026-12-02
+- [ ] https://ebay.wd5.myworkdayjobs.com/apply/job/Austin/MTS-1--Software-Engineer_R0077774 | eBay | MTS 1, Software Engineer | Austin | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8221921003 | Affirm | Software Engineer I, Fullstack (Disputes Platform) | Remote US | posted: 2026-12-02
+
 ## Processed
