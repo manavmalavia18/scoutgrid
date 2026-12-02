@@ -2666,4 +2666,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://ebay.wd5.myworkdayjobs.com/apply/job/Austin/MTS-1--Software-Engineer_R0077774 | eBay | MTS 1, Software Engineer | Austin | posted: 2026-12-02
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8221921003 | Affirm | Software Engineer I, Fullstack (Disputes Platform) | Remote US | posted: 2026-12-02
 
+- [ ] https://jobs.ashbyhq.com/sfcompute/d700d817-875e-4152-940f-1132d9883210 | San Francisco Compute | Software Engineer - Billing | San Francisco, CA | posted: 2026-12-02
+
 ## Processed
