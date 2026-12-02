@@ -2653,4 +2653,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/quanta/bdbee896-e05d-4e0c-b2f1-996dd01db800 | QUANTA | Software Engineer (Implementation) | San Francisco, CA | posted: 2026-12-02
 - [ ] https://job-boards.greenhouse.io/pathward/jobs/6267628004 | Pathward | Software Engineer II | Remote · Remote · USA | posted: 2026-12-01
 
+- [ ] https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-GA---Atlanta/Supply-Chain---Data-Analytics---Analyst-Co-op_R29368 | Bose | Supply Chain & Data Analytics - Analyst Co-op | US, GA - Atlanta | posted: 2026-12-02
+- [ ] https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Data-Engineer-II--Remote-_Req200367 | The Home Depot | Data Engineer II (Remote) | GEORGIA - VIRTUAL - GA01 | posted: 2026-12-01
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Maryland-Hollywood/Associate-Software-Engineer_R10262654 | Northrop Grumman | Associate Software Engineer | United States-Maryland-Hollywood | posted: 2026-12-02
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Colorado-Boulder/Algorithms-Software-Engineer---Level-2-or-3----AHT-_R10255362 | Northrop Grumman | Algorithms Software Engineer - Level 2 or 3 - (AHT) | United States-Colorado-Boulder | posted: 2026-12-02
+
 ## Processed
