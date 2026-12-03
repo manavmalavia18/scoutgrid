@@ -2801,3 +2801,6 @@
 - [ ] https://jobs.ashbyhq.com/DatologyAI/c02a6dd7-8825-4fb3-8493-d7d1b286ed69 | datologyai | Software Engineer, Data Infrastructure | New York | posted: 2026-12-03
 - [ ] https://jobs.ashbyhq.com/DatologyAI/5147e721-49ce-489b-aea2-de442d3d28c2 | datologyai | Software Engineer, Cloud Infrastructure | New York | posted: 2026-12-03
 - [ ] https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08 | zoox | Machine Learning Engineer - Planning | Foster City, CA; Seattle, WA; Boston, MA | posted: 2026-12-03
+
+- [ ] https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a | openai | Applied AI Engineer | Delhi, India · Mumbai, India · Mumbai · India · Bangalore - Remote · Bangalore | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b | openai | Software Engineer, Inference Services - Multicloud | San Francisco | posted: 2026-12-03
