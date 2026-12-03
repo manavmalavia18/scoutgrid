@@ -58,6 +58,12 @@ jobs:
       # scrape-jobright.py, so no Xvfb needed here unlike HC.
       - name: Connect to Tailscale exit node
         uses: tailscale/github-action@v3
+        # Confirmed live 2026-12-03: a flaky shared residential exit node
+        # made this step hang for most of the job's 20-minute budget
+        # instead of failing, cascading into repeated cancelled runs.
+        # 5 minutes is generous for a normal connect (it usually takes
+        # seconds) while guaranteeing a hang can't eat the whole job.
+        timeout-minutes: 5
         with:
           authkey: ${{ secrets.TAILSCALE_AUTHKEY }}
           args: "--exit-node=100.108.228.9 --exit-node-allow-lan-access=false"

@@ -32,6 +32,9 @@ jobs:
       # internet connection, just relayed.
       - name: Connect to Tailscale exit node
         uses: tailscale/github-action@v3
+        # Same fix as jobright.yml (confirmed live 2026-12-03): bound a
+        # hung connect attempt instead of letting it eat the whole job.
+        timeout-minutes: 2
         with:
           authkey: ${{ secrets.TAILSCALE_AUTHKEY }}
           args: "--exit-node=100.108.228.9 --exit-node-allow-lan-access=false"
