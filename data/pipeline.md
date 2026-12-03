@@ -2817,3 +2817,5 @@
 - [ ] https://jobs.ashbyhq.com/render/73de6dd2-1c55-4061-ae71-275e6dead00d | render | Software Engineer, Build Performance | SF or Remote (US/Canada) | posted: 2026-12-03
 
 - [ ] https://jobs.lever.co/vailsys/460773b4-37d4-45cd-98e5-8706c5fb9216 | vailsys | Platform DevOps Engineer II | Greater Chicago Area | posted: 2026-12-03
+
+- [ ] https://jobs.ashbyhq.com/fieldguide/a6d776ef-a66f-47b8-bcaf-ecdee5cf8651 | fieldguide | Software Engineer, Quality & Automation | San Francisco, CA or Remote (USA) | posted: 2026-12-03
