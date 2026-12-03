@@ -2783,4 +2783,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/PAR%20Technology/a3805a12-50f5-464f-b036-0ab4d34d81fd | PAR Technology | Customer Data Analyst | Remote - Illinois · Remote - Colorado · United States · Remote - Georgia · Remote - North Carolina · Remote - Minnesota · Remote - Pennsylvania · Remote - New York · Remote - Texas · Remote - Florida | posted: 2026-12-03
 - [ ] https://manulife.wd3.myworkdayjobs.com/mfcjh_adminjobs/job/Boston-Massachusetts/Spring-Co-op-2027---Software-Engineering--Security---Operations_JR26091121-1 | Manulife | Spring Co-op 2027 - Software Engineering, Security & Operations | Boston, Massachusetts | posted: 2026-12-03
 
+- [ ] https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer--Packet-Forwarding_1218382 | Hewlett Packard Enterprise | Software Engineer, Packet Forwarding | Sunnyvale, California, United States of America | posted: 2026-12-02
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210813385 | JPMorgan Chase | Software Engineer III - Java AI | Columbus, OH, United States | posted: 2026-12-03
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017211256 | City of New York | Data Analytics & Automation Analyst | New York City, NY, United States | posted: 2026-12-03
+- [ ] https://nelnet.wd1.myworkdayjobs.com/mynelnet/job/Remote/AI-Engineer---Google-Cloud_R23425 | Nelnet | AI Engineer - Google Cloud | 3 Locations | posted: 2026-12-02
+- [ ] https://nelnet.wd1.myworkdayjobs.com/mynelnet/job/Remote/Data-Engineer_R23435 | Nelnet | Data Engineer | Remote | posted: 2026-12-02
+- [ ] https://ebay.wd5.myworkdayjobs.com/apply/job/New-York-City/Software-Engineer-2--Search-Backend_R0077548 | eBay | Software Engineer 2, Search Backend | New York City | posted: 2026-12-02
+- [ ] https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-REMOTE/Compensation-Analytics---Reporting--Remote-_01892706 | RTX | Compensation Analytics & Reporting (Remote) | US-CT-REMOTE | posted: 2026-12-02
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242 | Capital One | Full-stack Engineer 4 (Python, PySpark, AWS) | New York, NY | posted: 2026-12-02
+- [ ] https://jobs.smartrecruiters.com/BoschGroup/744000165000670 | Bosch USA | Data Engineer | Remote | posted: 2026-12-03
+- [ ] https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Data-Analyst--Tableau-_RQ232463-1 | General Dynamics Information Technology | Data Analyst (Tableau) | USA VA Falls Church | posted: 2026-12-02
+
 ## Processed
