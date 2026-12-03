@@ -2806,4 +2806,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347 | Litera | Associate Software Engineer | Denver, CO | posted: 2026-12-02
 - [ ] https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Software-Engineer_R-501346 | Litera | Software Engineer | Denver, CO | posted: 2026-12-02
 
+- [ ] https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/US---GA---Atlanta/Machine-Learning-Engineer_R-149490-1 | The Coca-Cola Company | Machine Learning Engineer | US - GA - Atlanta | posted: 2026-12-03
+- [ ] https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/New-Jersey/Product-Manager--Associate---Business-Finance-Technology_45207 | Blackstone | Software Engineer, Associate - Business Finance Technology | New Jersey
+- [ ] https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/New-Jersey/Business-Finance-Technology-Product-Manager--AVP---Corporate-and-Finance-Technology_43892-1 | Blackstone | Software Engineer, AVP - Business Finance Technology | New Jersey
+- [ ] https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/New-York/Real-Estate---Innovation--Applied-AI-Engineer_45682 | Blackstone | Real Estate – Innovation, Applied AI Engineer | New York
+
 ## Processed
