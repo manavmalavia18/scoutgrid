@@ -1534,4 +1534,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://omnissa.wd501.myworkdayjobs.com/omnissa_external_career_site/job/USA-CA-Office-Mountain-View/Software-Engineering---Professional-3_R-102564 | omnissa | Software Engineering - Professional 3 | USA-CA-Office-Mountain View | posted: 2026-12-02
 - [ ] https://omnissa.wd501.myworkdayjobs.com/omnissa_external_career_site/job/USA-CA-Office-Mountain-View/Software-Engineering---Professional-5_R-102561 | omnissa | Software Engineering - Professional 5 | USA-CA-Office-Mountain View | posted: 2026-12-02
 
+- [ ] https://bakertilly.wd5.myworkdayjobs.com/btcareers/job/USA-CA-San-Jose-300-Santana-Row/Forward-Deployed-AI-Engineer_JR108818 | bakertilly | Full Stack Engineer III, AI Products | 7 Locations | posted: 2026-12-03
+
 ## Processed
