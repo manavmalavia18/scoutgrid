@@ -2838,4 +2838,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Dallas-Texas-United-States/AI-Engineer_R0154453 | Hitachi | AI Engineer | Dallas, Texas, United States | posted: 2026-12-03
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-FL/Data-Analyst-III--SQL-and-Power-BI_1677348-1 | Centene Corporation | Data Analyst III, SQL and Power BI | 49 Locations | posted: 2026-12-03
 
+- [ ] https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Machine-Learning-Engineer-III_R-111567 | Expedia | Machine Learning Engineer III | Washington - Seattle Campus | posted: 2026-12-03
+- [ ] https://www.esri.com/careers/5307673007?gh_jid=5307673007 | Esri | Accessibility Web Developer II – ArcGIS Enterprise | Vienna, Virginia, United States | posted: 2026-12-03
+- [ ] https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Boston-Massachusetts-United-States-of-America/Analyst--Emerging-BioPharma-Analytics_R1572215-1 | IQVIA | Analyst, Emerging BioPharma Analytics | 3 Locations | posted: 2026-12-03
+- [ ] https://gsk.wd5.myworkdayjobs.com/gskcareers/job/USA---California---San-Francisco/AI-ML-Engineer_450418 | GSK | AI/ML Engineer | 2 Locations | posted: 2026-12-03
+
 ## Processed
