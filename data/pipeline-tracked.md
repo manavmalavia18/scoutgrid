@@ -2879,4 +2879,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://freight.wd108.myworkdayjobs.com/fxf_external_career_site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650 | FedEx | Full Stack Developer I | FXF-US/USA/FXFGO/Corporate Headquarters | posted: 2026-12-03
 - [ ] https://freight.wd108.myworkdayjobs.com/fxf_external_career_site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Full-Stack-Developer-III_RC6589 | FedEx | Full Stack Developer III | FXF-US/USA/FXFMHQ/Memphis Headquarters | posted: 2026-12-03
 
+- [ ] https://jobs.ashbyhq.com/Slide/d0dd3236-0ebb-43ec-b383-c6ffecfbfc6e | Slide | Data Platform Engineer | Remote - US · Hybrid - Westport, CT · Westport · United States | posted: 2026-12-03
+
 ## Processed
