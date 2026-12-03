@@ -2402,4 +2402,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/e2b/96b26fcc-daa1-4311-9ae2-a38426119dfa | e2b | Backend Product Software Engineer - San Francisco | San Francisco | posted: 2026-12-03
 - [ ] https://jobs.ashbyhq.com/1mind/99e94ad1-30eb-4c16-9c90-4ec3c2e88b39 | 1mind | Cloud Infrastructure Platform Engineer | Remote - US | posted: 2026-12-03
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5316220007?gh_jid=5316220007 | andurilindustries | Mission Software Engineer | Waltham, Massachusetts, United States | posted: 2026-12-03
+- [ ] https://jobs.lever.co/vailsys/460773b4-37d4-45cd-98e5-8706c5fb9216 | vailsys | Platform DevOps Engineer II | Greater Chicago Area | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/render/73de6dd2-1c55-4061-ae71-275e6dead00d | render | Software Engineer, Build Performance | SF or Remote (US/Canada) | posted: 2026-12-03
+
 ## Processed
