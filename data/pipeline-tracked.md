@@ -2821,4 +2821,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6 | Rescale | Software Engineer, Money Team | Remote (North America) | posted: 2026-12-02
 - [ ] https://jobs.ashbyhq.com/Tereina/83ce6d0a-d3d3-46ea-b4ee-26f9809dc9e8 | Tereina | Software Engineer | San Francisco | posted: 2026-12-02
 
+- [ ] https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300 | Nike | Software Engineer I | Beaverton, Oregon | posted: 2026-12-02
+- [ ] https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/US---GA---Atlanta/Data-Engineer-I_R-149380 | The Coca-Cola Company | Data Engineer I | US - GA - Atlanta | posted: 2026-12-03
+
 ## Processed
