@@ -2794,4 +2794,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.smartrecruiters.com/BoschGroup/744000165000670 | Bosch USA | Data Engineer | Remote | posted: 2026-12-03
 - [ ] https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Data-Analyst--Tableau-_RQ232463-1 | General Dynamics Information Technology | Data Analyst (Tableau) | USA VA Falls Church | posted: 2026-12-02
 
+- [ ] https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187 | Bcbst | Associate Data Engineer I | USA, TN, Chattanooga, Remote | posted: 2026-12-03
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/72566 | Ford Motor Company | Front End Maintenance Supervisor, Afternoon Shift, BlueOval Battery Park Michigan | Marshall, MI, United States | posted: 2026-12-03
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Saint-Charles-MO/Real-Time-Software-Engineer--Associate-or-Experienced-_JR2026530971 | Boeing | Real-Time Software Engineer (Associate or Experienced) | USA - Saint Charles, MO | posted: 2026-12-02
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Alabama-Huntsville/Software-Engineer-4---Space-AHT_R10261897-1 | Northrop Grumman | Software Engineer 4 - Space AHT | United States-Alabama-Huntsville | posted: 2026-12-03
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-El-Segundo/Software-Engineer---Software-Integration---Cloud-Infrastructure_R10262878 | Northrop Grumman | Software Engineer – Software Integration & Cloud Infrastructure | United States-California-El Segundo | posted: 2026-12-02
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-San-Diego/XMLNAME-2027-Associate-Software-Engineer---San-Diego-CA_R10262862 | Northrop Grumman | 2027 Associate Software Engineer - San Diego CA | United States-California-San Diego | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/1mind/99e94ad1-30eb-4c16-9c90-4ec3c2e88b39 | 1mind | Cloud Infrastructure Platform Engineer | Remote - US | posted: 2026-12-03
+- [ ] https://borgwarner.wd5.myworkdayjobs.com/borgwarner_careers/job/Arden---North-Carolina---USA/Software-Development-Engineer_R2026-4746 | BorgWarner | Software Development Engineer | Arden - North Carolina - USA | posted: 2026-12-03
+- [ ] https://goodwinprocter.wd5.myworkdayjobs.com/external_careers/job/Boston/Data-Engineer_R04536 | Goodwin Procter | Data Engineer | 2 Locations | posted: 2026-12-02
+- [ ] https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347 | Litera | Associate Software Engineer | Denver, CO | posted: 2026-12-02
+- [ ] https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Software-Engineer_R-501346 | Litera | Software Engineer | Denver, CO | posted: 2026-12-02
+
 ## Processed
