@@ -1528,4 +1528,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://openlane.wd115.myworkdayjobs.com/openlane_careers/job/Remote-United-States/Senior-Full-Stack-Developer_R-254352 | openlane | Software Engineer (AI First) | 2 Locations | posted: 2026-11-30
 
+- [ ] https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Portugal/Junior-Software-Engineer-I_R35828-1 | zendesk | Junior Software Engineer I | 2 Locations | posted: 2026-12-02
+
 ## Processed
