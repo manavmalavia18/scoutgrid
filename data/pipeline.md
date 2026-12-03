@@ -2819,3 +2819,5 @@
 - [ ] https://jobs.lever.co/vailsys/460773b4-37d4-45cd-98e5-8706c5fb9216 | vailsys | Platform DevOps Engineer II | Greater Chicago Area | posted: 2026-12-03
 
 - [ ] https://jobs.ashbyhq.com/fieldguide/a6d776ef-a66f-47b8-bcaf-ecdee5cf8651 | fieldguide | Software Engineer, Quality & Automation | San Francisco, CA or Remote (USA) | posted: 2026-12-03
+
+- [ ] https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0 | notion | Software Engineer, Trust & Safety | San Francisco, California · New York, New York · New York · United States | posted: 2026-12-03
