@@ -29693,6 +29693,86 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "CesiumAstro"
+    careers_url: https://jobs.lever.co/CesiumAstro
+    provider: lever
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Andersons"
+    careers_url: https://andersonsinc.wd1.myworkdayjobs.com/theandersonscareers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "CoorsTek"
+    careers_url: https://coorstek.wd1.myworkdayjobs.com/coorstekcareers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Crowe"
+    careers_url: https://crowe.wd12.myworkdayjobs.com/external_careers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "FedEx"
+    careers_url: https://freight.wd108.myworkdayjobs.com/fxf_external_career_site
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "ICW Group"
+    careers_url: https://icwgroup.wd5.myworkdayjobs.com/icw
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Kodiak Gas Services"
+    careers_url: https://kodiakgas.wd12.myworkdayjobs.com/kodiakgascareers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Montefiore Einstein Technology"
+    careers_url: https://montefiore.wd12.myworkdayjobs.com/MMC
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "The Nature Conservancy"
+    careers_url: https://nature.wd108.myworkdayjobs.com/externalcareers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "NCR Voyix"
+    careers_url: https://ncr.wd1.myworkdayjobs.com/ext_contractors
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "NCR Atleos"
+    careers_url: https://ncratleos.wd1.myworkdayjobs.com/ext_contractors
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "PayPal"
+    careers_url: https://paypal.wd1.myworkdayjobs.com/jobs
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Progress Residential"
+    careers_url: https://pretiumenterpriseservices.wd1.myworkdayjobs.com/PR
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Elsevier"
+    careers_url: https://relx.wd3.myworkdayjobs.com/ElsevierJobs
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Visa"
+    careers_url: https://visa.wd5.myworkdayjobs.com/visa_early_careers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Workday"
+    careers_url: https://workday.wd5.myworkdayjobs.com/workday_early_career
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
