@@ -2830,4 +2830,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/thumbtack/f8e13e37-c559-49e1-9b52-5871ce5cf2ae | Thumbtack | Full-Stack Engineer, AI Platform | Remote, United States | posted: 2026-12-03
 
+- [ ] https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Minnesota---Maple-Grove/Enterprise-Data-Architect_31166487-1 | Abbott | Commercial Data Engineer | 2 Locations | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/render/73de6dd2-1c55-4061-ae71-275e6dead00d | Render | Software Engineer, Build Performance | SF or Remote (US/Canada) | posted: 2026-12-03
+
 ## Processed
