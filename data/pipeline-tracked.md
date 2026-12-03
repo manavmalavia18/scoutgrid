@@ -2779,4 +2779,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://coreweave.com/careers/job?4732095006&board=coreweave&gh_jid=4732095006 | CoreWeave | Software Engineer, MetalDev Infrastructure | New York, NY / Sunnyvale, CA / Bellevue, WA | posted: 2026-12-02
 - [ ] https://jobs.lever.co/pditechnologies/4da3f8f3-c26a-410d-97b0-d90030b3ef59 | PDI Technologies | Data Analyst (Mid-Level) | Remote US | posted: 2026-12-02
 
+- [ ] https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/US---GA---Atlanta/Data-Analyst--Data-Solutions-_R-149253 | The Coca-Cola Company | Data Analyst (Data Solutions) | US - GA - Atlanta | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/PAR%20Technology/a3805a12-50f5-464f-b036-0ab4d34d81fd | PAR Technology | Customer Data Analyst | Remote - Illinois · Remote - Colorado · United States · Remote - Georgia · Remote - North Carolina · Remote - Minnesota · Remote - Pennsylvania · Remote - New York · Remote - Texas · Remote - Florida | posted: 2026-12-03
+- [ ] https://manulife.wd3.myworkdayjobs.com/mfcjh_adminjobs/job/Boston-Massachusetts/Spring-Co-op-2027---Software-Engineering--Security---Operations_JR26091121-1 | Manulife | Spring Co-op 2027 - Software Engineering, Security & Operations | Boston, Massachusetts | posted: 2026-12-03
+
 ## Processed
