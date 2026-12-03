@@ -2855,4 +2855,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/352666 | Oracle | Software Engineer, Core Infrastructure (AI Infrastructure) | Nashville, TN, United States | posted: 2026-12-03
 - [ ] https://jobs.ashbyhq.com/fieldguide/a6d776ef-a66f-47b8-bcaf-ecdee5cf8651 | Fieldguide | Software Engineer, Quality & Automation | San Francisco, CA or Remote (USA) | posted: 2026-12-03
 
+- [ ] https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0 | Notion | Software Engineer, Trust & Safety | San Francisco, California · New York, New York · New York · United States | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/lapel/0ecdf39e-f040-45b3-988b-be1b9f3ff414 | Lapel | Backend Engineer, Generalist | San Francisco | posted: 2026-12-03
+
 ## Processed
