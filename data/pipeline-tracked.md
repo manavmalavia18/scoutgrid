@@ -2760,4 +2760,23 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/Data-Engineer_202611-130270 | Roche | Data Engineer | 2 Locations | posted: 2026-12-02
 - [ ] https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Cloud-Native-Software-Engineer-SME_RQ230479 | General Dynamics Information Technology | Cloud Native Software Engineer SME | Any Location / Remote | posted: 2026-12-02
 
+- [ ] https://job-boards.greenhouse.io/reddit/jobs/8415139 | Reddit | Full-Stack Software Engineer, Signals | Remote - United States | posted: 2026-12-03
+- [ ] https://lowes.wd5.myworkdayjobs.com/lws_external_cs/job/Austin-TX-SE-Austin-0689/Front-End-Department-Supervisor_JR-02711678-1 | Lowes | Front End Department Supervisor | Austin, TX (SE Austin) 0689 | posted: 2026-12-03
+- [ ] https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer--Packet-Forwarding_1218382-3 | Hpe | Software Engineer, Packet Forwarding | Sunnyvale, California, United States of America | posted: 2026-12-03
+- [ ] https://truist.wd1.myworkdayjobs.com/careers/job/Atlanta-GA/DB2-DBA---Remote_R0122437 | Truist | DB2 DBA - Remote | Atlanta, GA | posted: 2026-12-03
+- [ ] https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08 | Zoox | Machine Learning Engineer - Planning | Foster City, CA; Seattle, WA; Boston, MA | posted: 2026-12-03
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210806611 | JPMorgan Chase | Fullstack Software Engineer III - Java/Spring/Cloud/ReactJS | OH, United States | posted: 2026-12-02
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210812189 | JPMorgan Chase | Applied AI Deployment Strategist - Associate | New York, NY, United States | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/generalintuition-medal/43e68b1b-0b9a-4f3d-a21c-32bd462f2865 | General Intuition | Software Engineer – Backend (Recommendations) | New York City | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a | OpenAI | Applied AI Engineer | Delhi, India · Mumbai, India · Mumbai · India · Bangalore - Remote · Bangalore | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b | OpenAI | Software Engineer, Inference Services - Multicloud | San Francisco | posted: 2026-12-03
+- [ ] https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---San-Mateo-CA/Software-Engineer---Cloud-Data-Platform_JR_15529 | Guidewire Software | Software Engineer - Cloud Data Platform | United States - San Mateo, CA | posted: 2026-12-03
+- [ ] https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---San-Mateo-CA/Software-Engineer-III---Cloud-Data-Platform_JR_15530 | Guidewire Software | Software Engineer III - Cloud Data Platform | United States - San Mateo, CA | posted: 2026-12-03
+- [ ] https://www.netskope.com/company/careers/open-positions/?gh_jid=8438470 | Netskope | Site Reliability Engineer | Santa Clara, California, United States | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/trace3/jobs/8439954 | Trace3 | Full Stack Developer | Colorado Springs, CO | posted: 2026-12-03
+- [ ] https://job-boards.greenhouse.io/startree/jobs/6182426004 | StarTree | Software Engineer, Data | India (Remote) | posted: 2026-12-03
+- [ ] https://epiqsystems.wd503.myworkdayjobs.com/epiq_careers/job/POL---Poland-Remote-Office/Software-Engineer---Front-End_R0035109 | Epiq | Software Engineer - Front End | 2 Locations | posted: 2026-12-03
+- [ ] https://coreweave.com/careers/job?4732095006&board=coreweave&gh_jid=4732095006 | CoreWeave | Software Engineer, MetalDev Infrastructure | New York, NY / Sunnyvale, CA / Bellevue, WA | posted: 2026-12-02
+- [ ] https://jobs.lever.co/pditechnologies/4da3f8f3-c26a-410d-97b0-d90030b3ef59 | PDI Technologies | Data Analyst (Mid-Level) | Remote US | posted: 2026-12-02
+
 ## Processed
