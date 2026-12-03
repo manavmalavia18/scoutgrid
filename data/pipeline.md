@@ -2796,3 +2796,8 @@
 - [ ] https://jobs.ashbyhq.com/agentio/f94d9651-dfc3-4dae-b7a7-d380fc4c3177 | agentio | Software Engineer, Infrastructure | New York, NY | posted: 2026-12-02
 
 - [ ] https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6 | rescale | Software Engineer, Money Team | Remote (North America) | posted: 2026-12-02
+
+- [ ] https://jobs.ashbyhq.com/DatologyAI/197d3889-8ef6-4cba-bb4e-42a58c3952fa | datologyai | Software Engineer, Infrastructure | New York | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/DatologyAI/c02a6dd7-8825-4fb3-8493-d7d1b286ed69 | datologyai | Software Engineer, Data Infrastructure | New York | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/DatologyAI/5147e721-49ce-489b-aea2-de442d3d28c2 | datologyai | Software Engineer, Cloud Infrastructure | New York | posted: 2026-12-03
+- [ ] https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08 | zoox | Machine Learning Engineer - Planning | Foster City, CA; Seattle, WA; Boston, MA | posted: 2026-12-03
