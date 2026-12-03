@@ -2858,4 +2858,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0 | Notion | Software Engineer, Trust & Safety | San Francisco, California · New York, New York · New York · United States | posted: 2026-12-03
 - [ ] https://jobs.ashbyhq.com/lapel/0ecdf39e-f040-45b3-988b-be1b9f3ff414 | Lapel | Backend Engineer, Generalist | San Francisco | posted: 2026-12-03
 
+- [ ] https://job-boards.greenhouse.io/podium81/jobs/8439924 | Podium | Data Engineer | Lehi, Utah, Open to Remote | posted: 2026-12-03
+- [ ] https://elevancehealth.wd1.myworkdayjobs.com/ant/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Trend---Analytics-Consultant--Actuarial-Business-Consultant-_JR213813 | Elevance Health | Trend & Analytics Consultant (Actuarial Business Consultant) | 6 Locations | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/town/cc6824f3-a8be-443e-9d78-15acb00e57f0 | Town | Software Engineer, Payments | San Francisco | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/lapel/27f7ad54-00cd-46d1-b6d3-21d3a1cd974e | Lapel | Backend Engineer, Primitives | San Francisco | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/lapel/816f75ac-0b96-4fb6-b477-71ab23c708fb | Lapel | Backend Engineer, Core Platform | San Francisco | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/lapel/6465f8a0-9b13-4027-9b96-ec6c86b29c10 | Lapel | Backend Engineer, Agents | San Francisco | posted: 2026-12-03
+- [ ] https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/AI-Platform-Engineer_R-52743 | Crowe | AI Platform Engineer | 2 Locations | posted: 2026-12-03
+- [ ] https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Machine-Learning-Enginerr_R-52742 | Crowe | Machine Learning Enginerr | 2 Locations | posted: 2026-12-03
+
 ## Processed
