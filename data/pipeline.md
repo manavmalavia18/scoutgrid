@@ -2807,3 +2807,5 @@
 
 - [ ] https://jobs.ashbyhq.com/pragmatike/015b7604-3be2-405c-8196-237524c2dea8 | pragmatike | Backend Engineer (Golang) | Ukraine · Czech Republic · Latvia · Spain · Madrid · Albania · Lithuania · Greece · Bosnia & Herzegovina · Croatia · Estonia · Serbia · Poland · Armenia · Yerevan · Portugal · Lisbon · Italy · France / Paris · France · Malta · Türkiye · Turkey · Montenegro · Romania · Remote | posted: 2026-12-03
 - [ ] https://jobs.lever.co/sonarsource/5341371c-436e-4e0e-8542-458e18ba8a5d | sonarsource | Full Stack Engineer | Austin, Texas | posted: 2026-12-03
+
+- [ ] https://jobs.ashbyhq.com/1mind/99e94ad1-30eb-4c16-9c90-4ec3c2e88b39 | 1mind | Cloud Infrastructure Platform Engineer | Remote - US | posted: 2026-12-03
