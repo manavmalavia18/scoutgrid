@@ -29318,6 +29318,161 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from hiringcafe
+  - name: "DatologyAI"
+    careers_url: https://jobs.ashbyhq.com/DatologyAI
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe, jobright
+  - name: "Discovery Loop"
+    careers_url: https://jobs.ashbyhq.com/Discovery-Loop
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from nextplay
+  - name: "FacilityOS"
+    careers_url: https://jobs.ashbyhq.com/facilityos
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Fullstory"
+    careers_url: https://jobs.ashbyhq.com/fullstory
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Augment"
+    careers_url: https://jobs.ashbyhq.com/go-augment
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Harper"
+    careers_url: https://jobs.ashbyhq.com/harperinsure
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "incident.io"
+    careers_url: https://jobs.ashbyhq.com/incident
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Rescale"
+    careers_url: https://jobs.ashbyhq.com/rescale
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe, jobright
+  - name: "San Francisco Data"
+    careers_url: https://jobs.ashbyhq.com/sfdata
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Tereina"
+    careers_url: https://jobs.ashbyhq.com/Tereina
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe, jobright
+  - name: "Centria Autism"
+    careers_url: https://job-boards.greenhouse.io/centriahealthcare
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "GoFundMe"
+    careers_url: https://job-boards.greenhouse.io/gofundme
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Maven Securities"
+    careers_url: https://job-boards.greenhouse.io/mavensecuritiesholdingltd
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "The Predictive Index"
+    careers_url: https://job-boards.greenhouse.io/predictiveindex
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "CesiumAstro"
+    careers_url: https://jobs.lever.co/CesiumAstro
+    provider: lever
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Adobe"
+    careers_url: https://adobe.wd5.myworkdayjobs.com/external_experienced
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Bloomberg Industry Group"
+    careers_url: https://bloomberg.wd1.myworkdayjobs.com/bloombergindustrygroup_external_career_site
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Clayton Homes"
+    careers_url: https://claytonhomes.wd1.myworkdayjobs.com/claytoncareers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Gateway Church"
+    careers_url: https://gatewaystaff.wd5.myworkdayjobs.com/gwc
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Gentex"
+    careers_url: https://gentex.wd5.myworkdayjobs.com/gentex
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Medical College of Wisconsin"
+    careers_url: https://mcw.wd503.myworkdayjobs.com/externalcareers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Montefiore Einstein Technology"
+    careers_url: https://montefiore.wd12.myworkdayjobs.com/MMC
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "OmniOn Power"
+    careers_url: https://omnionpower.wd5.myworkdayjobs.com/external
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Panduit"
+    careers_url: https://panduit.wd1.myworkdayjobs.com/international
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Progress Residential"
+    careers_url: https://pretiumenterpriseservices.wd1.myworkdayjobs.com/PR
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Elsevier"
+    careers_url: https://relx.wd3.myworkdayjobs.com/ElsevierJobs
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "S&T Bank"
+    careers_url: https://stbancorp.wd5.myworkdayjobs.com/st_bank_careers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Valley Health"
+    careers_url: https://valleyhealthlink.wd115.myworkdayjobs.com/valleyhealthcareers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Visa"
+    careers_url: https://visa.wd5.myworkdayjobs.com/visa_talent_portal
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Avantor"
+    careers_url: https://vwr.wd1.myworkdayjobs.com/avantorjobs
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "ProdataKey"
+    careers_url: https://wasatchproperty.wd1.myworkdayjobs.com/pdk
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
