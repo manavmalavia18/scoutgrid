@@ -2867,4 +2867,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/AI-Platform-Engineer_R-52743 | Crowe | AI Platform Engineer | 2 Locations | posted: 2026-12-03
 - [ ] https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Machine-Learning-Enginerr_R-52742 | Crowe | Machine Learning Enginerr | 2 Locations | posted: 2026-12-03
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681 | Salesforce | Software Engineer: Customer Centric Engineering | 4 Locations | posted: 2026-12-03
+- [ ] https://sofi.com/careers/job/8223788003?gh_jid=8223788003 | SoFi | Software Engineer, Data Platform | Seattle, Washington | posted: 2026-12-03
+- [ ] https://selinc.wd1.myworkdayjobs.com/sel/job/Washington---Pullman/Software-Engineer---Full-Stack--Multiple-Openings-_2026-26149 | Schweitzer Engineering Laboratories | Software Engineer – Full Stack (Multiple Openings) | Washington - Pullman
+- [ ] https://selinc.wd1.myworkdayjobs.com/sel/job/Washington---Pullman/Test-Engineer_2026-21952 | Schweitzer Engineering Laboratories | Associate/ Software Engineer - Test Emphasis | Washington - Pullman | posted: 2026-12-02
+- [ ] https://harriscomputer.wd3.myworkdayjobs.com/1/job/Georgia-United-States/Expert-Site-Reliability-Engineer_R0047101-1 | Harris Computer | Expert Site Reliability Engineer | 2 Locations | posted: 2026-12-03
+- [ ] https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Data-Analyst_R143620 | Northeastern University | Data Analyst | 2 Locations | posted: 2026-12-03
+- [ ] https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/Remote-USA/Web-Platform-Engineer-III--Headless-CMS-Platform-_JR102846-1 | Vertex Inc. | Web Platform Engineer III (Headless CMS Platform) | Remote USA | posted: 2026-12-03
+- [ ] https://skadden.wd5.myworkdayjobs.com/skadden_careers/job/New-York/AI-Engineer--Knowledge-Systems_JR_2755 | Skadden, Arps, Slate, Meagher & Flom | AI Engineer, Knowledge Systems | New York | posted: 2026-12-03
+- [ ] https://jobs.lever.co/bhg-inc/73ef0433-7c19-42b2-b518-c4f2eea85d99 | BHG Financial | Business Intelligence Engineer | Remote | posted: 2026-12-03
+- [ ] https://freight.wd108.myworkdayjobs.com/fxf_external_career_site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650 | FedEx | Full Stack Developer I | FXF-US/USA/FXFGO/Corporate Headquarters | posted: 2026-12-03
+- [ ] https://freight.wd108.myworkdayjobs.com/fxf_external_career_site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Full-Stack-Developer-III_RC6589 | FedEx | Full Stack Developer III | FXF-US/USA/FXFMHQ/Memphis Headquarters | posted: 2026-12-03
+
 ## Processed
