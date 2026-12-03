@@ -2398,4 +2398,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5314337007?gh_jid=5314337007 | andurilindustries | Mission Software Engineer | Waltham, Massachusetts, United States | posted: 2026-12-02
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5312030007?gh_jid=5312030007 | andurilindustries | Mission Software Engineer, Intelligence Systems | Reston, Virginia, United States | posted: 2026-12-02
 
+- [ ] https://jobs.ashbyhq.com/Vultr/2a5aad17-aad6-40e2-8708-c791fd833a78 | vultr | Software Engineer, Developer Relations | Remote - India | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/e2b/96b26fcc-daa1-4311-9ae2-a38426119dfa | e2b | Backend Product Software Engineer - San Francisco | San Francisco | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/1mind/99e94ad1-30eb-4c16-9c90-4ec3c2e88b39 | 1mind | Cloud Infrastructure Platform Engineer | Remote - US | posted: 2026-12-03
+
 ## Processed
