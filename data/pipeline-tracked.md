@@ -2811,4 +2811,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/New-Jersey/Business-Finance-Technology-Product-Manager--AVP---Corporate-and-Finance-Technology_43892-1 | Blackstone | Software Engineer, AVP - Business Finance Technology | New Jersey
 - [ ] https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/New-York/Real-Estate---Innovation--Applied-AI-Engineer_45682 | Blackstone | Real Estate – Innovation, Applied AI Engineer | New York
 
+- [ ] https://statestreet.wd1.myworkdayjobs.com/global/job/Burlington-Massachusetts/Software-Engineer-II---Java--Officer_R-801849 | Statestreet | Software Engineer II - Java, Officer | Burlington Massachusetts | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/e2b/96b26fcc-daa1-4311-9ae2-a38426119dfa | E2B | Backend Product Software Engineer - San Francisco | San Francisco | posted: 2026-12-03
+- [ ] https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/Data-Analyst-I---Supply-Chain_REQ-22597-1 | Vermeer | Data Analyst I - Supply Chain | Pella, Iowa, USA - Corporate Office | posted: 2026-12-03
+- [ ] https://uw.wd5.myworkdayjobs.com/uwhires/job/Seattle-WA/Research-Software-Engineer--LINCC-Frameworks--2-positions-_REQ-0000130431 | University of Washington | Research Software Engineer, LINCC Frameworks | Seattle, WA | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/DatologyAI/197d3889-8ef6-4cba-bb4e-42a58c3952fa | DatologyAI | Software Engineer, Infrastructure | New York | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/DatologyAI/c02a6dd7-8825-4fb3-8493-d7d1b286ed69 | DatologyAI | Software Engineer, Data Infrastructure | New York | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/DatologyAI/5147e721-49ce-489b-aea2-de442d3d28c2 | DatologyAI | Software Engineer, Cloud Infrastructure | New York | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6 | Rescale | Software Engineer, Money Team | Remote (North America) | posted: 2026-12-02
+- [ ] https://jobs.ashbyhq.com/Tereina/83ce6d0a-d3d3-46ea-b4ee-26f9809dc9e8 | Tereina | Software Engineer | San Francisco | posted: 2026-12-02
+
 ## Processed
