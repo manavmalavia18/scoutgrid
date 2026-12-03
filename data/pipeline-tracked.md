@@ -2828,4 +2828,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://caci.wd1.myworkdayjobs.com/external/job/Denver-CO-US/Front-end-Software-Developer_335093 | CACI | Front-end Software Developer | Denver, CO, US | posted: 2026-12-03
 - [ ] https://workday.wd5.myworkdayjobs.com/workday/job/USA-CA-Pleasanton/Software-Engineer--Workday-Orchestrate-Platform_JR-0112007-1 | Workday | Software Engineer, Workday Orchestrate Platform | USA, CA, Pleasanton | posted: 2026-12-03
 
+- [ ] https://jobs.ashbyhq.com/thumbtack/f8e13e37-c559-49e1-9b52-5871ce5cf2ae | Thumbtack | Full-Stack Engineer, AI Platform | Remote, United States | posted: 2026-12-03
+
 ## Processed
