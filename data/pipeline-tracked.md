@@ -2852,4 +2852,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/352529 | Oracle | Software Developer 5 - Digital Ambulance (IC5) | United States | posted: 2026-12-03
 
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/352666 | Oracle | Software Engineer, Core Infrastructure (AI Infrastructure) | Nashville, TN, United States | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/fieldguide/a6d776ef-a66f-47b8-bcaf-ecdee5cf8651 | Fieldguide | Software Engineer, Quality & Automation | San Francisco, CA or Remote (USA) | posted: 2026-12-03
+
 ## Processed
