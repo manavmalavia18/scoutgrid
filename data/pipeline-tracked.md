@@ -2824,4 +2824,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300 | Nike | Software Engineer I | Beaverton, Oregon | posted: 2026-12-02
 - [ ] https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/US---GA---Atlanta/Data-Engineer-I_R-149380 | The Coca-Cola Company | Data Engineer I | US - GA - Atlanta | posted: 2026-12-03
 
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8935315002 | Gitlab | Backend Engineer, Trusted Agentic Development | Remote, Poland | posted: 2026-12-03
+- [ ] https://caci.wd1.myworkdayjobs.com/external/job/Denver-CO-US/Front-end-Software-Developer_335093 | CACI | Front-end Software Developer | Denver, CO, US | posted: 2026-12-03
+- [ ] https://workday.wd5.myworkdayjobs.com/workday/job/USA-CA-Pleasanton/Software-Engineer--Workday-Orchestrate-Platform_JR-0112007-1 | Workday | Software Engineer, Workday Orchestrate Platform | USA, CA, Pleasanton | posted: 2026-12-03
+
 ## Processed
