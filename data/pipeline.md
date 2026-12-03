@@ -2809,3 +2809,5 @@
 - [ ] https://jobs.lever.co/sonarsource/5341371c-436e-4e0e-8542-458e18ba8a5d | sonarsource | Full Stack Engineer | Austin, Texas | posted: 2026-12-03
 
 - [ ] https://jobs.ashbyhq.com/1mind/99e94ad1-30eb-4c16-9c90-4ec3c2e88b39 | 1mind | Cloud Infrastructure Platform Engineer | Remote - US | posted: 2026-12-03
+
+- [ ] https://jobs.ashbyhq.com/e2b/96b26fcc-daa1-4311-9ae2-a38426119dfa | e2b | Backend Product Software Engineer - San Francisco | San Francisco | posted: 2026-12-03
