@@ -2813,3 +2813,5 @@
 - [ ] https://jobs.ashbyhq.com/e2b/96b26fcc-daa1-4311-9ae2-a38426119dfa | e2b | Backend Product Software Engineer - San Francisco | San Francisco | posted: 2026-12-03
 
 - [ ] https://jobs.ashbyhq.com/Vultr/2a5aad17-aad6-40e2-8708-c791fd833a78 | vultr | Software Engineer, Developer Relations | Remote - India | posted: 2026-12-03
+
+- [ ] https://jobs.ashbyhq.com/render/73de6dd2-1c55-4061-ae71-275e6dead00d | render | Software Engineer, Build Performance | SF or Remote (US/Canada) | posted: 2026-12-03
