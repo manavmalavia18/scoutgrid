@@ -2843,4 +2843,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Boston-Massachusetts-United-States-of-America/Analyst--Emerging-BioPharma-Analytics_R1572215-1 | IQVIA | Analyst, Emerging BioPharma Analytics | 3 Locations | posted: 2026-12-03
 - [ ] https://gsk.wd5.myworkdayjobs.com/gskcareers/job/USA---California---San-Francisco/AI-ML-Engineer_450418 | GSK | AI/ML Engineer | 2 Locations | posted: 2026-12-03
 
+- [ ] https://remitly.wd5.myworkdayjobs.com/remitly_careers/job/Seattle-Washington-United-States/Fullstack-Software-Development-Engineer-II_R_107210 | Remitly | Fullstack Software Development Engineer II | Seattle, Washington United States | posted: 2026-12-03
+- [ ] https://etsy.wd5.myworkdayjobs.com/etsy_careers/job/Brooklyn-New-York/Software-Engineer-II--Seller-Promotions_JR6171-2 | Etsy | Software Engineer II, Seller Promotions | Brooklyn, New York | posted: 2026-12-03
+- [ ] https://cigna.wd5.myworkdayjobs.com/cignacareers/job/New-York-NY/Business-Analytics-Advisor--Hybrid_26014848 | The Cigna Group | Business Analytics Advisor- Hybrid | New York, NY | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/Schemata/f3dc619b-c4b0-4f9a-9eed-54ed59876c47 | Schemata | Full Stack Engineer, Product | San Francisco | posted: 2026-12-03
+- [ ] https://jobs.lever.co/vailsys/460773b4-37d4-45cd-98e5-8706c5fb9216 | Vail Systems | Platform DevOps Engineer II | Greater Chicago Area | posted: 2026-12-03
+- [ ] https://jobs.lever.co/veic/1d154cc9-be73-4f78-936d-6ec6c1e384c7 | VEIC | Application Developer 2 | Winooski, Vermont; Washington DC | posted: 2026-12-02
+
 ## Processed
