@@ -1530,4 +1530,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Portugal/Junior-Software-Engineer-I_R35828-1 | zendesk | Junior Software Engineer I | 2 Locations | posted: 2026-12-02
 
+- [ ] https://omnissa.wd501.myworkdayjobs.com/omnissa_external_career_site/job/USA-CA-Office-Mountain-View/Software-Engineering---Professional-4_R-102566 | omnissa | Software Engineering - Professional 4 | USA-CA-Office-Mountain View | posted: 2026-12-02
+- [ ] https://omnissa.wd501.myworkdayjobs.com/omnissa_external_career_site/job/USA-CA-Office-Mountain-View/Software-Engineering---Professional-3_R-102564 | omnissa | Software Engineering - Professional 3 | USA-CA-Office-Mountain View | posted: 2026-12-02
+- [ ] https://omnissa.wd501.myworkdayjobs.com/omnissa_external_career_site/job/USA-CA-Office-Mountain-View/Software-Engineering---Professional-5_R-102561 | omnissa | Software Engineering - Professional 5 | USA-CA-Office-Mountain View | posted: 2026-12-02
+
 ## Processed
