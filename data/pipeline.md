@@ -2804,3 +2804,6 @@
 
 - [ ] https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a | openai | Applied AI Engineer | Delhi, India · Mumbai, India · Mumbai · India · Bangalore - Remote · Bangalore | posted: 2026-12-03
 - [ ] https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b | openai | Software Engineer, Inference Services - Multicloud | San Francisco | posted: 2026-12-03
+
+- [ ] https://jobs.ashbyhq.com/pragmatike/015b7604-3be2-405c-8196-237524c2dea8 | pragmatike | Backend Engineer (Golang) | Ukraine · Czech Republic · Latvia · Spain · Madrid · Albania · Lithuania · Greece · Bosnia & Herzegovina · Croatia · Estonia · Serbia · Poland · Armenia · Yerevan · Portugal · Lisbon · Italy · France / Paris · France · Malta · Türkiye · Turkey · Montenegro · Romania · Remote | posted: 2026-12-03
+- [ ] https://jobs.lever.co/sonarsource/5341371c-436e-4e0e-8542-458e18ba8a5d | sonarsource | Full Stack Engineer | Austin, Texas | posted: 2026-12-03
