@@ -2850,4 +2850,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/vailsys/460773b4-37d4-45cd-98e5-8706c5fb9216 | Vail Systems | Platform DevOps Engineer II | Greater Chicago Area | posted: 2026-12-03
 - [ ] https://jobs.lever.co/veic/1d154cc9-be73-4f78-936d-6ec6c1e384c7 | VEIC | Application Developer 2 | Winooski, Vermont; Washington DC | posted: 2026-12-02
 
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/352529 | Oracle | Software Developer 5 - Digital Ambulance (IC5) | United States | posted: 2026-12-03
+
 ## Processed
