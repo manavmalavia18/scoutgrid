@@ -2815,3 +2815,5 @@
 - [ ] https://jobs.ashbyhq.com/Vultr/2a5aad17-aad6-40e2-8708-c791fd833a78 | vultr | Software Engineer, Developer Relations | Remote - India | posted: 2026-12-03
 
 - [ ] https://jobs.ashbyhq.com/render/73de6dd2-1c55-4061-ae71-275e6dead00d | render | Software Engineer, Build Performance | SF or Remote (US/Canada) | posted: 2026-12-03
+
+- [ ] https://jobs.lever.co/vailsys/460773b4-37d4-45cd-98e5-8706c5fb9216 | vailsys | Platform DevOps Engineer II | Greater Chicago Area | posted: 2026-12-03
