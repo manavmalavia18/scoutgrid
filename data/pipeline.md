@@ -2846,3 +2846,5 @@
 
 - [ ] https://jobs.ashbyhq.com/hadrian-automation/2a92e015-66b8-4f1a-b20f-06cd598651c5 | hadrian-automation | Security Engineer, Full Stack | Seattle/Bellevue Area, WA · San Francisco Bay Area, CA · San Francisco Bay Area · United States | posted: 2026-12-04
 - [ ] https://jobs.ashbyhq.com/griffin/55457445-b3ed-492b-a4bb-edaaafa72a02 | griffin | Software Engineer, Security and Compliance | London or remote within the UK | posted: 2026-12-04
+
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5501749008 | anthropic | Security Software Engineer, Claude Code | San Francisco, CA / New York City, NY | posted: 2026-12-04
