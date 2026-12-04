@@ -2900,4 +2900,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.smartrecruiters.com/AbbVie/3743990017239256 | AbbVie | Associate Data Engineer I | Mettawa, IL, United States | posted: 2026-12-04
 - [ ] https://jobs.smartrecruiters.com/AbbVie/3743990017239216 | AbbVie | Associate Full-Stack Software Engineer II | Mettawa, IL, United States | posted: 2026-12-04
 
+- [ ] https://jobs.ashbyhq.com/quo/30949b7e-ae2c-43d7-b350-2a0034abfc01 | Quo | Frontend Engineer | Remote - United States & Canada · Remote - Canada · CA · Remote - US · US | posted: 2026-12-04
+
 ## Processed
