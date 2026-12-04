@@ -2918,4 +2918,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Portfolio-Data-Analyst_R70384 | Motorola Solutions | Portfolio Data Analyst | Chicago, IL, More... | posted: 2026-12-04
 - [ ] https://jobs.ashbyhq.com/trustly/d7c8112d-c464-420c-820b-415c6fd755c2 | Trustly | Back-End Engineer (Vaga Afirmativa PcD) | Vitória · Remote | posted: 2026-12-04
 
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/Acquisition-Program-Data-Analyst_47027 | Guidehouse | Acquisition Program Data Analyst | US - DC, Washington | posted: 2026-12-04
+
 ## Processed
