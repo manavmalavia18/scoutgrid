@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-04T22:19:40.016Z",
+  "fetchedAt": "2026-12-04T22:41:59.872Z",
   "scrapedAt": "2026-12-04T13:25:54.401830+00:00",
   "source": [
     "jobright-cache",
     "hiringcafe"
   ],
-  "companyCount": 645,
+  "companyCount": 642,
   "companies": [
     {
       "company": "1mind",
@@ -62,6 +62,13 @@
       "board": "acciona_employment_channel",
       "key": "workday:acciona.wd3.myworkdayjobs.com/acciona_employment_channel",
       "url": "https://acciona.wd3.myworkdayjobs.com/acciona_employment_channel"
+    },
+    {
+      "company": "AccuWeather",
+      "ats": "greenhouse",
+      "board": "accuweather",
+      "key": "greenhouse:accuweather",
+      "url": "https://job-boards.greenhouse.io/accuweather/jobs/8447350"
     },
     {
       "company": "Addepar",
@@ -251,6 +258,13 @@
       "board": "archer56",
       "key": "greenhouse:archer56",
       "url": "https://job-boards.greenhouse.io/archer56/jobs/7798880003"
+    },
+    {
+      "company": "ARCO a Family of Construction Companies",
+      "ats": "greenhouse",
+      "board": "arco",
+      "key": "greenhouse:arco",
+      "url": "https://job-boards.greenhouse.io/arco/jobs/4534578009"
     },
     {
       "company": "Aristocrat",
@@ -545,13 +559,6 @@
       "board": "blueorigin",
       "key": "workday:blueorigin.wd5.myworkdayjobs.com/blueorigin",
       "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin"
-    },
-    {
-      "company": "Blueprint Technologies",
-      "ats": "greenhouse",
-      "board": "bpcs",
-      "key": "greenhouse:bpcs",
-      "url": "https://job-boards.greenhouse.io/bpcs/jobs/8431244"
     },
     {
       "company": "Boeing",
@@ -1569,6 +1576,13 @@
       "url": "https://gehc.wd5.myworkdayjobs.com/gehc_externalsite"
     },
     {
+      "company": "GE Vernova",
+      "ats": "workday",
+      "board": "Vernova_ExternalSite",
+      "key": "workday:gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite",
+      "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite"
+    },
+    {
       "company": "Gelber Group",
       "ats": "greenhouse",
       "board": "gelbergroup",
@@ -1658,6 +1672,13 @@
       "board": "gpc",
       "key": "workday:globalpowercomponents.wd115.myworkdayjobs.com/gpc",
       "url": "https://globalpowercomponents.wd115.myworkdayjobs.com/gpc"
+    },
+    {
+      "company": "GlobalFoundries",
+      "ats": "workday",
+      "board": "external",
+      "key": "workday:globalfoundries.wd1.myworkdayjobs.com/external",
+      "url": "https://globalfoundries.wd1.myworkdayjobs.com/external"
     },
     {
       "company": "Globus Medical",
@@ -1917,13 +1938,6 @@
       "board": "externalcareersite",
       "key": "workday:hp.wd5.myworkdayjobs.com/externalcareersite",
       "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite"
-    },
-    {
-      "company": "Hubble Network",
-      "ats": "greenhouse",
-      "board": "",
-      "key": "greenhouse-id:5494278008",
-      "url": "https://hubble.com/careers?gh_jid=5494278008"
     },
     {
       "company": "Humana",
@@ -2451,13 +2465,6 @@
       "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal"
     },
     {
-      "company": "Match Group",
-      "ats": "lever",
-      "board": "matchgroup",
-      "key": "lever:matchgroup",
-      "url": "https://jobs.lever.co/matchgroup/c5aa29ad-57f2-4e80-a625-efbb9e24bd26"
-    },
-    {
       "company": "Maven Securities",
       "ats": "greenhouse",
       "board": "mavensecuritiesholdingltd",
@@ -2675,32 +2682,11 @@
       "url": "https://jobs.ashbyhq.com/moonshot/eb119161-9cfe-4db0-ad70-d76c834efca6"
     },
     {
-      "company": "Morris Group, Inc.",
-      "ats": "greenhouse",
-      "board": "",
-      "key": "greenhouse-id:8816574",
-      "url": "https://morrismidwest.teamtailor.com/jobs/8816574-cnc-machinist-applications-engineer"
-    },
-    {
-      "company": "Morris Group, Inc.",
-      "ats": "greenhouse",
-      "board": "",
-      "key": "greenhouse-id:8816565",
-      "url": "https://morrismidwest.teamtailor.com/jobs/8816565-cnc-machinist-applications-engineer"
-    },
-    {
       "company": "Motorola Solutions",
       "ats": "workday",
       "board": "careers",
       "key": "workday:motorolasolutions.wd5.myworkdayjobs.com/careers",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/careers"
-    },
-    {
-      "company": "Motus",
-      "ats": "greenhouse",
-      "board": "motus",
-      "key": "greenhouse:motus",
-      "url": "https://job-boards.greenhouse.io/motus/jobs/8399004"
     },
     {
       "company": "Mphasis",
@@ -2778,13 +2764,6 @@
       "board": "neptunemedical",
       "key": "greenhouse:neptunemedical",
       "url": "https://job-boards.greenhouse.io/neptunemedical/jobs/4759752005"
-    },
-    {
-      "company": "Netic",
-      "ats": "ashby",
-      "board": "netic",
-      "key": "ashby:netic",
-      "url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1"
     },
     {
       "company": "New Charter Technologies",
@@ -3100,13 +3079,6 @@
       "board": "planetlabs",
       "key": "greenhouse:planetlabs",
       "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429373"
-    },
-    {
-      "company": "Planhat",
-      "ats": "ashby",
-      "board": "planhat",
-      "key": "ashby:planhat",
-      "url": "https://jobs.ashbyhq.com/planhat/7f05f06e-366f-4577-97ba-7d8e4b85a213"
     },
     {
       "company": "Plexus Corp",
@@ -3989,6 +3961,13 @@
       "board": "",
       "key": "greenhouse-id:8224111",
       "url": "https://careers.toasttab.com/jobs?gh_jid=8224111"
+    },
+    {
+      "company": "Toast, Inc.",
+      "ats": "greenhouse",
+      "board": "",
+      "key": "greenhouse-id:8167216",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8167216"
     },
     {
       "company": "Tokio Marine North America Services",
