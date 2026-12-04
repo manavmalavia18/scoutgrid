@@ -30278,6 +30278,16 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from hiringcafe
+  - name: "The Trade Desk"
+    careers_url: https://job-boards.greenhouse.io/thetradedesk
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 142 live jobs confirmed)
+  - name: "Tubi"
+    careers_url: https://job-boards.greenhouse.io/tubi
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 1 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
