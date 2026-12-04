@@ -2997,4 +2997,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa | OpenAI | Software Engineer, Safety Data Flywheel | San Francisco | posted: 2026-12-04
 - [ ] https://hagerty.wd5.myworkdayjobs.com/hagerty/job/United-States/Software-Engineer_R5524 | Hagerty | Software Engineer | United States
 
+- [ ] https://job-boards.greenhouse.io/flexport/jobs/8448613 | Flexport | Software Engineer II, Warehouse Management Systems | Bellevue, Washington, United States | posted: 2026-12-04
+- [ ] https://schumacher.wd1.myworkdayjobs.com/corporate-careers/job/Remote---United-States/AI-Engineer_JR7194 | SCP Health | AI Engineer | 4 Locations | posted: 2026-12-04
+
 ## Processed
