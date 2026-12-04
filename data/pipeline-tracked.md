@@ -2956,4 +2956,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Oracle-eBusiness-Suite--EBS--Database-Administrator_RQ233414-1 | General Dynamics Information Technology | Oracle eBusiness Suite (EBS) Database Administrator | Any Location / Remote | posted: 2026-12-03
 - [ ] https://uw.wd5.myworkdayjobs.com/uwhires/job/Seattle-WA/STRATEGY-ANALYTICS-CONSULTANT_REQ-0000139586-1 | University of Washington | STRATEGY ANALYTICS CONSULTANT | Seattle, WA | posted: 2026-12-04
 
+- [ ] https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Software-Engineer--HPC-High-Speed-Fabric-Options-Qualification-_1218496 | Hewlett Packard Enterprise | Software Engineer (HPC High Speed Fabric Options Qualification) | Spring, Texas, United States of America | posted: 2026-12-04
+
 ## Processed
