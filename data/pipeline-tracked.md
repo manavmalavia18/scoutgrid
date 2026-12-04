@@ -2915,4 +2915,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/fanaticsfbg/jobs/4533037009 | Fanatics Betting & Gaming | Software Engineer III - Backend/Kotlin (Remote) | Austin, TX, United States; Baltimore, MD, United States; Los Angeles, CA, United States; New York, NY, United States; San Francisco, CA, United States; Seattle, WA, United States; Washington, DC, United States | posted: 2026-12-03
 - [ ] https://jobs.lever.co/Aprio/48ea74cd-6530-4d08-9ca3-e6335128de09 | Aprio | Cloud Platform Engineer | Atlanta, GA | posted: 2026-12-03
 
+- [ ] https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Portfolio-Data-Analyst_R70384 | Motorola Solutions | Portfolio Data Analyst | Chicago, IL, More... | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/trustly/d7c8112d-c464-420c-820b-415c6fd755c2 | Trustly | Back-End Engineer (Vaga Afirmativa PcD) | Vitória · Remote | posted: 2026-12-04
+
 ## Processed
