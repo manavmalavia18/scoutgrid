@@ -2980,4 +2980,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://taylor.wd1.myworkdayjobs.com/external/job/MN-Remote/Oracle-CPQ-Software-Engineer_R30803-1 | Taylor Corporation | Oracle CPQ Software Engineer | MN Remote | posted: 2026-12-04
 - [ ] https://tiaa.wd1.myworkdayjobs.com/Search/job/Dallas-TX-USA/Security-Software-Engineering-Specialist_R261100163-1 | TIAA | Security Software Engineering Specialist | 2 Locations | posted: 2026-12-04
 
+- [ ] https://jobs.ashbyhq.com/ThinkingMachines/998becdd-611f-44e5-a36d-bbfc13328ed9 | Thinking Machines Lab | Software Engineer, Infrastructure | San Francisco · New York · New York City · United States | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/ThinkingMachines/61e7846c-afc3-41a1-93f5-37642f6a72a6 | Thinking Machines Lab | Software Engineer, Systems Generalist | San Francisco · New York · New York City · United States | posted: 2026-12-04
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210787522 | JPMorgan Chase | Software Engineer III (Java/AWS) | New York, NY, United States | posted: 2026-12-04
+- [ ] https://csiweb.wd1.myworkdayjobs.com/csi_careers/job/Remote-USA/Data-Engineer--Qolo_R-100797 | CSI | Data Engineer, Qolo | Remote, USA | posted: 2026-12-04
+- [ ] https://audacy.wd503.myworkdayjobs.com/audacy/job/New_York-New-York/Software-Engineer_JR100128 | Audacy | Software Engineer | 3 Locations | posted: 2026-12-04
+
 ## Processed
