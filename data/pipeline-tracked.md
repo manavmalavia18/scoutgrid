@@ -2881,4 +2881,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/Slide/d0dd3236-0ebb-43ec-b383-c6ffecfbfc6e | Slide | Data Platform Engineer | Remote - US · Hybrid - Westport, CT · Westport · United States | posted: 2026-12-03
 
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/346357 | Oracle | February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN | Nashville, TN, United States | posted: 2026-12-04
+- [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8414742 | Planet Labs | Software Engineer, Missions Software | United States, Remote | posted: 2026-12-03
+- [ ] https://job-boards.greenhouse.io/purestorage/jobs/8444445 | Everpure | Data Analyst, Master Data Management, Supply Chain | Santa Clara, California | posted: 2026-12-03
+- [ ] https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002 | Relativity Space | Software Engineer I | Long Beach, California, United States | posted: 2026-12-03
+- [ ] https://uchicago.wd5.myworkdayjobs.com/external/job/Chicago-IL/Research-Data-Analyst_JR35969 | University of Chicago | Research Data Analyst | Chicago, IL | posted: 2026-12-04
+- [ ] https://mksinst.wd1.myworkdayjobs.com/mkscareersamericas/job/United-States-of-America/Mgr--AI---Predictive-Analytics_R24164 | MKS Instruments | Mgr, AI & Predictive Analytics | 2 Locations | posted: 2026-12-04
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Colorado-Aurora/Software-Engineer-Level-4--AHT-_R10262945 | Northrop Grumman | Software Engineer Level 4 (AHT) | United States-Colorado-Aurora | posted: 2026-12-04
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843 | Northrop Grumman | 2027 Associate Software Engineer | United States-California-Palmdale | posted: 2026-12-03
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Colorado-Aurora/Software-Engineer-Level-2--AHT-_R10262829 | Northrop Grumman | Software Engineer Level 2 (AHT) | United States-Colorado-Aurora | posted: 2026-12-03
+
 ## Processed
