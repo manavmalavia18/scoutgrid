@@ -2432,4 +2432,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/netic/4d3b7dba-bfca-45f1-867b-0b1a14e805a9 | netic | Software Engineer, Gap Year | San Francisco · New York City | posted: 2026-12-04
 
+- [ ] https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa | openai | Software Engineer, Safety Data Flywheel | San Francisco | posted: 2026-12-04
+
 ## Processed
