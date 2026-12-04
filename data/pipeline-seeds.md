@@ -2413,4 +2413,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0 | notion | Software Engineer, Trust & Safety | San Francisco, California · New York, New York · New York · United States | posted: 2026-12-03
 - [ ] https://jobs.ashbyhq.com/fieldguide/a6d776ef-a66f-47b8-bcaf-ecdee5cf8651 | fieldguide | Software Engineer, Quality & Automation | San Francisco, CA or Remote (USA) | posted: 2026-12-03
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5316894007?gh_jid=5316894007 | andurilindustries | Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-04
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5316893007?gh_jid=5316893007 | andurilindustries | Fielded Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-04
+
 ## Processed
