@@ -2942,4 +2942,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.smartrecruiters.com/Experian/744000165301394 | Experian | Engenheiro Fullstack Java & Angular Pleno | Remote | posted: 2026-12-04
 - [ ] https://jobs.ashbyhq.com/griffin/55457445-b3ed-492b-a4bb-edaaafa72a02 | Griffin | Software Engineer, Security and Compliance | London or remote within the UK | posted: 2026-12-04
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210783165 | JPMorgan Chase | Software Engineer III (Java/AWS) — Alternatives Technology | Jersey City, NJ, United States | posted: 2026-12-04
+- [ ] https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Systems-Software-Engineer---Interface-Development_335775 | CACI | Systems/Software Engineer - Interface Development | Remote (Any State) | posted: 2026-12-04
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210811392 | JPMorgan Chase | Software Engineer III - Automation | Plano, TX, United States | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/hadrian-automation/2a92e015-66b8-4f1a-b20f-06cd598651c5 | Hadrian | Security Engineer, Full Stack | Seattle/Bellevue Area, WA · San Francisco Bay Area, CA · San Francisco Bay Area · United States | posted: 2026-12-04
+- [ ] https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-NH-REMOTE/Front-End-Usability-Expert_01889764 | RTX | Front-End Usability Expert | US-NH-REMOTE | posted: 2026-12-04
+- [ ] https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003 | RTX | Part Time Co-op – Software Engineer (Remote) | US-TX-RICHARDSON-C17 ~ 1717 Cityline Dr ~ CITYLINE C17 | posted: 2026-12-03
+- [ ] https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Software-Developer---Enterprise-Microservices-and-API-Systems_RQ233570 | General Dynamics Information Technology | Software Developer – Enterprise Microservices and API Systems | Any Location / Remote | posted: 2026-12-04
+- [ ] https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-DC-Washington/Performance-Measurement---Business-Intelligence-Support_RQ231510-1 | General Dynamics Information Technology | Performance Measurement & Business Intelligence Support | USA DC Washington | posted: 2026-12-04
+- [ ] https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/DevSecOps---Mission-Software-Engineer_RQ232918-2 | General Dynamics Information Technology | DevSecOps & Mission Software Engineer | USA VA Falls Church | posted: 2026-12-04
+- [ ] https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-NE-Offutt-AFB/DevSecOps-Platform-Engineer_RQ233289-2 | General Dynamics Information Technology | DevSecOps Platform Engineer | USA NE Offutt AFB | posted: 2026-12-04
+- [ ] https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-NC-Fort-Bragg/Agentic-AI-Full-Stack-Software-Engineer_RQ233502-2 | General Dynamics Information Technology | Agentic AI Full Stack Software Engineer | USA NC Fort Bragg | posted: 2026-12-03
+- [ ] https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/Oracle-eBusiness-Suite--EBS--Database-Administrator_RQ233414-1 | General Dynamics Information Technology | Oracle eBusiness Suite (EBS) Database Administrator | Any Location / Remote | posted: 2026-12-03
+- [ ] https://uw.wd5.myworkdayjobs.com/uwhires/job/Seattle-WA/STRATEGY-ANALYTICS-CONSULTANT_REQ-0000139586-1 | University of Washington | STRATEGY ANALYTICS CONSULTANT | Seattle, WA | posted: 2026-12-04
+
 ## Processed
