@@ -2966,4 +2966,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210813707 | JPMorgan Chase | Software Engineer III (Java) | Jersey City, NJ, United States | posted: 2026-12-04
 - [ ] https://mtb.wd5.myworkdayjobs.com/mtb/job/Remote-USA/Business-Intelligence-Data-Analyst---Commercial-Equipment-Finance_R91670-2 | M&T Bank | Business Intelligence Data Analyst - Commercial Equipment Finance | Remote, USA | posted: 2026-12-04
 
+- [ ] https://jj.wd5.myworkdayjobs.com/jj/job/Santa-Clara-California-United-States-of-America/Data-Analyst--Service-Innovation_R-110368 | Jj | Data Analyst, Service Innovation | Santa Clara, California, United States of America | posted: 2026-12-04
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139 | General Motors | Software Engineer AV HIL Platform and Services (Early Career) | Sunnyvale, California, United States of America | posted: 2026-12-04
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8222697003 | Affirm | Software Engineer I, Backend | Remote US | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/4a712c57-0a23-4ecc-8b1e-f88e56ba361d | Superhuman | Software Engineer | Hub - San Francisco | posted: 2026-12-04
+- [ ] https://lplfinancial.wd1.myworkdayjobs.com/external/job/Austin-TX/AVP--Penetration-Tester--LLM-_R-053105 | LPL Financial | AVP, Penetration Tester (LLM) | 5 Locations | posted: 2026-12-03
+
 ## Processed
