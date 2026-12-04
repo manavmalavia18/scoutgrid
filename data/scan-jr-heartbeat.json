@@ -1,12 +1,17 @@
 {
-  "at": "2026-12-04T13:27:34.152Z",
+  "at": "2026-12-04T13:48:33.286Z",
   "exitCode": 0,
-  "elapsedSec": 120,
-  "newMatches": 619,
-  "companyCount": 619,
-  "boardLeadCount": 93,
-  "boardFreshCount": 59,
+  "elapsedSec": 80,
+  "newMatches": 625,
   "loginWall": false,
+  "paused": false,
   "apiErrors": [],
-  "mode": "jr-companies"
+  "companyCount": 625,
+  "boardLeadCount": 93,
+  "boardFreshCount": 45,
+  "leadSources": [
+    "jobright-cache",
+    "hiringcafe"
+  ],
+  "mode": "ats-boards-only"
 }
