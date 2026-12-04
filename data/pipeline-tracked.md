@@ -2936,4 +2936,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5311919007?gh_jid=5311919007 | Anduril Industries | Product Data Engineer | Quincy, Massachusetts, United States | posted: 2026-12-04
 
+- [ ] https://gaig.wd1.myworkdayjobs.com/gaig_external/job/Remote-USA/Insurance-Product-Analyst---ABA-Insurance-Services_R9660 | Great American Insurance Group | Insurance Product Analyst - ABA Insurance Services | Remote (USA) | posted: 2026-12-04
+- [ ] https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483 | PayPal | Machine Learning Engineer | San Jose, California, United States of America | posted: 2026-12-03
+
 ## Processed
