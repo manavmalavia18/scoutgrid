@@ -2843,3 +2843,6 @@
 - [ ] https://jobs.lever.co/brightmachines/19f36a1d-e42b-4f55-bfd5-9c4426b1d1fc | brightmachines | Software Engineer, Robotics - Smart Robotics | Burlingame, California | posted: 2026-12-03
 
 - [ ] https://jobs.ashbyhq.com/parspec/e9838c57-5d46-4b98-a813-242e02c0e66b | parspec | Machine Learning Engineer - 2 | Hybrid - San Mateo, California | posted: 2026-12-04
+
+- [ ] https://jobs.ashbyhq.com/hadrian-automation/2a92e015-66b8-4f1a-b20f-06cd598651c5 | hadrian-automation | Security Engineer, Full Stack | Seattle/Bellevue Area, WA · San Francisco Bay Area, CA · San Francisco Bay Area · United States | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/griffin/55457445-b3ed-492b-a4bb-edaaafa72a02 | griffin | Software Engineer, Security and Compliance | London or remote within the UK | posted: 2026-12-04
