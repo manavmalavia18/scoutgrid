@@ -2992,4 +2992,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/parspec/e9838c57-5d46-4b98-a813-242e02c0e66b | Parspec | Machine Learning Engineer - 2 | Hybrid - San Mateo, California | posted: 2026-12-04
 - [ ] https://jobs.ashbyhq.com/sailorhealth/71a50c43-c986-4e66-9a38-c4072750abe8 | Sailor Health | Software Engineer (NYC) | New York City (Soho) | posted: 2026-12-04
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210798563 | JPMorgan Chase | Software Engineer III - Java / AI / Spark / SRE | Chicago, IL, United States | posted: 2026-12-04
+
 ## Processed
