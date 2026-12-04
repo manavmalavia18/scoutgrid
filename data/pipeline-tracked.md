@@ -2928,4 +2928,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://visa.wd5.myworkdayjobs.com/visa_talent_portal/job/US---Austin-TX/Site-Reliability-Engineer_REF088814W | Visa | Site Reliability Engineer | US - Austin, TX | posted: 2026-12-04
 - [ ] https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/Remote-USA/Software-Development-Engineer--Big-Data_P751676-1 | Zillow Group | Software Development Engineer, Big Data | Remote-USA | posted: 2026-12-03
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210814342 | JPMorgan Chase | Party Reference Data Analyst | Newark, DE, United States | posted: 2026-12-04
+- [ ] https://rrhs.wd5.myworkdayjobs.com/rrh/job/Riedman---Remote/Platform-Engineer---Associate_REQ_246600 | Rochester Regional Health | Platform Engineer - Associate | Riedman - Remote | posted: 2026-12-04
+- [ ] https://q2ebanking.wd5.myworkdayjobs.com/q2/job/Cary-North-Carolina/Data-Engineer_REQ-13137 | Q2 | Data Engineer | Cary, North Carolina | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/Payward/3e8c17e7-511f-4cdb-ad13-577185d05032 | Payward, Inc. | Software Engineer II – AI Infrastructure | United States · Remote | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/Payward/bf670e02-0821-41c2-a37d-462703e96329 | Payward, Inc. | Software Engineer II – AI Infrastructure - Intelligence & Personalisation | United States · Remote | posted: 2026-12-04
+
 ## Processed
