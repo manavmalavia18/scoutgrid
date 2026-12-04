@@ -2922,4 +2922,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/74889 | Ford Motor Company | Platform Engineer - Access Management | United States | posted: 2026-12-04
 
+- [ ] https://medline.wd5.myworkdayjobs.com/medline/job/Chicago-Illinois/Associate-Business-Analytics-Analyst---Anesthesia_R2623914 | Medline | Associate Business Analytics Analyst - Anesthesia | Chicago, Illinois | posted: 2026-12-03
+- [ ] https://brighthorizons.wd5.myworkdayjobs.com/external-northamerica/job/Newton-Massachusetts-02459/Power-Platform-Engineer_JR-147938 | Bright Horizons | Power Platform Engineer | Newton Massachusetts 02459 | posted: 2026-12-03
+- [ ] https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---New-York-NY/Backend-Engineer-III--Data-Onboarding--NG-SIEM--Hybrid-_R30743 | CrowdStrike | Backend Engineer III, Data Onboarding, NG-SIEM (Hybrid) | USA - New York, NY | posted: 2026-12-03
+- [ ] https://visa.wd5.myworkdayjobs.com/visa_talent_portal/job/US---Austin-TX/Site-Reliability-Engineer_REF088814W | Visa | Site Reliability Engineer | US - Austin, TX | posted: 2026-12-04
+- [ ] https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/Remote-USA/Software-Development-Engineer--Big-Data_P751676-1 | Zillow Group | Software Development Engineer, Big Data | Remote-USA | posted: 2026-12-03
+
 ## Processed
