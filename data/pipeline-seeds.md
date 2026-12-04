@@ -2430,4 +2430,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/sailorhealth/71a50c43-c986-4e66-9a38-c4072750abe8 | sailorhealth | Software Engineer (NYC) | New York City (Soho) | posted: 2026-12-04
 - [ ] https://jobs.lever.co/brightmachines/19f36a1d-e42b-4f55-bfd5-9c4426b1d1fc | brightmachines | Software Engineer, Robotics - Smart Robotics | Burlingame, California | posted: 2026-12-03
 
+- [ ] https://jobs.ashbyhq.com/netic/4d3b7dba-bfca-45f1-867b-0b1a14e805a9 | netic | Software Engineer, Gap Year | San Francisco · New York City | posted: 2026-12-04
+
 ## Processed
