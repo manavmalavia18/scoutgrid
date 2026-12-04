@@ -30198,6 +30198,86 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Credit Genie"
+    careers_url: https://jobs.ashbyhq.com/creditgenie
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Delinea"
+    careers_url: https://jobs.ashbyhq.com/delinea
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Definium Therapeutics"
+    careers_url: https://job-boards.greenhouse.io/definiumtherapeutics
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "CesiumAstro"
+    careers_url: https://jobs.lever.co/CesiumAstro
+    provider: lever
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Global Lending Services"
+    careers_url: https://jobs.lever.co/glsllc
+    provider: lever
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "MicroVision"
+    careers_url: https://jobs.lever.co/microvision
+    provider: lever
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Audacy"
+    careers_url: https://audacy.wd503.myworkdayjobs.com/audacy
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Hagerty"
+    careers_url: https://hagerty.wd5.myworkdayjobs.com/hagerty
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Hogan Lovells Cadwalader"
+    careers_url: https://hoganlovells.wd3.myworkdayjobs.com/search
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Vantor"
+    careers_url: https://maxar.wd1.myworkdayjobs.com/vantor
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Montefiore Einstein Technology"
+    careers_url: https://montefiore.wd12.myworkdayjobs.com/MMC
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Progress Residential"
+    careers_url: https://pretiumenterpriseservices.wd1.myworkdayjobs.com/PR
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Elsevier"
+    careers_url: https://relx.wd3.myworkdayjobs.com/ElsevierJobs
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "SCP Health"
+    careers_url: https://schumacher.wd1.myworkdayjobs.com/corporate-careers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Trek Bicycle"
+    careers_url: https://trekbikes.wd1.myworkdayjobs.com/trek
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Vylor"
+    careers_url: https://vylor.wd115.myworkdayjobs.com/vylor
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
