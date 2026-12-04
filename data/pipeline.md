@@ -2828,3 +2828,6 @@
 - [ ] https://jobs.ashbyhq.com/lapel/0ecdf39e-f040-45b3-988b-be1b9f3ff414 | lapel | Backend Engineer, Generalist | San Francisco | posted: 2026-12-03
 
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5316220007?gh_jid=5316220007 | andurilindustries | Mission Software Engineer | Waltham, Massachusetts, United States | posted: 2026-12-03
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5316894007?gh_jid=5316894007 | andurilindustries | Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-04
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5316893007?gh_jid=5316893007 | andurilindustries | Fielded Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-04
