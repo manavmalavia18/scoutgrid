@@ -2972,4 +2972,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/4a712c57-0a23-4ecc-8b1e-f88e56ba361d | Superhuman | Software Engineer | Hub - San Francisco | posted: 2026-12-04
 - [ ] https://lplfinancial.wd1.myworkdayjobs.com/external/job/Austin-TX/AVP--Penetration-Tester--LLM-_R-053105 | LPL Financial | AVP, Penetration Tester (LLM) | 5 Locations | posted: 2026-12-03
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210811817 | JPMorgan Chase | Software Engineer III (Java/React) | NY, United States | posted: 2026-12-04
+
 ## Processed
