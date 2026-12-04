@@ -2974,4 +2974,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210811817 | JPMorgan Chase | Software Engineer III (Java/React) | NY, United States | posted: 2026-12-04
 
+- [ ] https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Spring-Texas-United-States-of-America/Software-Engineer--HPC-High-Speed-Fabric-Options-Qualification-_1218496-3 | Hpe | Software Engineer (HPC High Speed Fabric Options Qualification) | Spring, Texas, United States of America | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/coderabbit/e2f96902-d2a6-4a38-8b20-9a23d9cdbb17 | CodeRabbit | Success Analytics Engineer | SF / Boston | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/TensorWave/3faa0ab0-5fdd-4f67-a21f-54359e8246fd | TensorWave | Networking Monitoring - Software Engineer | Remote | posted: 2026-12-04
+- [ ] https://taylor.wd1.myworkdayjobs.com/external/job/MN-Remote/Oracle-CPQ-Software-Engineer_R30803-1 | Taylor Corporation | Oracle CPQ Software Engineer | MN Remote | posted: 2026-12-04
+- [ ] https://tiaa.wd1.myworkdayjobs.com/Search/job/Dallas-TX-USA/Security-Software-Engineering-Specialist_R261100163-1 | TIAA | Security Software Engineering Specialist | 2 Locations | posted: 2026-12-04
+
 ## Processed
