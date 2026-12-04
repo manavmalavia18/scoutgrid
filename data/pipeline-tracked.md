@@ -2962,4 +2962,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/twitch/jobs/8971865002 | Twitch Interactive | Software Engineer I, Ads | San Francisco, CA | posted: 2026-12-04
 - [ ] https://jobs.ashbyhq.com/antithesis/fcdff5ab-5a7b-4e09-b882-58021795f779 | Antithesis | Software Engineers / All Levels | Vienna, VA, USA | posted: 2026-12-04
 
+- [ ] https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002 | Chime | Software Engineer | San Francisco, CA, USA | posted: 2026-12-04
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210813707 | JPMorgan Chase | Software Engineer III (Java) | Jersey City, NJ, United States | posted: 2026-12-04
+- [ ] https://mtb.wd5.myworkdayjobs.com/mtb/job/Remote-USA/Business-Intelligence-Data-Analyst---Commercial-Equipment-Finance_R91670-2 | M&T Bank | Business Intelligence Data Analyst - Commercial Equipment Finance | Remote, USA | posted: 2026-12-04
+
 ## Processed
