@@ -2994,4 +2994,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210798563 | JPMorgan Chase | Software Engineer III - Java / AI / Spark / SRE | Chicago, IL, United States | posted: 2026-12-04
 
+- [ ] https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa | OpenAI | Software Engineer, Safety Data Flywheel | San Francisco | posted: 2026-12-04
+- [ ] https://hagerty.wd5.myworkdayjobs.com/hagerty/job/United-States/Software-Engineer_R5524 | Hagerty | Software Engineer | United States
+
 ## Processed
