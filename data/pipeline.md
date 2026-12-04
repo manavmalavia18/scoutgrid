@@ -2826,3 +2826,5 @@
 - [ ] https://jobs.ashbyhq.com/lapel/27f7ad54-00cd-46d1-b6d3-21d3a1cd974e | lapel | Backend Engineer, Primitives | San Francisco | posted: 2026-12-03
 - [ ] https://jobs.ashbyhq.com/lapel/816f75ac-0b96-4fb6-b477-71ab23c708fb | lapel | Backend Engineer, Core Platform | San Francisco | posted: 2026-12-03
 - [ ] https://jobs.ashbyhq.com/lapel/0ecdf39e-f040-45b3-988b-be1b9f3ff414 | lapel | Backend Engineer, Generalist | San Francisco | posted: 2026-12-03
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5316220007?gh_jid=5316220007 | andurilindustries | Mission Software Engineer | Waltham, Massachusetts, United States | posted: 2026-12-03
