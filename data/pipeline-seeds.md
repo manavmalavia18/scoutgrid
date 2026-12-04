@@ -2406,4 +2406,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/vailsys/460773b4-37d4-45cd-98e5-8706c5fb9216 | vailsys | Platform DevOps Engineer II | Greater Chicago Area | posted: 2026-12-03
 - [ ] https://jobs.ashbyhq.com/render/73de6dd2-1c55-4061-ae71-275e6dead00d | render | Software Engineer, Build Performance | SF or Remote (US/Canada) | posted: 2026-12-03
 
+- [ ] https://jobs.ashbyhq.com/lapel/6465f8a0-9b13-4027-9b96-ec6c86b29c10 | lapel | Backend Engineer, Agents | San Francisco | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/lapel/27f7ad54-00cd-46d1-b6d3-21d3a1cd974e | lapel | Backend Engineer, Primitives | San Francisco | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/lapel/816f75ac-0b96-4fb6-b477-71ab23c708fb | lapel | Backend Engineer, Core Platform | San Francisco | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/lapel/0ecdf39e-f040-45b3-988b-be1b9f3ff414 | lapel | Backend Engineer, Generalist | San Francisco | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0 | notion | Software Engineer, Trust & Safety | San Francisco, California · New York, New York · New York · United States | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/fieldguide/a6d776ef-a66f-47b8-bcaf-ecdee5cf8651 | fieldguide | Software Engineer, Quality & Automation | San Francisco, CA or Remote (USA) | posted: 2026-12-03
+
 ## Processed
