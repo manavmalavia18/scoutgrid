@@ -2934,4 +2934,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/Payward/3e8c17e7-511f-4cdb-ad13-577185d05032 | Payward, Inc. | Software Engineer II – AI Infrastructure | United States · Remote | posted: 2026-12-04
 - [ ] https://jobs.ashbyhq.com/Payward/bf670e02-0821-41c2-a37d-462703e96329 | Payward, Inc. | Software Engineer II – AI Infrastructure - Intelligence & Personalisation | United States · Remote | posted: 2026-12-04
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5311919007?gh_jid=5311919007 | Anduril Industries | Product Data Engineer | Quincy, Massachusetts, United States | posted: 2026-12-04
+
 ## Processed
