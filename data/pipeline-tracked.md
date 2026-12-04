@@ -2920,4 +2920,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/Acquisition-Program-Data-Analyst_47027 | Guidehouse | Acquisition Program Data Analyst | US - DC, Washington | posted: 2026-12-04
 
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/74889 | Ford Motor Company | Platform Engineer - Access Management | United States | posted: 2026-12-04
+
 ## Processed
