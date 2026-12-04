@@ -2835,3 +2835,5 @@
 - [ ] https://jobs.ashbyhq.com/lilt-corporate/cba620d3-a2dd-40f9-9e3b-239465162505 | lilt-corporate | Backend Engineer | Washington D.C. · Boston, MA · Boston · USA · Indianapolis, IN · Indianapolis | posted: 2026-12-04
 
 - [ ] https://jobs.ashbyhq.com/lilt-corporate/0e486151-fd82-4c37-bec1-813270900f64 | lilt-corporate | Machine Learning Engineer (Real-Time Speech Translation) | Washington D.C. · Boston, MA · Boston · USA · Indianapolis, IN · Indianapolis | posted: 2026-12-04
+
+- [ ] https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723 | supabase | Software Engineer, Observability - Logging | Remote, Global | posted: 2026-12-04
