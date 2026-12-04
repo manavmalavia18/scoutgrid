@@ -2902,4 +2902,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/quo/30949b7e-ae2c-43d7-b350-2a0034abfc01 | Quo | Frontend Engineer | Remote - United States & Canada · Remote - Canada · CA · Remote - US · US | posted: 2026-12-04
 
+- [ ] https://job-boards.greenhouse.io/twilio/jobs/8443786 | Twilio | Software Development Engineer (L2) | Remote - Colombia | posted: 2026-12-04
+- [ ] https://job-boards.greenhouse.io/twilio/jobs/8443792 | Twilio | Software Development Engineer (L3) | Remote - Colombia | posted: 2026-12-04
+- [ ] https://comcast.wd115.myworkdayjobs.com/comcast_careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162 | Comcast | Software Engineer 1 | NY - New York, 1407 Broadway Floor 12 | posted: 2026-12-04
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5316893007?gh_jid=5316893007 | Anduril Industries | Fielded Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-04
+- [ ] https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---AI-ML_Req200671 | The Home Depot | Software Engineer II - AI/ML | GEORGIA - VIRTUAL - GA01 | posted: 2026-12-04
+- [ ] https://cgg.wd103.myworkdayjobs.com/viridiengraduate/job/Houston-United-States-of-America/Scientific-Software-Developer_JR101436 | Viridien | Scientific Software Developer | Houston, United States of America | posted: 2026-12-04
+- [ ] https://cgg.wd103.myworkdayjobs.com/viridiengraduate/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101297 | Viridien | Graphical Software Developer | Houston, United States of America | posted: 2026-12-04
+- [ ] https://theirc.wd1.myworkdayjobs.com/external_careers/job/New-York-NY-HQ-USA/Applied-AI-Engineer--Programs_JR00006344 | International Rescue Committee | Applied AI Engineer, Programs | 2 Locations | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/capitalize/f195a36a-0366-4bc9-bf73-2e27e092364d | Capitalize | Applied AI Engineer - Voice | New York Office | posted: 2026-12-03
+- [ ] https://jobs.ashbyhq.com/moonshot/eb119161-9cfe-4db0-ad70-d76c834efca6 | Moonshot | Full-Stack Engineer (Mobile) | New York, NY · USA · New York · United States · Remote | posted: 2026-12-03
+- [ ] https://job-boards.greenhouse.io/fanaticsfbg/jobs/4533037009 | Fanatics Betting & Gaming | Software Engineer III - Backend/Kotlin (Remote) | Austin, TX, United States; Baltimore, MD, United States; Los Angeles, CA, United States; New York, NY, United States; San Francisco, CA, United States; Seattle, WA, United States; Washington, DC, United States | posted: 2026-12-03
+- [ ] https://jobs.lever.co/Aprio/48ea74cd-6530-4d08-9ca3-e6335128de09 | Aprio | Cloud Platform Engineer | Atlanta, GA | posted: 2026-12-03
+
 ## Processed
