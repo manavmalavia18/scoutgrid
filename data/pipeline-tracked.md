@@ -2958,4 +2958,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Software-Engineer--HPC-High-Speed-Fabric-Options-Qualification-_1218496 | Hewlett Packard Enterprise | Software Engineer (HPC High Speed Fabric Options Qualification) | Spring, Texas, United States of America | posted: 2026-12-04
 
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/Engineering-Designer_JR-202624033 | General Motors | Product Software Engineering Designer - NX & CAD Designer | Warren, Michigan, United States of America | posted: 2026-12-04
+- [ ] https://job-boards.greenhouse.io/twitch/jobs/8971865002 | Twitch Interactive | Software Engineer I, Ads | San Francisco, CA | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/antithesis/fcdff5ab-5a7b-4e09-b882-58021795f779 | Antithesis | Software Engineers / All Levels | Vienna, VA, USA | posted: 2026-12-04
+
 ## Processed
