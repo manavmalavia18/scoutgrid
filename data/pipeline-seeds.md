@@ -2420,4 +2420,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/lilt-corporate/0e486151-fd82-4c37-bec1-813270900f64 | lilt-corporate | Machine Learning Engineer (Real-Time Speech Translation) | Washington D.C. · Boston, MA · Boston · USA · Indianapolis, IN · Indianapolis | posted: 2026-12-04
 - [ ] https://jobs.ashbyhq.com/lilt-corporate/cba620d3-a2dd-40f9-9e3b-239465162505 | lilt-corporate | Backend Engineer | Washington D.C. · Boston, MA · Boston · USA · Indianapolis, IN · Indianapolis | posted: 2026-12-04
 
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8222698003 | affirm | Software Engineer I, Backend | Remote Canada | posted: 2026-12-04
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8222697003 | affirm | Software Engineer I, Backend | Remote US | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/antithesis/fcdff5ab-5a7b-4e09-b882-58021795f779 | antithesis | Software Engineers / All Levels | Vienna, VA, USA | posted: 2026-12-04
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5501749008 | anthropic | Security Software Engineer, Claude Code | San Francisco, CA / New York City, NY | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/hadrian-automation/2a92e015-66b8-4f1a-b20f-06cd598651c5 | hadrian-automation | Security Engineer, Full Stack | Seattle/Bellevue Area, WA · San Francisco Bay Area, CA · San Francisco Bay Area · United States | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/griffin/55457445-b3ed-492b-a4bb-edaaafa72a02 | griffin | Software Engineer, Security and Compliance | London or remote within the UK | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/parspec/e9838c57-5d46-4b98-a813-242e02c0e66b | parspec | Machine Learning Engineer - 2 | Hybrid - San Mateo, California | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/sailorhealth/71a50c43-c986-4e66-9a38-c4072750abe8 | sailorhealth | Software Engineer (NYC) | New York City (Soho) | posted: 2026-12-04
+- [ ] https://jobs.lever.co/brightmachines/19f36a1d-e42b-4f55-bfd5-9c4426b1d1fc | brightmachines | Software Engineer, Robotics - Smart Robotics | Burlingame, California | posted: 2026-12-03
+
 ## Processed
