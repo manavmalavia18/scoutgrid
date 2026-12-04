@@ -2891,4 +2891,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843 | Northrop Grumman | 2027 Associate Software Engineer | United States-California-Palmdale | posted: 2026-12-03
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Colorado-Aurora/Software-Engineer-Level-2--AHT-_R10262829 | Northrop Grumman | Software Engineer Level 2 (AHT) | United States-Colorado-Aurora | posted: 2026-12-03
 
+- [ ] https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/requisitions/preview/302438 | Uber | Software Engineer II - Backend | San Francisco, CA, United States | posted: 2026-12-04
+- [ ] https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/requisitions/preview/305858 | Uber | Software Engineer II, Data Infrastructure - AV Labs | Sunnyvale, CA, United States | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/mecka.ai/1d9ffdb0-c56a-4ea2-881c-636b36fcd4d9 | Mecka AI | Machine Learning Engineer, Robotic Data Quality and Evals | San Francisco · New York · United States | posted: 2026-12-04
+- [ ] https://jobs.smartrecruiters.com/AbbVie/3743990017239486 | AbbVie | Backend Software Engineer II | North Chicago, IL, United States | posted: 2026-12-04
+- [ ] https://jobs.smartrecruiters.com/AbbVie/3743990017239446 | AbbVie | Associate Front-End Software Engineer II | North Chicago, IL, United States | posted: 2026-12-04
+- [ ] https://jobs.smartrecruiters.com/AbbVie/3743990017239376 | AbbVie | Full-Stack Software Engineer II | Mettawa, IL, United States | posted: 2026-12-04
+- [ ] https://jobs.smartrecruiters.com/AbbVie/3743990017239256 | AbbVie | Associate Data Engineer I | Mettawa, IL, United States | posted: 2026-12-04
+- [ ] https://jobs.smartrecruiters.com/AbbVie/3743990017239216 | AbbVie | Associate Full-Stack Software Engineer II | Mettawa, IL, United States | posted: 2026-12-04
+
 ## Processed
