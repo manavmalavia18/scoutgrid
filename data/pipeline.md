@@ -2848,3 +2848,5 @@
 - [ ] https://jobs.ashbyhq.com/griffin/55457445-b3ed-492b-a4bb-edaaafa72a02 | griffin | Software Engineer, Security and Compliance | London or remote within the UK | posted: 2026-12-04
 
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5501749008 | anthropic | Security Software Engineer, Claude Code | San Francisco, CA / New York City, NY | posted: 2026-12-04
+
+- [ ] https://jobs.ashbyhq.com/antithesis/fcdff5ab-5a7b-4e09-b882-58021795f779 | antithesis | Software Engineers / All Levels | Vienna, VA, USA | posted: 2026-12-04
