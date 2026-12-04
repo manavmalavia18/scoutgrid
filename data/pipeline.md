@@ -2837,3 +2837,5 @@
 - [ ] https://jobs.ashbyhq.com/lilt-corporate/0e486151-fd82-4c37-bec1-813270900f64 | lilt-corporate | Machine Learning Engineer (Real-Time Speech Translation) | Washington D.C. · Boston, MA · Boston · USA · Indianapolis, IN · Indianapolis | posted: 2026-12-04
 
 - [ ] https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723 | supabase | Software Engineer, Observability - Logging | Remote, Global | posted: 2026-12-04
+
+- [ ] https://jobs.ashbyhq.com/sailorhealth/71a50c43-c986-4e66-9a38-c4072750abe8 | sailorhealth | Software Engineer (NYC) | New York City (Soho) | posted: 2026-12-04
