@@ -2986,4 +2986,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://csiweb.wd1.myworkdayjobs.com/csi_careers/job/Remote-USA/Data-Engineer--Qolo_R-100797 | CSI | Data Engineer, Qolo | Remote, USA | posted: 2026-12-04
 - [ ] https://audacy.wd503.myworkdayjobs.com/audacy/job/New_York-New-York/Software-Engineer_JR100128 | Audacy | Software Engineer | 3 Locations | posted: 2026-12-04
 
+- [ ] https://workday.wd5.myworkdayjobs.com/workday/job/USA-CA-Pleasanton/Machine-Learning-Engineer---Payroll_JR-0108977 | Workday | Machine Learning Engineer - Payroll | USA, CA, Pleasanton | posted: 2026-12-04
+- [ ] https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Boston-Massachusetts-United-States-of-America/Associate--Healthcare---Analytics-Strategy-Consulting--MASC--Hybrid-_R1570555 | IQVIA | Associate, Healthcare & Analytics Strategy Consulting (MASC, Hybrid) | 2 Locations | posted: 2026-12-04
+- [ ] https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/New-Jersey/Private-Equity-Valuations---Analytics--AVP_44613 | Blackstone | Private Equity Valuations & Analytics, AVP | New Jersey
+- [ ] https://jobs.ashbyhq.com/parspec/e9838c57-5d46-4b98-a813-242e02c0e66b | Parspec | Machine Learning Engineer - 2 | Hybrid - San Mateo, California | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/sailorhealth/71a50c43-c986-4e66-9a38-c4072750abe8 | Sailor Health | Software Engineer (NYC) | New York City (Soho) | posted: 2026-12-04
+
 ## Processed
