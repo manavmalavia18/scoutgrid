@@ -2850,3 +2850,6 @@
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5501749008 | anthropic | Security Software Engineer, Claude Code | San Francisco, CA / New York City, NY | posted: 2026-12-04
 
 - [ ] https://jobs.ashbyhq.com/antithesis/fcdff5ab-5a7b-4e09-b882-58021795f779 | antithesis | Software Engineers / All Levels | Vienna, VA, USA | posted: 2026-12-04
+
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8222698003 | affirm | Software Engineer I, Backend | Remote Canada | posted: 2026-12-04
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8222697003 | affirm | Software Engineer I, Backend | Remote US | posted: 2026-12-04
