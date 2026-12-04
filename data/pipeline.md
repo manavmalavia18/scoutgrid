@@ -2855,3 +2855,5 @@
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8222697003 | affirm | Software Engineer I, Backend | Remote US | posted: 2026-12-04
 
 - [ ] https://jobs.ashbyhq.com/netic/4d3b7dba-bfca-45f1-867b-0b1a14e805a9 | netic | Software Engineer, Gap Year | San Francisco · New York City | posted: 2026-12-04
+
+- [ ] https://jobs.ashbyhq.com/TensorWave/3faa0ab0-5fdd-4f67-a21f-54359e8246fd | tensorwave | Networking Monitoring - Software Engineer | Remote | posted: 2026-12-04
