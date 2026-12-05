@@ -3024,4 +3024,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Chicago-IL/Data-Engineer_R0039916 | HUB International | Data Engineer | Chicago, IL | posted: 2026-12-04
 - [ ] https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Chicago-IL/Power-BI-Developer_R0039915 | HUB International | Power BI Developer | Chicago, IL | posted: 2026-12-05
 
+- [ ] https://cubic.wd1.myworkdayjobs.com/cubic_usa_careers/job/Durham-North-Carolina/Full-Stack-Developer--Django-_REQ_50730 | Cubic Corporation | Full-Stack Developer (Django) | Durham, North Carolina | posted: 2026-12-05
+
 ## Processed
