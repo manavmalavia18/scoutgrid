@@ -3015,4 +3015,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Audio--Level-4_R0047695 | Snap Inc. | Software Engineer, Audio, Level 4 | 2 Locations | posted: 2026-12-05
 - [ ] https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Software-Engineer--Specs--Level-4_R0047693 | Snap Inc. | Software Engineer, C++, Specs | 2 Locations | posted: 2026-12-05
 
+- [ ] https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/Work-At-Home-Texas/Software-Development-Engineer_R1119269 | Cvshealth | Software Development Engineer | 49 Locations | posted: 2026-12-05
+
 ## Processed
