@@ -3035,4 +3035,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/doordashusa/jobs/8448683 | DoorDash | Software Engineer, Compute | San Francisco, CA; Seattle, WA | posted: 2026-12-05
 
+- [ ] https://ing.wd3.myworkdayjobs.com/icsgblcor/job/New-York/Contractor--Infrastructure-Database-Administrator_REQ-10125801 | ING Group | Contractor, Infrastructure Database Administrator | New York | posted: 2026-12-04
+
 ## Processed
