@@ -1536,4 +1536,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://bakertilly.wd5.myworkdayjobs.com/btcareers/job/USA-CA-San-Jose-300-Santana-Row/Forward-Deployed-AI-Engineer_JR108818 | bakertilly | Full Stack Engineer III, AI Products | 7 Locations | posted: 2026-12-03
 
+- [ ] https://erpa.wd12.myworkdayjobs.com/erpa/job/USA-TX-Remote/Software-Engineer_R1089 | erpa | Software Engineer | USA TX Remote | posted: 2026-12-04
+
 ## Processed
