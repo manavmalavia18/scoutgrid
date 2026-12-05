@@ -3037,4 +3037,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://ing.wd3.myworkdayjobs.com/icsgblcor/job/New-York/Contractor--Infrastructure-Database-Administrator_REQ-10125801 | ING Group | Contractor, Infrastructure Database Administrator | New York | posted: 2026-12-04
 
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Data-Engineer-II_1677330 | Centene Corporation | Data Engineer II | Remote-MO | posted: 2026-12-05
+- [ ] https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/New-York/AI-Engineer--Associate---Data-Analytics---AI_45237-1 | Blackstone | AI Engineer, Associate – Data Analytics & AI | New York | posted: 2026-09-02
+
 ## Processed
