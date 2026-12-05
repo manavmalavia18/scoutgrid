@@ -3044,4 +3044,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://travelhrportal.wd1.myworkdayjobs.com/jobs/job/Bellevue-Washington-United-States/Software-Development-Engineer-III_J-87069 | American Express Global Business Travel | Software Development Engineer III | Bellevue, Washington, United States | posted: 2026-12-04
 
+- [ ] https://roche.wd3.myworkdayjobs.com/roche-ext/job/Boston/Machine-Learning-Engineer-III_202612-131353-1 | Roche | Machine Learning Engineer III | Boston | posted: 2026-12-05
+- [ ] https://roche.wd3.myworkdayjobs.com/roche-ext/job/Boston/Machine-Learning-Engineer-II_202612-131352-1 | Roche | Machine Learning Engineer II | Boston | posted: 2026-12-05
+
 ## Processed
