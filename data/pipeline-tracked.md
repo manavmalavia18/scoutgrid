@@ -3026,4 +3026,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://cubic.wd1.myworkdayjobs.com/cubic_usa_careers/job/Durham-North-Carolina/Full-Stack-Developer--Django-_REQ_50730 | Cubic Corporation | Full-Stack Developer (Django) | Durham, North Carolina | posted: 2026-12-05
 
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Redondo-Beach/Software-Developer--MP---MM----Level-4--AHT-_R10263083 | Northrop Grumman | Software Developer (MP & MM) - Level 4 (AHT) | 2 Locations | posted: 2026-12-05
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Redondo-Beach/Software-Developer--Command---Control----Level-4--AHT-_R10263082 | Northrop Grumman | Software Developer (Command & Control) - Level 4 (AHT) | 2 Locations | posted: 2026-12-05
+- [ ] https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/New-York/AI-Engineer--Analyst---Data-Analytics---AI_45238-1 | Blackstone | AI Engineer, Analyst – Data Analytics & AI | New York
+
 ## Processed
