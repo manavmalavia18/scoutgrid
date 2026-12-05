@@ -3047,4 +3047,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://roche.wd3.myworkdayjobs.com/roche-ext/job/Boston/Machine-Learning-Engineer-III_202612-131353-1 | Roche | Machine Learning Engineer III | Boston | posted: 2026-12-05
 - [ ] https://roche.wd3.myworkdayjobs.com/roche-ext/job/Boston/Machine-Learning-Engineer-II_202612-131352-1 | Roche | Machine Learning Engineer II | Boston | posted: 2026-12-05
 
+- [ ] https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/Work-At-Home-Massachusetts/Software-Development-Engineer--Full-Stack-_R1112525 | Cvshealth | Software Development Engineer (Full Stack) | 5 Locations | posted: 2026-12-05
+
 ## Processed
