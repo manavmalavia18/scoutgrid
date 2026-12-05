@@ -3017,4 +3017,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/Work-At-Home-Texas/Software-Development-Engineer_R1119269 | Cvshealth | Software Development Engineer | 49 Locations | posted: 2026-12-05
 
+- [ ] https://jobs.ashbyhq.com/achira/498866ec-90a2-4240-81f0-d180d6335ed0 | Achira | Machine Learning Research Scientist (MLRS) - AI for Chemistry | San Francisco Office · New York Office · New York · United States | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/achira/b555c17a-789e-445c-95e4-dd1ebf83f0d6 | Achira | Machine Learning Research Engineer (MLRE) — Data | San Francisco Office · New York Office · New York · United States | posted: 2026-12-04
+- [ ] https://jobs.ashbyhq.com/starfish-space-inc/fb0c28e5-abd5-462e-918c-5224f87695bc | Starfish Space | Experienced Software Engineer | Tukwila, Washington | posted: 2026-12-04
+- [ ] https://job-boards.greenhouse.io/wasabi/jobs/5502209008 | Wasabi Technologies | Software Engineer – S3 (US and Canada Based only). | Canada; United States of America | posted: 2026-12-04
+- [ ] https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Chicago-IL/Data-Engineer_R0039916 | HUB International | Data Engineer | Chicago, IL | posted: 2026-12-04
+- [ ] https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Chicago-IL/Power-BI-Developer_R0039915 | HUB International | Power BI Developer | Chicago, IL | posted: 2026-12-05
+
 ## Processed
