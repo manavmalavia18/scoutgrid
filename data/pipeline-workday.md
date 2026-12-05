@@ -1538,4 +1538,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://erpa.wd12.myworkdayjobs.com/erpa/job/USA-TX-Remote/Software-Engineer_R1089 | erpa | Software Engineer | USA TX Remote | posted: 2026-12-04
 
+- [ ] https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/IND---Hyderabad---Remote/Software-Engineer-III_JR21359 | teladoc | Software Engineer III | IND - Hyderabad - Remote | posted: 2026-12-04
+
 ## Processed
