@@ -3009,4 +3009,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://elevancehealth.wd1.myworkdayjobs.com/ant/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Business-and-Data-Analyst_JR212055-1 | Elevance Health | Business and Data Analyst | 2 Locations | posted: 2026-12-05
 - [ ] https://jobs.lever.co/bhg-inc/b41f1c59-1ddb-48d2-a15e-232324535615 | BHG Financial | Software Engineer | Remote, Florida | posted: 2026-12-05
 
+- [ ] https://job-boards.greenhouse.io/hearst/jobs/4466352009 | Black Book | Software Engineer | Remote - US | posted: 2026-12-05
+- [ ] https://dover.wd103.myworkdayjobs.com/dover/job/Watertown-Massachusetts-USA/Associate-Data-Engineer_JR103603 | Dover Corporation | Associate Data Engineer | Watertown, Massachusetts, USA | posted: 2026-12-05
+
 ## Processed
