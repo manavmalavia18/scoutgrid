@@ -3012,4 +3012,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/hearst/jobs/4466352009 | Black Book | Software Engineer | Remote - US | posted: 2026-12-05
 - [ ] https://dover.wd103.myworkdayjobs.com/dover/job/Watertown-Massachusetts-USA/Associate-Data-Engineer_JR103603 | Dover Corporation | Associate Data Engineer | Watertown, Massachusetts, USA | posted: 2026-12-05
 
+- [ ] https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Audio--Level-4_R0047695 | Snap Inc. | Software Engineer, Audio, Level 4 | 2 Locations | posted: 2026-12-05
+- [ ] https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Software-Engineer--Specs--Level-4_R0047693 | Snap Inc. | Software Engineer, C++, Specs | 2 Locations | posted: 2026-12-05
+
 ## Processed
