@@ -3042,4 +3042,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/sevenresearch/jobs/5503414008 | Seven Research | Machine Learning Engineer | New York | posted: 2026-12-05
 
+- [ ] https://travelhrportal.wd1.myworkdayjobs.com/jobs/job/Bellevue-Washington-United-States/Software-Development-Engineer-III_J-87069 | American Express Global Business Travel | Software Development Engineer III | Bellevue, Washington, United States | posted: 2026-12-04
+
 ## Processed
