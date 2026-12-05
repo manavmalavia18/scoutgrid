@@ -3003,4 +3003,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/parallel/b73a7d23-9901-4c28-aefc-67bca23e88e1 | Parallel | GTM Data Engineer | San Francisco or Palo Alto · Austin, Texas · Austin · United States · New York, New York · New York | posted: 2026-12-04
 - [ ] https://ancestry.wd501.myworkdayjobs.com/careers/job/Draper-Utah/Software-Engineer---Observability--Co-op_R003434 | Ancestry.com | Software Engineer – Observability, Co-op | Draper, Utah | posted: 2026-12-05
 
+- [ ] https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-II---Service-Platform_R-98475-1 | Nike | Software Engineer II - Service Platform | Beaverton, Oregon | posted: 2026-12-05
+- [ ] https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-III---Service-Platform_R-97712 | Nike | Software Engineer III - Service Platform | Beaverton, Oregon | posted: 2026-12-05
+- [ ] https://tmobile.wd1.myworkdayjobs.com/external/job/Frisco-Texas/Software-Engineer--Order-Management_REQ380033 | Tmobile | Software Engineer- Order Management | 3 Locations | posted: 2026-12-05
+- [ ] https://elevancehealth.wd1.myworkdayjobs.com/ant/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Business-and-Data-Analyst_JR212055-1 | Elevance Health | Business and Data Analyst | 2 Locations | posted: 2026-12-05
+- [ ] https://jobs.lever.co/bhg-inc/b41f1c59-1ddb-48d2-a15e-232324535615 | BHG Financial | Software Engineer | Remote, Florida | posted: 2026-12-05
+
 ## Processed
