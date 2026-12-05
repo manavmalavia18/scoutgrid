@@ -3040,4 +3040,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Data-Engineer-II_1677330 | Centene Corporation | Data Engineer II | Remote-MO | posted: 2026-12-05
 - [ ] https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/New-York/AI-Engineer--Associate---Data-Analytics---AI_45237-1 | Blackstone | AI Engineer, Associate – Data Analytics & AI | New York | posted: 2026-09-02
 
+- [ ] https://job-boards.greenhouse.io/sevenresearch/jobs/5503414008 | Seven Research | Machine Learning Engineer | New York | posted: 2026-12-05
+
 ## Processed
