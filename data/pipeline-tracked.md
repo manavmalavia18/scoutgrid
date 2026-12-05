@@ -3000,4 +3000,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/flexport/jobs/8448613 | Flexport | Software Engineer II, Warehouse Management Systems | Bellevue, Washington, United States | posted: 2026-12-04
 - [ ] https://schumacher.wd1.myworkdayjobs.com/corporate-careers/job/Remote---United-States/AI-Engineer_JR7194 | SCP Health | AI Engineer | 4 Locations | posted: 2026-12-04
 
+- [ ] https://jobs.ashbyhq.com/parallel/b73a7d23-9901-4c28-aefc-67bca23e88e1 | Parallel | GTM Data Engineer | San Francisco or Palo Alto · Austin, Texas · Austin · United States · New York, New York · New York | posted: 2026-12-04
+- [ ] https://ancestry.wd501.myworkdayjobs.com/careers/job/Draper-Utah/Software-Engineer---Observability--Co-op_R003434 | Ancestry.com | Software Engineer – Observability, Co-op | Draper, Utah | posted: 2026-12-05
+
 ## Processed
