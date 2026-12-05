@@ -2859,3 +2859,5 @@
 - [ ] https://jobs.ashbyhq.com/TensorWave/3faa0ab0-5fdd-4f67-a21f-54359e8246fd | tensorwave | Networking Monitoring - Software Engineer | Remote | posted: 2026-12-04
 
 - [ ] https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa | openai | Software Engineer, Safety Data Flywheel | San Francisco | posted: 2026-12-04
+
+- [ ] https://jobs.lever.co/bellese/921046e3-384f-4cab-9d30-4b2cc2d2a40f | bellese | Engineer II, Full Stack | United States | posted: 2026-12-04
