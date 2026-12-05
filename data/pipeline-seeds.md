@@ -2437,4 +2437,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/bhg-inc/b41f1c59-1ddb-48d2-a15e-232324535615 | bhg-inc | Software Engineer | Remote, Florida | posted: 2026-12-05
 - [ ] https://jobs.lever.co/bellese/921046e3-384f-4cab-9d30-4b2cc2d2a40f | bellese | Engineer II, Full Stack | United States | posted: 2026-12-04
 
+- [ ] https://job-boards.greenhouse.io/schonfeld/jobs/8430252 | schonfeld | Software Engineer | Miami, Florida, United States | posted: 2026-12-01
+
 ## Processed
