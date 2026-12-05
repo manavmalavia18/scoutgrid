@@ -3030,4 +3030,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Redondo-Beach/Software-Developer--Command---Control----Level-4--AHT-_R10263082 | Northrop Grumman | Software Developer (Command & Control) - Level 4 (AHT) | 2 Locations | posted: 2026-12-05
 - [ ] https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/New-York/AI-Engineer--Analyst---Data-Analytics---AI_45238-1 | Blackstone | AI Engineer, Analyst – Data Analytics & AI | New York
 
+- [ ] https://jj.wd5.myworkdayjobs.com/displacedemployees/job/Santa-Clara-California-United-States-of-America/Data-Analyst--Service-Innovation_R-110368-2 | Johnson & Johnson | Data Analyst, Service Innovation | Santa Clara, California, United States of America | posted: 2026-12-05
+- [ ] https://paypal.wd1.myworkdayjobs.com/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer--Backend-Python_R0139314 | PayPal | Software Engineer, Backend Python | 2 Locations | posted: 2026-12-05
+
 ## Processed
