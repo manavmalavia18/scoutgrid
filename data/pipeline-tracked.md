@@ -3033,4 +3033,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jj.wd5.myworkdayjobs.com/displacedemployees/job/Santa-Clara-California-United-States-of-America/Data-Analyst--Service-Innovation_R-110368-2 | Johnson & Johnson | Data Analyst, Service Innovation | Santa Clara, California, United States of America | posted: 2026-12-05
 - [ ] https://paypal.wd1.myworkdayjobs.com/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer--Backend-Python_R0139314 | PayPal | Software Engineer, Backend Python | 2 Locations | posted: 2026-12-05
 
+- [ ] https://job-boards.greenhouse.io/doordashusa/jobs/8448683 | DoorDash | Software Engineer, Compute | San Francisco, CA; Seattle, WA | posted: 2026-12-05
+
 ## Processed
