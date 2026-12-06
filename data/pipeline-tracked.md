@@ -3055,4 +3055,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/machindustries/jobs/4536752009 | Mach Industries | Software Engineer - Vehicle Autonomy, Localization | San Francisco, California, United States | posted: 2026-12-06
 
+- [ ] https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/New-York/Blackstone-Multi-Asset-Investing--BXMA----AI---Quantitative-Analytics--Associate_46625 | Blackstone | Blackstone Multi-Asset Investing (BXMA) - AI & Quantitative Analytics, Associate | New York
+
 ## Processed
