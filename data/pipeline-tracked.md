@@ -3049,4 +3049,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/Work-At-Home-Massachusetts/Software-Development-Engineer--Full-Stack-_R1112525 | Cvshealth | Software Development Engineer (Full Stack) | 5 Locations | posted: 2026-12-05
 
+- [ ] https://job-boards.greenhouse.io/nasdaq/jobs/4536287009 | Nasdaq | Engineer, Platform Engineering & Reliability Specialist (Azure) | Atlanta | posted: 2026-12-06
+
 ## Processed
