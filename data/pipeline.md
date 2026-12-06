@@ -2863,3 +2863,9 @@
 - [ ] https://jobs.lever.co/bellese/921046e3-384f-4cab-9d30-4b2cc2d2a40f | bellese | Engineer II, Full Stack | United States | posted: 2026-12-04
 
 - [ ] https://jobs.lever.co/bhg-inc/b41f1c59-1ddb-48d2-a15e-232324535615 | bhg-inc | Software Engineer | Remote, Florida | posted: 2026-12-05
+
+- [ ] https://job-boards.greenhouse.io/sevenresearch/jobs/5503414008 | sevenresearch | Machine Learning Engineer | New York | posted: 2026-12-05
+- [ ] https://job-boards.eu.greenhouse.io/saasgroup/jobs/5059063101 | saasgroup | Full-Stack Engineer | Remote, Europe | posted: 2026-12-04
+- [ ] https://sofi.com/careers/job/8223788003?gh_jid=8223788003 | sofi | Software Engineer, Data Platform | Seattle, Washington | posted: 2026-12-03
+- [ ] https://job-boards.greenhouse.io/technergetics/jobs/4733750006 | technergetics | Cybersecurity Software Engineer III | Utica, NY/Remote | posted: 2026-12-03
+- [ ] https://job-boards.greenhouse.io/startree/jobs/6182426004 | startree | Software Engineer, Data | India (Remote) | posted: 2026-12-03
