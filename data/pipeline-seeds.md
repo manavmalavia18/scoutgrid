@@ -2439,4 +2439,24 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/schonfeld/jobs/8430252 | schonfeld | Software Engineer | Miami, Florida, United States | posted: 2026-12-01
 
+- [ ] https://instacart.careers/job/?gh_jid=8435070 | instacart | Software Engineer II, - Ads | Canada - Remote (ON, AB, BC, or NS Only) | posted: 2026-12-04
+- [ ] https://instacart.careers/job/?gh_jid=8443378 | instacart | Software Engineer II - Core Experience, Growth | (Canada - Remote (ON, AB, BC, or NS Only)) | posted: 2026-12-03
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8935315002 | gitlab | Backend Engineer, Trusted Agentic Development | Remote, Poland | posted: 2026-12-03
+- [ ] https://job-boards.greenhouse.io/kairospower/jobs/6240950004 | kairospower | Software Engineer, Modeling and Simulation | Alameda, CA or Remote | posted: 2026-12-02
+- [ ] https://job-boards.greenhouse.io/heraldapi/jobs/5497505008 | heraldapi | AI Engineer | New York, NY or Brussels, Belgium | posted: 2026-12-02
+- [ ] https://job-boards.eu.greenhouse.io/imc/jobs/5039502101 | imc | 2027 Launchpad Software Engineer Program | Chicago, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4529363009 | grvty | Full Stack Software Engineer | Herndon, Virginia, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4529358009 | grvty | Full Stack Software Engineer | Herndon, Virginia, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4529348009 | grvty | Full Stack Software Engineer | Herndon, Virginia, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4529318009 | grvty | DevOps Engineer | Herndon, Virginia, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4529295009 | grvty | DevSecOps/Software Development Engineer | Herndon, Virginia, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4529076009 | grvty | Software Developer (Systems Software) | Chantilly, Virginia, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4528994009 | grvty | Full Stack Developer | McLean, Virginia, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4528938009 | grvty | Full Stack Developer | McLean, Virginia, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4528894009 | grvty | Backend Developer | McLean, Virginia, United States | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8962191002 | gitlab | Backend Engineer (Go), Primitives: Workflow Engine | Remote, United Kingdom | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/honehealth/jobs/5496117008 | honehealth | Machine Learning Engineer - Health AI | Remote · NYC | posted: 2026-11-30
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8950620002 | gitlab | Intermediate Backend Engineer, Abuse Engineering | Remote, Canada | posted: 2026-11-30
+- [ ] https://www.janestreet.com/join-jane-street/apply/8964330002?gh_jid=8964330002 | janestreet | LLM Researcher | New York, New York, United States | posted: 2026-11-30
+
 ## Processed
