@@ -3053,4 +3053,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/nasdaq/jobs/4536471009 | Nasdaq | Specialist - Software Engineering | Atlanta | posted: 2026-12-06
 
+- [ ] https://job-boards.greenhouse.io/machindustries/jobs/4536752009 | Mach Industries | Software Engineer - Vehicle Autonomy, Localization | San Francisco, California, United States | posted: 2026-12-06
+
 ## Processed
