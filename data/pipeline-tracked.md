@@ -3051,4 +3051,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/nasdaq/jobs/4536287009 | Nasdaq | Engineer, Platform Engineering & Reliability Specialist (Azure) | Atlanta | posted: 2026-12-06
 
+- [ ] https://job-boards.greenhouse.io/nasdaq/jobs/4536471009 | Nasdaq | Specialist - Software Engineering | Atlanta | posted: 2026-12-06
+
 ## Processed
