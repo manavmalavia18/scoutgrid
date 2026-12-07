@@ -2907,3 +2907,5 @@
 - [ ] https://jobs.ashbyhq.com/tennr/9aae43bf-3303-468e-aae0-038b7fb395f3 | tennr | Backend Software Engineer | New York City Office | posted: 2026-12-07
 
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8208526003 | affirm | Software Engineer I, Backend (Edge Traffic) | Remote Canada | posted: 2026-12-07
+
+- [ ] https://jobs.ashbyhq.com/creditgenie/0336e012-d51b-49a8-a1ee-d124fa4e3fdd | creditgenie | Data Platform Engineer | Plymouth Meeting, PA · Philadelphia, PA · Philadelphia · United States · Toronto, ON · Canada · New York, NY · New York | posted: 2026-12-07
