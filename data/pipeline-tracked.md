@@ -3082,4 +3082,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/nasdaq/jobs/4536692009 | Nasdaq | Specialist - Software Engineering (Intelligence Platform) | Denver | posted: 2026-12-07
 
+- [ ] https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/requisitions/preview/129455 | Honeywell International | Software Engineer II | Clearwater, FL, United States | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/wayve/6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31 | Wayve | Full Stack Software Engineer, Evaluation Tools | Sunnyvale, California USA | posted: 2026-12-07
+- [ ] https://bannerhealth.wd108.myworkdayjobs.com/careers/job/Remote-Arizona/Data---Analytics-Engineer-III_R4460925 | Banner Health | Data & Analytics Engineer III | Remote Arizona | posted: 2026-12-07
+
 ## Processed
