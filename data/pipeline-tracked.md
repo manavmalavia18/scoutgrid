@@ -3065,4 +3065,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://cox.wd1.myworkdayjobs.com/cox_external_career_site_1/job/Atlanta-GA/Software-Engineer-II_R202685586-1 | Cox Enterprises | Software Engineer II | Atlanta GA | posted: 2026-12-07
 
+- [ ] https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Lake-Mary-Florida/Business-Intelligence-Consultant_R-1103315 | Verizon | Business Intelligence Consultant | 2 Locations | posted: 2026-12-07
+
 ## Processed
