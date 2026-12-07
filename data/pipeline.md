@@ -2877,3 +2877,5 @@
 - [ ] https://jobs.lever.co/musixmatch/c372f5da-da29-4ab8-9f4d-c4124734807e | musixmatch | Software Engineer, Frontend | Bologna or Remote | posted: 2026-12-07
 
 - [ ] https://jobs.lever.co/agile-defense/0c06216a-c9f8-49c4-928d-6931cbbfd04e | agile-defense | Software Engineer III | Remote | posted: 2026-12-07
+
+- [ ] https://jobs.ashbyhq.com/mirage/5922b018-224c-42b2-bdb5-320f08f38c78 | mirage | Software Engineer, Backend | Union Square, New York City | posted: 2026-12-07
