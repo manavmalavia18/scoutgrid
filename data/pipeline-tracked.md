@@ -3077,4 +3077,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210803142 | JPMorgan Chase | Cloud Software Engineer III | Columbus, OH, United States | posted: 2026-12-07
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/AI-Engineer-5--AI-Foundations-_R1007059 | Capital One | AI Engineer 5 (AI Foundations) | 3 Locations | posted: 2026-12-07
+- [ ] https://vwr.wd1.myworkdayjobs.com/avantorjobs/job/Remote---United-States/CDP-System-Developer--Customer-Data-Platform-_R-173964 | Avantor | CDP System Developer (Customer Data Platform) | Remote - United States | posted: 2026-12-07
+
 ## Processed
