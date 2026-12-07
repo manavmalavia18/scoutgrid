@@ -3067,4 +3067,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Lake-Mary-Florida/Business-Intelligence-Consultant_R-1103315 | Verizon | Business Intelligence Consultant | 2 Locations | posted: 2026-12-07
 
+- [ ] https://jobs.ashbyhq.com/general-medicine/2182bdc9-105e-48b7-9066-8f298a578249 | General Medicine | Fullstack Engineer (Boston) | Boston | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/general-medicine/55ee2e8d-7989-4311-88f0-ead7d0db0684 | General Medicine | Full-Stack Engineer (SF) | San Francisco | posted: 2026-12-07
+
 ## Processed
