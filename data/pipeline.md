@@ -2883,3 +2883,5 @@
 - [ ] https://jobs.lever.co/musixmatch/36fa6d33-47c8-4a2f-9d4f-129c0f02bef8 | musixmatch | AI Engineer | Bologna or Remote | posted: 2026-12-07
 
 - [ ] https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d | notion | Software Engineer, Infrastructure Security | San Francisco, California · New York, New York · New York · United States | posted: 2026-12-07
+
+- [ ] https://jobs.lever.co/duetti/b5b16ef5-5da0-4ff7-8336-3e74a35c25a9 | duetti | Backend Engineer | New York, NY | posted: 2026-12-07
