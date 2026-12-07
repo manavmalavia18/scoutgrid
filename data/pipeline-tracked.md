@@ -3063,4 +3063,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210812266 | JPMorgan Chase | Software Engineer III - Fullstack(Java/AWS/React) | Palo Alto, CA, United States | posted: 2026-12-07
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210812516 | JPMorgan Chase | Software Engineer III - Fullstack( Java/React/Python) | Palo Alto, CA, United States | posted: 2026-12-07
 
+- [ ] https://cox.wd1.myworkdayjobs.com/cox_external_career_site_1/job/Atlanta-GA/Software-Engineer-II_R202685586-1 | Cox Enterprises | Software Engineer II | Atlanta GA | posted: 2026-12-07
+
 ## Processed
