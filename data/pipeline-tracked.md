@@ -3094,4 +3094,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/requisitions/preview/127551 | Honeywell International | Advanced ATE Software Engineer | Richardson, TX, United States | posted: 2026-12-07
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Context-Data-Analyst-I---Wisdom-AI_1679085-1 | Centene Corporation | Context Data Analyst I - Wisdom AI | 18 Locations | posted: 2026-12-07
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210806184 | JPMorgan Chase | Software Engineer II Payments Platform | Tampa, FL, United States | posted: 2026-12-07
+
 ## Processed
