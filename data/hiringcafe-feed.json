@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T00:29:22.475Z",
+  "fetchedAt": "2026-12-07T00:45:01.993Z",
   "provider": "hiringcafe",
   "window": "96h",
   "hcDaysRequested": 2,
@@ -24,20 +24,20 @@
     "security engineer"
   ],
   "days": 2,
-  "pagesFetched": 14,
+  "pagesFetched": 15,
   "truncated": false,
   "transport": "patchright",
   "hcTotals": {
     "software engineer": null,
-    "software developer": null,
+    "software developer": 14,
     "backend engineer": 0,
     "frontend engineer": 0,
     "full stack engineer": 0,
     "full stack developer": 0,
-    "platform engineer": 4,
+    "platform engineer": 6,
     "devops engineer": 1,
     "site reliability engineer": 0,
-    "data engineer": 4,
+    "data engineer": 5,
     "machine learning engineer": 0,
     "mobile engineer": 0,
     "ios engineer": 0,
@@ -45,8 +45,50 @@
     "qa automation engineer": 0,
     "security engineer": 0
   },
-  "count": 1079,
+  "count": 1078,
   "jobs": [
+    {
+      "title": "Platform Engineer (Early Career)",
+      "url": "https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742",
+      "company": "Vals AI",
+      "location": "San Francisco, California, United States",
+      "postedAt": 1796601805073,
+      "salary": "$120k-$165k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Early career (new grads to <2 years experience); strong engineering fundamentals; Python expertise; system design knowledge; familiarity with LLMs; team collaboration and communication skills.",
+      "tools": [
+        "Python",
+        "Django",
+        "React",
+        "TypeScript",
+        "AWS",
+        "CDK",
+        "Git"
+      ],
+      "company_tagline": "A company building the standard for evaluating LLM performance on real-world tasks.",
+      "ats_source": "ashby",
+      "discoveredAt": "2026-12-07T00:45:01.982Z",
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
+    },
+    {
+      "title": "Member of Technical Staff - Multi-Modal Research & Engineering",
+      "url": "https://jobs.ashbyhq.com/liquid-ai/6d2abd69-48aa-4e2f-86cc-f9ff16e2b8a6",
+      "company": "Liquid AI",
+      "location": "San Francisco or Cambridge or New York City or Seattle",
+      "postedAt": 1796597105009,
+      "salary": "",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Experience training or evaluating audio, vision, or omni-modal models; building data or systems behind them; developing new architectures or training methods; or leading technical efforts in these areas.",
+      "tools": [],
+      "company_tagline": "A company building general-purpose AI systems that run efficiently across deployment targets, releasing open-weight foundation models.",
+      "ats_source": "ashby",
+      "discoveredAt": "2026-12-07T00:45:01.982Z",
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
+    },
     {
       "title": "AI Automation Engineer",
       "url": "https://jobs.ashbyhq.com/roundglass/d3135b7d-aa31-4a72-9d4f-354f370cad6b",
@@ -75,7 +117,30 @@
       "company_tagline": "A wholistic wellbeing company empowering healthier lives, stronger communities, and a more sustainable world through technology and personal wellbeing.",
       "ats_source": "ashby",
       "discoveredAt": "2026-12-07T00:29:22.463Z",
-      "lastSeenAt": "2026-12-07T00:29:22.463Z"
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
+    },
+    {
+      "title": "Software Engineer - Network Systems",
+      "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000165544369-software-engineer-network-systems",
+      "company": "Arista Networks",
+      "location": "Santa Clara, California, United States",
+      "postedAt": 1796586921977,
+      "salary": "$123k-$191k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "BS/CS/EE/CE + 3 years, MS + 2 years, or PhD + 1 year experience; expert C/C++ and Python; UNIX/Linux knowledge; hardware device driver or system management experience; strong problem-solving and independent design skills.",
+      "tools": [
+        "C",
+        "C++",
+        "Python",
+        "UNIX",
+        "Linux"
+      ],
+      "company_tagline": "An industry leader in data-driven, client-to-cloud networking for large data center, campus, and routing environments.",
+      "ats_source": "smartrecruiters",
+      "discoveredAt": "2026-12-07T00:45:01.982Z",
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
     },
     {
       "title": "Engineer, Manufacturing Process",
@@ -121,7 +186,7 @@
       "company_tagline": "A manufacturing company focused on process improvement and production quality.",
       "ats_source": "ultipro",
       "discoveredAt": "2026-12-06T19:25:15.337Z",
-      "lastSeenAt": "2026-12-07T00:29:22.463Z"
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
     },
     {
       "title": "Infrastructure Engineer II - MDS",
@@ -151,7 +216,7 @@
       "company_tagline": "A global financial institution offering innovative financial solutions to consumers, businesses, and institutions.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-07T00:29:22.463Z",
-      "lastSeenAt": "2026-12-07T00:29:22.463Z"
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
     },
     {
       "title": "Software Development Engineer - Data",
@@ -179,7 +244,7 @@
       "company_tagline": "A leading producer and provider of audio storytelling, offering immersive and cinematic experiences.",
       "ats_source": "talentbrew",
       "discoveredAt": "2026-12-06T22:46:01.425Z",
-      "lastSeenAt": "2026-12-07T00:29:22.463Z"
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
     },
     {
       "title": "GPU Compiler Engineering Intern",
@@ -202,7 +267,7 @@
       "company_tagline": "A technology company that designs and manufactures semiconductors and develops software tools.",
       "ats_source": "talentbrew",
       "discoveredAt": "2026-12-06T12:47:16.369Z",
-      "lastSeenAt": "2026-12-06T23:58:55.416Z"
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
     },
     {
       "title": "Robot Learning Engineer",
@@ -222,7 +287,7 @@
       "company_tagline": "A robotics company building commercially-scalable and safe humanoid robots to amplify human potential.",
       "ats_source": "ashby",
       "discoveredAt": "2026-12-06T14:47:48.684Z",
-      "lastSeenAt": "2026-12-06T23:58:55.416Z"
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
     },
     {
       "title": "Senior Administrator - Network LAN/WAN",
@@ -245,7 +310,7 @@
       "company_tagline": "A global IT services and technology company delivering AI, engineering, and cloud solutions.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-06T18:39:50.146Z",
-      "lastSeenAt": "2026-12-07T00:29:22.463Z"
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
     },
     {
       "title": "Senior Software Engineer, Developer Experience",
@@ -266,7 +331,7 @@
       "company_tagline": "A global technology company providing market infrastructure and software solutions.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-06T08:01:02.797Z",
-      "lastSeenAt": "2026-12-06T23:58:55.416Z"
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
     },
     {
       "title": "Engineer, Platform Engineering & Reliability Specialist (Azure)",
@@ -286,7 +351,7 @@
       "company_tagline": "A global technology company providing capital access platforms and market infrastructure.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-06T07:45:58.195Z",
-      "lastSeenAt": "2026-12-07T00:29:22.463Z"
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
     },
     {
       "title": "Agent Engineer",
@@ -313,7 +378,72 @@
       "company_tagline": "An AI platform for advertising where marketers and agents collaborate to plan campaigns, create ads, and optimize performance.",
       "ats_source": "ashby",
       "discoveredAt": "2026-12-06T05:45:29.113Z",
-      "lastSeenAt": "2026-12-06T23:58:55.416Z"
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
+    },
+    {
+      "title": "Pega Developer - Production Support 6643059",
+      "url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/OH---Columbus/Pega-Developer---Production-Support-6643059_14989015",
+      "company": "Accenture",
+      "location": "Columbus or Milwaukee or Dallas or Kirkland or Cincinnati or New York City or Cleveland or Oklahoma City or Austin or Albany or Chicago or Arlington or St. Petersburg or Hartford or Pittsburgh or St. Louis or Miami or Sacramento or Raleigh or Minneapolis or Mountain View or Scottsdale or San Francisco or Morristown or Denver or Boston or Philadelphia or Des Moines or Overland Park or Los Angeles or Charlotte or Walnut Creek or Carmel or Seattle or Houston or Atlanta or Orlando or Redmond or Bentonville or Beaverton or Nashville or Detroit or San Diego",
+      "postedAt": 1796515200000,
+      "salary": "$96k-$104k/yr",
+      "workplace": "Remote",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Minimum 2 years experience leading, building, and supporting Pega applications including case management, business rules, and integrations on Pega Platform PRPC; high school diploma or GED; US work authorization without sponsorship.",
+      "tools": [
+        "Pega Platform",
+        "REST API",
+        "Java",
+        "Postman"
+      ],
+      "company_tagline": "A global professional services company helping organizations reinvent operations, growth, and value creation through technology, data, and AI.",
+      "ats_source": "workday",
+      "discoveredAt": "2026-12-07T00:45:01.982Z",
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
+    },
+    {
+      "title": "API Engineer Java 6642992 (Hybrid - Columbus, OH)",
+      "url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/OH---Columbus/API-Engineer-Java-6642992--Hybrid---Columbus--OH-_14988924",
+      "company": "Accenture",
+      "location": "Columbus, Ohio, United States",
+      "postedAt": 1796515200000,
+      "salary": "$96k-$104k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "3+ years designing and building APIs and integration services using Java and API gateway tooling; high school diploma or GED; US work authorization without sponsorship.",
+      "tools": [
+        "Java",
+        "Postman",
+        "API gateway"
+      ],
+      "company_tagline": "A global professional services company helping organizations reinvent operations, growth, and value creation with technology, data, and AI.",
+      "ats_source": "workday",
+      "discoveredAt": "2026-12-07T00:45:01.982Z",
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
+    },
+    {
+      "title": "Microsoft Dynamics 365 CRM Engineer 6643683 (Hybrid - Columbus, OH)",
+      "url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/OH---Columbus/Microsoft-Dynamics-365-CRM-Engineer-6643683--Hybrid---Columbus--OH-_14989616",
+      "company": "Accenture",
+      "location": "Columbus, Ohio, United States",
+      "postedAt": 1796515200000,
+      "salary": "$87k-$94k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "1+ YOE",
+      "summary": "High school diploma or GED; 1+ year building/configuring Microsoft Dynamics 365 CRM solutions and integrations; U.S. work authorization without sponsorship; local metro area onsite work.",
+      "tools": [
+        "Microsoft Dynamics 365",
+        "Microsoft Dataverse",
+        "Power Platform",
+        "Azure"
+      ],
+      "company_tagline": "A global professional services company helping organizations reinvent operations, growth, and value creation with technology, data, and AI.",
+      "ats_source": "workday",
+      "discoveredAt": "2026-12-07T00:45:01.982Z",
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
     },
     {
       "title": "Co-op, Embedded Software Engineer (Jun - Dec 2027)",
@@ -333,7 +463,7 @@
       "company_tagline": "A global leader in industrial automation and digital transformation connecting people with technology to make the world more productive and sustainable.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-06T10:16:39.149Z",
-      "lastSeenAt": "2026-12-06T23:58:55.416Z"
+      "lastSeenAt": "2026-12-07T00:45:01.982Z"
     },
     {
       "title": "GPU Compiler Engineering Intern",
@@ -26489,172 +26619,6 @@
       "tools": [],
       "company_tagline": "A community of communities built on shared interests, passion, and trust, hosting open and authentic conversations.",
       "ats_source": "grnhse",
-      "discoveredAt": "2026-12-03T15:05:27.397Z",
-      "lastSeenAt": "2026-12-04T23:56:23.883Z"
-    },
-    {
-      "title": "AI Research Engineer",
-      "url": "https://job-boards.greenhouse.io/archer56/jobs/7798880003",
-      "company": "Archer Aviation",
-      "location": "San Jose, California, United States",
-      "postedAt": 1796258700000,
-      "salary": "$160k-$190k/yr",
-      "workplace": "Onsite",
-      "commitment": "Full Time",
-      "yoe": "",
-      "summary": "M.S. or PhD in Computer Science or Computer Engineering with AI/ML emphasis; strong ML frameworks (PyTorch/JAX); solid fundamentals in deep learning and Transformers; clean coding and version control habits.",
-      "tools": [
-        "PyTorch",
-        "JAX"
-      ],
-      "company_tagline": "A leader in next-gen aerospace building an advanced air mobility platform with AI solutions.",
-      "ats_source": "grnhse",
-      "discoveredAt": "2026-12-03T15:05:27.397Z",
-      "lastSeenAt": "2026-12-03T22:22:39.519Z"
-    },
-    {
-      "title": "Cloud Engineer",
-      "url": "https://jobs.ashbyhq.com/facilityos/42b439a4-e231-42bb-83c9-a68c0660f6f9",
-      "company": "FacilityOS",
-      "location": "Annapolis, Maryland, United States",
-      "postedAt": 1796258671034,
-      "salary": "",
-      "workplace": "Hybrid",
-      "commitment": "Full Time",
-      "yoe": "2+ YOE",
-      "summary": "2+ years cloud engineering, DevOps, or SRE experience; deep Azure fluency; CI/CD platform experience; observability tools; SOC2 and ISO 27001 governance; production support; scripting and automation; legally eligible to work in the US.",
-      "tools": [
-        "Terraform",
-        "Azure DevOps",
-        "Datadog",
-        "Azure"
-      ],
-      "company_tagline": "A fast-growing company redefining how facilities operate with a unified platform for safety, security, and daily operations.",
-      "ats_source": "ashby",
-      "discoveredAt": "2026-12-03T15:05:27.397Z",
-      "lastSeenAt": "2026-12-04T23:56:23.883Z"
-    },
-    {
-      "title": "Software Engineer, Cloud Infrastructure",
-      "url": "https://jobs.ashbyhq.com/DatologyAI/5147e721-49ce-489b-aea2-de442d3d28c2",
-      "company": "DatologyAI",
-      "location": "New York City, New York, United States",
-      "postedAt": 1796258632866,
-      "salary": "$180k-$300k/yr",
-      "workplace": "Hybrid",
-      "commitment": "Full Time",
-      "yoe": "4+ YOE",
-      "summary": "4+ years experience building robust infrastructure; deep AWS experience; strong Kubernetes, Terraform, containerized architectures; systems-level debugging; Bash, Python, or Go scripting.",
-      "tools": [
-        "AWS",
-        "Azure",
-        "GCP",
-        "Terraform",
-        "CloudFormation",
-        "Pulumi",
-        "Kubernetes",
-        "Bash",
-        "Python",
-        "Go"
-      ],
-      "company_tagline": "A company building a data curation suite to optimize training data for AI models.",
-      "ats_source": "ashby",
-      "discoveredAt": "2026-12-03T15:05:27.397Z",
-      "lastSeenAt": "2026-12-03T22:22:39.519Z"
-    },
-    {
-      "title": "BIOINFORMATICS PROGR 2 RP",
-      "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/11561",
-      "company": "University of California, San Francisco",
-      "location": "San Francisco, California, United States",
-      "postedAt": 1796258428412,
-      "salary": "$104k/yr",
-      "workplace": "Hybrid",
-      "commitment": "Full Time",
-      "yoe": "",
-      "summary": "Bachelor's degree in biological science, bioinformatics, computational biology, statistics, data science, computer science, engineering, or related area; working knowledge of bioinformatics and quantitative methods; programming experience in R or Python; experience with large datasets and data cleaning, QC, analysis, a",
-      "tools": [
-        "R",
-        "Python",
-        "REDCap"
-      ],
-      "company_tagline": "A leading university dedicated to promoting health worldwide through advanced biomedical research, graduate-level education, and excellence in patient care.",
-      "ats_source": "oraclecloud",
-      "discoveredAt": "2026-12-03T20:05:05.252Z",
-      "lastSeenAt": "2026-12-04T23:56:23.883Z"
-    },
-    {
-      "title": "Software Engineer - Red Team",
-      "url": "https://microsoft.eightfold.ai/careers/job/1970393557045558",
-      "company": "Microsoft",
-      "location": "Redmond, Washington, United States",
-      "postedAt": 1796258278000,
-      "salary": "$85k-$168k/yr",
-      "workplace": "Hybrid",
-      "commitment": "Full Time",
-      "yoe": "",
-      "summary": "Bachelor's degree in Computer Science or related technical field with coding experience in C, C++, C#, Java, JavaScript, Go, Rust, or Python, or equivalent experience.",
-      "tools": [
-        "C",
-        "C++",
-        "C#",
-        "Java",
-        "JavaScript",
-        "Go",
-        "Rust",
-        "Python",
-        "Azure",
-        "AWS",
-        "GCP"
-      ],
-      "company_tagline": "A technology company empowering people and organizations through software, devices, and cloud services.",
-      "ats_source": "eightfold",
-      "discoveredAt": "2026-12-03T15:05:27.397Z",
-      "lastSeenAt": "2026-12-04T23:56:23.883Z"
-    },
-    {
-      "title": "Senior / Staff Machine Learning Engineer - Planning",
-      "url": "https://jobs.lever.co/zoox/1394e247-f0fe-47eb-bafd-f2e26ac50138",
-      "company": "Zoox",
-      "location": "Foster City or Seattle or Boston",
-      "postedAt": 1796258114860,
-      "salary": "$254k-$366k/yr",
-      "workplace": "Hybrid",
-      "commitment": "Full Time",
-      "yoe": "3+ YOE",
-      "summary": "Master's degree in Computer Science or related field and 3+ years experience; fluency in C++; understanding of configuration spaces and planning techniques (A*, RRTs, PRMs); understanding of ML and RL; demonstrated ability to create real-time motion planning algorithms.",
-      "tools": [
-        "C++",
-        "CUDA"
-      ],
-      "company_tagline": "A company developing autonomous robot vehicles for public roads.",
-      "ats_source": "lever",
-      "discoveredAt": "2026-12-03T15:05:27.397Z",
-      "lastSeenAt": "2026-12-04T23:56:23.883Z"
-    },
-    {
-      "title": "Software Engineering Intern - Vehicle Controls (May/June - December 2027)",
-      "url": "https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4",
-      "company": "Rivian and Volkswagen Group Technologies",
-      "location": "Irvine or Palo Alto",
-      "postedAt": 1796257856516,
-      "salary": "$83k-$106k/yr",
-      "workplace": "Hybrid",
-      "commitment": "Internship",
-      "yoe": "",
-      "summary": "Currently enrolled in a Bachelor's or Master's program at an accredited US university; proficiency in C or C++ with some Python; available full-time May/June to mid-December.",
-      "tools": [
-        "C",
-        "C++",
-        "Python",
-        "MATLAB",
-        "Simulink",
-        "CAN",
-        "LIN",
-        "Automotive Ethernet"
-      ],
-      "company_tagline": "A joint venture between Rivian and Volkswagen Group developing software-defined vehicle technology.",
-      "ats_source": "ashby",
       "discoveredAt": "2026-12-03T15:05:27.397Z",
       "lastSeenAt": "2026-12-04T23:56:23.883Z"
     }
