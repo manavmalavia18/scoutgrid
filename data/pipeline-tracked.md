@@ -3096,4 +3096,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210806184 | JPMorgan Chase | Software Engineer II Payments Platform | Tampa, FL, United States | posted: 2026-12-07
 
+- [ ] https://comcast.wd115.myworkdayjobs.com/comcast_careers/job/NY---New-York-1407-Broadway-Floor-12/Big-Data-Engineer_R450194 | Comcast | Big Data Engineer - NYC - Freewheel | NY - New York, 1407 Broadway Floor 12 | posted: 2026-12-07
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Berkeley-MO/F-15-Mission-Systems-Associate-Software-Engineer_JR2026529225 | Boeing | F-15 Mission Systems Associate Software Engineer | USA - Berkeley, MO | posted: 2026-12-07
+
 ## Processed
