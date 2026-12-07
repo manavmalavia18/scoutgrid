@@ -3075,4 +3075,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Remote-Canada/BI-Developer---Business-Analyst---CRM-Analytics_R-01376355-1 | Thermo Fisher Scientific | BI Developer / Business Analyst – CRM Analytics | Remote, Canada | posted: 2026-12-07
 - [ ] https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Business-Analytics-Advisor--Learning---Knowledge-Management-Analytics---Evernorth---Remote_26011696 | The Cigna Group | Business Analytics Advisor, Learning & Knowledge Management Analytics - Evernorth - Remote | 6 Locations | posted: 2026-12-07
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210803142 | JPMorgan Chase | Cloud Software Engineer III | Columbus, OH, United States | posted: 2026-12-07
+
 ## Processed
