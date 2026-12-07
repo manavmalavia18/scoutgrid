@@ -2875,3 +2875,5 @@
 - [ ] https://jobs.ashbyhq.com/general-medicine/55ee2e8d-7989-4311-88f0-ead7d0db0684 | general-medicine | Full-Stack Engineer (SF) | San Francisco | posted: 2026-12-07
 
 - [ ] https://jobs.lever.co/musixmatch/c372f5da-da29-4ab8-9f4d-c4124734807e | musixmatch | Software Engineer, Frontend | Bologna or Remote | posted: 2026-12-07
+
+- [ ] https://jobs.lever.co/agile-defense/0c06216a-c9f8-49c4-928d-6931cbbfd04e | agile-defense | Software Engineer III | Remote | posted: 2026-12-07
