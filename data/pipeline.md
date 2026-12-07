@@ -2869,3 +2869,5 @@
 - [ ] https://sofi.com/careers/job/8223788003?gh_jid=8223788003 | sofi | Software Engineer, Data Platform | Seattle, Washington | posted: 2026-12-03
 - [ ] https://job-boards.greenhouse.io/technergetics/jobs/4733750006 | technergetics | Cybersecurity Software Engineer III | Utica, NY/Remote | posted: 2026-12-03
 - [ ] https://job-boards.greenhouse.io/startree/jobs/6182426004 | startree | Software Engineer, Data | India (Remote) | posted: 2026-12-03
+
+- [ ] https://jobs.lever.co/musixmatch/53ddd7af-a0f3-4499-9a97-31cddee0cfde | musixmatch | Software Engineer, Backend | Bologna or Remote | posted: 2026-12-07
