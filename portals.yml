@@ -32488,6 +32488,61 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Revin"
+    careers_url: https://jobs.ashbyhq.com/revin
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "CesiumAstro"
+    careers_url: https://jobs.lever.co/CesiumAstro
+    provider: lever
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "CSAA Insurance Group"
+    careers_url: https://aaaie.wd1.myworkdayjobs.com/csaacareers2
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Ameresco"
+    careers_url: https://ameresco.wd5.myworkdayjobs.com/ameresco
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Cooper Standard"
+    careers_url: https://cooperstandard.wd1.myworkdayjobs.com/cooperstandard
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "LanguageLine Solutions"
+    careers_url: https://languageline.wd5.myworkdayjobs.com/lls_careers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "MassMutual"
+    careers_url: https://massmutual.wd1.myworkdayjobs.com/mmcareers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Montefiore Einstein Technology"
+    careers_url: https://montefiore.wd12.myworkdayjobs.com/MMC
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Progress Residential"
+    careers_url: https://pretiumenterpriseservices.wd1.myworkdayjobs.com/PR
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Elsevier"
+    careers_url: https://relx.wd3.myworkdayjobs.com/ElsevierJobs
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Vanderbilt University Medical Center"
+    careers_url: https://vumc.wd1.myworkdayjobs.com/vumccareers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
