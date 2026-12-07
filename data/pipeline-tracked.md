@@ -3086,4 +3086,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/wayve/6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31 | Wayve | Full Stack Software Engineer, Evaluation Tools | Sunnyvale, California USA | posted: 2026-12-07
 - [ ] https://bannerhealth.wd108.myworkdayjobs.com/careers/job/Remote-Arizona/Data---Analytics-Engineer-III_R4460925 | Banner Health | Data & Analytics Engineer III | Remote Arizona | posted: 2026-12-07
 
+- [ ] https://jobs.smartrecruiters.com/nbcuniversal3/744000165801298 | NBCUniversal3 | Site Reliability Engineer | New York, NEW YORK, United States | posted: 2026-12-07
+- [ ] https://huntington.wd12.myworkdayjobs.com/hnbcareers/job/New-York-NY/OS-Platform-Engineer-II-1_R0077986 | Huntington | OS Platform Engineer II-1 | New York, NY | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d | Notion | Software Engineer, Infrastructure Security | San Francisco, California · New York, New York · New York · United States | posted: 2026-12-07
+- [ ] https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/Specialist--Software-Engineering_R428515-1 | MSD | Specialist, Software Engineering | 2 Locations | posted: 2026-12-07
+
 ## Processed
