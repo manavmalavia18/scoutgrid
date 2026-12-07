@@ -1540,4 +1540,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/IND---Hyderabad---Remote/Software-Engineer-III_JR21359 | teladoc | Software Engineer III | IND - Hyderabad - Remote | posted: 2026-12-04
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/AI-Engineer-5--AI-Foundations-_R1007059 | capitalone | AI Engineer 5 (AI Foundations) | 3 Locations | posted: 2026-12-07
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/San-Francisco-CA/Full-Stack-Engineer-4_R1007050-1 | capitalone | Full Stack Engineer 4 | San Francisco, CA | posted: 2026-12-07
+
 ## Processed
