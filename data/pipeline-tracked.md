@@ -3070,4 +3070,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/general-medicine/2182bdc9-105e-48b7-9066-8f298a578249 | General Medicine | Fullstack Engineer (Boston) | Boston | posted: 2026-12-07
 - [ ] https://jobs.ashbyhq.com/general-medicine/55ee2e8d-7989-4311-88f0-ead7d0db0684 | General Medicine | Full-Stack Engineer (SF) | San Francisco | posted: 2026-12-07
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210812512 | JPMorgan Chase | Applied AI ML \[Multiple Positions Available\] | Jersey City, NJ, United States | posted: 2026-12-07
+- [ ] https://job-boards.greenhouse.io/sourcegraph91/jobs/6280042004 | Sourcegraph | Site Reliability Engineer \[IC3\] | Remote · Remote | posted: 2026-12-07
+- [ ] https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Remote-Canada/BI-Developer---Business-Analyst---CRM-Analytics_R-01376355-1 | Thermo Fisher Scientific | BI Developer / Business Analyst – CRM Analytics | Remote, Canada | posted: 2026-12-07
+- [ ] https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Business-Analytics-Advisor--Learning---Knowledge-Management-Analytics---Evernorth---Remote_26011696 | The Cigna Group | Business Analytics Advisor, Learning & Knowledge Management Analytics - Evernorth - Remote | 6 Locations | posted: 2026-12-07
+
 ## Processed
