@@ -2901,3 +2901,5 @@
 - [ ] https://job-boards.greenhouse.io/allenintegratedsolutions/jobs/8227665003 | allenintegratedsolutions | Software Developer III - #955 | Annapolis Junction, Maryland, United States | posted: 2026-12-07
 
 - [ ] https://jobs.ashbyhq.com/pilot-fiber/33f07ddf-aad5-4de3-9a7a-c7de78b33064 | pilot-fiber | Platform Engineer | New York, NY | posted: 2026-12-07
+
+- [ ] https://job-boards.greenhouse.io/allenintegratedsolutions/jobs/8227705003 | allenintegratedsolutions | Software Developer II - #958 | Annapolis Junction, Maryland, United States | posted: 2026-12-07
