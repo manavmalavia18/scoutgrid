@@ -3110,4 +3110,29 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Virginia-Dulles/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10263121 | Northrop Grumman | Associate Simulation Software Engineer / Simulation Software Engineer | United States-Virginia-Dulles | posted: 2026-12-07
 - [ ] https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Data-Engineer_R-501477 | Litera | Data Engineer | Denver, CO | posted: 2026-12-07
 
+- [ ] https://job-boards.greenhouse.io/clear/jobs/8381598 | Clear | Software Development Engineer II, Infrastructure | New York, New York, United States | posted: 2026-12-07
+- [ ] https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281693004 | Sonyinteractiveentertainmentglobal | Site Reliability Engineer II | United States, Aliso Viejo, CA | posted: 2026-12-07
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/70886 | Ford Motor Company | Full Stack Data Engineer | United States | posted: 2026-12-07
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/72609 | Ford Motor Company | Full Stack Software Engineer | Dearborn, MI, United States | posted: 2026-12-07
+- [ ] https://huntington.wd12.myworkdayjobs.com/hnbcareers/job/Boston-MA/OS-Platform-Engineer-II-2_R0077984 | Huntington | OS Platform Engineer II-2 | Boston, MA | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/fluidstack/cfe88c41-c069-49b3-81be-3a7cc9141e58 | Fluidstack | Machine Learning Engineer | Austin, TX · New York, NY · New York · United States · San Francisco, CA · San Francsisco · US | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/tennr/9aae43bf-3303-468e-aae0-038b7fb395f3 | Tennr | Backend Software Engineer | New York City Office | posted: 2026-12-07
+- [ ] https://sambanova.ai/sambanova-available-positions/?gh_jid=6268735004 | SambaNova | DevOps Engineer | Austin, Texas, United States; San Jose, California, United States | posted: 2026-12-07
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8208526003 | Affirm | Software Engineer I, Backend (Edge Traffic) | Remote Canada | posted: 2026-12-07
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/AI-Engineer-4--AI-Foundations--Agentic-Systems-and-Personalization-_R1007157 | Capital One | AI Engineer 4 (AI Foundations, Agentic Systems and Personalization) | 4 Locations | posted: 2026-12-07
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/AI-Engineer-5--AI-Foundations--Agentic-Systems-and-Personalization-_R1007158-1 | Capital One | AI Engineer 5 (AI Foundations, Agentic Systems and Personalization) | 4 Locations | posted: 2026-12-07
+- [ ] https://job-boards.greenhouse.io/purestorage/jobs/8442717 | Everpure | Software Engineer, Hyperscale CI and Testfleet Support | Santa Clara, California | posted: 2026-12-07
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Supervisor--Coding-Analytics---Appeals---Disputes_1679189 | Centene Corporation | Supervisor, Coding Analytics - Appeals & Disputes | 6 Locations | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/addi/5121ca12-3ea0-413a-81dc-7358cc93d3ef | Addi | Data Engineer | Colombia · Remote | posted: 2026-12-07
+- [ ] https://resmed.wd3.myworkdayjobs.com/resmed_external_careers/job/San-Diego-CA-United-States/Machine-Learning-Engineer_JR_054695-1 | ResMed | Machine Learning Engineer | San Diego, CA, United States | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/plaid/f214bf6c-2008-4eab-8943-03f5d03088c2 | Plaid | Software Engineer - Security Engineering | Seattle Office · New York City Office · Remote · United States · San Francisco HQ · San Francisco | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/orchard/58cc4c3f-3ef2-4fe3-a81f-160916e67aaa | Orchard Robotics | Machine Learning Engineer | San Francisco · Seattle · United States | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/scope-labs/ea331fed-8fdf-4e22-8fe4-42bae3e3eb37 | Scope Labs | Software Engineer (Barzo) | Tampa · Remote · United States | posted: 2026-12-07
+- [ ] https://job-boards.greenhouse.io/nasdaq/jobs/4536809009 | Nasdaq | DevOps Engineer – Agentic Systems & Automation | New York; Philadelphia | posted: 2026-12-06
+- [ ] https://jobs.ashbyhq.com/creditgenie/0336e012-d51b-49a8-a1ee-d124fa4e3fdd | Credit Genie | Data Platform Engineer | Plymouth Meeting, PA · Philadelphia, PA · Philadelphia · United States · Toronto, ON · Canada · New York, NY · New York | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/sailorhealth/55702dde-a7c4-458c-96aa-487c0f4b3561 | Sailor Health | Founding Data & Analytics Engineer (NYC) | New York City (Soho) · USA · United States | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/revin/9509c086-f27c-4079-991b-a413e248c262 | Revin | Applied AI Engineer — Conversational Agents | New York City | posted: 2026-12-07
+- [ ] https://job-boards.greenhouse.io/northmarq/jobs/5504138008 | Northmarq | Junior Full Stack Engineer | Minneapolis, Minnesota, United States | posted: 2026-12-07
+- [ ] https://job-boards.greenhouse.io/pinterestjobadvertisements/jobs/8458250 | Pinterest | Software Engineer II | Seattle, WA, US | posted: 2026-12-07
+
 ## Processed
