@@ -3091,4 +3091,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d | Notion | Software Engineer, Infrastructure Security | San Francisco, California · New York, New York · New York · United States | posted: 2026-12-07
 - [ ] https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/Specialist--Software-Engineering_R428515-1 | MSD | Specialist, Software Engineering | 2 Locations | posted: 2026-12-07
 
+- [ ] https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/requisitions/preview/127551 | Honeywell International | Advanced ATE Software Engineer | Richardson, TX, United States | posted: 2026-12-07
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Context-Data-Analyst-I---Wisdom-AI_1679085-1 | Centene Corporation | Context Data Analyst I - Wisdom AI | 18 Locations | posted: 2026-12-07
+
 ## Processed
