@@ -2891,3 +2891,5 @@
 - [ ] https://job-boards.greenhouse.io/9thwayinsignia/jobs/5503920008 | 9thwayinsignia | DevOps Engineer | Washington, District of Columbia, United States | posted: 2026-12-07
 
 - [ ] https://jobs.ashbyhq.com/StandInsurance/eefe6ade-b3f1-4384-9e88-c517b312639e | standinsurance | Machine Learning Engineer (Physics AI) | San Francisco | posted: 2026-12-07
+
+- [ ] https://jobs.ashbyhq.com/fluidstack/cfe88c41-c069-49b3-81be-3a7cc9141e58 | fluidstack | Machine Learning Engineer | Austin, TX · New York, NY · New York · United States · San Francisco, CA · San Francsisco · US | posted: 2026-12-07
