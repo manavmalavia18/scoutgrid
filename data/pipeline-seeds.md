@@ -2459,4 +2459,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/gitlab/jobs/8950620002 | gitlab | Intermediate Backend Engineer, Abuse Engineering | Remote, Canada | posted: 2026-11-30
 - [ ] https://www.janestreet.com/join-jane-street/apply/8964330002?gh_jid=8964330002 | janestreet | LLM Researcher | New York, New York, United States | posted: 2026-11-30
 
+- [ ] https://jobs.lever.co/musixmatch/36fa6d33-47c8-4a2f-9d4f-129c0f02bef8 | musixmatch | AI Engineer | Bologna or Remote | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/mirage/5922b018-224c-42b2-bdb5-320f08f38c78 | mirage | Software Engineer, Backend | Union Square, New York City | posted: 2026-12-07
+- [ ] https://jobs.lever.co/musixmatch/c372f5da-da29-4ab8-9f4d-c4124734807e | musixmatch | Software Engineer, Frontend | Bologna or Remote | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/general-medicine/55ee2e8d-7989-4311-88f0-ead7d0db0684 | general-medicine | Full-Stack Engineer (SF) | San Francisco | posted: 2026-12-07
+- [ ] https://jobs.lever.co/musixmatch/53ddd7af-a0f3-4499-9a97-31cddee0cfde | musixmatch | Software Engineer, Backend | Bologna or Remote | posted: 2026-12-07
+- [ ] https://www.esri.com/careers/5307673007?gh_jid=5307673007 | esri | Accessibility Web Developer II – ArcGIS Enterprise | Vienna, Virginia, United States | posted: 2026-12-03
+- [ ] https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5498436008 | lightfeatheriollc | ServiceNow Platform Engineer | Washington, DC | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5498377008 | lightfeatheriollc | GCP Cloud/DevOps Engineer | Washington, DC | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/lazarusenterprises/jobs/5312032007 | lazarusenterprises | Applied AI Engineer | Boston, Massachusetts, United States; United States | posted: 2026-12-01
+- [ ] https://www.exiger.com/careers/?gh_jid=6188444004 | exiger | Front End Developer - Public Sector | Huntsville, Alabama, United States; McLean, Virginia, United States | posted: 2026-12-01
+- [ ] https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096 | elastic | Site Reliability Engineer - Platform Infrastructure | United States | posted: 2026-11-30
+
 ## Processed
