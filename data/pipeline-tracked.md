@@ -3103,4 +3103,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Spring-Texas-United-States-of-America/AI-and-Machine-Learning-Engineer_1209939-1 | Hpe | AI and Machine Learning Performance Engineer | Spring, Texas, United States of America | posted: 2026-12-07
 - [ ] https://jobs.smartrecruiters.com/Experian/744000165816579 | Experian | Software and Analytics Solution Specialist | United States, UNITED STATES, United States | posted: 2026-12-07
 
+- [ ] https://victaulic.wd1.myworkdayjobs.com/victaulic_careers/job/Easton-Pennsylvania/Data-Analyst_R0006439 | Victaulic | Data Analyst | Easton, Pennsylvania | posted: 2026-12-07
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007 | Anduril Industries | Machine Learning Research Scientist, Battlespace Awareness | Broomfield, Colorado, United States | posted: 2026-12-07
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Content-Data-Analyst-II---WisdomAI_1679088-1 | Centene Corporation | Content Data Analyst II - WisdomAI | 17 Locations | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/StandInsurance/eefe6ade-b3f1-4384-9e88-c517b312639e | Stand Insurance | Machine Learning Engineer (Physisc AI) | San Francisco | posted: 2026-12-07
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Virginia-Dulles/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10263121 | Northrop Grumman | Associate Simulation Software Engineer / Simulation Software Engineer | United States-Virginia-Dulles | posted: 2026-12-07
+- [ ] https://litera.wd12.myworkdayjobs.com/litera_careers/job/Denver-CO/Data-Engineer_R-501477 | Litera | Data Engineer | Denver, CO | posted: 2026-12-07
+
 ## Processed
