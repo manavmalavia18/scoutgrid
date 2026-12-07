@@ -2471,4 +2471,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.exiger.com/careers/?gh_jid=6188444004 | exiger | Front End Developer - Public Sector | Huntsville, Alabama, United States; McLean, Virginia, United States | posted: 2026-12-01
 - [ ] https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096 | elastic | Site Reliability Engineer - Platform Infrastructure | United States | posted: 2026-11-30
 
+- [ ] https://jobs.ashbyhq.com/StandInsurance/eefe6ade-b3f1-4384-9e88-c517b312639e | standinsurance | Machine Learning Engineer (Physics AI) | San Francisco | posted: 2026-12-07
+- [ ] https://job-boards.greenhouse.io/9thwayinsignia/jobs/5503936008 | 9thwayinsignia | DevOps Engineer | Washington, District of Columbia, United States | posted: 2026-12-07
+- [ ] https://job-boards.greenhouse.io/9thwayinsignia/jobs/5503933008 | 9thwayinsignia | DevOps Engineer | Washington, District of Columbia, United States | posted: 2026-12-07
+- [ ] https://job-boards.greenhouse.io/9thwayinsignia/jobs/5503920008 | 9thwayinsignia | DevOps Engineer | Washington, District of Columbia, United States | posted: 2026-12-07
+- [ ] https://jobs.lever.co/duetti/b5b16ef5-5da0-4ff7-8336-3e74a35c25a9 | duetti | Backend Engineer | New York, NY | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d | notion | Software Engineer, Infrastructure Security | San Francisco, California · New York, New York · New York · United States | posted: 2026-12-07
+
 ## Processed
