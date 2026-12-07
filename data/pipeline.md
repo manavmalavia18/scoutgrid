@@ -2881,3 +2881,5 @@
 - [ ] https://jobs.ashbyhq.com/mirage/5922b018-224c-42b2-bdb5-320f08f38c78 | mirage | Software Engineer, Backend | Union Square, New York City | posted: 2026-12-07
 
 - [ ] https://jobs.lever.co/musixmatch/36fa6d33-47c8-4a2f-9d4f-129c0f02bef8 | musixmatch | AI Engineer | Bologna or Remote | posted: 2026-12-07
+
+- [ ] https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d | notion | Software Engineer, Infrastructure Security | San Francisco, California · New York, New York · New York · United States | posted: 2026-12-07
