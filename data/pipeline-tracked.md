@@ -3099,4 +3099,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://comcast.wd115.myworkdayjobs.com/comcast_careers/job/NY---New-York-1407-Broadway-Floor-12/Big-Data-Engineer_R450194 | Comcast | Big Data Engineer - NYC - Freewheel | NY - New York, 1407 Broadway Floor 12 | posted: 2026-12-07
 - [ ] https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Berkeley-MO/F-15-Mission-Systems-Associate-Software-Engineer_JR2026529225 | Boeing | F-15 Mission Systems Associate Software Engineer | USA - Berkeley, MO | posted: 2026-12-07
 
+- [ ] https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/AI-and-Machine-Learning-Engineer_1209939-2 | Hewlett Packard Enterprise | AI and Machine Learning Performance Engineer | Spring, Texas, United States of America | posted: 2026-12-07
+- [ ] https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Spring-Texas-United-States-of-America/AI-and-Machine-Learning-Engineer_1209939-1 | Hpe | AI and Machine Learning Performance Engineer | Spring, Texas, United States of America | posted: 2026-12-07
+- [ ] https://jobs.smartrecruiters.com/Experian/744000165816579 | Experian | Software and Analytics Solution Specialist | United States, UNITED STATES, United States | posted: 2026-12-07
+
 ## Processed
