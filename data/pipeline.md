@@ -2897,3 +2897,5 @@
 - [ ] https://jobs.lever.co/bhg-inc/b4966374-e612-4346-b07d-f2ad896b9be6 | bhg-inc | Software Engineer | Remote, Florida | posted: 2026-12-07
 
 - [ ] https://jobs.ashbyhq.com/orchard/58cc4c3f-3ef2-4fe3-a81f-160916e67aaa | orchard | Machine Learning Engineer | San Francisco · Seattle · United States | posted: 2026-12-07
+
+- [ ] https://job-boards.greenhouse.io/allenintegratedsolutions/jobs/8227665003 | allenintegratedsolutions | Software Developer III - #955 | Annapolis Junction, Maryland, United States | posted: 2026-12-07
