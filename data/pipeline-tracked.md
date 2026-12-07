@@ -3057,4 +3057,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://blackstone.wd1.myworkdayjobs.com/blackstone_careers/job/New-York/Blackstone-Multi-Asset-Investing--BXMA----AI---Quantitative-Analytics--Associate_46625 | Blackstone | Blackstone Multi-Asset Investing (BXMA) - AI & Quantitative Analytics, Associate | New York
 
+- [ ] https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742 | Vals AI | Platform Engineer (Early Career) | San Francisco | posted: 2026-12-07
+
 ## Processed
