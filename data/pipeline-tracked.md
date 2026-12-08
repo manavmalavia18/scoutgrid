@@ -3196,4 +3196,21 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://mckesson.wd3.myworkdayjobs.com/external_careers/job/USA-TX-Irving/Data-Engineer_JR0153583-1 | McKesson Corporation | Data Engineer | 3 Locations | posted: 2026-12-08
 
+- [ ] https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Machine-Learning-Scientist-II_R-109347-1 | Expedia | Machine Learning Scientist II - Marketplace Health | 2 Locations | posted: 2026-12-08
+- [ ] https://onedigital.wd504.myworkdayjobs.com/onedigital/job/Chicago-Willis-Tower/Growth-and-Analytics-Associate---Chicago--IL_R9762 | Onedigital | Growth and Analytics Associate - Chicago, IL | Chicago (Willis Tower) | posted: 2026-12-08
+- [ ] https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-II_R-97292 | Nike | Software Engineer II | Beaverton, Oregon | posted: 2026-12-08
+- [ ] https://jobs.smartrecruiters.com/solidigm/744000166052779 | Solidigm | Full-Stack Software Engineer, Web Applications | Longmont, United States | posted: 2026-12-08
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4540911009 | GRVTY | Software Engineer - Mid Level | Denver, CO; Sterling, Virginia, United States | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/generalist/ada3a2c2-69f6-4e9e-a787-5ec9d9afb233 | Generalist AI | Software Engineer, Simulation Infrastructure | San Francisco Bay Area (San Mateo) | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/generalist/cf400821-47b3-48a5-b128-a3d27f10b614 | Generalist AI | Software Engineer, ML Data Infrastructure | San Francisco Bay Area (San Mateo) | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/Serval/60e9f06a-e473-438d-b8e4-916f5dadc2f5 | Serval | Data Engineer | San Francisco | posted: 2026-12-08
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529 | General Motors | Software Engineer, AV Data Collection - Early Career | Sunnyvale, California, United States of America | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/Convey/0a3b15b0-7e6a-49cf-90a2-89e271a355de | Convey | Software Engineer | Denver, CO · US - Remote · United States | posted: 2026-12-08
+- [ ] https://pwc.wd3.myworkdayjobs.com/us_experienced_careers/job/GA-Atlanta/Cybersecurity--Privacy-and-Forensics---Agentic-AI-Engineer_778723WD | PwC | Cybersecurity, Privacy and Forensics - Agentic AI Engineer | 18 Locations | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/terac/1120d32b-a9f8-402a-b214-d1bcd968a15b | Terac | US Software Engineers: Interview on AI Coding Tools | United States · Remote | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/terac/ecd749d3-9a85-44bb-830a-3d55cf523186 | Terac | Software Engineers: Interview on Product Development Workflows | United States · Remote | posted: 2026-12-08
+- [ ] https://www.fanduel.careers/open-positions?gh_jid=8430228 | FanDuel | Software Engineer | Atlanta, Georgia, United States | posted: 2026-12-08
+- [ ] https://job-boards.greenhouse.io/pathward/jobs/6275418004 | Pathward | Software Engineer I | Remote · Remote · USA | posted: 2026-12-08
+- [ ] https://paypal.wd1.myworkdayjobs.com/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer_R0139261-1 | PayPal | Software Engineer | 2 Locations | posted: 2026-12-07
+
 ## Processed
