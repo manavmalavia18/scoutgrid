@@ -3177,4 +3177,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1 | General Motors | Software Engineer, AV Data Collection | Sunnyvale, California, United States of America | posted: 2026-12-07
 - [ ] https://jobs.ashbyhq.com/plaid/9d0d825c-08be-4460-82f1-ef464029d588 | Plaid | Software Engineer | New York City Office | posted: 2026-12-08
 
+- [ ] https://jobs.smartrecruiters.com/Experian/744000166003629 | Experian | Software Engineer | United States, UNITED STATES, United States | posted: 2026-12-08
+
 ## Processed
