@@ -3231,4 +3231,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/superapp/jobs/8976663002 | SuperApp | Front End Engineer | San Francisco, CA | posted: 2026-12-08
 - [ ] https://nba.wd108.myworkdayjobs.com/nbacareers/job/New-York-USA/Project-Employee--Full-Stack-Engineer---Team-Business-Platforms_JR001102 | National Basketball Association | Project Employee, Full Stack Engineer - Team Business Platforms | New York, USA | posted: 2026-12-08
 
+- [ ] https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/Grand-Rapids-MI-United-States/SQL-Software-Engineer_JR-0098688-1 | KION Group | SQL Software Engineer | 4 Locations | posted: 2026-12-08
+
 ## Processed
