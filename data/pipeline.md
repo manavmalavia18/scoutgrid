@@ -2909,3 +2909,5 @@
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8208526003 | affirm | Software Engineer I, Backend (Edge Traffic) | Remote Canada | posted: 2026-12-07
 
 - [ ] https://jobs.ashbyhq.com/creditgenie/0336e012-d51b-49a8-a1ee-d124fa4e3fdd | creditgenie | Data Platform Engineer | Plymouth Meeting, PA · Philadelphia, PA · Philadelphia · United States · Toronto, ON · Canada · New York, NY · New York | posted: 2026-12-07
+
+- [ ] https://jobs.ashbyhq.com/oneapp/742e70aa-84ff-44e0-b1a2-54a1d8cc68fe | oneapp | Software Engineer, Servicing Engineering | United States (Remote) | posted: 2026-12-08
