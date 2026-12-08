@@ -1543,4 +1543,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/AI-Engineer-5--AI-Foundations-_R1007059 | capitalone | AI Engineer 5 (AI Foundations) | 3 Locations | posted: 2026-12-07
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/San-Francisco-CA/Full-Stack-Engineer-4_R1007050-1 | capitalone | Full Stack Engineer 4 | San Francisco, CA | posted: 2026-12-07
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/AI-Engineer-4--AI-Foundations--Agentic-Systems-and-Personalization-_R1007157 | capitalone | AI Engineer 4 (AI Foundations, Agentic Systems and Personalization) | 4 Locations | posted: 2026-12-08
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/AI-Engineer-5--AI-Foundations--Agentic-Systems-and-Personalization-_R1007158-1 | capitalone | AI Engineer 5 (AI Foundations, Agentic Systems and Personalization) | 4 Locations | posted: 2026-12-08
+
 ## Processed
