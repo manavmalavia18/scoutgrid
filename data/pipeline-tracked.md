@@ -3144,4 +3144,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/New-York-NY/Associate--Liquid-Credit-Portfolio-Analytics---Reporting--PFS---New-York_R265407 | BlackRock | Associate, Liquid Credit Portfolio Analytics & Reporting, PFS - New York | New York, NY | posted: 2026-12-08
 - [ ] https://visa.wd5.myworkdayjobs.com/visa/job/US---Atlanta-GA/Analyst--Visa-Consulting-and-Analytics_REF091334W | Visa | Analyst; Visa Consulting and Analytics | US - Atlanta, GA | posted: 2026-12-08
 
+- [ ] https://roche.wd3.myworkdayjobs.com/roche-ext/job/Boston/Software-Development-Engineer-II_202612-131457-1 | Roche | Software Development Engineer II | Boston | posted: 2026-12-08
+- [ ] https://invenergyllc.wd1.myworkdayjobs.com/invenergyllc/job/Chicago-IL/Associate--Commercial-Analytics_R11792-1 | Invenergy | Associate, Commercial Analytics | Chicago, IL | posted: 2026-12-08
+- [ ] https://languageline.wd5.myworkdayjobs.com/lls_careers/job/US-Remote/Applied-AI-Engineer_R13592 | LanguageLine Solutions | Applied AI Engineer | US Remote | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/Pelico/1216eed7-3f95-4dba-afe5-b1e60f8269a2 | Pelico | DevOps Engineer | US: Miami, Austin, or Boston | posted: 2026-12-07
+
 ## Processed
