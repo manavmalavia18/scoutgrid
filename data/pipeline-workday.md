@@ -1546,4 +1546,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/AI-Engineer-4--AI-Foundations--Agentic-Systems-and-Personalization-_R1007157 | capitalone | AI Engineer 4 (AI Foundations, Agentic Systems and Personalization) | 4 Locations | posted: 2026-12-08
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/AI-Engineer-5--AI-Foundations--Agentic-Systems-and-Personalization-_R1007158-1 | capitalone | AI Engineer 5 (AI Foundations, Agentic Systems and Personalization) | 4 Locations | posted: 2026-12-08
 
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Milford-Michigan-United-States-of-America/Software-Engineer_JR-202625346 | generalmotors | Software Engineer | Milford, Michigan, United States of America | posted: 2026-12-07
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529 | generalmotors | Software Engineer, AV Data Collection - Early Career | Sunnyvale, California, United States of America | posted: 2026-12-07
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1 | generalmotors | Software Engineer, AV Data Collection | Sunnyvale, California, United States of America | posted: 2026-12-07
+
 ## Processed
