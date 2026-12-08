@@ -32778,6 +32778,31 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Agero, Inc."
+    careers_url: https://job-boards.greenhouse.io/agero
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 19 live jobs confirmed)
+  - name: "Awetomaton Ltd"
+    careers_url: https://job-boards.greenhouse.io/awetomaton
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 12 live jobs confirmed)
+  - name: "Forward"
+    careers_url: https://job-boards.greenhouse.io/forward
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 2 live jobs confirmed)
+  - name: "FullStack"
+    careers_url: https://jobs.ashbyhq.com/fullstack
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 4 live jobs confirmed)
+  - name: "Perpay Inc."
+    careers_url: https://job-boards.greenhouse.io/perpay
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 14 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
