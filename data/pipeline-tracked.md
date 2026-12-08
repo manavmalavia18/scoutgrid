@@ -3149,4 +3149,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://languageline.wd5.myworkdayjobs.com/lls_careers/job/US-Remote/Applied-AI-Engineer_R13592 | LanguageLine Solutions | Applied AI Engineer | US Remote | posted: 2026-12-08
 - [ ] https://jobs.ashbyhq.com/Pelico/1216eed7-3f95-4dba-afe5-b1e60f8269a2 | Pelico | DevOps Engineer | US: Miami, Austin, or Boston | posted: 2026-12-07
 
+- [ ] https://jobs.ashbyhq.com/suno/f2f03ea8-18e1-460a-acae-4390ebe51771 | Suno | Machine Learning Scientist | Boston · San Francisco · United States | posted: 2026-12-08
+
 ## Processed
