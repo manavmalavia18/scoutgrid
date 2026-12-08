@@ -2913,3 +2913,6 @@
 - [ ] https://jobs.ashbyhq.com/oneapp/742e70aa-84ff-44e0-b1a2-54a1d8cc68fe | oneapp | Software Engineer, Servicing Engineering | United States (Remote) | posted: 2026-12-08
 
 - [ ] https://jobs.ashbyhq.com/plaid/9d0d825c-08be-4460-82f1-ef464029d588 | plaid | Software Engineer | New York City Office | posted: 2026-12-08
+
+- [ ] https://jobs.ashbyhq.com/Convey/0a3b15b0-7e6a-49cf-90a2-89e271a355de | convey | Software Engineer | Denver, CO · US - Remote · United States | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/terac/1120d32b-a9f8-402a-b214-d1bcd968a15b | terac | US Software Engineers: Interview on AI Coding Tools | United States · Remote | posted: 2026-12-08
