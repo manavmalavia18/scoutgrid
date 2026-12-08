@@ -3156,4 +3156,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Spring-2027-Co-op--People-Research-and-Analytics--Human-Resources_REQ-31103-1 | Vertex Pharmaceuticals | Spring 2027 Co-op, People Research and Analytics, Human Resources | Boston, MA
 - [ ] https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Scientist--High-Throughput-Screening-and-Analytics_REQ-30671 | Vertex Pharmaceuticals | Scientist, High-Throughput Screening and Analytics | Boston, MA | posted: 2026-11-20
 
+- [ ] https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/requisitions/preview/305884 | Uber | Machine Learning Engineer I - Semantics, AV Labs | Sunnyvale, CA, United States | posted: 2026-12-08
+- [ ] https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/requisitions/preview/305890 | Uber | Software Engineer I - AV Labs - Platform | Sunnyvale, CA, United States | posted: 2026-12-08
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210813626 | JPMorgan Chase | Modeling Analytics \[Multiple Positions Available\] | Wilmington, DE, United States | posted: 2026-12-08
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017301756 | City of New York | CRM & Power Platform Data Engineer | New York City, NY, United States | posted: 2026-12-08
+- [ ] https://roche.wd3.myworkdayjobs.com/rog_conf/job/South-San-Francisco/XMLNAME-88-50100015-Machine-Learning-Engineer_202612-131544 | Roche | 88-50100015 Machine Learning Engineer | South San Francisco | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24 | Machina Cognita Technologies | Junior Software Engineer | Northern Virginia | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/oneapp/742e70aa-84ff-44e0-b1a2-54a1d8cc68fe | OnePay | Software Engineer, Servicing Engineering | United States (Remote) | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/pilot-fiber/33f07ddf-aad5-4de3-9a7a-c7de78b33064 | Pilot Fiber | Platform Engineer | New York, NY | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/tamarindbio/6ceb7764-ddac-476f-8135-9175041dba5e | Tamarind Bio | Software Engineer | San Francisco | posted: 2026-12-07
+- [ ] https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003 | DHI Group | Associate Software Engineer | Denver, CO; Des Moines, IA; Field | posted: 2026-12-07
+- [ ] https://job-boards.greenhouse.io/simplextrading/jobs/5503552008 | Simplex Trading | Software Engineer | Chicago | posted: 2026-12-07
+
 ## Processed
