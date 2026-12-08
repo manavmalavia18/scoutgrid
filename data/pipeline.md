@@ -2920,3 +2920,5 @@
 - [ ] https://jobs.ashbyhq.com/verisoul/c36e02b6-888f-4706-9923-71eb59e8e769 | verisoul | Software Engineer, Device & Network Fingerprinting | Austin | posted: 2026-12-08
 - [ ] https://jobs.ashbyhq.com/terac/ecd749d3-9a85-44bb-830a-3d55cf523186 | terac | Software Engineers: Interview on Product Development Workflows | United States · Remote | posted: 2026-12-08
 - [ ] https://job-boards.greenhouse.io/blinkhealth/jobs/8976743002 | blinkhealth | IT SRE, Partner AI Tooling | New York, NY; Pittsburgh, PA; San Francisco, CA; Seattle, WA | posted: 2026-12-08
+
+- [ ] https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452 | zoox | Software Engineer - Perception Metrics Platform | Foster City, CA; Boston, MA; Seattle, WA | posted: 2026-12-07
