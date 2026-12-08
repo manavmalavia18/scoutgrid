@@ -3168,4 +3168,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003 | DHI Group | Associate Software Engineer | Denver, CO; Des Moines, IA; Field | posted: 2026-12-07
 - [ ] https://job-boards.greenhouse.io/simplextrading/jobs/5503552008 | Simplex Trading | Software Engineer | Chicago | posted: 2026-12-07
 
+- [ ] https://pwc.wd3.myworkdayjobs.com/us_entry_level_careers/job/NY-New-York/New-York---Tax-LLM---Associate---Summer-Fall-2027_5292672EIB-1 | PwC | New York - Tax LLM - Associate - Summer/Fall 2027 | NY-New York | posted: 2026-12-07
+- [ ] https://pwc.wd3.myworkdayjobs.com/us_entry_level_careers/job/CA-San-Francisco/San-Francisco---Tax-LLM---Associate---Summer-Fall-2027_5292689EIB-1 | PwC | San Francisco - Tax LLM - Associate - Summer/Fall 2027 | CA-San Francisco | posted: 2026-12-07
+- [ ] https://pwc.wd3.myworkdayjobs.com/us_entry_level_careers/job/DC-Washington/Washington-DC---Tax-LLM---Associate---Summer-Fall-2027_52926104EIB-1 | PwC | Washington DC - Tax LLM - Associate - Summer/Fall 2027 | DC-Washington | posted: 2026-12-07
+- [ ] https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-II-for-Information-Services_R0013522 | Liberty University | Software Developer II for Information Services | Remote Location | posted: 2026-12-07
+
 ## Processed
