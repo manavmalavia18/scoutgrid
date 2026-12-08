@@ -3194,4 +3194,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---Remote-Any-location/Microsoft-Copilot---AI-Platform-Engineer_46400 | Guidehouse | Microsoft Copilot & AI Platform Engineer | US - Remote (Any location) | posted: 2026-12-08
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-San-Diego/Software-Engineer---Integration-and-Test_R10253090-1 | Northrop Grumman | Software Engineer - Integration and Test | United States-California-San Diego | posted: 2026-12-08
 
+- [ ] https://mckesson.wd3.myworkdayjobs.com/external_careers/job/USA-TX-Irving/Data-Engineer_JR0153583-1 | McKesson Corporation | Data Engineer | 3 Locations | posted: 2026-12-08
+
 ## Processed
