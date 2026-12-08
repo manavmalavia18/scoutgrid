@@ -2491,4 +2491,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/oneapp/742e70aa-84ff-44e0-b1a2-54a1d8cc68fe | oneapp | Software Engineer, Servicing Engineering | United States (Remote) | posted: 2026-12-08
 - [ ] https://jobs.ashbyhq.com/creditgenie/0336e012-d51b-49a8-a1ee-d124fa4e3fdd | creditgenie | Data Platform Engineer | Plymouth Meeting, PA · Philadelphia, PA · Philadelphia · United States · Toronto, ON · Canada · New York, NY · New York | posted: 2026-12-07
 
+- [ ] https://jobs.lever.co/provectus/02c52b79-5407-49d7-9b48-04971ba647fb | provectus | AI Engineer | New York; New Jersey; Connecticut; Pennsylvania | posted: 2026-12-02
+
 ## Processed
