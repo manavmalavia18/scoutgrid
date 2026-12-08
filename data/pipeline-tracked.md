@@ -3151,4 +3151,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/suno/f2f03ea8-18e1-460a-acae-4390ebe51771 | Suno | Machine Learning Scientist | Boston · San Francisco · United States | posted: 2026-12-08
 
+- [ ] https://jobs.ashbyhq.com/baba/a9fb1a9c-88c6-4c39-903f-37dc19696018 | Baba | Software Engineer | New York | posted: 2026-12-07
+- [ ] https://vumc.wd1.myworkdayjobs.com/vumccareers/job/Remote---Tennessee-LOC12700/Workday-HCM-Business-Intelligence-Analyst--Remote-Available-_R-70655-1 | Vanderbilt University Medical Center | Workday HCM Business Intelligence Analyst (Remote Available) | 21 Locations
+- [ ] https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Spring-2027-Co-op--People-Research-and-Analytics--Human-Resources_REQ-31103-1 | Vertex Pharmaceuticals | Spring 2027 Co-op, People Research and Analytics, Human Resources | Boston, MA
+- [ ] https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Scientist--High-Throughput-Screening-and-Analytics_REQ-30671 | Vertex Pharmaceuticals | Scientist, High-Throughput Screening and Analytics | Boston, MA | posted: 2026-11-20
+
 ## Processed
