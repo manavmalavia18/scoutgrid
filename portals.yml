@@ -32708,6 +32708,76 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from hiringcafe
+  - name: "1Five"
+    careers_url: https://jobs.ashbyhq.com/1five
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Machina Cognita Technologies"
+    careers_url: https://jobs.ashbyhq.com/machinacognita
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe, jobright
+  - name: "OnePay"
+    careers_url: https://jobs.ashbyhq.com/oneapp
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe, jobright
+  - name: "Pilot Fiber"
+    careers_url: https://jobs.ashbyhq.com/pilot-fiber
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe, jobright
+  - name: "Tamarind Bio"
+    careers_url: https://jobs.ashbyhq.com/tamarindbio
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe, jobright
+  - name: "Smartsheet"
+    careers_url: https://job-boards.greenhouse.io/smartsheetjobads
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "CesiumAstro"
+    careers_url: https://jobs.lever.co/CesiumAstro
+    provider: lever
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Benchmark Education Company"
+    careers_url: https://benchmarkeducation.wd501.myworkdayjobs.com/ext
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Bio-Techne"
+    careers_url: https://biotechne.wd5.myworkdayjobs.com/biotechne
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Liberty University"
+    careers_url: https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Montefiore Einstein Technology"
+    careers_url: https://montefiore.wd12.myworkdayjobs.com/MMC
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Mueller Water Products"
+    careers_url: https://muellerwaterproducts.wd5.myworkdayjobs.com/mueller
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Progress Residential"
+    careers_url: https://pretiumenterpriseservices.wd1.myworkdayjobs.com/PR
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Elsevier"
+    careers_url: https://relx.wd3.myworkdayjobs.com/ElsevierJobs
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
