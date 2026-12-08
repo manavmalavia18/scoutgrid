@@ -3138,4 +3138,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Berkeley-MO/Experience-Site-Reliability-Technical-Analyst_JR2026531245-1 | Boeing | Experience Site Reliability Technical Analyst | USA - Berkeley, MO | posted: 2026-12-07
 - [ ] https://deluxe.wd5.myworkdayjobs.com/usa_can/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD | Deluxe | Data Engineer - Associate | Atlanta, GA, USA | posted: 2026-12-07
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210807979 | JPMorgan Chase | Migration Data Analytics Associate | Tampa, FL, United States | posted: 2026-12-07
+- [ ] https://mckesson.wd3.myworkdayjobs.com/external_careers/job/USA-VA-Richmond/Finance-Business-Intelligence-Analyst_JR0158606-1 | McKesson Corporation | Finance Business Intelligence Analyst | USA, VA, Richmond | posted: 2026-12-08
+- [ ] https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/New-York-NY/Business-Intelligence-Developer-Business-Analyst---PFS_R265901 | BlackRock | Associate, Business Intelligence Developer/Business Analyst - PFS | New York, NY | posted: 2026-12-08
+- [ ] https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/New-York-NY/Associate--Liquid-Credit-Portfolio-Analytics---Reporting--PFS---New-York_R265407 | BlackRock | Associate, Liquid Credit Portfolio Analytics & Reporting, PFS - New York | New York, NY | posted: 2026-12-08
+- [ ] https://visa.wd5.myworkdayjobs.com/visa/job/US---Atlanta-GA/Analyst--Visa-Consulting-and-Analytics_REF091334W | Visa | Analyst; Visa Consulting and Analytics | US - Atlanta, GA | posted: 2026-12-08
+
 ## Processed
