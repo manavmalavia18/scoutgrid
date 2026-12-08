@@ -3181,4 +3181,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210814584 | JPMorgan Chase | Software Engineer III - AI/ML/Databricks/Python | GA, United States | posted: 2026-12-08
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210767173 | JPMorgan Chase | Software Engineer III - Glue/Python/Pyspark | Columbus, OH, United States | posted: 2026-12-08
+- [ ] https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-Three-Nationwide-Plaza/Consultant--Software-Engineer---Java-and-Angular_101608 | Nationwide | Consultant, Software Engineer - Java and Angular | Ohio Columbus Three Nationwide Plaza
+- [ ] https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Consultant--Software-Engineer--E-Risk-Services---Rockaway--NJ-_101637 | Nationwide | Consultant, Software Engineer (E-Risk Services - Rockaway, NJ) | New Jersey Rockaway 100 Enterprise Drive
+- [ ] https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6278465004 | Horace Mann Educators Corporation | Software Engineer I | Remote · Remote - IL · Springfield Office | posted: 2026-12-08
+- [ ] https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Software-Engineer--Spectacles-Full-Stack--Level-5_R0047717-1 | Snap Inc. | Software Engineer, Spectacles Full Stack, Level 5 | 2 Locations | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/harmonic-security-inc/3320adf9-9b18-43d4-b379-7798358b20b9 | Harmonic Security | AI Platform Engineer | London, England - Hybrid · London, England - Remote · London · United Kingdom | posted: 2026-12-08
+- [ ] https://finastra.wd3.myworkdayjobs.com/finc/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595 | Finastra | Associate AI Engineer | Atlanta | posted: 2026-12-08
+
 ## Processed
