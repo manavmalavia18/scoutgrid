@@ -1,18 +1,23 @@
 {
-  "at": "2026-12-08T03:01:55.949Z",
-  "exitCode": 0,
-  "elapsedSec": 14,
-  "newMatches": 322,
-  "advertised": 0,
-  "pagesFetched": 11,
+  "at": "2026-12-08T03:31:31.760Z",
+  "exitCode": 1,
+  "reason": "all_queries_failed",
   "mode": "hiringcafe-saved-search",
-  "query": "data analyst | data scientist | etl developer | power bi developer | database administrator | business intelligence engineer | business intelligence analyst | analytics engineer | ai ml engineer | data warehouse engineer | product analyst",
-  "hours": 96,
-  "truncated": false,
-  "transport": "patchright",
-  "queriesSkipped": 1,
-  "reusedFromOtherTrack": {
-    "source": "/Users/manavmalavia/actions-runner-scoutgrid/_work/scoutgrid/scoutgrid/data/hiringcafe-feed.json",
-    "jobsReused": 44
+  "queriesTotal": 11,
+  "queriesSkipped": 11,
+  "pagesFetched": 0,
+  "newMatches": 0,
+  "firstBlockedResponse": {
+    "at": "2026-12-08T03:31:28.740Z",
+    "status": 429,
+    "classification": "unknown",
+    "workflowRunId": "47979339377",
+    "headers": {
+      "cf-mitigated": "challenge",
+      "cf-ray": "a668b2887b83900b-BOS",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Tue, 08 Dec 2026 03:31:28 GMT",
+      "server": "cloudflare"
+    }
   }
 }
