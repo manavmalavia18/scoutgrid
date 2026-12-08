@@ -3179,4 +3179,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.smartrecruiters.com/Experian/744000166003629 | Experian | Software Engineer | United States, UNITED STATES, United States | posted: 2026-12-08
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210814584 | JPMorgan Chase | Software Engineer III - AI/ML/Databricks/Python | GA, United States | posted: 2026-12-08
+
 ## Processed
