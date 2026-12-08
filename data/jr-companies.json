@@ -1,12 +1,19 @@
 {
-  "fetchedAt": "2026-12-08T01:14:08.621Z",
+  "fetchedAt": "2026-12-08T01:35:06.537Z",
   "scrapedAt": "2026-12-07T15:18:50.140645+00:00",
   "source": [
     "jobright-cache",
     "hiringcafe"
   ],
-  "companyCount": 293,
+  "companyCount": 318,
   "companies": [
+    {
+      "company": "1Five",
+      "ats": "ashby",
+      "board": "1five",
+      "key": "ashby:1five",
+      "url": "https://jobs.ashbyhq.com/1five/a883fc78-1817-4003-b8e4-5e713ea6180b"
+    },
     {
       "company": "Abridge",
       "ats": "ashby",
@@ -281,11 +288,32 @@
       "url": "https://jobs.ashbyhq.com/baseten/fc6e5f2e-eb2d-4a6c-8a51-8422e8662bde/application"
     },
     {
+      "company": "Benchmark Education Company",
+      "ats": "workday",
+      "board": "ext",
+      "key": "workday:benchmarkeducation.wd501.myworkdayjobs.com/ext",
+      "url": "https://benchmarkeducation.wd501.myworkdayjobs.com/ext"
+    },
+    {
       "company": "BHG Financial",
       "ats": "lever",
       "board": "bhg-inc",
       "key": "lever:bhg-inc",
       "url": "https://jobs.lever.co/bhg-inc/b41f1c59-1ddb-48d2-a15e-232324535615"
+    },
+    {
+      "company": "Bio-Techne",
+      "ats": "workday",
+      "board": "biotechne",
+      "key": "workday:biotechne.wd5.myworkdayjobs.com/biotechne",
+      "url": "https://biotechne.wd5.myworkdayjobs.com/biotechne"
+    },
+    {
+      "company": "Bloomberg Industry Group",
+      "ats": "workday",
+      "board": "bloombergindustrygroup_external_career_site",
+      "key": "workday:bloomberg.wd1.myworkdayjobs.com/bloombergindustrygroup_external_career_site",
+      "url": "https://bloomberg.wd1.myworkdayjobs.com/bloombergindustrygroup_external_career_site"
     },
     {
       "company": "Blue Origin",
@@ -300,6 +328,13 @@
       "board": "",
       "key": "greenhouse-id:1917547",
       "url": "https://blythedevelopment.isolvedhire.com/jobs/1917547"
+    },
+    {
+      "company": "Boston Dynamics",
+      "ats": "workday",
+      "board": "boston_dynamics",
+      "key": "workday:bostondynamics.wd1.myworkdayjobs.com/boston_dynamics",
+      "url": "https://bostondynamics.wd1.myworkdayjobs.com/boston_dynamics"
     },
     {
       "company": "Braze",
@@ -384,6 +419,20 @@
       "board": "",
       "key": "greenhouse-id:129901",
       "url": "https://career-schwab.icims.com/jobs/129901/java-developer/job?in_iframe=1"
+    },
+    {
+      "company": "Charles Schwab",
+      "ats": "greenhouse",
+      "board": "",
+      "key": "greenhouse-id:133380",
+      "url": "https://career-schwab.icims.com/jobs/133380/full-stack-.net-angular-developer/job?in_iframe=1"
+    },
+    {
+      "company": "Charles Schwab",
+      "ats": "greenhouse",
+      "board": "",
+      "key": "greenhouse-id:129453",
+      "url": "https://career-schwab.icims.com/jobs/129453/.net-full-stack-developer/job?in_iframe=1"
     },
     {
       "company": "Chime",
@@ -624,11 +673,25 @@
       "url": "https://relx.wd3.myworkdayjobs.com/elsevierjobs"
     },
     {
+      "company": "Envera",
+      "ats": "greenhouse",
+      "board": "",
+      "key": "greenhouse-id:1918233",
+      "url": "https://enverasystems.isolvedhire.com/jobs/1918233"
+    },
+    {
       "company": "EvenUp",
       "ats": "ashby",
       "board": "evenup",
       "key": "ashby:evenup",
       "url": "https://jobs.ashbyhq.com/evenup/affdd14d-7563-49c4-8a78-dce44daf5c37/application"
+    },
+    {
+      "company": "Everfox",
+      "ats": "workday",
+      "board": "external-careers2",
+      "key": "workday:evergreenix.wd1.myworkdayjobs.com/external-careers2",
+      "url": "https://evergreenix.wd1.myworkdayjobs.com/external-careers2"
     },
     {
       "company": "Everpure",
@@ -657,6 +720,13 @@
       "board": "fxf_external_career_site",
       "key": "workday:freight.wd108.myworkdayjobs.com/fxf_external_career_site",
       "url": "https://freight.wd108.myworkdayjobs.com/fxf_external_career_site"
+    },
+    {
+      "company": "Fidelity Investments",
+      "ats": "workday",
+      "board": "targeted",
+      "key": "workday:fmr.wd1.myworkdayjobs.com/targeted",
+      "url": "https://fmr.wd1.myworkdayjobs.com/targeted"
     },
     {
       "company": "Fidelity Investments",
@@ -894,7 +964,7 @@
       "ats": "greenhouse",
       "board": "en",
       "key": "greenhouse:en",
-      "url": "https://careers.intuitive.com/en/jobs/744000165808463/JOB220732/mechanical-engineer/"
+      "url": "https://careers.intuitive.com/en/jobs/744000165830379/JOB223277/computer-vision-engineering-intern/"
     },
     {
       "company": "Invesco",
@@ -902,6 +972,13 @@
       "board": "ivz",
       "key": "workday:invesco.wd1.myworkdayjobs.com/ivz",
       "url": "https://invesco.wd1.myworkdayjobs.com/ivz"
+    },
+    {
+      "company": "Iowa State University",
+      "ats": "workday",
+      "board": "iowastatejobs",
+      "key": "workday:isu.wd1.myworkdayjobs.com/iowastatejobs",
+      "url": "https://isu.wd1.myworkdayjobs.com/iowastatejobs"
     },
     {
       "company": "IRCA Group",
@@ -967,6 +1044,13 @@
       "url": "https://languageline.wd5.myworkdayjobs.com/lls_careers"
     },
     {
+      "company": "Lanteris Space Systems",
+      "ats": "workday",
+      "board": "lanterisspace",
+      "key": "workday:intuitivemachines.wd115.myworkdayjobs.com/lanterisspace",
+      "url": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace"
+    },
+    {
       "company": "Leidos",
       "ats": "greenhouse",
       "board": "",
@@ -1000,6 +1084,13 @@
       "board": "",
       "key": "greenhouse-id:261689",
       "url": "https://campus-libertymutual.icims.com/jobs/261689/property-risk-engineering-internship---summer-2027/job?in_iframe=1"
+    },
+    {
+      "company": "Liberty University",
+      "ats": "workday",
+      "board": "lu_job_board_staff",
+      "key": "workday:liberty.wd5.myworkdayjobs.com/lu_job_board_staff",
+      "url": "https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff"
     },
     {
       "company": "Life Time",
@@ -1049,6 +1140,13 @@
       "board": "machindustries",
       "key": "greenhouse:machindustries",
       "url": "https://job-boards.greenhouse.io/machindustries/jobs/4536752009"
+    },
+    {
+      "company": "Machina Cognita Technologies",
+      "ats": "ashby",
+      "board": "machinacognita",
+      "key": "ashby:machinacognita",
+      "url": "https://jobs.ashbyhq.com/machinacognita/731cc93c-855f-4063-8aaa-ac25d3a0d12d"
     },
     {
       "company": "Magna International",
@@ -1105,6 +1203,13 @@
       "board": "mercor",
       "key": "ashby:mercor",
       "url": "https://jobs.ashbyhq.com/mercor/3750ee8a-64d1-46ac-b4f9-6a823f949034/application"
+    },
+    {
+      "company": "Method Security",
+      "ats": "ashby",
+      "board": "method.security",
+      "key": "ashby:method.security",
+      "url": "https://jobs.ashbyhq.com/method.security/6bfa7aeb-f812-48d9-aa98-2198b7c5fcbd"
     },
     {
       "company": "Metropolitan Transportation Authority",
@@ -1177,6 +1282,13 @@
       "url": "https://msd.wd5.myworkdayjobs.com/searchjobs"
     },
     {
+      "company": "Mueller Water Products",
+      "ats": "workday",
+      "board": "mueller",
+      "key": "workday:muellerwaterproducts.wd5.myworkdayjobs.com/mueller",
+      "url": "https://muellerwaterproducts.wd5.myworkdayjobs.com/mueller"
+    },
+    {
       "company": "Multiply Labs",
       "ats": "lever",
       "board": "multiplylabs",
@@ -1188,7 +1300,7 @@
       "ats": "greenhouse",
       "board": "nasdaq",
       "key": "greenhouse:nasdaq",
-      "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4536263009"
+      "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4537617009"
     },
     {
       "company": "National Indemnity Company",
@@ -1289,6 +1401,13 @@
       "url": "https://cms.officeally.com/company/job-listing?gh_jid=4537498009"
     },
     {
+      "company": "OnePay",
+      "ats": "ashby",
+      "board": "oneapp",
+      "key": "ashby:oneapp",
+      "url": "https://jobs.ashbyhq.com/oneapp/742e70aa-84ff-44e0-b1a2-54a1d8cc68fe"
+    },
+    {
       "company": "OpenAI",
       "ats": "ashby",
       "board": "openai",
@@ -1335,7 +1454,7 @@
       "ats": "ashby",
       "board": "parspec",
       "key": "ashby:parspec",
-      "url": "https://jobs.ashbyhq.com/parspec/e9838c57-5d46-4b98-a813-242e02c0e66b"
+      "url": "https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244"
     },
     {
       "company": "Partnerize",
@@ -1392,6 +1511,13 @@
       "board": "Perplexity",
       "key": "ashby:perplexity",
       "url": "https://jobs.ashbyhq.com/Perplexity/aafb1cde-3545-4c6f-ac57-6a8d462199c3"
+    },
+    {
+      "company": "Pilot Fiber",
+      "ats": "ashby",
+      "board": "pilot-fiber",
+      "key": "ashby:pilot-fiber",
+      "url": "https://jobs.ashbyhq.com/pilot-fiber/fa644ae8-2511-4aeb-b360-05e792d1d614"
     },
     {
       "company": "Pinterest",
@@ -1534,6 +1660,13 @@
       "url": "https://jobs.ashbyhq.com/REGENT/32a1e224-6030-4cd6-943c-297f4181202e"
     },
     {
+      "company": "Relativity",
+      "ats": "workday",
+      "board": "external_career_site",
+      "key": "workday:kcura.wd1.myworkdayjobs.com/external_career_site",
+      "url": "https://kcura.wd1.myworkdayjobs.com/external_career_site"
+    },
+    {
       "company": "RELEX Solutions",
       "ats": "greenhouse",
       "board": "",
@@ -1545,7 +1678,7 @@
       "ats": "ashby",
       "board": "reliable-robotics",
       "key": "ashby:reliable-robotics",
-      "url": "https://jobs.ashbyhq.com/reliable-robotics/d8f86355-ce0d-4c6b-9b3f-57339589cf9a"
+      "url": "https://jobs.ashbyhq.com/reliable-robotics/6ee373f1-0118-440e-9c63-05b4fe433d89"
     },
     {
       "company": "Rescale",
@@ -1681,6 +1814,13 @@
       "url": "https://jobs.ashbyhq.com/skydio/50f20574-661f-44d6-8b5f-8b442dd23b38"
     },
     {
+      "company": "Smartsheet",
+      "ats": "greenhouse",
+      "board": "smartsheetjobads",
+      "key": "greenhouse:smartsheetjobads",
+      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"
+    },
+    {
       "company": "Smithfield Foods",
       "ats": "workday",
       "board": "careers",
@@ -1713,7 +1853,7 @@
       "ats": "greenhouse",
       "board": "spacex",
       "key": "greenhouse:spacex",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8974631002?gh_jid=8974631002"
+      "url": "https://boards.greenhouse.io/spacex/jobs/8975263002?gh_jid=8975263002"
     },
     {
       "company": "SpaceX Super Intelligence",
@@ -1721,6 +1861,13 @@
       "board": "xai",
       "key": "greenhouse:xai",
       "url": "https://job-boards.greenhouse.io/embed/job_app?for=xai&token=5271634007"
+    },
+    {
+      "company": "Stand",
+      "ats": "ashby",
+      "board": "StandInsurance",
+      "key": "ashby:standinsurance",
+      "url": "https://jobs.ashbyhq.com/StandInsurance/eefe6ade-b3f1-4384-9e88-c517b312639e"
     },
     {
       "company": "Starburst",
@@ -1821,6 +1968,13 @@
       "url": "https://takeda.wd502.myworkdayjobs.com/external"
     },
     {
+      "company": "Tamarind Bio",
+      "ats": "ashby",
+      "board": "tamarindbio",
+      "key": "ashby:tamarindbio",
+      "url": "https://jobs.ashbyhq.com/tamarindbio/6ceb7764-ddac-476f-8135-9175041dba5e"
+    },
+    {
       "company": "Tata Consultancy Services",
       "ats": "greenhouse",
       "board": "en-us",
@@ -1882,6 +2036,13 @@
       "board": "",
       "key": "greenhouse-id:8167216",
       "url": "https://careers.toasttab.com/jobs?gh_jid=8167216"
+    },
+    {
+      "company": "Tokyo Electron",
+      "ats": "workday",
+      "board": "tel-careers",
+      "key": "workday:tel.wd3.myworkdayjobs.com/tel-careers",
+      "url": "https://tel.wd3.myworkdayjobs.com/tel-careers"
     },
     {
       "company": "Trane Technologies",
@@ -2008,6 +2169,20 @@
       "board": "external",
       "key": "workday:wgu.wd5.myworkdayjobs.com/external",
       "url": "https://wgu.wd5.myworkdayjobs.com/external"
+    },
+    {
+      "company": "Whop",
+      "ats": "ashby",
+      "board": "whop",
+      "key": "ashby:whop",
+      "url": "https://jobs.ashbyhq.com/whop/b8290466-edfd-4fdf-951c-161c1c94290b"
+    },
+    {
+      "company": "Wilson & Company",
+      "ats": "workday",
+      "board": "careers",
+      "key": "workday:wilsonco.wd5.myworkdayjobs.com/careers",
+      "url": "https://wilsonco.wd5.myworkdayjobs.com/careers"
     },
     {
       "company": "Wolfspeed",
