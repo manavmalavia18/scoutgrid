@@ -2488,4 +2488,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/fluidstack/cfe88c41-c069-49b3-81be-3a7cc9141e58 | fluidstack | Machine Learning Engineer | Austin, TX · New York, NY · New York · United States · San Francisco, CA · San Francsisco · US | posted: 2026-12-07
 - [ ] https://jobs.lever.co/agile-defense/0c06216a-c9f8-49c4-928d-6931cbbfd04e | agile-defense | Software Engineer III | Remote | posted: 2026-12-07
 
+- [ ] https://jobs.ashbyhq.com/oneapp/742e70aa-84ff-44e0-b1a2-54a1d8cc68fe | oneapp | Software Engineer, Servicing Engineering | United States (Remote) | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/creditgenie/0336e012-d51b-49a8-a1ee-d124fa4e3fdd | creditgenie | Data Platform Engineer | Plymouth Meeting, PA · Philadelphia, PA · Philadelphia · United States · Toronto, ON · Canada · New York, NY · New York | posted: 2026-12-07
+
 ## Processed
