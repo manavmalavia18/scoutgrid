@@ -3233,4 +3233,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/Grand-Rapids-MI-United-States/SQL-Software-Engineer_JR-0098688-1 | KION Group | SQL Software Engineer | 4 Locations | posted: 2026-12-08
 
+- [ ] https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-REMOTE/Data-Engineer_01883619-1 | RTX | Data Engineer | 4 Locations | posted: 2026-12-08
+- [ ] https://wk.wd3.myworkdayjobs.com/external/job/USA---Babylon-NY/AI-Software-Engineer_R0060906 | Wolters Kluwer | AI Software Engineer | USA - Babylon, NY | posted: 2026-12-08
+- [ ] https://candescent.wd501.myworkdayjobs.com/hiring/job/US---Georgia---Virtual/AWS-Platform-Engineer_R0002583 | Terafina | AWS Platform Engineer | US - Georgia - Virtual | posted: 2026-12-08
+
 ## Processed
