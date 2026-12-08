@@ -3244,4 +3244,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/old-mission-capital/cf9d4753-5dfd-4fb4-9f1c-54df3acc7203 | Old Mission | Software Engineer - Trading Applications | Chicago, IL | posted: 2026-12-08
 - [ ] https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/USA-NJ---Franklin-Lakes/Data-Analyst-Supply-Chain-Planning_R-561811 | BD | Data Analyst Supply Chain Planning | USA NJ - Franklin Lakes | posted: 2026-12-08
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5317629007?gh_jid=5317629007 | Anduril Industries | Quality Engineer, Analytics | Costa Mesa, California, United States | posted: 2026-12-08
+- [ ] https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/Remote-Ontario/Data-Engineer_R-106688 | EverCommerce | EverPro - Data Engineer | 2 Locations | posted: 2026-12-08
+
 ## Processed
