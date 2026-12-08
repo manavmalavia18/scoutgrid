@@ -2911,3 +2911,5 @@
 - [ ] https://jobs.ashbyhq.com/creditgenie/0336e012-d51b-49a8-a1ee-d124fa4e3fdd | creditgenie | Data Platform Engineer | Plymouth Meeting, PA · Philadelphia, PA · Philadelphia · United States · Toronto, ON · Canada · New York, NY · New York | posted: 2026-12-07
 
 - [ ] https://jobs.ashbyhq.com/oneapp/742e70aa-84ff-44e0-b1a2-54a1d8cc68fe | oneapp | Software Engineer, Servicing Engineering | United States (Remote) | posted: 2026-12-08
+
+- [ ] https://jobs.ashbyhq.com/plaid/9d0d825c-08be-4460-82f1-ef464029d588 | plaid | Software Engineer | New York City Office | posted: 2026-12-08
