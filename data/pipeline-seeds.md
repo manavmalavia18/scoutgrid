@@ -2495,4 +2495,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/plaid/9d0d825c-08be-4460-82f1-ef464029d588 | plaid | Software Engineer | New York City Office | posted: 2026-12-08
 
+- [ ] https://jobs.ashbyhq.com/verisoul/c36e02b6-888f-4706-9923-71eb59e8e769 | verisoul | Software Engineer, Device & Network Fingerprinting | Austin | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/terac/ecd749d3-9a85-44bb-830a-3d55cf523186 | terac | Software Engineers: Interview on Product Development Workflows | United States · Remote | posted: 2026-12-08
+- [ ] https://job-boards.greenhouse.io/blinkhealth/jobs/8976743002 | blinkhealth | IT SRE, Partner AI Tooling | New York, NY; Pittsburgh, PA; San Francisco, CA; Seattle, WA | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/Convey/0a3b15b0-7e6a-49cf-90a2-89e271a355de | convey | Software Engineer | Denver, CO · US - Remote · United States | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/terac/1120d32b-a9f8-402a-b214-d1bcd968a15b | terac | US Software Engineers: Interview on AI Coding Tools | United States · Remote | posted: 2026-12-08
+
 ## Processed
