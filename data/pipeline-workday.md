@@ -1550,4 +1550,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529 | generalmotors | Software Engineer, AV Data Collection - Early Career | Sunnyvale, California, United States of America | posted: 2026-12-07
 - [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1 | generalmotors | Software Engineer, AV Data Collection | Sunnyvale, California, United States of America | posted: 2026-12-07
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/San-Francisco--CA/Full-stack-Engineer-4_R1007058 | capitalone | Full-stack Engineer 4 | San Francisco, CA | posted: 2026-12-08
+
 ## Processed
