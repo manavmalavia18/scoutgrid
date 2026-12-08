@@ -3213,4 +3213,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/pathward/jobs/6275418004 | Pathward | Software Engineer I | Remote · Remote · USA | posted: 2026-12-08
 - [ ] https://paypal.wd1.myworkdayjobs.com/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer_R0139261-1 | PayPal | Software Engineer | 2 Locations | posted: 2026-12-07
 
+- [ ] https://jobs.ashbyhq.com/town/4e17b76f-a99a-41cc-a3ac-381ef923baa3 | Town | Platform Engineer | San Francisco | posted: 2026-12-08
+- [ ] https://mpc.wd1.myworkdayjobs.com/mpccareers/job/San-Antonio-Texas/Software-Engineer_00025606 | Marathon | Software Engineer | 4 Locations | posted: 2026-12-08
+
 ## Processed
