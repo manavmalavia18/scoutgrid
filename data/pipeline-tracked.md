@@ -3237,4 +3237,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://wk.wd3.myworkdayjobs.com/external/job/USA---Babylon-NY/AI-Software-Engineer_R0060906 | Wolters Kluwer | AI Software Engineer | USA - Babylon, NY | posted: 2026-12-08
 - [ ] https://candescent.wd501.myworkdayjobs.com/hiring/job/US---Georgia---Virtual/AWS-Platform-Engineer_R0002583 | Terafina | AWS Platform Engineer | US - Georgia - Virtual | posted: 2026-12-08
 
+- [ ] https://job-boards.greenhouse.io/chainguard/jobs/4733975006 | Chainguard | Software Engineer, Sustaining (Temp Employee) | United States - Remote | posted: 2026-12-08
+- [ ] https://travelers.wd5.myworkdayjobs.com/external/job/GA---Atlanta/Software-Engineer-II---AI-Agents---Harnesses_R-51887 | Travelers | Software Engineer II – AI Agents & Harnesses | 2 Locations | posted: 2026-12-08
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5320928007?gh_jid=5320928007 | Anduril Industries | Production Software Engineer | Fort Collins, Colorado, United States | posted: 2026-12-08
+- [ ] https://stripe.com/jobs/search?gh_jid=8318506 | Stripe | Software Engineer, Terminal Developer Productivity | US - San Francisco, Seattle, New York City | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/old-mission-capital/cf9d4753-5dfd-4fb4-9f1c-54df3acc7203 | Old Mission | Software Engineer - Trading Applications | Chicago, IL | posted: 2026-12-08
+- [ ] https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/USA-NJ---Franklin-Lakes/Data-Analyst-Supply-Chain-Planning_R-561811 | BD | Data Analyst Supply Chain Planning | USA NJ - Franklin Lakes | posted: 2026-12-08
+
 ## Processed
