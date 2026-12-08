@@ -3216,4 +3216,19 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/town/4e17b76f-a99a-41cc-a3ac-381ef923baa3 | Town | Platform Engineer | San Francisco | posted: 2026-12-08
 - [ ] https://mpc.wd1.myworkdayjobs.com/mpccareers/job/San-Antonio-Texas/Software-Engineer_00025606 | Marathon | Software Engineer | 4 Locations | posted: 2026-12-08
 
+- [ ] https://job-boards.greenhouse.io/scaleai/jobs/4761821005 | Scaleai | Site Reliability Engineer, Infrastructure & Security | Washington, DC | posted: 2026-12-08
+- [ ] https://fiserv.wd5.myworkdayjobs.com/ext/job/Milwaukee-Wisconsin/Software-Development-Engineering---Advisor_R-10408594-2 | Fiserv | Software Development Engineering - Advisor | Milwaukee, Wisconsin | posted: 2026-12-08
+- [ ] https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452 | Zoox | Software Engineer - Perception Metrics Platform | Foster City, CA; Boston, MA; Seattle, WA | posted: 2026-12-07
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210814495 | JPMorgan Chase | Software Engineer III (Python/React) | Jersey City, NJ, United States | posted: 2026-12-08
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/353368 | Oracle | Software Developer 2 | Austin, TX, United States | posted: 2026-12-08
+- [ ] https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/Mayfield-Heights-Ohio-United-States/Software-Engineer---Product-Security_R26-6051-1 | Rockwell Automation | Associate Software Engineer, Product Security | 2 Locations | posted: 2026-12-08
+- [ ] https://visa.wd5.myworkdayjobs.com/visa/job/US---Austin-TX/Product-Analyst--AI-ML-Platform_REF091151W | Visa | Product Analyst, AI/ML Platform | US - Austin, TX | posted: 2026-12-08
+- [ ] https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Machine-Learning-Scientist---Physics_J-00345223 | ASML | Physics Informed Machine Learning Scientist | San Diego, CA, USA | posted: 2026-12-08
+- [ ] https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396 | Coinbase | Data Analytics Engineer | Remote - USA | posted: 2026-12-08
+- [ ] https://uw.wd5.myworkdayjobs.com/uwhires/job/Seattle-WA/Marketing-Data-Analyst_REQ-0000139600 | University of Washington | Marketing Data Analyst | Seattle, WA | posted: 2026-12-08
+- [ ] https://job-boards.greenhouse.io/pathward/jobs/6276367004 | Pathward | BI Software Engineer II | Remote · Remote · USA | posted: 2026-12-08
+- [ ] https://jobs.ashbyhq.com/verda/e7d06013-6668-42c6-9889-eb2e8e1f331d | Verda | Site Reliability Engineer | United States · Remote | posted: 2026-12-08
+- [ ] https://job-boards.greenhouse.io/superapp/jobs/8976663002 | SuperApp | Front End Engineer | San Francisco, CA | posted: 2026-12-08
+- [ ] https://nba.wd108.myworkdayjobs.com/nbacareers/job/New-York-USA/Project-Employee--Full-Stack-Engineer---Team-Business-Platforms_JR001102 | National Basketball Association | Project Employee, Full Stack Engineer - Team Business Platforms | New York, USA | posted: 2026-12-08
+
 ## Processed
