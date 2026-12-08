@@ -2493,4 +2493,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.lever.co/provectus/02c52b79-5407-49d7-9b48-04971ba647fb | provectus | AI Engineer | New York; New Jersey; Connecticut; Pennsylvania | posted: 2026-12-02
 
+- [ ] https://jobs.ashbyhq.com/plaid/9d0d825c-08be-4460-82f1-ef464029d588 | plaid | Software Engineer | New York City Office | posted: 2026-12-08
+
 ## Processed
