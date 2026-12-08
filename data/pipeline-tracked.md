@@ -3189,4 +3189,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/harmonic-security-inc/3320adf9-9b18-43d4-b379-7798358b20b9 | Harmonic Security | AI Platform Engineer | London, England - Hybrid · London, England - Remote · London · United Kingdom | posted: 2026-12-08
 - [ ] https://finastra.wd3.myworkdayjobs.com/finc/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595 | Finastra | Associate AI Engineer | Atlanta | posted: 2026-12-08
 
+- [ ] https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Software-Engineer-II---TeraWave---RF-and-Optical-Systems_R76785 | Blue Origin | Software Engineer II – TeraWave – RF and Optical Systems | Greater Seattle Area | posted: 2026-12-07
+- [ ] https://job-boards.greenhouse.io/bpcs/jobs/8463937 | Blueprint Technologies | Data Engineer | Washington, DC Metro Area (DMV) | posted: 2026-12-08
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---Remote-Any-location/Microsoft-Copilot---AI-Platform-Engineer_46400 | Guidehouse | Microsoft Copilot & AI Platform Engineer | US - Remote (Any location) | posted: 2026-12-08
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-San-Diego/Software-Engineer---Integration-and-Test_R10253090-1 | Northrop Grumman | Software Engineer - Integration and Test | United States-California-San Diego | posted: 2026-12-08
+
 ## Processed
