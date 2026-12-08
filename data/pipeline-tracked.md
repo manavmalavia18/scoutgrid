@@ -3173,4 +3173,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://pwc.wd3.myworkdayjobs.com/us_entry_level_careers/job/DC-Washington/Washington-DC---Tax-LLM---Associate---Summer-Fall-2027_52926104EIB-1 | PwC | Washington DC - Tax LLM - Associate - Summer/Fall 2027 | DC-Washington | posted: 2026-12-07
 - [ ] https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-II-for-Information-Services_R0013522 | Liberty University | Software Developer II for Information Services | Remote Location | posted: 2026-12-07
 
+- [ ] https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Remote/Software-Engineering-Specialist_R5044281-1 | GE Aerospace | Software Engineering Specialist | Remote | posted: 2026-12-08
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1 | General Motors | Software Engineer, AV Data Collection | Sunnyvale, California, United States of America | posted: 2026-12-07
+- [ ] https://jobs.ashbyhq.com/plaid/9d0d825c-08be-4460-82f1-ef464029d588 | Plaid | Software Engineer | New York City Office | posted: 2026-12-08
+
 ## Processed
