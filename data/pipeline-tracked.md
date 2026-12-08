@@ -3135,4 +3135,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/northmarq/jobs/5504138008 | Northmarq | Junior Full Stack Engineer | Minneapolis, Minnesota, United States | posted: 2026-12-07
 - [ ] https://job-boards.greenhouse.io/pinterestjobadvertisements/jobs/8458250 | Pinterest | Software Engineer II | Seattle, WA, US | posted: 2026-12-07
 
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Berkeley-MO/Experience-Site-Reliability-Technical-Analyst_JR2026531245-1 | Boeing | Experience Site Reliability Technical Analyst | USA - Berkeley, MO | posted: 2026-12-07
+- [ ] https://deluxe.wd5.myworkdayjobs.com/usa_can/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD | Deluxe | Data Engineer - Associate | Atlanta, GA, USA | posted: 2026-12-07
+
 ## Processed
