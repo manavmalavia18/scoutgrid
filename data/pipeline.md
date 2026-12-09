@@ -2922,3 +2922,5 @@
 - [ ] https://job-boards.greenhouse.io/blinkhealth/jobs/8976743002 | blinkhealth | IT SRE, Partner AI Tooling | New York, NY; Pittsburgh, PA; San Francisco, CA; Seattle, WA | posted: 2026-12-08
 
 - [ ] https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452 | zoox | Software Engineer - Perception Metrics Platform | Foster City, CA; Boston, MA; Seattle, WA | posted: 2026-12-07
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5320928007?gh_jid=5320928007 | andurilindustries | Production Software Engineer | Fort Collins, Colorado, United States | posted: 2026-12-08
