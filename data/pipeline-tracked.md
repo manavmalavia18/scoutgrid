@@ -3256,4 +3256,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-Stack-Engineer-5--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001646-1 | Capital One | Full-Stack Engineer 5 (Java, Python, Docker, AI) (Enterprise Platforms Technology) | New York, NY | posted: 2026-12-08
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-stack-Engineer-4--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001749-1 | Capital One | Full-stack Engineer 4 (Java, Python, Docker, AI) (Enterprise Platforms Technology) | New York, NY | posted: 2026-12-08
 
+- [ ] https://mckesson.wd3.myworkdayjobs.com/external_careers/job/USA-VA-Richmond/Business-Intelligence---Automation-Analyst_JR0154302 | McKesson Corporation | Business Intelligence & Automation Analyst | USA, VA, Richmond | posted: 2026-12-09
+
 ## Processed
