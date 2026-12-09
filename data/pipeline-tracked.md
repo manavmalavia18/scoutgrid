@@ -3267,4 +3267,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/arrivelogistics/jobs/4537688009 | Arrive Logistics | Site Reliability Engineer | Austin | posted: 2026-12-09
 - [ ] https://job-boards.greenhouse.io/arrivelogistics/jobs/4537672009 | Arrive Logistics | Software Engineer | Chicago | posted: 2026-12-09
 
+- [ ] https://bmo.wd3.myworkdayjobs.com/external/job/San-Ramon-CA-USA/Data-AI-Engineer-Analyst_R260032302 | Bmo | Data/AI Engineer Analyst | 2 Locations | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/verisign/jobs/8215249003 | Verisign | Site Reliability Engineer - Kubernetes | Reston,Virginia,United States | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/reddit/jobs/8460679 | Reddit, Inc. | Software Engineer | New York City, NY | posted: 2026-12-09
+
 ## Processed
