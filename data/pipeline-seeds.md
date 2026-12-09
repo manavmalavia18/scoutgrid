@@ -2512,4 +2512,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/alarmcom/jobs/8942627002 | alarmcom | Department Administrator, Software Engineering | Liberty Lake, Washington | posted: 2026-12-09
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5321775007?gh_jid=5321775007 | andurilindustries | Site Reliability Engineer - Deployed, Connected Warfare | Colorado Springs, Colorado, United States | posted: 2026-12-09
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5321772007?gh_jid=5321772007 | andurilindustries | Site Reliability Engineer - Deployed, Connected Warfare | Honolulu, Hawaii, United States | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/illumio/f2b92f0a-eb68-49f4-9b90-9980b688b204 | illumio | Software Engineer, Cloud Security | Sunnyvale, California - HQ | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/boxinc/jobs/8446016 | boxinc | Machine Learning Engineer III, Search Relevance | Redwood City, CA, United States | posted: 2026-12-09
+
 ## Processed
