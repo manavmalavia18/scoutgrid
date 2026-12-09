@@ -2506,4 +2506,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.lever.co/brillio-2/936da1b7-48ab-4e20-9ad2-a22bbd73b51b | brillio-2 | AI Full stack Developer - R01574587 | New York, New York, United States | posted: 2026-12-02
 
+- [ ] https://jobs.ashbyhq.com/Lambda/1cdab162-9107-4a6a-9b06-4294b7e684cd | lambda | Software Engineer - Fleet Orchestration Data Platform | San Francisco Office (Fremont St) · San Jose Office (First St) · San Jose · United States · Bellevue Office · Bellevue | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/inferact/74bb71b7-71a0-4fc8-a203-b752d2d03ca3 | inferact | MTS, Full-Stack Product Engineer | San Francisco | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/skydio/f1ecf164-714c-4f1a-b672-d763f5724c03 | skydio | Wireless Software Engineer | San Mateo, California, United States | posted: 2026-12-09
+
 ## Processed
