@@ -2501,4 +2501,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/Convey/0a3b15b0-7e6a-49cf-90a2-89e271a355de | convey | Software Engineer | Denver, CO · US - Remote · United States | posted: 2026-12-08
 - [ ] https://jobs.ashbyhq.com/terac/1120d32b-a9f8-402a-b214-d1bcd968a15b | terac | US Software Engineers: Interview on AI Coding Tools | United States · Remote | posted: 2026-12-08
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5320928007?gh_jid=5320928007 | andurilindustries | Production Software Engineer | Fort Collins, Colorado, United States | posted: 2026-12-08
+- [ ] https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452 | zoox | Software Engineer - Perception Metrics Platform | Foster City, CA; Boston, MA; Seattle, WA | posted: 2026-12-07
+
 ## Processed
