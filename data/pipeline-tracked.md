@@ -3310,4 +3310,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.smartrecruiters.com/AbbVie/3743990017349656 | AbbVie | Software Engineer, Facilities and Laboratory Systems | Tempe, AZ, United States | posted: 2026-12-09
 
+- [ ] https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Bloomington-Minnesota-United-States-of-America/Software-Engineer--OpenSHMEM-MPI-_1218629 | Hewlett Packard Enterprise | Software Engineer (OpenSHMEM/MPI) | 4 Locations | posted: 2026-12-09
+- [ ] https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Bloomington-Minnesota-United-States-of-America/Software-Engineer--OpenSHMEM-MPI-_1218629-2 | Hpe | Software Engineer (OpenSHMEM/MPI) | 4 Locations | posted: 2026-12-09
+- [ ] https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Security-Platform-Engineer-II--Hybrid---Seattle-_R-903222 | Nordstrom | Security Platform Engineer II (Hybrid - Seattle) | Seattle, WA | posted: 2026-12-09
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210796549 | JPMorgan Chase | Software Engineer II - Java, React, AI | Tampa, FL, United States | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/vinci/29b8d937-8d0d-4b17-8264-c3a4f87a71eb | VINCI | Software Engineer – Numerical Solvers & High-Performance Computing | Remote / USA | posted: 2026-12-09
+
 ## Processed
