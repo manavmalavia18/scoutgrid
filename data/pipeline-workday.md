@@ -1559,4 +1559,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://cree.wd108.myworkdayjobs.com/ext/job/Marcy-New-York/Process-Technician-Bond-and-Grind--Front-End-Nights-Every-Sunday-Monday-Tuesday-e-o-Saturday-Night-_26-1104 | cree | Process Technician Bond and Grind (Front End Nights Every Sunday/Monday/Tuesday e/o Saturday Night) | Marcy, New York | posted: 2026-12-09
 - [ ] https://cree.wd108.myworkdayjobs.com/ext/job/Marcy-New-York/Process-Technician-Plating--Front-End-Nights--Every-Sunday-Monday-Tuesday-e-o-Saturday-_26-1103 | cree | Process Technician Plating (Front End Nights: Every Sunday/Monday/Tuesday e/o Saturday) | Marcy, New York | posted: 2026-12-09
 
+- [ ] https://sehinc.wd12.myworkdayjobs.com/seh/job/Remote-Minnesota/Cloud---Data-Platform-Engineer_JR100819 | sehinc | Cloud & Data Platform Engineer | Remote-Minnesota | posted: 2026-12-09
+
 ## Processed
