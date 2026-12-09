@@ -2940,3 +2940,5 @@
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5321772007?gh_jid=5321772007 | andurilindustries | Site Reliability Engineer - Deployed, Connected Warfare | Honolulu, Hawaii, United States | posted: 2026-12-09
 
 - [ ] https://jobs.ashbyhq.com/Cyberhaven/709d5138-752a-4367-b8d6-bb327868fae2 | cyberhaven | Endpoint Software Engineer | Bangalore · Romania Remote · Romania · EU Remote · European Union | posted: 2026-12-09
+
+- [ ] https://jobs.ashbyhq.com/baseten/0c0cc8aa-5fb2-448b-b520-694c34e3efb7 | baseten | Software Engineer | San Francisco | posted: 2026-12-09
