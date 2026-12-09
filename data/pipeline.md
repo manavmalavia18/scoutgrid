@@ -2929,3 +2929,5 @@
 
 - [ ] https://jobs.ashbyhq.com/Lambda/1cdab162-9107-4a6a-9b06-4294b7e684cd | lambda | Software Engineer - Fleet Orchestration Data Platform | San Francisco Office (Fremont St) · San Jose Office (First St) · San Jose · United States · Bellevue Office · Bellevue | posted: 2026-12-09
 - [ ] https://jobs.ashbyhq.com/inferact/74bb71b7-71a0-4fc8-a203-b752d2d03ca3 | inferact | MTS, Full-Stack Product Engineer | San Francisco | posted: 2026-12-09
+
+- [ ] https://job-boards.greenhouse.io/alarmcom/jobs/8942627002 | alarmcom | Department Administrator, Software Engineering | Liberty Lake, Washington | posted: 2026-12-09
