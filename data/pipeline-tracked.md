@@ -3247,4 +3247,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5317629007?gh_jid=5317629007 | Anduril Industries | Quality Engineer, Analytics | Costa Mesa, California, United States | posted: 2026-12-08
 - [ ] https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/Remote-Ontario/Data-Engineer_R-106688 | EverCommerce | EverPro - Data Engineer | 2 Locations | posted: 2026-12-08
 
+- [ ] https://masco.wd1.myworkdayjobs.com/masco/job/US---California---Santa-Ana/On-Site-Data-Analyst_REQ55037-2 | Masco | On-Site Data Analyst | US - California - Santa Ana | posted: 2026-12-08
+- [ ] https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Austin-Texas-United-States-of-America/Security-Platform-Engineer_3170361 | HP Inc. | Security Platform Engineer | Austin, Texas, United States of America | posted: 2026-12-08
+- [ ] https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Remote-Mexico/Data-Analyst-I-in-Patient-Centered-Research_R-01377506 | Thermo Fisher Scientific | Data Analyst I in Patient-Centered Research | Remote, Mexico | posted: 2026-12-08
+
 ## Processed
