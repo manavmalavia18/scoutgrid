@@ -3296,4 +3296,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://gsk.wd5.myworkdayjobs.com/gskcareers/job/South-San-Francisco-611-Gateway-Blvd/AI-ML-Engineer---World-Models_452813 | GSK | AI/ML Engineer - World Models | 2 Locations | posted: 2026-12-09
 - [ ] https://irhythmtech.wd5.myworkdayjobs.com/irhythm/job/Remote---US/Machine-Learning-Scientist_JR1805 | iRhythm Technologies | Machine Learning Scientist | Remote - US | posted: 2026-12-08
 
+- [ ] https://job-boards.greenhouse.io/machindustries/jobs/4543460009 | Mach Industries | Software Engineer, Controls | Huntington Beach, California, United States; San Francisco, California, United States | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/machindustries/jobs/4543482009 | Mach Industries | Software Engineer, Interfaces | Huntington Beach, California, United States; San Francisco, California, United States | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/coherehealth/jobs/8225778003 | Cohere Health | AI Engineer II | United States | posted: 2026-12-09
+
 ## Processed
