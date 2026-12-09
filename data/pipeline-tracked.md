@@ -3275,4 +3275,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.mongodb.com/careers/job/?gh_jid=8435729 | MongoDB | Software Engineer 3, Billing Platform | New York City | posted: 2026-12-09
 - [ ] https://creditacceptance.wd5.myworkdayjobs.com/credit_acceptance/job/Michigan---Southfield-Office---Hybrid/Software-Engineer-II--Data_R14291 | Credit Acceptance | Software Engineer II, Data | 3 Locations | posted: 2026-12-09
 
+- [ ] https://healthcare.wd1.myworkdayjobs.com/search/job/Remote---Georgia/Analytics-Application-Developer_R01132513 | Solventum | Analytics Application Developer | 2 Locations | posted: 2026-12-09
+
 ## Processed
