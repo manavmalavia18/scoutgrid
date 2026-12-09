@@ -3338,4 +3338,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/lyrebird-health/8a85c4b8-d611-455a-be33-ee2fa8b37f40 | Lyrebird Health | Software Engineer - Test (AI and Automation) | United Kingdom · Remote | posted: 2026-12-09
 - [ ] https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910 | Coinbase | Site Reliability Engineer | Remote - USA | posted: 2026-12-09
 
+- [ ] https://job-boards.greenhouse.io/drweng/jobs/8469580 | Drweng | Platform Engineer | Chicago, London, New York City | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406 | Lambda | Software Engineer | San Francisco Office (Fremont St) · Bellevue Office · Bellevue · United States | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/topsteptrader/jobs/8228651003 | Topstep | Junior Software Development Engineer in Test (SDET) | United States | posted: 2026-12-08
+
 ## Processed
