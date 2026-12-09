@@ -3251,4 +3251,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Austin-Texas-United-States-of-America/Security-Platform-Engineer_3170361 | HP Inc. | Security Platform Engineer | Austin, Texas, United States of America | posted: 2026-12-08
 - [ ] https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Remote-Mexico/Data-Analyst-I-in-Patient-Centered-Research_R-01377506 | Thermo Fisher Scientific | Data Analyst I in Patient-Centered Research | Remote, Mexico | posted: 2026-12-08
 
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8955474002 | Gitlab | Associate Backend Engineer | Remote, United Kingdom | posted: 2026-12-09
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/75285 | Ford Motor Company | Cloud Platform Software Engineer — Global Connected Vehicle Platform | United States | posted: 2026-12-09
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-Stack-Engineer-5--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001646-1 | Capital One | Full-Stack Engineer 5 (Java, Python, Docker, AI) (Enterprise Platforms Technology) | New York, NY | posted: 2026-12-08
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-stack-Engineer-4--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001749-1 | Capital One | Full-stack Engineer 4 (Java, Python, Docker, AI) (Enterprise Platforms Technology) | New York, NY | posted: 2026-12-08
+
 ## Processed
