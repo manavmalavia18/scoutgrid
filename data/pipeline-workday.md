@@ -1556,4 +1556,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-stack-Engineer-4--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001749-1 | capitalone | Full-stack Engineer 4 (Java, Python, Docker, AI) (Enterprise Platforms Technology) | New York, NY | posted: 2026-12-09
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Chicago-IL/Full-stack-Engineer-5_R1001878-1 | capitalone | Full-stack Engineer 5 | Chicago, IL | posted: 2026-12-09
 
+- [ ] https://cree.wd108.myworkdayjobs.com/ext/job/Marcy-New-York/Process-Technician-Bond-and-Grind--Front-End-Nights-Every-Sunday-Monday-Tuesday-e-o-Saturday-Night-_26-1104 | cree | Process Technician Bond and Grind (Front End Nights Every Sunday/Monday/Tuesday e/o Saturday Night) | Marcy, New York | posted: 2026-12-09
+- [ ] https://cree.wd108.myworkdayjobs.com/ext/job/Marcy-New-York/Process-Technician-Plating--Front-End-Nights--Every-Sunday-Monday-Tuesday-e-o-Saturday-_26-1103 | cree | Process Technician Plating (Front End Nights: Every Sunday/Monday/Tuesday e/o Saturday) | Marcy, New York | posted: 2026-12-09
+
 ## Processed
