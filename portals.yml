@@ -33993,6 +33993,66 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "iTerra"
+    careers_url: https://job-boards.greenhouse.io/iterrasolutions
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "CesiumAstro"
+    careers_url: https://jobs.lever.co/CesiumAstro
+    provider: lever
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Brown Brothers Harriman"
+    careers_url: https://bbh.wd5.myworkdayjobs.com/bbh
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Elanco"
+    careers_url: https://elanco.wd5.myworkdayjobs.com/external_career
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Fifth Third Bank"
+    careers_url: https://fifththird.wd5.myworkdayjobs.com/53careers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Kimberly-Clark"
+    careers_url: https://kimberlyclark.wd1.myworkdayjobs.com/global
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Montefiore Einstein Technology"
+    careers_url: https://montefiore.wd12.myworkdayjobs.com/MMC
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Nexperia"
+    careers_url: https://nexperia.wd3.myworkdayjobs.com/careers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Progress Residential"
+    careers_url: https://pretiumenterpriseservices.wd1.myworkdayjobs.com/PR
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Elsevier"
+    careers_url: https://relx.wd3.myworkdayjobs.com/ElsevierJobs
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "RXO"
+    careers_url: https://rxo.wd501.myworkdayjobs.com/rxojobs
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Woodward"
+    careers_url: https://woodward.wd5.myworkdayjobs.com/woodward
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
