@@ -33768,6 +33768,56 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "EthonAI"
+    careers_url: https://jobs.ashbyhq.com/ethon
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "World Mechanics"
+    careers_url: https://jobs.ashbyhq.com/worldmechanics
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "CesiumAstro"
+    careers_url: https://jobs.lever.co/CesiumAstro
+    provider: lever
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "The Blank Family of Businesses"
+    careers_url: https://ambgroup.wd1.myworkdayjobs.com/appl_only_site
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Cross Insurance"
+    careers_url: https://crossagency.wd1.myworkdayjobs.com/crossfinancialcareers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Louisiana State University"
+    careers_url: https://lsu.wd1.myworkdayjobs.com/lsuwaiver
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Montefiore Einstein Technology"
+    careers_url: https://montefiore.wd12.myworkdayjobs.com/MMC
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Progress Residential"
+    careers_url: https://pretiumenterpriseservices.wd1.myworkdayjobs.com/PR
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Elsevier"
+    careers_url: https://relx.wd3.myworkdayjobs.com/ElsevierJobs
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Sentry Insurance"
+    careers_url: https://sentryinsurance.wd1.myworkdayjobs.com/sentrycareers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
