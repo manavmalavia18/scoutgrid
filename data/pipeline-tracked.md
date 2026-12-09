@@ -3271,4 +3271,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/verisign/jobs/8215249003 | Verisign | Site Reliability Engineer - Kubernetes | Reston,Virginia,United States | posted: 2026-12-09
 - [ ] https://job-boards.greenhouse.io/reddit/jobs/8460679 | Reddit, Inc. | Software Engineer | New York City, NY | posted: 2026-12-09
 
+- [ ] https://jobs.ashbyhq.com/helicon/8aba16de-b09d-43e2-acbc-ba57e944cce2 | Helicon | Founding Software Engineer | Los Angeles (Torrance) | posted: 2026-12-09
+- [ ] https://www.mongodb.com/careers/job/?gh_jid=8435729 | MongoDB | Software Engineer 3, Billing Platform | New York City | posted: 2026-12-09
+- [ ] https://creditacceptance.wd5.myworkdayjobs.com/credit_acceptance/job/Michigan---Southfield-Office---Hybrid/Software-Engineer-II--Data_R14291 | Credit Acceptance | Software Engineer II, Data | 3 Locations | posted: 2026-12-09
+
 ## Processed
