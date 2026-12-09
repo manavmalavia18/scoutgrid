@@ -3300,4 +3300,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/machindustries/jobs/4543482009 | Mach Industries | Software Engineer, Interfaces | Huntington Beach, California, United States; San Francisco, California, United States | posted: 2026-12-09
 - [ ] https://job-boards.greenhouse.io/coherehealth/jobs/8225778003 | Cohere Health | AI Engineer II | United States | posted: 2026-12-09
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5321772007?gh_jid=5321772007 | Anduril Industries | Site Reliability Engineer - Deployed, Connected Warfare | Honolulu, Hawaii, United States | posted: 2026-12-09
+
 ## Processed
