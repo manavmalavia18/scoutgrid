@@ -3316,4 +3316,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210796549 | JPMorgan Chase | Software Engineer II - Java, React, AI | Tampa, FL, United States | posted: 2026-12-09
 - [ ] https://jobs.ashbyhq.com/vinci/29b8d937-8d0d-4b17-8264-c3a4f87a71eb | VINCI | Software Engineer – Numerical Solvers & High-Performance Computing | Remote / USA | posted: 2026-12-09
 
+- [ ] https://sehinc.wd12.myworkdayjobs.com/seh/job/Remote-Minnesota/Cloud---Data-Platform-Engineer_JR100819 | SEH | Cloud & Data Platform Engineer | Remote-Minnesota | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009 | nCino | Associate Software Engineer - AWS Platform | US - North Carolina - HQ | posted: 2026-12-09
+
 ## Processed
