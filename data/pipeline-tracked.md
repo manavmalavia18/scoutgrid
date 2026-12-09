@@ -3326,4 +3326,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Data-Analyst-II-Provider-Analytics_1665225 | Centene Corporation | Data Analyst II Provider Analytics | Remote-MO | posted: 2026-12-09
 - [ ] https://jobs.ashbyhq.com/geode-capital/61a0e999-df00-4150-86d9-b8a2c844f46f | Geode Capital Management | Database Administrator | Boston, MA | posted: 2026-12-09
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210813709 | JPMorgan Chase | Software Engineer III - Python & Java, AWS, Terraform | Chicago, IL, United States | posted: 2026-12-09
+- [ ] https://ebay.wd5.myworkdayjobs.com/apply/job/Austin/Software-Engineer---Identity-Management_R0077391 | eBay | Software Engineer – Identity Management | Austin | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/oklo/jobs/6285957004 | Oklo | Software Engineer II | Santa Clara, CA or Remote | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/mlbevents/jobs/8447940 | Major League Baseball | Software Engineer, Client Engineering | Boulder, Colorado | posted: 2026-12-09
+
 ## Processed
