@@ -3277,4 +3277,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://healthcare.wd1.myworkdayjobs.com/search/job/Remote---Georgia/Analytics-Application-Developer_R01132513 | Solventum | Analytics Application Developer | 2 Locations | posted: 2026-12-09
 
+- [ ] https://job-boards.greenhouse.io/boxinc/jobs/8446016 | Boxinc | Machine Learning Engineer III, Search Relevance | Redwood City, CA, United States | posted: 2026-12-09
+- [ ] https://boards.greenhouse.io/cloudflare/jobs/8431131?gh_jid=8431131 | Cloudflare | Data Analyst, Data Intelligence & Analytics (DIA) | Hybrid · Austin, TX | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/cowboyspace/73b1537b-77ee-4c53-b699-255bf5c9f44f | Cowboy Space Corporation | Software Engineer, Test & Automation | Kent, Washington | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/cowboyspace/c56cca8f-dc8e-4752-a804-f092e784e664 | Cowboy Space Corporation | Controls Software Engineer, Pointing & Tracking | San Carlos, California | posted: 2026-12-09
+- [ ] https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026 | Caterpillar Inc. | Physical AI and Construction Autonomy: Robotics, Simulation and Software Engineering | 2 Locations | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/alarmcom/jobs/8942627002 | Alarm.com | Department Administrator, Software Engineering | Liberty Lake, Washington | posted: 2026-12-09
+- [ ] https://ciena.wd5.myworkdayjobs.com/careers/job/Atlanta/Senior-Software-Engineer_R030779 | Ciena | Software Engineer - New Grad | Atlanta | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/hearst/jobs/4477276009 | Black Book | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute | New York, NY, United States | posted: 2026-12-09
+- [ ] https://cree.wd108.myworkdayjobs.com/ext/job/Marcy-New-York/Process-Technician-Plating--Front-End-Nights--Every-Sunday-Monday-Tuesday-e-o-Saturday-_26-1103 | Wolfspeed | Process Technician Plating (Front End Nights: Every Sunday/Monday/Tuesday e/o Saturday) | Marcy, New York | posted: 2026-12-09
+- [ ] https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006 | CoreWeave | Software Engineer, Infrastructure Execute | New York, NY / San Francisco, CA / Bellevue, WA | posted: 2026-12-09
+- [ ] https://creditacceptance.wd5.myworkdayjobs.com/credit_acceptance/job/Michigan---Southfield-Office---Hybrid/Software-Engineer-II_R14285 | Credit Acceptance | Software Engineer II, Platform Services | 3 Locations | posted: 2026-12-09
+
 ## Processed
