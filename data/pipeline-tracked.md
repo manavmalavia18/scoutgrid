@@ -3319,4 +3319,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://sehinc.wd12.myworkdayjobs.com/seh/job/Remote-Minnesota/Cloud---Data-Platform-Engineer_JR100819 | SEH | Cloud & Data Platform Engineer | Remote-Minnesota | posted: 2026-12-09
 - [ ] https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009 | nCino | Associate Software Engineer - AWS Platform | US - North Carolina - HQ | posted: 2026-12-09
 
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/73092 | Ford Motor Company | E-Commerce Software Engineer | Dearborn, MI, United States | posted: 2026-12-09
+- [ ] https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/USA---GA-Remote/Applied-Machine-Learning-Engineer-Consultant-II---Software-Engineering-Emphasis_R37524-1 | Allstate | Applied Machine Learning Engineer Consultant II – Software Engineering Emphasis | USA - GA (Remote) | posted: 2026-12-09
+- [ ] https://comcast.wd115.myworkdayjobs.com/comcast_careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-2---Platform-Engineer---AI-SDLC---Freewheel_R450315 | Comcast | Software Engineer 2 - Platform Engineer - AI-SDLC - Freewheel | 2 Locations | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/Cyberhaven/709d5138-752a-4367-b8d6-bb327868fae2 | Cyberhaven | Endpoint Software Engineer | Bangalore · Romania Remote · Romania · EU Remote · European Union | posted: 2026-12-09
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Data-Analyst-II-Provider-Analytics_1665225 | Centene Corporation | Data Analyst II Provider Analytics | Remote-MO | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/geode-capital/61a0e999-df00-4150-86d9-b8a2c844f46f | Geode Capital Management | Database Administrator | Boston, MA | posted: 2026-12-09
+
 ## Processed
