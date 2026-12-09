@@ -2931,3 +2931,5 @@
 - [ ] https://jobs.ashbyhq.com/inferact/74bb71b7-71a0-4fc8-a203-b752d2d03ca3 | inferact | MTS, Full-Stack Product Engineer | San Francisco | posted: 2026-12-09
 
 - [ ] https://job-boards.greenhouse.io/alarmcom/jobs/8942627002 | alarmcom | Department Administrator, Software Engineering | Liberty Lake, Washington | posted: 2026-12-09
+
+- [ ] https://job-boards.greenhouse.io/boxinc/jobs/8446016 | boxinc | Machine Learning Engineer III, Search Relevance | Redwood City, CA, United States | posted: 2026-12-09
