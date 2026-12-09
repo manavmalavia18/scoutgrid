@@ -33603,6 +33603,101 @@ tracked_companies:
     provider: lever
     enabled: true
     notes: auto-discovered via company-name board probe (LinkedIn lead, 8 live jobs confirmed)
+  - name: "Advanced Manufacturing Company of America"
+    careers_url: https://jobs.ashbyhq.com/Amca
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Interface"
+    careers_url: https://jobs.ashbyhq.com/interface
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Omnifold"
+    careers_url: https://jobs.ashbyhq.com/omnifold
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Sensi.AI"
+    careers_url: https://jobs.ashbyhq.com/sensi-ai
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Tabs"
+    careers_url: https://jobs.ashbyhq.com/tabs-8
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from wellfound
+  - name: "Valkai"
+    careers_url: https://jobs.ashbyhq.com/valkai
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Arrive Logistics"
+    careers_url: https://job-boards.greenhouse.io/arrivelogistics
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Fictiv"
+    careers_url: https://job-boards.greenhouse.io/fictiv
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "CesiumAstro"
+    careers_url: https://jobs.lever.co/CesiumAstro
+    provider: lever
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "City of Austin"
+    careers_url: https://austintexas.wd5.myworkdayjobs.com/coa_careers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Brixmor"
+    careers_url: https://brixmor.wd504.myworkdayjobs.com/external_career
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Illuminate USA"
+    careers_url: https://illuminateusa.wd503.myworkdayjobs.com/illuminate_careers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "iRhythm Technologies"
+    careers_url: https://irhythmtech.wd5.myworkdayjobs.com/irhythm
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Kokosing"
+    careers_url: https://kokosing.wd5.myworkdayjobs.com/kokosing_external_career_site
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Montefiore Einstein Technology"
+    careers_url: https://montefiore.wd12.myworkdayjobs.com/MMC
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "FirstDay Foundation"
+    careers_url: https://nphosting.wd5.myworkdayjobs.com/fdfcareers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Progress Residential"
+    careers_url: https://pretiumenterpriseservices.wd1.myworkdayjobs.com/PR
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Elsevier"
+    careers_url: https://relx.wd3.myworkdayjobs.com/ElsevierJobs
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Research Foundation of The City University of New York"
+    careers_url: https://rfcuny.wd108.myworkdayjobs.com/rfcuny
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
