@@ -3263,4 +3263,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/skydio/f1ecf164-714c-4f1a-b672-d763f5724c03 | Skydio | Wireless Software Engineer | San Mateo, California, United States | posted: 2026-12-09
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Machine-Learning-Engineer-II_1679007-2 | Centene Corporation | Machine Learning Engineer II | Remote-MO | posted: 2026-12-08
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210815256 | JPMorgan Chase | Software Engineer III-Python/AI | Jersey City, NJ, United States | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/arrivelogistics/jobs/4537688009 | Arrive Logistics | Site Reliability Engineer | Austin | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/arrivelogistics/jobs/4537672009 | Arrive Logistics | Software Engineer | Chicago | posted: 2026-12-09
+
 ## Processed
