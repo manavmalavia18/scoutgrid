@@ -2517,4 +2517,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/illumio/f2b92f0a-eb68-49f4-9b90-9980b688b204 | illumio | Software Engineer, Cloud Security | Sunnyvale, California - HQ | posted: 2026-12-09
 - [ ] https://job-boards.greenhouse.io/boxinc/jobs/8446016 | boxinc | Machine Learning Engineer III, Search Relevance | Redwood City, CA, United States | posted: 2026-12-09
 
+- [ ] https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406 | lambda | Software Engineer | San Francisco Office (Fremont St) · Bellevue Office · Bellevue · United States | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/baseten/0c0cc8aa-5fb2-448b-b520-694c34e3efb7 | baseten | Software Engineer | San Francisco | posted: 2026-12-09
+
 ## Processed
