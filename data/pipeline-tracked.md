@@ -3289,4 +3289,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006 | CoreWeave | Software Engineer, Infrastructure Execute | New York, NY / San Francisco, CA / Bellevue, WA | posted: 2026-12-09
 - [ ] https://creditacceptance.wd5.myworkdayjobs.com/credit_acceptance/job/Michigan---Southfield-Office---Hybrid/Software-Engineer-II_R14285 | Credit Acceptance | Software Engineer II, Platform Services | 3 Locations | posted: 2026-12-09
 
+- [ ] https://jobs.ashbyhq.com/cowboyspace/0599e3f2-5178-4135-bbeb-65a5ca70bef6 | Cowboy Space Corporation | Flight Software Engineer | Kent, Washington | posted: 2026-12-09
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Data-Engineer-5--Enterprise-Platform-Technology---Java--Python--Scala--AWS-_R1007199-1 | Capital One | Data Engineer 5 (Enterprise Platform Technology) (Java, Python, Scala, AWS) | 5 Locations | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/illumio/f2b92f0a-eb68-49f4-9b90-9980b688b204 | Illumio | Software Engineer, Cloud Security | Sunnyvale, California - HQ | posted: 2026-12-09
+- [ ] https://cree.wd108.myworkdayjobs.com/ext/job/Marcy-New-York/Process-Technician-Bond-and-Grind--Front-End-Nights-Every-Sunday-Monday-Tuesday-e-o-Saturday-Night-_26-1104 | Wolfspeed | Process Technician Bond and Grind (Front End Nights Every Sunday/Monday/Tuesday e/o Saturday Night) | Marcy, New York | posted: 2026-12-09
+- [ ] https://gsk.wd5.myworkdayjobs.com/gskcareers/job/South-San-Francisco-611-Gateway-Blvd/AI-ML-Engineer---World-Models_452813 | GSK | AI/ML Engineer - World Models | 2 Locations | posted: 2026-12-09
+- [ ] https://irhythmtech.wd5.myworkdayjobs.com/irhythm/job/Remote---US/Machine-Learning-Scientist_JR1805 | iRhythm Technologies | Machine Learning Scientist | Remote - US | posted: 2026-12-08
+
 ## Processed
