@@ -3258,4 +3258,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://mckesson.wd3.myworkdayjobs.com/external_careers/job/USA-VA-Richmond/Business-Intelligence---Automation-Analyst_JR0154302 | McKesson Corporation | Business Intelligence & Automation Analyst | USA, VA, Richmond | posted: 2026-12-09
 
+- [ ] https://jobs.ashbyhq.com/Lambda/1cdab162-9107-4a6a-9b06-4294b7e684cd | Lambda | Software Engineer - Fleet Orchestration Data Platform | San Francisco Office (Fremont St) · San Jose Office (First St) · San Jose · United States · Bellevue Office · Bellevue | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/inferact/74bb71b7-71a0-4fc8-a203-b752d2d03ca3 | Inferact | MTS, Full-Stack Product Engineer | San Francisco | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/skydio/f1ecf164-714c-4f1a-b672-d763f5724c03 | Skydio | Wireless Software Engineer | San Mateo, California, United States | posted: 2026-12-09
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Machine-Learning-Engineer-II_1679007-2 | Centene Corporation | Machine Learning Engineer II | Remote-MO | posted: 2026-12-08
+
 ## Processed
