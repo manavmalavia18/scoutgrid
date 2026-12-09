@@ -2504,4 +2504,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5320928007?gh_jid=5320928007 | andurilindustries | Production Software Engineer | Fort Collins, Colorado, United States | posted: 2026-12-08
 - [ ] https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452 | zoox | Software Engineer - Perception Metrics Platform | Foster City, CA; Boston, MA; Seattle, WA | posted: 2026-12-07
 
+- [ ] https://jobs.lever.co/brillio-2/936da1b7-48ab-4e20-9ad2-a22bbd73b51b | brillio-2 | AI Full stack Developer - R01574587 | New York, New York, United States | posted: 2026-12-02
+
 ## Processed
