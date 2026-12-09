@@ -3302,4 +3302,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5321772007?gh_jid=5321772007 | Anduril Industries | Site Reliability Engineer - Deployed, Connected Warfare | Honolulu, Hawaii, United States | posted: 2026-12-09
 
+- [ ] https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/requisitions/preview/303284 | Uber | Software Engineer II - Compute | Seattle, WA, United States | posted: 2026-12-09
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210784266 | JPMorgan Chase | Software Engineer III - Databricks/Snowflake/AWS | Plano, TX, United States | posted: 2026-12-09
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210815287 | JPMorgan Chase | Software Engineer III- Java- Full Stack | Jersey City, NJ, United States | posted: 2026-12-09
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Business-Analyst-III--Healthcare-Analytics-_1670301 | Centene Corporation | Business Analyst III Healthcare Analytics | Remote-MO | posted: 2026-12-09
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Analytics-Engineer-II_1672325 | Centene Corporation | Analytics Engineer II | 48 Locations | posted: 2026-12-09
+
 ## Processed
