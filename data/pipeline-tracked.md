@@ -3331,4 +3331,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/oklo/jobs/6285957004 | Oklo | Software Engineer II | Santa Clara, CA or Remote | posted: 2026-12-09
 - [ ] https://job-boards.greenhouse.io/mlbevents/jobs/8447940 | Major League Baseball | Software Engineer, Client Engineering | Boulder, Colorado | posted: 2026-12-09
 
+- [ ] https://jobs.ashbyhq.com/baseten/0c0cc8aa-5fb2-448b-b520-694c34e3efb7 | Baseten | Software Engineer | San Francisco | posted: 2026-12-09
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007 | Anduril Industries | Machine Learning Tracking Engineer | Waltham, Massachusetts, United States | posted: 2026-12-09
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-North-Carolina-Morrisville/AI-Software-Engineer--AHT-_R10248313 | Northrop Grumman | AI Software Engineer - Level 2 - Morrisville | United States-North Carolina-Morrisville | posted: 2026-12-09
+- [ ] https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Remote---USA---CA/DevOps-Engineer--Unit-42-_JR-024572 | Palo Alto Networks | DevOps Engineer (Unit 42) | Remote - USA - CA | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/lyrebird-health/8a85c4b8-d611-455a-be33-ee2fa8b37f40 | Lyrebird Health | Software Engineer - Test (AI and Automation) | United Kingdom · Remote | posted: 2026-12-09
+- [ ] https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910 | Coinbase | Site Reliability Engineer | Remote - USA | posted: 2026-12-09
+
 ## Processed
