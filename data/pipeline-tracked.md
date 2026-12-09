@@ -3308,4 +3308,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Business-Analyst-III--Healthcare-Analytics-_1670301 | Centene Corporation | Business Analyst III Healthcare Analytics | Remote-MO | posted: 2026-12-09
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Analytics-Engineer-II_1672325 | Centene Corporation | Analytics Engineer II | 48 Locations | posted: 2026-12-09
 
+- [ ] https://jobs.smartrecruiters.com/AbbVie/3743990017349656 | AbbVie | Software Engineer, Facilities and Laboratory Systems | Tempe, AZ, United States | posted: 2026-12-09
+
 ## Processed
