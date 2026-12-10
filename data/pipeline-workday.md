@@ -1576,4 +1576,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://uniphore.wd503.myworkdayjobs.com/uniphore/job/USA---CA---Palo-Alto/Software-Engineer_JR101245-1 | uniphore | Software Engineer | USA - CA - Palo Alto | posted: 2026-12-10
 
+- [ ] https://spscommerce.wd108.myworkdayjobs.com/sps/job/Philippines-Remote/Associate-Software-Engineer-I_R-001573 | spscommerce | Associate Software Engineer I | Philippines Remote | posted: 2026-12-10
+
 ## Processed
