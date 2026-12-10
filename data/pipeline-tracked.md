@@ -3342,4 +3342,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406 | Lambda | Software Engineer | San Francisco Office (Fremont St) · Bellevue Office · Bellevue · United States | posted: 2026-12-09
 - [ ] https://job-boards.greenhouse.io/topsteptrader/jobs/8228651003 | Topstep | Junior Software Development Engineer in Test (SDET) | United States | posted: 2026-12-08
 
+- [ ] https://jobs.ashbyhq.com/Clera/2da0c00e-f7f7-47a4-8338-c1363cec2a0a | Clera | Mid-Level Software Engineer | remote | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/Clera/040aa508-cf64-4de2-b609-abb114a62e5a | Clera | Clinical Data Engineer | San Francisco | posted: 2026-12-10
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineer-Infrastructure-and-Distributed-Systems_JR368687 | Salesforce | Software Engineer Infrastructure and Distributed Systems | California - San Francisco | posted: 2026-12-09
+- [ ] https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/requisitions/preview/305661 | Uber | Software Engineer II - Graph Platform | Sunnyvale, CA, United States | posted: 2026-12-10
+- [ ] https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Analytics-Engineer-I_JR101768 | Tandem Diabetes Care | Analytics Engineer I | Remote US | posted: 2026-12-09
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5322361007?gh_jid=5322361007 | Anduril Industries | Field Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-10
+- [ ] https://bbinsurance.wd1.myworkdayjobs.com/Careers/job/Plano-TX-USA/Data-Engineer_R26_0000003745 | Brown & Brown, Inc. | Data Engineer | Plano, TX, USA | posted: 2026-12-10
+- [ ] https://job-boards.greenhouse.io/atomicmachines/jobs/4545855009 | Fab2 | AI Applications Engineer, Finance & Business Intelligence | Emeryville, California | posted: 2026-12-10
+- [ ] https://coreweave.com/careers/job?4718129006&board=coreweave&gh_jid=4718129006 | CoreWeave | Software Engineer, Weave - W&B | San Francisco, CA / Bellevue, WA | posted: 2026-12-10
+- [ ] https://unisys.wd5.myworkdayjobs.com/external/job/Remote-PA-United-States-of-America/Full-Stack-Software-Engineer---Federal-Civilian_REQ577575 | Unisys | Full Stack Software Engineer - Federal Civilian | Remote, PA, United States of America | posted: 2026-12-09
+- [ ] https://freight.wd108.myworkdayjobs.com/fxf_external_career_site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Full-Stack-Developer-II_RC6676 | FedEx | Full Stack Developer II | FXF-US/USA/FXFMHQ/Memphis Headquarters | posted: 2026-12-10
+- [ ] https://job-boards.greenhouse.io/enova/jobs/8469643 | Enova International | Software Engineer - Product Consumer (Hybrid) | Chicago, IL | posted: 2026-12-09
+
 ## Processed
