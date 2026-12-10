@@ -1561,4 +1561,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://sehinc.wd12.myworkdayjobs.com/seh/job/Remote-Minnesota/Cloud---Data-Platform-Engineer_JR100819 | sehinc | Cloud & Data Platform Engineer | Remote-Minnesota | posted: 2026-12-09
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineering-PMTS_JR370329 | salesforce | Software Engineering PMTS | 2 Locations | posted: 2026-12-09
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineer-Infrastructure-and-Distributed-Systems_JR368687 | salesforce | Software Engineer Infrastructure and Distributed Systems | California - San Francisco | posted: 2026-12-09
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineering-LMTS_JR371298-2 | salesforce | Software Engineering LMTS | 3 Locations | posted: 2026-12-09
+- [ ] https://salesforce.wd12.myworkdayjobs.com/mulesoft_careersite/job/California---San-Francisco/Software-Engineering-LMTS_JR371298-1 | salesforce | Software Engineering LMTS | 3 Locations | posted: 2026-12-09
+
 ## Processed
