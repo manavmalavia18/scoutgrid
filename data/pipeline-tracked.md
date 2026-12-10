@@ -3359,4 +3359,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--ML-Infrastructure--Level-4--ML-Platform-Experience_R0047736-1 | Snap Inc. | Software Engineer, ML Infrastructure, Level 4, ML Platform Experience | 3 Locations | posted: 2026-12-09
 - [ ] https://jobs.ashbyhq.com/solveintelligence/00c9f2b2-673a-4c24-a9c7-3802af46cc09 | Solve Intelligence | US Full Stack Engineer (Back-End Leaning) | New York | posted: 2026-12-10
 
+- [ ] https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/System-Software-Engineer_1219217-3 | Hewlett Packard Enterprise | System Software Engineer | Sunnyvale, California, United States of America | posted: 2026-12-09
+- [ ] https://unisys.wd5.myworkdayjobs.com/external/job/Remote-PA-United-States-of-America/Database-Administrator--Oracle-SQL-Server----Federal-Civilian_REQ577568-1 | Unisys | Database Administrator (Oracle/SQL Server) - Federal Civilian | Remote, PA, United States of America | posted: 2026-12-10
+
 ## Processed
