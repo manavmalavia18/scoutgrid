@@ -2547,4 +2547,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/truelogic/b5761e7b-a3ab-4472-aa92-c96cabf0c57c | truelogic | Junior Back-End Engineer - Management Solutions (Brazil) | São Paulo · Remote | posted: 2026-12-10
 - [ ] https://jobs.ashbyhq.com/truelogic/06d0e38f-ae47-4e98-a821-69cd591c2719 | truelogic | Junior Back-End Engineer - Management Solutions (LATAM) | LatAm · Remote | posted: 2026-12-10
 
+- [ ] https://jobs.ashbyhq.com/monaco/7c038d69-5d4d-448f-8c7b-248f41f08ec2 | monaco | Fullstack Software Engineer, Frontend | San Francisco | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/arizent/6e0b1349-c994-4b50-b55d-b113bcd26564 | arizent | Front-End Product Engineer (Developer / UX Engineer) | new york | posted: 2026-12-10
+- [ ] https://job-boards.greenhouse.io/ampsortation/jobs/8228714003 | ampsortation | Software Engineer - Cloud | Louisville, Colorado; Portsmouth, Virginia | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323745007?gh_jid=5323745007 | andurilindustries | Robotics Software Engineer | Waltham, Massachusetts, United States | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323741007?gh_jid=5323741007 | andurilindustries | Software Engineer, GNC Modeling | Waltham, Massachusetts, United States | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5208801007?gh_jid=5208801007 | andurilindustries | Software Engineer, GNC | Waltham, Massachusetts, United States | posted: 2026-12-10
+
 ## Processed
