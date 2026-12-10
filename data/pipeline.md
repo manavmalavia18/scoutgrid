@@ -2948,3 +2948,5 @@
 - [ ] https://jobs.ashbyhq.com/illumio/ba0b72bb-87de-4ef1-9e4d-e5f47ff13e9b | illumio | Software Engineer, Cloud Security | Sunnyvale, California - HQ | posted: 2026-12-10
 
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5322361007?gh_jid=5322361007 | andurilindustries | Field Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-10
+
+- [ ] https://jobs.ashbyhq.com/pleo/4c8a153f-9d18-4399-9469-24a4adf84e20 | pleo | Backend Engineer - Decision Intelligence | United Kingdom · Denmark · Portugal · Spain · Netherlands · Remote | posted: 2026-12-10
