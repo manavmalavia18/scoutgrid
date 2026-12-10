@@ -2533,4 +2533,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/Distyl/f49a041e-de9d-4bf3-9500-18e30908202b | distyl | Full-stack Engineer | San Francisco · New York · USA | posted: 2026-12-10
 - [ ] https://jobs.ashbyhq.com/monyocorp/0336e012-d51b-49a8-a1ee-d124fa4e3fdd | creditgenie | Data Platform Engineer | Plymouth Meeting, PA · Philadelphia, PA · Philadelphia · United States · Toronto, ON · Canada · New York, NY · New York | posted: 2026-12-09
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323641007?gh_jid=5323641007 | andurilindustries | Software Engineer, Robotics Tracking and Fusion | Waltham, Massachusetts, United States | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007 | andurilindustries | Software Engineer, Robotics Tracking and Fusion | Washington, District of Columbia, United States | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b | topline-pro | Software Engineer (Associate) | Boston, Massachusetts | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/people-culture-talent/8dff7a42-31dc-4c4a-86d6-bcd477ff730f | people-culture-talent | Software Engineer, Platform | San Francisco, CA | posted: 2026-12-10
+- [ ] https://job-boards.greenhouse.io/appian/jobs/8473884 | appian | Software Engineer II - Customer Networking | McLean, Virginia | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323334007?gh_jid=5323334007 | andurilindustries | AI Engineer | Costa Mesa, California, United States | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58 | astronomer | Software Engineer, AI Orchestration (OSS) - Bay Area | Bay Area | posted: 2026-12-10
+- [ ] https://jobs.lever.co/masterborn-2/3454b308-4463-4900-a96c-3d293df598c9 | masterborn-2 | Middle Backend Developer (Python) | Remote | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/truelogic/e969c9b9-a7d2-4673-a2a7-7c5c8e8c0122 | truelogic | Junior Back-End Engineer - Management Solutions (Colombia) | Bogota · Remote | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/truelogic/8ed39d24-edcb-44fd-8444-bdee54979f22 | truelogic | Junior Back-End Engineer - Management Solutions (Mexico) | Mexico City · Remote | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/truelogic/afb5cf7c-cb87-46ef-a063-16df47339295 | truelogic | Junior Back-End Engineer - Management Solutions (Dominican Republic) | Santo Domingo · Remote | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/truelogic/b5761e7b-a3ab-4472-aa92-c96cabf0c57c | truelogic | Junior Back-End Engineer - Management Solutions (Brazil) | São Paulo · Remote | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/truelogic/06d0e38f-ae47-4e98-a821-69cd591c2719 | truelogic | Junior Back-End Engineer - Management Solutions (LATAM) | LatAm · Remote | posted: 2026-12-10
+
 ## Processed
