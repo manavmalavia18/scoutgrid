@@ -2990,3 +2990,5 @@
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323641007?gh_jid=5323641007 | andurilindustries | Software Engineer, Robotics Tracking and Fusion | Waltham, Massachusetts, United States | posted: 2026-12-10
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007 | andurilindustries | Software Engineer, Robotics Tracking and Fusion | Washington, District of Columbia, United States | posted: 2026-12-10
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323334007?gh_jid=5323334007 | andurilindustries | AI Engineer | Costa Mesa, California, United States | posted: 2026-12-10
+
+- [ ] https://jobs.ashbyhq.com/monaco/7c038d69-5d4d-448f-8c7b-248f41f08ec2 | monaco | Fullstack Software Engineer, Frontend | San Francisco | posted: 2026-12-10
