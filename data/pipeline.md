@@ -2962,3 +2962,5 @@
 - [ ] https://jobs.ashbyhq.com/plaid/1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9 | plaid | Software Engineer | San Francisco HQ · Seattle Office · Seattle · United States | posted: 2026-12-10
 
 - [ ] https://jobs.ashbyhq.com/Distyl/f49a041e-de9d-4bf3-9500-18e30908202b | distyl | Full-stack Engineer | San Francisco · New York · USA | posted: 2026-12-10
+
+- [ ] https://jobs.ashbyhq.com/mangomint/fdc2835c-7dd4-4bbe-b39a-b297c2530492 | mangomint | DevOps Engineer | United States · Remote | posted: 2026-12-10
