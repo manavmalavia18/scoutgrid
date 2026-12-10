@@ -3399,4 +3399,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/cooper-ai/fd6570a8-d65f-4e81-aae0-157f1f967f8e | Cooper AI | Software Engineer, AI | San Francisco, CA | posted: 2026-12-10
 - [ ] https://jobs.ashbyhq.com/Distyl/f49a041e-de9d-4bf3-9500-18e30908202b | Distyl AI | Full-stack Engineer | San Francisco · New York · USA | posted: 2026-12-10
 
+- [ ] https://boards.greenhouse.io/spacex/jobs/8981923002?gh_jid=8981923002 | SpaceX | Operations Engineer II, Applied AI (Starlink Regulatory) | Washington, DC | posted: 2026-12-10
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210762715 | JPMorgan Chase | Java Software Engineer III | Seattle, WA, United States | posted: 2026-12-10
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210813418 | JPMorgan Chase | Software Engineer III - UI | NY, United States | posted: 2026-12-10
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/Full-Stack-Engineer_45436 | Guidehouse | Full Stack Engineer | US - DC, Washington | posted: 2026-12-10
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/Database-Administrator_45285 | Guidehouse | Database Administrator | US - DC, Washington | posted: 2026-12-10
+- [ ] https://elevancehealth.wd1.myworkdayjobs.com/ant/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/AI-Engineer_JR213049 | Elevance Health | AI Engineer | 3 Locations | posted: 2026-12-10
+- [ ] https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531 | Liberty University | Software Developer I for Information Services | Remote Location | posted: 2026-12-10
+
 ## Processed
