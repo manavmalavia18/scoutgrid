@@ -1568,4 +1568,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://mobility.wd503.myworkdayjobs.com/mobility/job/New-York-NY/Software-Engineer_163 | mobility | Software Engineer | New York, NY | posted: 2026-12-10
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Site-Reliability-Engineer-5--Shopping-Tech--Remote---Eligible-_R1007351 | capitalone | Site Reliability Engineer 5, Shopping Tech (Remote - Eligible) | 2 Locations | posted: 2026-12-10
+- [ ] https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Software-Engineer_10340846 | toyota | Software Engineer | Plano, Texas | posted: 2026-12-09
+
 ## Processed
