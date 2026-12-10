@@ -2976,3 +2976,5 @@
 - [ ] https://jobs.lever.co/masterborn-2/3454b308-4463-4900-a96c-3d293df598c9 | masterborn-2 | Middle Backend Developer (Python) | Remote | posted: 2026-12-10
 
 - [ ] https://job-boards.greenhouse.io/appian/jobs/8473884 | appian | Software Engineer II - Customer Networking | McLean, Virginia | posted: 2026-12-10
+
+- [ ] https://jobs.ashbyhq.com/people-culture-talent/8dff7a42-31dc-4c4a-86d6-bcd477ff730f | people-culture-talent | Software Engineer, Platform | San Francisco, CA | posted: 2026-12-10
