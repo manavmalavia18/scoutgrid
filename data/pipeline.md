@@ -2966,3 +2966,8 @@
 - [ ] https://jobs.ashbyhq.com/mangomint/fdc2835c-7dd4-4bbe-b39a-b297c2530492 | mangomint | DevOps Engineer | United States · Remote | posted: 2026-12-10
 
 - [ ] https://jobs.ashbyhq.com/truelogic/06d0e38f-ae47-4e98-a821-69cd591c2719 | truelogic | Junior Back-End Engineer - Management Solutions (LATAM) | LatAm · Remote | posted: 2026-12-10
+
+- [ ] https://jobs.ashbyhq.com/truelogic/e969c9b9-a7d2-4673-a2a7-7c5c8e8c0122 | truelogic | Junior Back-End Engineer - Management Solutions (Colombia) | Bogota · Remote | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/truelogic/8ed39d24-edcb-44fd-8444-bdee54979f22 | truelogic | Junior Back-End Engineer - Management Solutions (Mexico) | Mexico City · Remote | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/truelogic/afb5cf7c-cb87-46ef-a063-16df47339295 | truelogic | Junior Back-End Engineer - Management Solutions (Dominican Republic) | Santo Domingo · Remote | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/truelogic/b5761e7b-a3ab-4472-aa92-c96cabf0c57c | truelogic | Junior Back-End Engineer - Management Solutions (Brazil) | São Paulo · Remote | posted: 2026-12-10
