@@ -2524,4 +2524,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5322361007?gh_jid=5322361007 | andurilindustries | Field Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-10
 - [ ] https://jobs.ashbyhq.com/illumio/ba0b72bb-87de-4ef1-9e4d-e5f47ff13e9b | illumio | Software Engineer, Cloud Security | Sunnyvale, California - HQ | posted: 2026-12-10
 
+- [ ] https://jobs.ashbyhq.com/Silver/e2d9bb8d-6581-4ff3-b76a-be6776605b43 | silver | Stardex - Full Stack Engineer | Argentina · Remote | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/solveintelligence/00c9f2b2-673a-4c24-a9c7-3802af46cc09 | solveintelligence | US Full Stack Engineer (Back-End Leaning) | New York | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113 | supabase | Software Engineer - Spark (APAC) | Remote, APAC | posted: 2026-12-10
+- [ ] https://jobs.lever.co/smarsh/7488e85c-fe38-44d7-a7e6-336e69ce486d | smarsh | Software Engineer II | India - Remote | posted: 2026-12-04
+
 ## Processed
