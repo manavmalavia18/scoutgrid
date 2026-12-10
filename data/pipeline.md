@@ -2964,3 +2964,5 @@
 - [ ] https://jobs.ashbyhq.com/Distyl/f49a041e-de9d-4bf3-9500-18e30908202b | distyl | Full-stack Engineer | San Francisco · New York · USA | posted: 2026-12-10
 
 - [ ] https://jobs.ashbyhq.com/mangomint/fdc2835c-7dd4-4bbe-b39a-b297c2530492 | mangomint | DevOps Engineer | United States · Remote | posted: 2026-12-10
+
+- [ ] https://jobs.ashbyhq.com/truelogic/06d0e38f-ae47-4e98-a821-69cd591c2719 | truelogic | Junior Back-End Engineer - Management Solutions (LATAM) | LatAm · Remote | posted: 2026-12-10
