@@ -2944,3 +2944,5 @@
 - [ ] https://jobs.ashbyhq.com/baseten/0c0cc8aa-5fb2-448b-b520-694c34e3efb7 | baseten | Software Engineer | San Francisco | posted: 2026-12-09
 
 - [ ] https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406 | lambda | Software Engineer | San Francisco Office (Fremont St) · Bellevue Office · Bellevue · United States | posted: 2026-12-09
+
+- [ ] https://jobs.ashbyhq.com/illumio/ba0b72bb-87de-4ef1-9e4d-e5f47ff13e9b | illumio | Software Engineer, Cloud Security | Sunnyvale, California - HQ | posted: 2026-12-10
