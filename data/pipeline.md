@@ -2950,3 +2950,9 @@
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5322361007?gh_jid=5322361007 | andurilindustries | Field Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-10
 
 - [ ] https://jobs.ashbyhq.com/pleo/4c8a153f-9d18-4399-9469-24a4adf84e20 | pleo | Backend Engineer - Decision Intelligence | United Kingdom · Denmark · Portugal · Spain · Netherlands · Remote | posted: 2026-12-10
+
+- [ ] https://job-boards.greenhouse.io/builtinintegrationsandbox/jobs/6286750004 | builtinintegrationsandbox | Machine Learning Engineer - Job 29 12/10/2026, 6:32:34 AM | USA | posted: 2026-12-10
+- [ ] https://job-boards.greenhouse.io/builtinintegrationsandbox/jobs/6286737004 | builtinintegrationsandbox | Full Stack Developer - Job 15 12/10/2026, 6:32:10 AM | USA | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/Silver/e2d9bb8d-6581-4ff3-b76a-be6776605b43 | silver | Stardex - Full Stack Engineer | Argentina · Remote | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/solveintelligence/00c9f2b2-673a-4c24-a9c7-3802af46cc09 | solveintelligence | US Full Stack Engineer (Back-End Leaning) | New York | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113 | supabase | Software Engineer - Spark (APAC) | Remote, APAC | posted: 2026-12-10
