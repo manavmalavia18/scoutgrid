@@ -2960,3 +2960,5 @@
 - [ ] https://jobs.ashbyhq.com/monyocorp/0336e012-d51b-49a8-a1ee-d124fa4e3fdd | creditgenie | Data Platform Engineer | Plymouth Meeting, PA · Philadelphia, PA · Philadelphia · United States · Toronto, ON · Canada · New York, NY · New York | posted: 2026-12-09
 
 - [ ] https://jobs.ashbyhq.com/plaid/1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9 | plaid | Software Engineer | San Francisco HQ · Seattle Office · Seattle · United States | posted: 2026-12-10
+
+- [ ] https://jobs.ashbyhq.com/Distyl/f49a041e-de9d-4bf3-9500-18e30908202b | distyl | Full-stack Engineer | San Francisco · New York · USA | posted: 2026-12-10
