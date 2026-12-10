@@ -2983,3 +2983,10 @@
 
 - [ ] https://jobs.ashbyhq.com/arizent/6e0b1349-c994-4b50-b55d-b113bcd26564 | arizent | Front-End Product Engineer (Developer / UX Engineer) | new york | posted: 2026-12-10
 - [ ] https://job-boards.greenhouse.io/ampsortation/jobs/8228714003 | ampsortation | Software Engineer - Cloud | Louisville, Colorado; Portsmouth, Virginia | posted: 2026-12-10
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323745007?gh_jid=5323745007 | andurilindustries | Robotics Software Engineer | Waltham, Massachusetts, United States | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323741007?gh_jid=5323741007 | andurilindustries | Software Engineer, GNC Modeling | Waltham, Massachusetts, United States | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5208801007?gh_jid=5208801007 | andurilindustries | Software Engineer, GNC | Waltham, Massachusetts, United States | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323641007?gh_jid=5323641007 | andurilindustries | Software Engineer, Robotics Tracking and Fusion | Waltham, Massachusetts, United States | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007 | andurilindustries | Software Engineer, Robotics Tracking and Fusion | Washington, District of Columbia, United States | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323334007?gh_jid=5323334007 | andurilindustries | AI Engineer | Costa Mesa, California, United States | posted: 2026-12-10
