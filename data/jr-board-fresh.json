@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-10T21:59:24.063Z",
+  "fetchedAt": "2026-12-10T22:21:46.980Z",
   "days": 2,
   "leadCount": 89,
-  "jobCount": 45,
+  "jobCount": 43,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -12,6 +12,16 @@
     {
       "key": "greenhouse:fieldwire",
       "fetched": 24,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:taketwo",
+      "fetched": 34,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:stepstone",
+      "fetched": 66,
       "kept": 0
     },
     {
@@ -25,33 +35,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 34,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:careers",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:podium81",
       "fetched": 72,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:quantifind",
-      "fetched": 16,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:stepstone",
-      "fetched": 66,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:affirm",
-      "fetched": 224,
       "kept": 0
     },
     {
@@ -60,7 +45,7 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:baselayer",
+      "key": "greenhouse:quantifind",
       "fetched": 16,
       "kept": 0
     },
@@ -70,13 +55,28 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:smartsheetjobads",
-      "fetched": 9,
-      "kept": 2
+      "key": "greenhouse:baselayer",
+      "fetched": 16,
+      "kept": 0
     },
     {
-      "key": "greenhouse:veniceai",
-      "fetched": 9,
+      "key": "greenhouse:careers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:res",
+      "fetched": 32,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:affirm",
+      "fetched": 220,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:prospectus",
+      "fetched": 10,
       "kept": 0
     },
     {
@@ -90,8 +90,28 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:smartsheetjobads",
+      "fetched": 9,
+      "kept": 2
+    },
+    {
+      "key": "greenhouse:veniceai",
+      "fetched": 9,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:sphereentertainment",
       "fetched": 32,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:usconec",
+      "fetched": 88,
+      "kept": 1
+    },
+    {
+      "key": "greenhouse:betatechnologiesinc",
+      "fetched": 122,
       "kept": 0
     },
     {
@@ -100,34 +120,14 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:appian",
-      "fetched": 153,
-      "kept": 2
-    },
-    {
-      "key": "greenhouse:usconec",
-      "fetched": 88,
-      "kept": 1
-    },
-    {
       "key": "greenhouse:seattle",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:caredxinc",
-      "fetched": 53,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:matc",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:vardaspace",
+      "key": "greenhouse:flagshippioneeringinc",
       "fetched": 120,
-      "kept": 0
+      "kept": 1
     },
     {
       "key": "greenhouse:woolpert",
@@ -140,9 +140,24 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:matc",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:caredxinc",
+      "fetched": 53,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:jamf",
       "fetched": 28,
       "kept": 0
+    },
+    {
+      "key": "greenhouse:appian",
+      "fetched": 153,
+      "kept": 2
     },
     {
       "key": "greenhouse:mlbevents",
@@ -155,8 +170,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:icapitalnetwork",
-      "fetched": 226,
+      "key": "greenhouse:vardaspace",
+      "fetched": 120,
       "kept": 0
     },
     {
@@ -170,24 +185,14 @@
       "kept": 1
     },
     {
-      "key": "greenhouse:vertexservicepartners",
-      "fetched": 13,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:iterrasolutions",
-      "fetched": 2,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:flagshippioneeringinc",
-      "fetched": 120,
-      "kept": 1
-    },
-    {
       "key": "ashby:evenup",
       "fetched": 0,
       "kept": 0
+    },
+    {
+      "key": "greenhouse:coreweave",
+      "fetched": 331,
+      "kept": 4
     },
     {
       "key": "ashby:plaid",
@@ -195,8 +200,8 @@
       "kept": 1
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 106,
+      "key": "greenhouse:icapitalnetwork",
+      "fetched": 227,
       "kept": 0
     },
     {
@@ -207,6 +212,11 @@
     {
       "key": "ashby:hockeystack",
       "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "ashby:langchain",
+      "fetched": 106,
       "kept": 0
     },
     {
@@ -225,28 +235,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:robinhood",
-      "fetched": 187,
-      "kept": 2
-    },
-    {
-      "key": "ashby:mercor",
-      "fetched": 101,
-      "kept": 0
-    },
-    {
-      "key": "ashby:snowflake",
-      "fetched": 407,
-      "kept": 8
-    },
-    {
-      "key": "greenhouse:coreweave",
-      "fetched": 331,
-      "kept": 4
-    },
-    {
       "key": "ashby:cooper-ai",
       "fetched": 10,
+      "kept": 1
+    },
+    {
+      "key": "ashby:astronomer",
+      "fetched": 21,
       "kept": 1
     },
     {
@@ -255,9 +250,14 @@
       "kept": 0
     },
     {
-      "key": "ashby:astronomer",
-      "fetched": 21,
+      "key": "ashby:mangomint",
+      "fetched": 1,
       "kept": 1
+    },
+    {
+      "key": "ashby:mercor",
+      "fetched": 101,
+      "kept": 0
     },
     {
       "key": "ashby:mintive",
@@ -280,23 +280,13 @@
       "kept": 1
     },
     {
-      "key": "ashby:lio",
-      "fetched": 33,
+      "key": "ashby:hatch",
+      "fetched": 5,
       "kept": 0
     },
     {
-      "key": "ashby:mangomint",
-      "fetched": 1,
-      "kept": 1
-    },
-    {
-      "key": "ashby:agentdynamics",
-      "fetched": 3,
-      "kept": 1
-    },
-    {
-      "key": "ashby:hatch",
-      "fetched": 5,
+      "key": "ashby:lio",
+      "fetched": 33,
       "kept": 0
     },
     {
@@ -305,13 +295,18 @@
       "kept": 0
     },
     {
-      "key": "ashby:orchard",
-      "fetched": 29,
-      "kept": 0
+      "key": "ashby:agentdynamics",
+      "fetched": 3,
+      "kept": 1
     },
     {
       "key": "ashby:composio",
       "fetched": 33,
+      "kept": 0
+    },
+    {
+      "key": "ashby:orchard",
+      "fetched": 29,
       "kept": 0
     },
     {
@@ -320,18 +315,13 @@
       "kept": 4
     },
     {
-      "key": "lever:worldscape-technology",
-      "fetched": 9,
-      "kept": 1
+      "key": "ashby:snowflake",
+      "fetched": 406,
+      "kept": 8
     },
     {
       "key": "lever:avivesolutions",
       "fetched": 9,
-      "kept": 0
-    },
-    {
-      "key": "lever:until",
-      "fetched": 20,
       "kept": 0
     },
     {
@@ -340,8 +330,8 @@
       "kept": 0
     },
     {
-      "key": "lever:glsllc",
-      "fetched": 43,
+      "key": "lever:worldscape-technology",
+      "fetched": 9,
       "kept": 1
     },
     {
@@ -350,13 +340,18 @@
       "kept": 0
     },
     {
-      "key": "lever:quantinuum",
-      "fetched": 0,
+      "key": "lever:cyderes",
+      "fetched": 12,
       "kept": 0
     },
     {
-      "key": "lever:cyderes",
-      "fetched": 12,
+      "key": "lever:glsllc",
+      "fetched": 43,
+      "kept": 1
+    },
+    {
+      "key": "lever:quantinuum",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -365,13 +360,28 @@
       "kept": 0
     },
     {
+      "key": "lever:lalamove",
+      "fetched": 140,
+      "kept": 0
+    },
+    {
       "key": "lever:cesiumastro",
       "fetched": 424,
       "kept": 5
     },
     {
+      "key": "lever:ion",
+      "fetched": 105,
+      "kept": 0
+    },
+    {
       "key": "lever:woven-by-toyota",
       "fetched": 152,
+      "kept": 0
+    },
+    {
+      "key": "lever:solecp",
+      "fetched": 24,
       "kept": 0
     },
     {
@@ -380,28 +390,18 @@
       "kept": 0
     },
     {
-      "key": "lever:ion",
-      "fetched": 105,
+      "key": "lever:until",
+      "fetched": 20,
       "kept": 0
     },
     {
-      "key": "lever:lalamove",
-      "fetched": 140,
+      "key": "greenhouse:aloyoga",
+      "fetched": 441,
       "kept": 0
     },
     {
       "key": "lever:veeva",
       "fetched": 875,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:aloyoga",
-      "fetched": 444,
-      "kept": 0
-    },
-    {
-      "key": "lever:solecp",
-      "fetched": 24,
       "kept": 0
     },
     {
@@ -425,14 +425,14 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:spacex",
-      "fetched": 3468,
-      "kept": 4
-    },
-    {
       "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 0,
       "kept": 0
+    },
+    {
+      "key": "greenhouse:spacex",
+      "fetched": 3463,
+      "kept": 4
     },
     {
       "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
@@ -451,6 +451,16 @@
     }
   ],
   "jobs": [
+    {
+      "title": "Sr. Software Engineer, AI & Automation",
+      "url": "https://job-boards.greenhouse.io/arborenergy/jobs/4547152009",
+      "company": "Arbor Energy",
+      "location": "El Segundo, CA",
+      "postedAt": "2026-12-10T19:56:13.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "arborenergy"
+    },
     {
       "title": "Senior Software Engineer (Backend Development) ",
       "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8474399",
@@ -472,14 +482,24 @@
       "board": "smartsheetjobads"
     },
     {
-      "title": "Sr. Software Engineer, AI & Automation",
-      "url": "https://job-boards.greenhouse.io/arborenergy/jobs/4547152009",
-      "company": "Arbor Energy",
-      "location": "El Segundo, CA",
-      "postedAt": "2026-12-10T19:56:13.000Z",
+      "title": "Software Developer",
+      "url": "https://job-boards.greenhouse.io/usconec/jobs/4526537009",
+      "company": "US Conec",
+      "location": "Fort Worth, Texas, United States",
+      "postedAt": "2026-12-10T15:20:38.000Z",
       "salary": "",
       "ats": "Greenhouse",
-      "board": "arborenergy"
+      "board": "usconec"
+    },
+    {
+      "title": "Senior / Principal Software Engineer",
+      "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8980995002?gh_jid=8980995002",
+      "company": "Flagship Pioneering",
+      "location": "Cambridge, MA USA",
+      "postedAt": "2026-12-10T19:06:26.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "flagshippioneeringinc"
     },
     {
       "title": "Software Engineer II - Customer Networking",
@@ -502,16 +522,6 @@
       "board": "appian"
     },
     {
-      "title": "Software Developer",
-      "url": "https://job-boards.greenhouse.io/usconec/jobs/4526537009",
-      "company": "US Conec",
-      "location": "Fort Worth, Texas, United States",
-      "postedAt": "2026-12-10T15:20:38.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "usconec"
-    },
-    {
       "title": "Associate Software Engineer - AWS Platform",
       "url": "https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009",
       "company": "nCino",
@@ -522,14 +532,44 @@
       "board": "ncinoinc"
     },
     {
-      "title": "Senior / Principal Software Engineer",
-      "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8980995002?gh_jid=8980995002",
-      "company": "Flagship Pioneering",
-      "location": "Cambridge, MA USA",
-      "postedAt": "2026-12-10T19:06:26.000Z",
+      "title": "Software Engineer, Weave - W&B",
+      "url": "https://coreweave.com/careers/job?4718129006&board=coreweave&gh_jid=4718129006",
+      "company": "CoreWeave",
+      "location": "San Francisco, CA / Bellevue, WA",
+      "postedAt": "2026-12-10T00:25:31.000Z",
       "salary": "",
       "ats": "Greenhouse",
-      "board": "flagshippioneeringinc"
+      "board": "coreweave"
+    },
+    {
+      "title": "Senior Software Engineer II, Inference – Support / FDE",
+      "url": "https://coreweave.com/careers/job?4735208006&board=coreweave&gh_jid=4735208006",
+      "company": "CoreWeave",
+      "location": "Sunnyvale, CA / Bellevue, WA",
+      "postedAt": "2026-12-09T20:46:15.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "coreweave"
+    },
+    {
+      "title": "Senior Software Engineer I, Inference – Support / FDE",
+      "url": "https://coreweave.com/careers/job?4735211006&board=coreweave&gh_jid=4735211006",
+      "company": "CoreWeave",
+      "location": "Sunnyvale, CA / Bellevue, WA",
+      "postedAt": "2026-12-09T20:42:30.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "coreweave"
+    },
+    {
+      "title": "Software Engineer, Infrastructure Execute",
+      "url": "https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006",
+      "company": "CoreWeave",
+      "location": "New York, NY / San Francisco, CA / Bellevue, WA",
+      "postedAt": "2026-12-09T16:59:44.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "coreweave"
     },
     {
       "title": "Senior Site Reliability Engineer",
@@ -542,24 +582,114 @@
       "board": "plaid"
     },
     {
-      "title": "Software Engineer, AI Security",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185",
-      "company": "Robinhood",
-      "location": "Bellevue, WA; Menlo Park, CA",
-      "postedAt": "2026-12-09T19:27:52.000Z",
+      "title": "Software Engineer, AI",
+      "url": "https://jobs.ashbyhq.com/cooper-ai/fd6570a8-d65f-4e81-aae0-157f1f967f8e",
+      "company": "Cooper AI",
+      "location": "San Francisco, CA",
+      "postedAt": "2026-12-10T18:35:34.182Z",
       "salary": "",
-      "ats": "Greenhouse",
-      "board": "robinhood"
+      "ats": "Ashby",
+      "board": "cooper-ai"
     },
     {
-      "title": "Senior Full Stack Engineer, Credit Cards",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8438502?t=gh_src=&gh_jid=8438502",
-      "company": "Robinhood",
-      "location": "Menlo Park, CA; New York, NY",
-      "postedAt": "2026-12-09T05:27:02.000Z",
+      "title": "Software Engineer, AI Orchestration (OSS) - Bay Area",
+      "url": "https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58",
+      "company": "Astronomer",
+      "location": "Bay Area",
+      "postedAt": "2026-12-10T17:35:41.261Z",
       "salary": "",
-      "ats": "Greenhouse",
-      "board": "robinhood"
+      "ats": "Ashby",
+      "board": "astronomer"
+    },
+    {
+      "title": "DevOps Engineer",
+      "url": "https://jobs.ashbyhq.com/mangomint/fdc2835c-7dd4-4bbe-b39a-b297c2530492",
+      "company": "Mangomint",
+      "location": "United States · Remote",
+      "postedAt": "2026-12-10T16:38:23.288Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "mangomint"
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://jobs.ashbyhq.com/Mintive/a63b8eb2-4899-464e-ace1-f901c9306065",
+      "company": "MintMCP",
+      "location": "San Mateo, CA · San Francisco, CA · San Francisco · United States of America",
+      "postedAt": "2026-12-10T15:46:30.505Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "Mintive"
+    },
+    {
+      "title": "Full-stack Engineer",
+      "url": "https://jobs.ashbyhq.com/Distyl/f49a041e-de9d-4bf3-9500-18e30908202b",
+      "company": "Distyl AI",
+      "location": "San Francisco · New York · USA",
+      "postedAt": "2026-12-10T15:25:33.532Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "Distyl"
+    },
+    {
+      "title": "US Full Stack Engineer (Back-End Leaning)",
+      "url": "https://jobs.ashbyhq.com/solveintelligence/00c9f2b2-673a-4c24-a9c7-3802af46cc09",
+      "company": "Solve Intelligence",
+      "location": "New York",
+      "postedAt": "2026-12-10T11:29:14.418Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "solveintelligence"
+    },
+    {
+      "title": "Forward Deployed Software Engineer (Early Career)",
+      "url": "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346",
+      "company": "AgentDynamics",
+      "location": "San Francisco Bay Area",
+      "postedAt": "2026-12-10T08:25:44.890Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "agentdynamics"
+    },
+    {
+      "title": "Sr. Software Engineer ",
+      "url": "https://jobs.ashbyhq.com/illumio/53c8aaaa-8198-4fcd-9f49-31a265469ec5",
+      "company": "Illumio",
+      "location": "Sunnyvale, California - HQ",
+      "postedAt": "2026-12-10T01:14:55.220Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "illumio"
+    },
+    {
+      "title": "Senior Software Engineer, Cloud Security",
+      "url": "https://jobs.ashbyhq.com/illumio/f96097d6-cc03-4617-8da6-c88db378fc3a",
+      "company": "Illumio",
+      "location": "Sunnyvale, California - HQ",
+      "postedAt": "2026-12-10T00:50:44.925Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "illumio"
+    },
+    {
+      "title": "Software Engineer, Cloud Security",
+      "url": "https://jobs.ashbyhq.com/illumio/ba0b72bb-87de-4ef1-9e4d-e5f47ff13e9b",
+      "company": "Illumio",
+      "location": "Sunnyvale, California - HQ",
+      "postedAt": "2026-12-10T00:48:54.409Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "illumio"
+    },
+    {
+      "title": "Software Engineer, Cloud Security",
+      "url": "https://jobs.ashbyhq.com/illumio/f2b92f0a-eb68-49f4-9b90-9980b688b204",
+      "company": "Illumio",
+      "location": "Sunnyvale, California - HQ",
+      "postedAt": "2026-12-09T17:37:20.090Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "illumio"
     },
     {
       "title": "Software Engineering Manager - Data Lake",
@@ -640,156 +770,6 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
-    },
-    {
-      "title": "Software Engineer, Weave - W&B",
-      "url": "https://coreweave.com/careers/job?4718129006&board=coreweave&gh_jid=4718129006",
-      "company": "CoreWeave",
-      "location": "San Francisco, CA / Bellevue, WA",
-      "postedAt": "2026-12-10T00:25:31.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "coreweave"
-    },
-    {
-      "title": "Senior Software Engineer II, Inference – Support / FDE",
-      "url": "https://coreweave.com/careers/job?4735208006&board=coreweave&gh_jid=4735208006",
-      "company": "CoreWeave",
-      "location": "Sunnyvale, CA / Bellevue, WA",
-      "postedAt": "2026-12-09T20:46:15.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "coreweave"
-    },
-    {
-      "title": "Senior Software Engineer I, Inference – Support / FDE",
-      "url": "https://coreweave.com/careers/job?4735211006&board=coreweave&gh_jid=4735211006",
-      "company": "CoreWeave",
-      "location": "Sunnyvale, CA / Bellevue, WA",
-      "postedAt": "2026-12-09T20:42:30.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "coreweave"
-    },
-    {
-      "title": "Software Engineer, Infrastructure Execute",
-      "url": "https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006",
-      "company": "CoreWeave",
-      "location": "New York, NY / San Francisco, CA / Bellevue, WA",
-      "postedAt": "2026-12-09T16:59:44.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "coreweave"
-    },
-    {
-      "title": "Software Engineer, AI",
-      "url": "https://jobs.ashbyhq.com/cooper-ai/fd6570a8-d65f-4e81-aae0-157f1f967f8e",
-      "company": "Cooper AI",
-      "location": "San Francisco, CA",
-      "postedAt": "2026-12-10T18:35:34.182Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "cooper-ai"
-    },
-    {
-      "title": "Software Engineer, AI Orchestration (OSS) - Bay Area",
-      "url": "https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58",
-      "company": "Astronomer",
-      "location": "Bay Area",
-      "postedAt": "2026-12-10T17:35:41.261Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "astronomer"
-    },
-    {
-      "title": "Software Engineer",
-      "url": "https://jobs.ashbyhq.com/Mintive/a63b8eb2-4899-464e-ace1-f901c9306065",
-      "company": "MintMCP",
-      "location": "San Mateo, CA · San Francisco, CA · San Francisco · United States of America",
-      "postedAt": "2026-12-10T15:46:30.505Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "Mintive"
-    },
-    {
-      "title": "Full-stack Engineer",
-      "url": "https://jobs.ashbyhq.com/Distyl/f49a041e-de9d-4bf3-9500-18e30908202b",
-      "company": "Distyl AI",
-      "location": "San Francisco · New York · USA",
-      "postedAt": "2026-12-10T15:25:33.532Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "Distyl"
-    },
-    {
-      "title": "US Full Stack Engineer (Back-End Leaning)",
-      "url": "https://jobs.ashbyhq.com/solveintelligence/00c9f2b2-673a-4c24-a9c7-3802af46cc09",
-      "company": "Solve Intelligence",
-      "location": "New York",
-      "postedAt": "2026-12-10T11:29:14.418Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "solveintelligence"
-    },
-    {
-      "title": "DevOps Engineer",
-      "url": "https://jobs.ashbyhq.com/mangomint/fdc2835c-7dd4-4bbe-b39a-b297c2530492",
-      "company": "Mangomint",
-      "location": "United States · Remote",
-      "postedAt": "2026-12-10T16:38:23.288Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "mangomint"
-    },
-    {
-      "title": "Forward Deployed Software Engineer (Early Career)",
-      "url": "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346",
-      "company": "AgentDynamics",
-      "location": "San Francisco Bay Area",
-      "postedAt": "2026-12-10T08:25:44.890Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "agentdynamics"
-    },
-    {
-      "title": "Sr. Software Engineer ",
-      "url": "https://jobs.ashbyhq.com/illumio/53c8aaaa-8198-4fcd-9f49-31a265469ec5",
-      "company": "Illumio",
-      "location": "Sunnyvale, California - HQ",
-      "postedAt": "2026-12-10T01:14:55.220Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "illumio"
-    },
-    {
-      "title": "Senior Software Engineer, Cloud Security",
-      "url": "https://jobs.ashbyhq.com/illumio/f96097d6-cc03-4617-8da6-c88db378fc3a",
-      "company": "Illumio",
-      "location": "Sunnyvale, California - HQ",
-      "postedAt": "2026-12-10T00:50:44.925Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "illumio"
-    },
-    {
-      "title": "Software Engineer, Cloud Security",
-      "url": "https://jobs.ashbyhq.com/illumio/ba0b72bb-87de-4ef1-9e4d-e5f47ff13e9b",
-      "company": "Illumio",
-      "location": "Sunnyvale, California - HQ",
-      "postedAt": "2026-12-10T00:48:54.409Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "illumio"
-    },
-    {
-      "title": "Software Engineer, Cloud Security",
-      "url": "https://jobs.ashbyhq.com/illumio/f2b92f0a-eb68-49f4-9b90-9980b688b204",
-      "company": "Illumio",
-      "location": "Sunnyvale, California - HQ",
-      "postedAt": "2026-12-09T17:37:20.090Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "illumio"
     },
     {
       "title": "AFSIM Software Engineer, Forward Deployed",
