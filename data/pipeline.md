@@ -2980,3 +2980,6 @@
 - [ ] https://jobs.ashbyhq.com/people-culture-talent/8dff7a42-31dc-4c4a-86d6-bcd477ff730f | people-culture-talent | Software Engineer, Platform | San Francisco, CA | posted: 2026-12-10
 
 - [ ] https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b | topline-pro | Associate Software Engineer | Boston, Massachusetts | posted: 2026-12-10
+
+- [ ] https://jobs.ashbyhq.com/arizent/6e0b1349-c994-4b50-b55d-b113bcd26564 | arizent | Front-End Product Engineer (Developer / UX Engineer) | new york | posted: 2026-12-10
+- [ ] https://job-boards.greenhouse.io/ampsortation/jobs/8228714003 | ampsortation | Software Engineer - Cloud | Louisville, Colorado; Portsmouth, Virginia | posted: 2026-12-10
