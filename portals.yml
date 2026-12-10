@@ -34083,6 +34083,26 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Allied Benefit Systems"
+    careers_url: https://job-boards.greenhouse.io/allied
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 2 live jobs confirmed)
+  - name: "Fastly"
+    careers_url: https://job-boards.greenhouse.io/fastly
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 52 live jobs confirmed)
+  - name: "New York Life"
+    careers_url: https://job-boards.greenhouse.io/new
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 1 live jobs confirmed)
+  - name: "Pivotal Health"
+    careers_url: https://jobs.ashbyhq.com/pivotal-health
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 22 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
