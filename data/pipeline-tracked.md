@@ -3368,4 +3368,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://starfish.wd501.myworkdayjobs.com/careers/job/Colorado-Springs-CO/Enterprise-Asset-Management-Data-Analyst_R2281 | Torch Technologies | Enterprise Asset Management Data Analyst | Colorado Springs, CO | posted: 2026-12-10
 - [ ] https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Strategy---Analytics-Advisor--C-CE---Evernorth---Remote_26015004 | The Cigna Group | Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 6 Locations | posted: 2026-12-09
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210805684 | JPMorgan Chase | Quant analytics associate - Wealth Management | Plano, TX, United States | posted: 2026-12-10
+- [ ] https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Data-Engineer---Customer-Solutions_Req200848 | The Home Depot | Data Engineer - Customer Solutions | GEORGIA - VIRTUAL - GA01 | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/salmon-group/86bbf12a-1267-4883-832f-20d329693b79 | Salmon | Frontend Engineer (React / Next.js) | Kazakhstan · Remote | posted: 2026-12-10
+
 ## Processed
