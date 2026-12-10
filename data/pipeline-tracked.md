@@ -3355,4 +3355,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://freight.wd108.myworkdayjobs.com/fxf_external_career_site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Full-Stack-Developer-II_RC6676 | FedEx | Full Stack Developer II | FXF-US/USA/FXFMHQ/Memphis Headquarters | posted: 2026-12-10
 - [ ] https://job-boards.greenhouse.io/enova/jobs/8469643 | Enova International | Software Engineer - Product Consumer (Hybrid) | Chicago, IL | posted: 2026-12-09
 
+- [ ] https://job-boards.greenhouse.io/twilio/jobs/8003041 | Twilio | Software Engineer (L2), Applied Search | Remote - India | posted: 2026-12-10
+- [ ] https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--ML-Infrastructure--Level-4--ML-Platform-Experience_R0047736-1 | Snap Inc. | Software Engineer, ML Infrastructure, Level 4, ML Platform Experience | 3 Locations | posted: 2026-12-09
+- [ ] https://jobs.ashbyhq.com/solveintelligence/00c9f2b2-673a-4c24-a9c7-3802af46cc09 | Solve Intelligence | US Full Stack Engineer (Back-End Leaning) | New York | posted: 2026-12-10
+
 ## Processed
