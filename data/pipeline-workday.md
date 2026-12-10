@@ -1574,4 +1574,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-Stack-Engineer-4_R1001433-1 | capitalone | Full Stack Engineer 4 | New York, NY | posted: 2026-12-10
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-Stack-Engineer-4_R1001431-1 | capitalone | Full Stack Engineer 4 | New York, NY | posted: 2026-12-10
 
+- [ ] https://uniphore.wd503.myworkdayjobs.com/uniphore/job/USA---CA---Palo-Alto/Software-Engineer_JR101245-1 | uniphore | Software Engineer | USA - CA - Palo Alto | posted: 2026-12-10
+
 ## Processed
