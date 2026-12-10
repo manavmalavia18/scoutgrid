@@ -3362,4 +3362,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/System-Software-Engineer_1219217-3 | Hewlett Packard Enterprise | System Software Engineer | Sunnyvale, California, United States of America | posted: 2026-12-09
 - [ ] https://unisys.wd5.myworkdayjobs.com/external/job/Remote-PA-United-States-of-America/Database-Administrator--Oracle-SQL-Server----Federal-Civilian_REQ577568-1 | Unisys | Database Administrator (Oracle/SQL Server) - Federal Civilian | Remote, PA, United States of America | posted: 2026-12-10
 
+- [ ] https://crateandbarrel.wd1.myworkdayjobs.com/cbh/job/Remote---Illinois/Software-Engineer--Reliability_R27891-1 | Crateandbarrel | Software Engineer, Reliability | Remote - Illinois | posted: 2026-12-09
+- [ ] https://jobs.smartrecruiters.com/aecom2/744000166461250 | AECOM | Applied AI & Machine Learning Engineer - Remote | Remote | posted: 2026-12-10
+- [ ] https://cohesity.wd5.myworkdayjobs.com/cohesity_careers/job/Roseville-MN---USA-Office/DevOps-Engineer_R05032 | Cohesity | DevOps Engineer | Roseville, MN - USA (Office) | posted: 2026-12-09
+- [ ] https://starfish.wd501.myworkdayjobs.com/careers/job/Colorado-Springs-CO/Enterprise-Asset-Management-Data-Analyst_R2281 | Torch Technologies | Enterprise Asset Management Data Analyst | Colorado Springs, CO | posted: 2026-12-10
+- [ ] https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Strategy---Analytics-Advisor--C-CE---Evernorth---Remote_26015004 | The Cigna Group | Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 6 Locations | posted: 2026-12-09
+
 ## Processed
