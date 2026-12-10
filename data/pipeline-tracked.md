@@ -3407,4 +3407,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://elevancehealth.wd1.myworkdayjobs.com/ant/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/AI-Engineer_JR213049 | Elevance Health | AI Engineer | 3 Locations | posted: 2026-12-10
 - [ ] https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531 | Liberty University | Software Developer I for Information Services | Remote Location | posted: 2026-12-10
 
+- [ ] https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/San-Jose-California/Data-Analyst--Hybrid-_R579146 | Stryker | Data Analyst (Hybrid) | San Jose, California | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/chartahealth/2b4de7d2-69f9-43ce-98f0-72faef377d0d | Charta Health | Software Engineer | San Francisco · New York City · United States | posted: 2026-12-10
+- [ ] https://flpoly.wd1.myworkdayjobs.com/external-staff/job/JD-Alexander-Florida-Polytechnic-Main-Campus/DevOps-Engineer-I-or-II_R3363 | Florida Polytechnic University | DevOps Engineer I or II | JD Alexander Florida Polytechnic Main Campus
+- [ ] https://nxp.wd116.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-HPC-Linux-DevOps-Engineer_R-10068433 | NXP Semiconductors | Entry Level HPC/Linux DevOps Engineer | Austin (Oakhill, Office) | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/mangomint/fdc2835c-7dd4-4bbe-b39a-b297c2530492 | Mangomint | DevOps Engineer | United States · Remote | posted: 2026-12-10
+- [ ] https://mobility.wd503.myworkdayjobs.com/mobility/job/New-York-NY/Software-Engineer_163 | S&P Global Inc. | Software Engineer | New York, NY | posted: 2026-12-10
+
 ## Processed
