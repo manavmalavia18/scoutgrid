@@ -3385,4 +3385,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://nba.wd108.myworkdayjobs.com/nbacareers/job/Secaucus-USA/Software-Engineer--Enterprise-Data-Products---Integration_JR001161 | National Basketball Association | Data Engineer, Enterprise Products & Integration | Secaucus, USA | posted: 2026-12-10
 - [ ] https://job-boards.greenhouse.io/usconec/jobs/4526537009 | US Conec | Software Developer | Fort Worth, Texas, United States | posted: 2026-12-10
 
+- [ ] https://repligen.wd108.myworkdayjobs.com/repligen_careers/job/Remote---California/Field-Applications-Scientist---Analytics_R-1046 | Repligen | Field Applications Scientist - Analytics | 4 Locations | posted: 2026-12-10
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Saint-Charles-MO/DevSecOps-Software-Engineer--Phantom-Works--Associate-or-Experienced-_JR2026530214 | Boeing | DevSecOps Software Engineer, Phantom Works (Associate or Experienced) | 2 Locations | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323745007?gh_jid=5323745007 | Anduril Industries | Robotics Software Engineer | Waltham, Massachusetts, United States | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5208801007?gh_jid=5208801007 | Anduril Industries | Software Engineer, GNC | Waltham, Massachusetts, United States | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323741007?gh_jid=5323741007 | Anduril Industries | Software Engineer, GNC Modeling | Waltham, Massachusetts, United States | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007 | Anduril Industries | Software Engineer, Robotics Tracking and Fusion | Washington, District of Columbia, United States | posted: 2026-12-10
+- [ ] https://jobs.smartrecruiters.com/BoschGroup/744000166530769 | Bosch USA | Agentic Software Engineer | Plymouth, MI, United States | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/voleon/b1fbc357-5aa5-4e82-a967-1c1ed778ba58 | The Voleon Group | Software Engineer, FinOps Automation Engineering | Remote, Canada | posted: 2026-12-10
+- [ ] https://dentsuaegis.wd3.myworkdayjobs.com/dan_global/job/USA-Remote-Texas-CT/Backend-Software-Engineer--Python-_R1122826 | Dentsu | Backend Software Engineer (Python) | USA-Remote-Texas-CT | posted: 2026-12-10
+- [ ] https://southstatebank.wd5.myworkdayjobs.com/external/job/Remote-Opportunity---VA-NC-SC-GA--FL-AL-TX--CO/IT-Data-Analyst-III_R-06802 | SouthState Bank | IT Data Analyst III | Remote Opportunity - VA, NC, SC, GA, FL, AL, TX, & CO | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58 | Astronomer | Software Engineer, AI Orchestration (OSS) - Bay Area | Bay Area | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/cooper-ai/fd6570a8-d65f-4e81-aae0-157f1f967f8e | Cooper AI | Software Engineer, AI | San Francisco, CA | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/Distyl/f49a041e-de9d-4bf3-9500-18e30908202b | Distyl AI | Full-stack Engineer | San Francisco · New York · USA | posted: 2026-12-10
+
 ## Processed
