@@ -1566,4 +1566,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineering-LMTS_JR371298-2 | salesforce | Software Engineering LMTS | 3 Locations | posted: 2026-12-09
 - [ ] https://salesforce.wd12.myworkdayjobs.com/mulesoft_careersite/job/California---San-Francisco/Software-Engineering-LMTS_JR371298-1 | salesforce | Software Engineering LMTS | 3 Locations | posted: 2026-12-09
 
+- [ ] https://mobility.wd503.myworkdayjobs.com/mobility/job/New-York-NY/Software-Engineer_163 | mobility | Software Engineer | New York, NY | posted: 2026-12-10
+
 ## Processed
