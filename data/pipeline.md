@@ -2956,3 +2956,5 @@
 - [ ] https://jobs.ashbyhq.com/Silver/e2d9bb8d-6581-4ff3-b76a-be6776605b43 | silver | Stardex - Full Stack Engineer | Argentina · Remote | posted: 2026-12-10
 - [ ] https://jobs.ashbyhq.com/solveintelligence/00c9f2b2-673a-4c24-a9c7-3802af46cc09 | solveintelligence | US Full Stack Engineer (Back-End Leaning) | New York | posted: 2026-12-10
 - [ ] https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113 | supabase | Software Engineer - Spark (APAC) | Remote, APAC | posted: 2026-12-10
+
+- [ ] https://jobs.ashbyhq.com/monyocorp/0336e012-d51b-49a8-a1ee-d124fa4e3fdd | creditgenie | Data Platform Engineer | Plymouth Meeting, PA · Philadelphia, PA · Philadelphia · United States · Toronto, ON · Canada · New York, NY · New York | posted: 2026-12-09
