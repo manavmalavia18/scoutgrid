@@ -2974,3 +2974,5 @@
 
 - [ ] https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58 | astronomer | Software Engineer, AI Orchestration (OSS) - Bay Area | Bay Area | posted: 2026-12-10
 - [ ] https://jobs.lever.co/masterborn-2/3454b308-4463-4900-a96c-3d293df598c9 | masterborn-2 | Middle Backend Developer (Python) | Remote | posted: 2026-12-10
+
+- [ ] https://job-boards.greenhouse.io/appian/jobs/8473884 | appian | Software Engineer II - Customer Networking | McLean, Virginia | posted: 2026-12-10
