@@ -34393,6 +34393,56 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Distyl AI"
+    careers_url: https://jobs.ashbyhq.com/Distyl
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Drata"
+    careers_url: https://jobs.ashbyhq.com/drata
+    provider: ashby
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Absolics"
+    careers_url: https://job-boards.greenhouse.io/absolicsinc
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "CesiumAstro"
+    careers_url: https://jobs.lever.co/CesiumAstro
+    provider: lever
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "General Dynamics Information Technology"
+    careers_url: https://gdit.wd5.myworkdayjobs.com/gdit_empl_ref
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "The Kraft Heinz Company"
+    careers_url: https://heinz.wd1.myworkdayjobs.com/kraftheinz_careers
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Montefiore Einstein Technology"
+    careers_url: https://montefiore.wd12.myworkdayjobs.com/MMC
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Progress Residential"
+    careers_url: https://pretiumenterpriseservices.wd1.myworkdayjobs.com/PR
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
+  - name: "Elsevier"
+    careers_url: https://relx.wd3.myworkdayjobs.com/ElsevierJobs
+    provider: workday
+    enabled: true
+    notes: auto-discovered from linkedin
+  - name: "Roquette"
+    careers_url: https://roquette.wd3.myworkdayjobs.com/external
+    provider: workday
+    enabled: true
+    notes: auto-discovered from hiringcafe
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
