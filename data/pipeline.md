@@ -2971,3 +2971,6 @@
 - [ ] https://jobs.ashbyhq.com/truelogic/8ed39d24-edcb-44fd-8444-bdee54979f22 | truelogic | Junior Back-End Engineer - Management Solutions (Mexico) | Mexico City · Remote | posted: 2026-12-10
 - [ ] https://jobs.ashbyhq.com/truelogic/afb5cf7c-cb87-46ef-a063-16df47339295 | truelogic | Junior Back-End Engineer - Management Solutions (Dominican Republic) | Santo Domingo · Remote | posted: 2026-12-10
 - [ ] https://jobs.ashbyhq.com/truelogic/b5761e7b-a3ab-4472-aa92-c96cabf0c57c | truelogic | Junior Back-End Engineer - Management Solutions (Brazil) | São Paulo · Remote | posted: 2026-12-10
+
+- [ ] https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58 | astronomer | Software Engineer, AI Orchestration (OSS) - Bay Area | Bay Area | posted: 2026-12-10
+- [ ] https://jobs.lever.co/masterborn-2/3454b308-4463-4900-a96c-3d293df598c9 | masterborn-2 | Middle Backend Developer (Python) | Remote | posted: 2026-12-10
