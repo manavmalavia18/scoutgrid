@@ -3372,4 +3372,17 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Data-Engineer---Customer-Solutions_Req200848 | The Home Depot | Data Engineer - Customer Solutions | GEORGIA - VIRTUAL - GA01 | posted: 2026-12-09
 - [ ] https://jobs.ashbyhq.com/salmon-group/86bbf12a-1267-4883-832f-20d329693b79 | Salmon | Frontend Engineer (React / Next.js) | Kazakhstan · Remote | posted: 2026-12-10
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Texas---Austin/Analytics-Engineer_JR370566 | Salesforce | Analytics Engineer | Texas - Austin | posted: 2026-12-10
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210767184 | JPMorgan Chase | Software Engineer Associate III - Databricks | New York, NY, United States | posted: 2026-12-10
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210800153 | JPMorgan Chase | Software Engineer III - Performance Testing | Wilmington, DE, United States | posted: 2026-12-10
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Mesa-AZ/Mission-Systems-Software-Engineer--Associate-or-Experienced-_JR2026531533-1 | Boeing | Mission Systems Software Engineer (Associate or Experienced) | USA - Mesa, AZ | posted: 2026-12-10
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Berkeley-MO/Associate-Backend-Software-Engineer--Phantom-Works_JR2026524733-1 | Boeing | Associate Backend Software Engineer, Phantom Works | 3 Locations | posted: 2026-12-10
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Site-Reliability-Engineer-5--Shopping-Tech--Remote---Eligible-_R1007351 | Capital One | Site Reliability Engineer 5, Shopping Tech (Remote - Eligible) | 2 Locations | posted: 2026-12-10
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323334007?gh_jid=5323334007 | Anduril Industries | AI Engineer | Costa Mesa, California, United States | posted: 2026-12-10
+- [ ] https://job-boards.greenhouse.io/appian/jobs/8473884 | Appian | Software Engineer II - Customer Networking | McLean, Virginia | posted: 2026-12-10
+- [ ] https://marmon.wd501.myworkdayjobs.com/marmon_careers/job/USA_NC_Holly-Springs_161-Tradition-Trail/Business-Intelligence-Analyst-II_JR0000047483 | Marmon Holdings | Business Intelligence Analyst II | USA_NC_Holly Springs_161 Tradition Trail | posted: 2026-12-10
+- [ ] https://cubic.wd1.myworkdayjobs.com/cubic_usa_careers/job/San-Diego-California/Software-Engineer_REQ_50427 | Cubic Corporation | Software Engineer | San Diego, California | posted: 2026-12-10
+- [ ] https://nba.wd108.myworkdayjobs.com/nbacareers/job/Secaucus-USA/Software-Engineer--Enterprise-Data-Products---Integration_JR001161 | National Basketball Association | Data Engineer, Enterprise Products & Integration | Secaucus, USA | posted: 2026-12-10
+- [ ] https://job-boards.greenhouse.io/usconec/jobs/4526537009 | US Conec | Software Developer | Fort Worth, Texas, United States | posted: 2026-12-10
+
 ## Processed
