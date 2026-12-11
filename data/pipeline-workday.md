@@ -1598,4 +1598,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://borgwarner.wd5.myworkdayjobs.com/borgwarner_careers/job/Arden---North-Carolina---USA/Software-Development-Engineer_R2026-4746 | borgwarner | Software Development Engineer | Arden - North Carolina - USA | posted: 2026-12-11
 - [ ] https://paypal.wd1.myworkdayjobs.com/jobs/job/Scottsdale-Arizona-United-States-of-America/Software-Engineer_R0139624 | paypal | Software Engineer | Scottsdale, Arizona, United States of America | posted: 2026-12-10
 
+- [ ] https://alkami.wd12.myworkdayjobs.com/alkami/job/US-Remote/Sr-Platform-Engineer_JR-000811 | alkami | Platform Engineer | US Remote | posted: 2026-12-11
+
 ## Processed
