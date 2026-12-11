@@ -2567,4 +2567,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5322036007?gh_jid=5322036007 | andurilindustries | Rust Software Engineer, Secure Communications | Reston, Virginia, United States | posted: 2026-12-11
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323709007?gh_jid=5323709007 | andurilindustries | Field Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-11
 
+- [ ] https://job-boards.greenhouse.io/alarmcom/jobs/8958980002 | alarmcom | Software Engineer | Tysons, Virginia | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/vapi/1bbff9a1-31a0-49cf-b65a-12dd6158f7c1 | vapi | Machine Learning Engineer | San Francisco · New York · United States | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f | openai | Software Engineer, Workplace Systems | Mountain View · San Francisco · United States | posted: 2026-12-11
+- [ ] http://block.xyz/careers/jobs/5509033008?gh_jid=5509033008 | block | Software Engineer, Bank Rails | Seattle, WA, United States of America | posted: 2026-12-11
+- [ ] http://block.xyz/careers/jobs/5505322008?gh_jid=5505322008 | block | Software Engineer, Bank Rails | Bay Area, CA, United States of America | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/ello/9d704982-08da-46e4-b1a7-c7a3c9c0b435 | ello | Software Engineer (Platform) | San Francisco, CA | posted: 2026-12-11
+- [ ] http://block.xyz/careers/jobs/5509010008?gh_jid=5509010008 | block | Software Engineer, Bank Rails | Seattle, WA, United States of America | posted: 2026-12-11
+- [ ] http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008 | block | Software Engineer, Bank Rails | Bay Area, CA, United States of America | posted: 2026-12-11
+- [ ] https://jobs.lever.co/gridware/ba70fc05-1fcc-4b95-9901-749c376eecbc | gridware | Machine Learning Platform Engineer | San Francisco, CA | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/boxinc/jobs/8477215 | boxinc | Software Engineer III, Platform as a Service (Kubernetes) | Redwood City, CA, United States | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/boxinc/jobs/8477213 | boxinc | Software Engineer III, Cloud-Native Platform (Kubernetes) | Redwood City, CA, United States | posted: 2026-12-11
+
 ## Processed
