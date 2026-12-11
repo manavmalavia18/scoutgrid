@@ -1600,4 +1600,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://alkami.wd12.myworkdayjobs.com/alkami/job/US-Remote/Sr-Platform-Engineer_JR-000811 | alkami | Platform Engineer | US Remote | posted: 2026-12-11
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineer_JR371805 | salesforce | Software Engineer | California - San Francisco | posted: 2026-12-11
+
 ## Processed
