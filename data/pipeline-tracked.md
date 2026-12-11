@@ -3414,4 +3414,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/mangomint/fdc2835c-7dd4-4bbe-b39a-b297c2530492 | Mangomint | DevOps Engineer | United States · Remote | posted: 2026-12-10
 - [ ] https://mobility.wd503.myworkdayjobs.com/mobility/job/New-York-NY/Software-Engineer_163 | S&P Global Inc. | Software Engineer | New York, NY | posted: 2026-12-10
 
+- [ ] https://jobs.ashbyhq.com/northwoodspace/4e95e2ce-ec1f-4de5-8a53-56e70bca487c | Northwood Space | Software Engineer, Network (Platform) | Washington D.C. | posted: 2026-12-11
+- [ ] https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/requisitions/preview/303177 | Uber | Software Engineer II - Engineer | Sunnyvale, CA, United States | posted: 2026-12-11
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/351466 | Oracle | Application Software Engineer 1 | United States | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf | Netic | Software Engineer, Product (New Grad) | San Francisco | posted: 2026-12-11
+- [ ] https://trinitylifesciences.wd108.myworkdayjobs.com/trinity/job/India---Remote/IT-Database-Administrator_JR100768 | Trinity Life Sciences | IT Database Administrator | India - Remote | posted: 2026-12-11
+- [ ] https://etsy.wd5.myworkdayjobs.com/etsy_careers/job/Brooklyn-New-York/Data-Analyst--Regulatory-Operations_JR6207-1 | Etsy | Data Analyst, Regulatory Operations | Brooklyn, New York | posted: 2026-12-11
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-FL/IT-Data-Analyst-II_1675866-1 | Centene Corporation | Data Mapping IT Data Analyst II | 10 Locations | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/monaco/7c038d69-5d4d-448f-8c7b-248f41f08ec2 | Monaco | Fullstack Software Engineer, Frontend | San Francisco | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/temporal/91660191-6142-4910-82f0-3ec16dc40519 | Temporal Technologies | Software Engineer II, SDK (Language Runtime) | United States (Remote) | posted: 2026-12-10
+- [ ] https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Security-AI-Engineer_R-52856 | Crowe | Security AI Engineer | 39 Locations | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/tacit-labs/a15e6161-b30f-47e8-92c1-e69d5458d9da | Tacit Labs Inc | Software Engineer - Evals Platform | San Francisco | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b | Topline Pro | Software Engineer (Associate) | Boston, Massachusetts | posted: 2026-12-10
+- [ ] https://uniphore.wd503.myworkdayjobs.com/uniphore/job/USA---CA---Palo-Alto/Software-Engineer_JR101245-1 | Uniphore | Software Engineer | USA - CA - Palo Alto | posted: 2026-12-11
+
 ## Processed
