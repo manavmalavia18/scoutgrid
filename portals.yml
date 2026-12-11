@@ -34743,6 +34743,21 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Oowlish"
+    careers_url: https://jobs.lever.co/oowlish
+    provider: lever
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 10 live jobs confirmed)
+  - name: "Samsara"
+    careers_url: https://job-boards.greenhouse.io/samsara
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 313 live jobs confirmed)
+  - name: "SmithRx"
+    careers_url: https://job-boards.greenhouse.io/smithrx
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 12 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
