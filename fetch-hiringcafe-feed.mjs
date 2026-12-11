@@ -354,6 +354,13 @@ async function fetchFeed() {
             totals[query] = totals[query] ?? null;
             continue;
           }
+          // TEMP DEBUG 2026-12-11b: looking for a stable ATS job identifier
+          // in the raw hit beyond apply_url (which HiringCafe now sometimes
+          // returns as a click-redirect, causing dedup-key mismatches against
+          // the same job scraped directly from the ATS). Remove once done.
+          if (r.hits && r.hits[0]) {
+            process.stderr.write(`HC_DEBUG raw hit sample for "${query}": ${JSON.stringify(r.hits[0]).slice(0, 3000)}\n`);
+          }
           for (const job of parseHits(r.hits || [])) {
             const k = jobKey(job);
             if (!k || seen.has(k)) continue;
