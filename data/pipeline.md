@@ -2994,3 +2994,5 @@
 - [ ] https://jobs.ashbyhq.com/monaco/7c038d69-5d4d-448f-8c7b-248f41f08ec2 | monaco | Fullstack Software Engineer, Frontend | San Francisco | posted: 2026-12-10
 
 - [ ] https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf | netic | Software Engineer, Product (New Grad) | San Francisco | posted: 2026-12-11
+
+- [ ] https://jobs.ashbyhq.com/northwoodspace/4e95e2ce-ec1f-4de5-8a53-56e70bca487c | northwoodspace | Software Engineer, Network (Platform) | Washington D.C. | posted: 2026-12-11
