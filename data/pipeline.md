@@ -3015,3 +3015,8 @@
 - [ ] https://jobs.lever.co/gridware/ba70fc05-1fcc-4b95-9901-749c376eecbc | gridware | Machine Learning Platform Engineer | San Francisco, CA | posted: 2026-12-11
 
 - [ ] http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008 | block | Software Engineer, Bank Rails | Bay Area, CA, United States of America | posted: 2026-12-11
+
+- [ ] http://block.xyz/careers/jobs/5509033008?gh_jid=5509033008 | block | Software Engineer, Bank Rails | Seattle, WA, United States of America | posted: 2026-12-11
+- [ ] http://block.xyz/careers/jobs/5505322008?gh_jid=5505322008 | block | Software Engineer, Bank Rails | Bay Area, CA, United States of America | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/ello/9d704982-08da-46e4-b1a7-c7a3c9c0b435 | ello | Platform Engineer | San Francisco, CA | posted: 2026-12-11
+- [ ] http://block.xyz/careers/jobs/5509010008?gh_jid=5509010008 | block | Software Engineer, Bank Rails | Seattle, WA, United States of America | posted: 2026-12-11
