@@ -1589,4 +1589,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://bannerhealth.wd108.myworkdayjobs.com/careers/job/Remote-Arizona/DevOps-Engineer-III_R4462717 | bannerhealth | DevOps Engineer III | Remote Arizona | posted: 2026-12-11
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-Stack-Engineer-4--Bank-Tech-_R1007420-1 | capitalone | Full Stack Engineer 4 (Bank Tech) | 2 Locations | posted: 2026-12-11
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-Stack-Engineer-4--Bank-Tech-_R1007414-1 | capitalone | Full Stack Engineer 4 (Bank Tech) | 2 Locations | posted: 2026-12-11
+
 ## Processed
