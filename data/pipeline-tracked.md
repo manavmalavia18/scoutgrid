@@ -3479,4 +3479,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://nba.wd108.myworkdayjobs.com/nbacareers/job/New-York-USA/Analytics-Engineer--Integrity_JR001060 | National Basketball Association | Analytics Engineer, Integrity | New York, USA | posted: 2026-12-11
 - [ ] https://jobs.lever.co/oowlish/c6440202-ead4-4d3b-bd98-295a6225d74c | Oowlish | Data Engineer (AWS & Amazon Redshift) | Dallas, Texas, United States; Atlanta, Georgia, United States; Raleigh, North Carolina; Charlotte, North Carolina, United States; Florida, United States; Memphis, Tennessee, United States; Columbus, Ohio | posted: 2026-12-10
 
+- [ ] https://uchicago.wd5.myworkdayjobs.com/external/job/Chicago-IL/Software-Engineer_JR36052 | University of Chicago | Software Engineer | Chicago, IL | posted: 2026-12-11
+- [ ] https://db.wd3.myworkdayjobs.com/dbwebsite/job/New-York-1-Columbus-Circle/BIN-Sponsorship-Product-Analyst_R0440662 | Deutsche Bank | BIN Sponsorship Product Analyst | New York, 1 Columbus Circle | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/Karman%20Industries/8267c967-24e2-4baa-b0ef-84c89bdc03ac | Karman Industries | Data Engineer | Los Angeles | posted: 2026-12-11
+
 ## Processed
