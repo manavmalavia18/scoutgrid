@@ -3004,3 +3004,5 @@
 - [ ] https://jobs.ashbyhq.com/Silver/b1a799ad-cc54-465d-9497-9a7f6e5748f5 | silver | Fuse - AI Engineer, People Operations | Remote | posted: 2026-12-11
 
 - [ ] https://jobs.ashbyhq.com/latamcent/221ed7eb-7ed3-44b0-97ed-cd8dd3f1fbfc | latamcent | Java Full-Stack Engineer (Applied AI/ML) | Brazil · Remote | posted: 2026-12-11
+
+- [ ] https://job-boards.greenhouse.io/callrail/jobs/8476555 | callrail | Web Developer | Atlanta, GA (Hybrid) | posted: 2026-12-11
