@@ -3029,3 +3029,5 @@
 
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5322036007?gh_jid=5322036007 | andurilindustries | Rust Software Engineer, Secure Communications | Reston, Virginia, United States | posted: 2026-12-11
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323709007?gh_jid=5323709007 | andurilindustries | Field Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-11
+
+- [ ] https://jobs.ashbyhq.com/base-operations/db444534-fb38-4130-b64b-1f900d340f45 | base-operations | Machine Learning Engineer | United States · Remote | posted: 2026-12-11
