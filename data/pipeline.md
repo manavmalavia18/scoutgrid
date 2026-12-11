@@ -2992,3 +2992,5 @@
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323334007?gh_jid=5323334007 | andurilindustries | AI Engineer | Costa Mesa, California, United States | posted: 2026-12-10
 
 - [ ] https://jobs.ashbyhq.com/monaco/7c038d69-5d4d-448f-8c7b-248f41f08ec2 | monaco | Fullstack Software Engineer, Frontend | San Francisco | posted: 2026-12-10
+
+- [ ] https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf | netic | Software Engineer, Product (New Grad) | San Francisco | posted: 2026-12-11
