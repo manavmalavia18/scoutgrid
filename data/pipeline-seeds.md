@@ -2554,4 +2554,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323741007?gh_jid=5323741007 | andurilindustries | Software Engineer, GNC Modeling | Waltham, Massachusetts, United States | posted: 2026-12-10
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5208801007?gh_jid=5208801007 | andurilindustries | Software Engineer, GNC | Waltham, Massachusetts, United States | posted: 2026-12-10
 
+- [ ] https://jobs.ashbyhq.com/northwoodspace/4e95e2ce-ec1f-4de5-8a53-56e70bca487c | northwoodspace | Software Engineer, Network (Platform) | Washington D.C. | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf | netic | Software Engineer, Product (New Grad) | San Francisco | posted: 2026-12-11
+
 ## Processed
