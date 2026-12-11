@@ -3024,3 +3024,5 @@
 - [ ] https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f | openai | Software Engineer, Workplace Systems | Mountain View · San Francisco · United States | posted: 2026-12-11
 
 - [ ] https://jobs.ashbyhq.com/vapi/1bbff9a1-31a0-49cf-b65a-12dd6158f7c1 | vapi | Machine Learning Engineer | San Francisco · New York · United States | posted: 2026-12-11
+
+- [ ] https://job-boards.greenhouse.io/alarmcom/jobs/8958980002 | alarmcom | Software Engineer | Tysons, Virginia | posted: 2026-12-11
