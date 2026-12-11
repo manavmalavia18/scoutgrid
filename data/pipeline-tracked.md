@@ -3443,4 +3443,40 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5322036007?gh_jid=5322036007 | Anduril Industries | Rust Software Engineer, Secure Communications | Reston, Virginia, United States | posted: 2026-12-11
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-FL/Data-Analyst-III-Quality-Strategy_1679595 | Centene Corporation | Data Analyst III Quality Strategy | 38 Locations | posted: 2026-12-11
 
+- [ ] https://job-boards.greenhouse.io/boxinc/jobs/8477213 | Boxinc | Software Engineer III, Cloud-Native Platform (Kubernetes) | Redwood City, CA, United States | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/boxinc/jobs/8477215 | Boxinc | Software Engineer III, Platform as a Service (Kubernetes) | Redwood City, CA, United States | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/spear-ai/a1623f72-f162-474e-9eb2-9e7640c5a0ed | Spear AI | Data Engineer, Platform | United States / Remote | posted: 2026-12-11
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Virginia---Herndon/Site-Reliability-Engineer---Gov-Cloud_JR371273 | Salesforce | Site Reliability Engineer - Gov Cloud | 5 Locations | posted: 2026-12-11
+- [ ] https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/requisitions/preview/305740 | Uber | Software Engineer II | Sunnyvale, CA, United States | posted: 2026-12-11
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210795450 | JPMorgan Chase | Software Engineer III - Python/Java/Django | Plano, TX, United States | posted: 2026-12-11
+- [ ] https://wustl.wd1.myworkdayjobs.com/external/job/Remote/C-BRAIN-Data-Engineer--Remote----Neurology_JR99226 | Washington University in St. Louis | C-BRAIN Data Engineer (Remote) - Neurology | Remote | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/baseten/ee81ef97-b9b6-480c-ab01-4952150b264e | Baseten | Analytics Engineer - GTM | San Francisco · New York · United States | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f | OpenAI | Software Engineer, Workplace Systems | Mountain View · San Francisco · United States | posted: 2026-12-11
+- [ ] https://boards.greenhouse.io/vast/jobs/4735675006?gh_jid=4735675006 | Vast | Avionics Test Software Engineer | Long Beach, California, United States | posted: 2026-12-11
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Berkeley-MO/Software-Engineer--Machine-Learning--Associate-or-Experienced-_JR2026529343-1 | Boeing | Software Engineer, Machine Learning (Associate or Experienced) | 2 Locations | posted: 2026-12-11
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Berkeley-MO/Associate-Real-Time-Software-Engineer_JR2026530281-1 | Boeing | Associate Real Time Software Engineer | USA - Berkeley, MO | posted: 2026-12-11
+- [ ] https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/Kohls-Corporate-Offices-0900/Platform-Engineer--Storage-Remote-_R508666 | Kohl's | Platform Engineer (Storage/Remote) | Kohl's Corporate Offices (0900) | posted: 2026-12-11
+- [ ] https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/Milwaukee-Wisconsin-United-States/Project-Software-Engineer_R26-9047 | Rockwell Automation | Project Software Engineer | Milwaukee, Wisconsin, United States | posted: 2026-12-11
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-Stack-Engineer-4--Bank-Tech-_R1007420-1 | Capital One | Full Stack Engineer 4 (Bank Tech) | 2 Locations | posted: 2026-12-11
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-stack-Engineer-4--Scala--React--AWS-_R1001321-1 | Capital One | Full-stack Engineer 4 (Scala, React, AWS) | 2 Locations | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8438943 | Planet Labs | Software Engineer | Canada, Remote | posted: 2026-12-11
+- [ ] https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126 | Universities of Wisconsin | CCANDL Data Engineer | University of Wisconsin Madison | posted: 2026-12-11
+- [ ] https://q2ebanking.wd5.myworkdayjobs.com/q2/job/Austin-TX/Finance-Data-Analyst_REQ-13156 | Q2 | Finance Data Analyst | Austin, TX | posted: 2026-12-10
+- [ ] https://msk.wd108.myworkdayjobs.com/mskcc_careers_primary/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 | Memorial Sloan Kettering Cancer Center | Advanced Software Developer, CRIT | New York, NY | posted: 2026-12-11
+- [ ] https://toyota.wd503.myworkdayjobs.com/tmna/job/Liberty-North-Carolina/Full-Stack-Developer_10341888 | Toyota Motor Corporation | Full Stack Developer | Liberty, North Carolina | posted: 2026-12-11
+- [ ] https://bannerhealth.wd108.myworkdayjobs.com/careers/job/Remote-Arizona/DevOps-Engineer-III_R4462717 | Banner Health | DevOps Engineer III | Remote Arizona | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/onyxodds/jobs/4548470009 | Onyx Odds | Game Software Engineer | New York, New York | posted: 2026-12-11
+- [ ] https://www.mongodb.com/careers/job/?gh_jid=8416855 | MongoDB | Software Engineer, Cluster Scalability | British Columbia; Ontario; United States | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008 | DMC, Inc. | Entry Level Software Engineer (Mines Spring 2027) | Chicago (Headquarters); Seattle | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509041008 | DMC, Inc. | Entry Level Software Engineer (Missouri S&T Spring 2027) | Chicago (Headquarters); Seattle | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008 | DMC, Inc. | Entry Level Software Engineer (Mizzou Spring 2027) | Chicago (Headquarters); Seattle | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008 | DMC, Inc. | Entry Level Software Engineer (NC State Spring 2027) | Chicago (Headquarters); Seattle | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008 | DMC, Inc. | Entry Level Software Engineer (UIUC Spring 2027) | Chicago (Headquarters); Seattle | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008 | DMC, Inc. | Entry Level Software Engineer (University of Cincinnati Spring 2027) | Chicago (Headquarters); Seattle | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008 | DMC, Inc. | Entry Level Software Engineer (University of Dayton Spring 2027) | Chicago (Headquarters); Seattle | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509038008 | DMC, Inc. | Entry Level Software Engineer (WashU Spring 2027) | Chicago (Headquarters); Seattle | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/sphinxdefense/jobs/5509024008 | Sphinx Defense | DevOps Engineer | Colorado Springs, CO | posted: 2026-12-11
+- [ ] https://nba.wd108.myworkdayjobs.com/nbacareers/job/New-York-USA/Analytics-Engineer--Integrity_JR001060 | National Basketball Association | Analytics Engineer, Integrity | New York, USA | posted: 2026-12-11
+- [ ] https://jobs.lever.co/oowlish/c6440202-ead4-4d3b-bd98-295a6225d74c | Oowlish | Data Engineer (AWS & Amazon Redshift) | Dallas, Texas, United States; Atlanta, Georgia, United States; Raleigh, North Carolina; Charlotte, North Carolina, United States; Florida, United States; Memphis, Tennessee, United States; Columbus, Ohio | posted: 2026-12-10
+
 ## Processed
