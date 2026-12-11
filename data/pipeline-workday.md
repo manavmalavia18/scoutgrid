@@ -1582,4 +1582,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://permianres.wd12.myworkdayjobs.com/permian_resources_careers/job/Midland-Texas/Software-Developer_R-100377 | permianres | Software Developer | 2 Locations | posted: 2026-12-11
 
+- [ ] https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Security-AI-Engineer_R-52856 | crowe | Security AI Engineer | 39 Locations | posted: 2026-12-10
+
 ## Processed
