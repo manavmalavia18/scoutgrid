@@ -1580,4 +1580,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/AI-Engineer-5--FM-Hosting--LLM-Inference-_R1007467-1 | capitalone | AI Engineer 5 (FM Hosting, LLM Inference) | 5 Locations | posted: 2026-12-11
 
+- [ ] https://permianres.wd12.myworkdayjobs.com/permian_resources_careers/job/Midland-Texas/Software-Developer_R-100377 | permianres | Software Developer | 2 Locations | posted: 2026-12-11
+
 ## Processed
