@@ -1587,4 +1587,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Virginia---Herndon/Site-Reliability-Engineer---Gov-Cloud_JR371273 | salesforce | Site Reliability Engineer - Gov Cloud | 5 Locations | posted: 2026-12-11
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-stack-Engineer-4--Scala--React--AWS-_R1001321-1 | capitalone | Full-stack Engineer 4 (Scala, React, AWS) | 2 Locations | posted: 2026-12-11
 
+- [ ] https://bannerhealth.wd108.myworkdayjobs.com/careers/job/Remote-Arizona/DevOps-Engineer-III_R4462717 | bannerhealth | DevOps Engineer III | Remote Arizona | posted: 2026-12-11
+
 ## Processed
