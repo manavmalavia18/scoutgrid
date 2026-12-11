@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T00:02:47.113Z",
+  "at": "2026-12-11T00:17:57.825Z",
   "exitCode": 1,
   "reason": "zero_jobs_after_successful_page",
   "mode": "hiringcafe-saved-search",
@@ -8,15 +8,15 @@
   "pagesFetched": 22,
   "newMatches": 0,
   "firstBlockedResponse": {
-    "at": "2026-12-11T00:02:06.300Z",
+    "at": "2026-12-11T00:17:10.667Z",
     "status": 403,
     "classification": "cloudflare_managed_challenge",
-    "workflowRunId": "48677850223",
+    "workflowRunId": "48680165484",
     "headers": {
       "cf-mitigated": "challenge",
-      "cf-ray": "a68037f53de0cc9b-BOS",
+      "cf-ray": "a6804e098b9690e1-BOS",
       "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 11 Dec 2026 00:02:06 GMT",
+      "date": "Fri, 11 Dec 2026 00:17:10 GMT",
       "server": "cloudflare"
     }
   }
