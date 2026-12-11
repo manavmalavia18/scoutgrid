@@ -1592,4 +1592,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-Stack-Engineer-4--Bank-Tech-_R1007420-1 | capitalone | Full Stack Engineer 4 (Bank Tech) | 2 Locations | posted: 2026-12-11
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-Stack-Engineer-4--Bank-Tech-_R1007414-1 | capitalone | Full Stack Engineer 4 (Bank Tech) | 2 Locations | posted: 2026-12-11
 
+- [ ] https://msk.wd108.myworkdayjobs.com/mskcc_careers_primary/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 | msk | Advanced Software Developer, CRIT | New York, NY | posted: 2026-12-11
+- [ ] https://guardianlife.wd5.myworkdayjobs.com/guardian-life-careers/job/New-York/AI-Engineer---Digital-Workplace_R000110640 | guardianlife | AI Engineer – Digital Workplace | 3 Locations | posted: 2026-12-11
+- [ ] https://guardianlife.wd5.myworkdayjobs.com/guardian-life-careers/job/New-York/Ai-Engineer-M365---Power-Platform--Digital-Workplace_R000110641 | guardianlife | Ai Engineer M365 & Power Platform– Digital Workplace | 3 Locations | posted: 2026-12-11
+- [ ] https://borgwarner.wd5.myworkdayjobs.com/borgwarner_careers/job/Arden---North-Carolina---USA/Software-Development-Engineer_R2026-4746 | borgwarner | Software Development Engineer | Arden - North Carolina - USA | posted: 2026-12-11
+- [ ] https://paypal.wd1.myworkdayjobs.com/jobs/job/Scottsdale-Arizona-United-States-of-America/Software-Engineer_R0139624 | paypal | Software Engineer | Scottsdale, Arizona, United States of America | posted: 2026-12-10
+
 ## Processed
