@@ -3435,4 +3435,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324280007?gh_jid=5324280007 | Anduril Industries | Deployed Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-11
 - [ ] https://pwc.wd3.myworkdayjobs.com/us_experienced_careers/job/GA-Atlanta/Managed-Services---Data-Engineer---Experienced-Associate_779496WD | PwC | Managed Services - Data Engineer - Experienced Associate | 37 Locations | posted: 2026-12-10
 
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/73264 | Ford Motor Company | DAT Feature and Software Engineer | Dearborn, MI, United States | posted: 2026-12-11
+- [ ] https://mwe.wd5.myworkdayjobs.com/mwe_careers/job/Chicago/People-Analytics-Listening-Analyst_R-100987 | McDermott Will & Emery | People Analytics Analyst | 3 Locations | posted: 2026-12-10
+- [ ] https://jobs.ashbyhq.com/voleon/7349c67c-ddff-48a3-8731-07c158ae331d | The Voleon Group | Software Engineer, Data Infrastructure | Remote, United States · New York City, NY · New York City · United States · Berkeley, CA · Berkeley | posted: 2026-12-11
+
 ## Processed
