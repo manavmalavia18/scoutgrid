@@ -3013,3 +3013,5 @@
 - [ ] https://job-boards.greenhouse.io/boxinc/jobs/8477213 | boxinc | Software Engineer III, Cloud-Native Platform (Kubernetes) | Redwood City, CA, United States | posted: 2026-12-11
 
 - [ ] https://jobs.lever.co/gridware/ba70fc05-1fcc-4b95-9901-749c376eecbc | gridware | Machine Learning Platform Engineer | San Francisco, CA | posted: 2026-12-11
+
+- [ ] http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008 | block | Software Engineer, Bank Rails | Bay Area, CA, United States of America | posted: 2026-12-11
