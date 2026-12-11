@@ -1578,4 +1578,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://spscommerce.wd108.myworkdayjobs.com/sps/job/Philippines-Remote/Associate-Software-Engineer-I_R-001573 | spscommerce | Associate Software Engineer I | Philippines Remote | posted: 2026-12-10
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/AI-Engineer-5--FM-Hosting--LLM-Inference-_R1007467-1 | capitalone | AI Engineer 5 (FM Hosting, LLM Inference) | 5 Locations | posted: 2026-12-11
+
 ## Processed
