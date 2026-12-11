@@ -3008,3 +3008,6 @@
 - [ ] https://job-boards.greenhouse.io/callrail/jobs/8476555 | callrail | Web Developer | Atlanta, GA (Hybrid) | posted: 2026-12-11
 
 - [ ] https://job-boards.greenhouse.io/builtinintegrationsandbox/jobs/6289921004 | builtinintegrationsandbox | Machine Learning Engineer - Job 75 12/11/2026, 9:27:16 AM | USA | posted: 2026-12-11
+
+- [ ] https://job-boards.greenhouse.io/boxinc/jobs/8477215 | boxinc | Software Engineer III, Platform as a Service (Kubernetes) | Redwood City, CA, United States | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/boxinc/jobs/8477213 | boxinc | Software Engineer III, Cloud-Native Platform (Kubernetes) | Redwood City, CA, United States | posted: 2026-12-11
