@@ -2562,4 +2562,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324279007?gh_jid=5324279007 | andurilindustries | Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-11
 - [ ] https://jobs.ashbyhq.com/kissmyapps/4ff31eb6-bcc6-4463-af3d-e5d9b3601e8d | kissmyapps | Backend Engineer (Infrastructure) Chillio | Ukraine · Remote | posted: 2026-12-11
 
+- [ ] https://job-boards.greenhouse.io/callrail/jobs/8476555 | callrail | Web Developer | Atlanta, GA (Hybrid) | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/latamcent/221ed7eb-7ed3-44b0-97ed-cd8dd3f1fbfc | latamcent | Java Full-Stack Engineer (Applied AI/ML) | Brazil · Remote | posted: 2026-12-11
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5322036007?gh_jid=5322036007 | andurilindustries | Rust Software Engineer, Secure Communications | Reston, Virginia, United States | posted: 2026-12-11
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323709007?gh_jid=5323709007 | andurilindustries | Field Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-11
+
 ## Processed
