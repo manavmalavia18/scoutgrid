@@ -3002,3 +3002,5 @@
 - [ ] https://jobs.ashbyhq.com/kissmyapps/4ff31eb6-bcc6-4463-af3d-e5d9b3601e8d | kissmyapps | Backend Engineer (Infrastructure) Chillio | Ukraine · Remote | posted: 2026-12-11
 
 - [ ] https://jobs.ashbyhq.com/Silver/b1a799ad-cc54-465d-9497-9a7f6e5748f5 | silver | Fuse - AI Engineer, People Operations | Remote | posted: 2026-12-11
+
+- [ ] https://jobs.ashbyhq.com/latamcent/221ed7eb-7ed3-44b0-97ed-cd8dd3f1fbfc | latamcent | Java Full-Stack Engineer (Applied AI/ML) | Brazil · Remote | posted: 2026-12-11
