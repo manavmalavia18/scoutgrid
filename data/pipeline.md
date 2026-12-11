@@ -2996,3 +2996,7 @@
 - [ ] https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf | netic | Software Engineer, Product (New Grad) | San Francisco | posted: 2026-12-11
 
 - [ ] https://jobs.ashbyhq.com/northwoodspace/4e95e2ce-ec1f-4de5-8a53-56e70bca487c | northwoodspace | Software Engineer, Network (Platform) | Washington D.C. | posted: 2026-12-11
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324280007?gh_jid=5324280007 | andurilindustries | Deployed Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-11
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324279007?gh_jid=5324279007 | andurilindustries | Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/kissmyapps/4ff31eb6-bcc6-4463-af3d-e5d9b3601e8d | kissmyapps | Backend Engineer (Infrastructure) Chillio | Ukraine · Remote | posted: 2026-12-11
