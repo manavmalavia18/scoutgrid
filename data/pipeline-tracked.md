@@ -3428,4 +3428,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b | Topline Pro | Software Engineer (Associate) | Boston, Massachusetts | posted: 2026-12-10
 - [ ] https://uniphore.wd503.myworkdayjobs.com/uniphore/job/USA---CA---Palo-Alto/Software-Engineer_JR101245-1 | Uniphore | Software Engineer | USA - CA - Palo Alto | posted: 2026-12-11
 
+- [ ] https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517 | Entrust | Software Developer I | United States - Shakopee, MN (GHQ) | posted: 2026-12-10
+- [ ] https://jobs.smartrecruiters.com/WellmarkInc/744000166655819 | WellmarkInc | Platform Engineer - AI Driven Engineering | Des Moines, IA, United States | posted: 2026-12-11
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210806952 | JPMorgan Chase | Full-Stack Java React Software Engineer III | Jersey City, NJ, United States | posted: 2026-12-11
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017389931 | City of New York | Data Analyst | East Elmhurst, NY, United States | posted: 2026-12-11
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324280007?gh_jid=5324280007 | Anduril Industries | Deployed Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-11
+- [ ] https://pwc.wd3.myworkdayjobs.com/us_experienced_careers/job/GA-Atlanta/Managed-Services---Data-Engineer---Experienced-Associate_779496WD | PwC | Managed Services - Data Engineer - Experienced Associate | 37 Locations | posted: 2026-12-10
+
 ## Processed
