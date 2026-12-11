@@ -1,10 +1,15 @@
 {
-  "at": "2026-12-11T01:19:12.803Z",
-  "leadsScanned": 11561,
-  "totalBoardsKnown": 3212,
-  "alreadyTracked": 3208,
-  "newlyPromoted": 4,
+  "at": "2026-12-11T02:03:00.793Z",
+  "leadsScanned": 11502,
+  "totalBoardsKnown": 3213,
+  "alreadyTracked": 3207,
+  "newlyPromoted": 6,
   "newBoards": [
+    {
+      "name": "Topline Pro",
+      "careers_url": "https://jobs.ashbyhq.com/topline-pro",
+      "provider": "ashby"
+    },
     {
       "name": "CesiumAstro",
       "careers_url": "https://jobs.lever.co/CesiumAstro",
@@ -23,6 +28,11 @@
     {
       "name": "Elsevier",
       "careers_url": "https://relx.wd3.myworkdayjobs.com/ElsevierJobs",
+      "provider": "workday"
+    },
+    {
+      "name": "Uniphore",
+      "careers_url": "https://uniphore.wd503.myworkdayjobs.com/uniphore",
       "provider": "workday"
     }
   ]
