@@ -3026,3 +3026,6 @@
 - [ ] https://jobs.ashbyhq.com/vapi/1bbff9a1-31a0-49cf-b65a-12dd6158f7c1 | vapi | Machine Learning Engineer | San Francisco · New York · United States | posted: 2026-12-11
 
 - [ ] https://job-boards.greenhouse.io/alarmcom/jobs/8958980002 | alarmcom | Software Engineer | Tysons, Virginia | posted: 2026-12-11
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5322036007?gh_jid=5322036007 | andurilindustries | Rust Software Engineer, Secure Communications | Reston, Virginia, United States | posted: 2026-12-11
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323709007?gh_jid=5323709007 | andurilindustries | Field Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-11
