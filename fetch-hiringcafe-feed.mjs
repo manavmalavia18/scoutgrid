@@ -349,15 +349,6 @@ async function fetchFeed() {
         if (!firstBlockedDiagnostic && diagnostic) firstBlockedDiagnostic = diagnostic;
         for (const query of QUERIES) {
           const r = results[query];
-          // TEMP DEBUG 2026-12-11: diagnosing zero_jobs_after_successful_page
-          // despite per-query logs showing real hits in batch mode — remove
-          // once root cause is confirmed.
-          process.stderr.write(`HC_DEBUG batch result "${query}": ok=${r && r.ok} hitsLen=${r && Array.isArray(r.hits) ? r.hits.length : 'n/a'} keys=${r ? Object.keys(r).join(',') : 'none'}\n`);
-          if (r && Array.isArray(r.hits) && r.hits.length) {
-            const parsed = parseHits(r.hits);
-            const h0 = r.hits[0] || {};
-            process.stderr.write(`HC_DEBUG parseHits("${query}") in=${r.hits.length} out=${parsed.length} sample_is_expired=${h0.is_expired} sample_title=${JSON.stringify(h0.job_information?.title)} sample_url=${JSON.stringify(h0.apply_url)}\n`);
-          }
           if (!r || r.ok === false) {
             process.stderr.write(`HC patchright query "${query}" failed, skipping this query for this cycle: ${(r && r.error) || 'no result'}\n`);
             totals[query] = totals[query] ?? null;

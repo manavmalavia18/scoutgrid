@@ -123,7 +123,29 @@ export function parseHits(hits) {
     if (!h || typeof h !== 'object') continue;
     if (h.is_expired) continue;
     const title = String(h.job_information?.title || h.job_information?.job_title_raw || '').trim();
-    const url = typeof h.apply_url === 'string' ? h.apply_url.trim() : '';
+    // Confirmed live 2026-12-11: HiringCafe's hits payload started returning
+    // apply_url as a site-relative path ("/applyclick/0/<token>") instead of
+    // an absolute URL for a large share of results. Resolving it against
+    // HiringCafe's own origin (the same click-redirect host that served the
+    // search results) keeps these jobs instead of silently discarding every
+    // hit whose apply_url happens to be relative -- that collapse was what
+    // tripped zero_jobs_after_successful_page and stalled the feed.
+    const rawUrl = typeof h.apply_url === 'string' ? h.apply_url.trim() : '';
+    let url = rawUrl;
+    // Only resolve genuine site-relative paths ("/applyclick/...") — do not
+    // treat arbitrary non-URL strings as resolvable, or garbage data would
+    // get a free pass into a plausible-looking https://hiringcafe.com/...
+    // URL instead of being correctly rejected. Protocol-relative paths
+    // ("//evil.com/x") are explicitly excluded: new URL() would resolve
+    // those against the HOST in the path, not ORIGIN, letting an upstream
+    // payload point apply_url at an arbitrary external host.
+    if (rawUrl.startsWith('/') && !rawUrl.startsWith('//') && !/^https?:\/\//i.test(rawUrl)) {
+      try {
+        url = new URL(rawUrl, ORIGIN).toString();
+      } catch {
+        url = '';
+      }
+    }
     if (!title || !/^https?:\/\//i.test(url)) continue;
     const v5 = h.v5_processed_job_data || {};
     const company = String(
