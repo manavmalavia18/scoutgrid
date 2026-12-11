@@ -1584,4 +1584,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Security-AI-Engineer_R-52856 | crowe | Security AI Engineer | 39 Locations | posted: 2026-12-10
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Virginia---Herndon/Site-Reliability-Engineer---Gov-Cloud_JR371273 | salesforce | Site Reliability Engineer - Gov Cloud | 5 Locations | posted: 2026-12-11
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-stack-Engineer-4--Scala--React--AWS-_R1001321-1 | capitalone | Full-stack Engineer 4 (Scala, React, AWS) | 2 Locations | posted: 2026-12-11
+
 ## Processed
