@@ -2579,4 +2579,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/boxinc/jobs/8477215 | boxinc | Software Engineer III, Platform as a Service (Kubernetes) | Redwood City, CA, United States | posted: 2026-12-11
 - [ ] https://job-boards.greenhouse.io/boxinc/jobs/8477213 | boxinc | Software Engineer III, Cloud-Native Platform (Kubernetes) | Redwood City, CA, United States | posted: 2026-12-11
 
+- [ ] https://jobs.ashbyhq.com/base-operations/db444534-fb38-4130-b64b-1f900d340f45 | base-operations | Machine Learning Engineer | United States · Remote | posted: 2026-12-11
+
 ## Processed
