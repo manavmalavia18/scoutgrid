@@ -35268,6 +35268,16 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Bellota Labs"
+    careers_url: https://jobs.lever.co/bellotalabs
+    provider: lever
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 8 live jobs confirmed)
+  - name: "Datadog"
+    careers_url: https://job-boards.greenhouse.io/datadog
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 405 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
