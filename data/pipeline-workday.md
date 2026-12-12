@@ -1602,4 +1602,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineer_JR371805 | salesforce | Software Engineer | California - San Francisco | posted: 2026-12-11
 
+- [ ] https://candescent.wd501.myworkdayjobs.com/hiring/job/US---Georgia---Virtual/AWS-Platform-Engineer_R0002583 | candescent | AWS Platform Engineer | US - Georgia - Virtual | posted: 2026-12-12
+
 ## Processed
