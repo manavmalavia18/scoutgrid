@@ -2581,4 +2581,18 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/base-operations/db444534-fb38-4130-b64b-1f900d340f45 | base-operations | Machine Learning Engineer | United States · Remote | posted: 2026-12-11
 
+- [ ] https://helsing.ai/jobs/5075130101?gh_jid=5075130101 | helsing | Software Engineer | Washington, DC | posted: 2026-12-10
+- [ ] https://job-boards.greenhouse.io/enova/jobs/8469643 | enova | Software Engineer - Product Consumer (Hybrid) | Chicago, IL | posted: 2026-12-09
+- [ ] https://ensono.com/company/careers/jobs-board/?gh_jid=4761232005 | ensono | Platform Engineer, Agentic AI | Gdansk, Poland; Remote - United States; United Kingdom | posted: 2026-12-09
+- [ ] https://ensono.com/company/careers/jobs-board/?gh_jid=4761230005 | ensono | Platform Engineer, AI Ops | Remote - United Kingdom; Remote - United States; Remote – Poland | posted: 2026-12-09
+- [ ] https://ensono.com/company/careers/jobs-board/?gh_jid=4761769005 | ensono | AI Software Engineer | Remote – Poland | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8955478002 | gitlab | Intermediate Backend Engineer | Remote, Poland | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8955470002 | gitlab | Intermediate Backend Engineer | Remote, United Kingdom | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8973111002 | gitlab | Intermediate Backend Engineer | Remote, Israel | posted: 2026-12-09
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8952867002 | gitlab | Intermediate Backend Engineer | Remote, Canada; Remote, United States | posted: 2026-12-08
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4540874009 | grvty | Junior Software Engineer | Sterling, Virginia, United States | posted: 2026-12-08
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4541078009 | grvty | Junior Software Engineer | Cambridge, Massachusetts, United States | posted: 2026-12-08
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4540894009 | grvty | Junior Software Engineer | Denver, CO; Sterling, Virginia, United States | posted: 2026-12-08
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4540911009 | grvty | Software Engineer - Mid Level | Denver, CO; Sterling, Virginia, United States | posted: 2026-12-08
+
 ## Processed
