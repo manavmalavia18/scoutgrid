@@ -3483,4 +3483,16 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://db.wd3.myworkdayjobs.com/dbwebsite/job/New-York-1-Columbus-Circle/BIN-Sponsorship-Product-Analyst_R0440662 | Deutsche Bank | BIN Sponsorship Product Analyst | New York, 1 Columbus Circle | posted: 2026-12-11
 - [ ] https://jobs.ashbyhq.com/Karman%20Industries/8267c967-24e2-4baa-b0ef-84c89bdc03ac | Karman Industries | Data Engineer | Los Angeles | posted: 2026-12-11
 
+- [ ] https://job-boards.greenhouse.io/cssmerge/jobs/8982048002 | Cssmerge | Full Stack Engineer | San Francisco, CA | posted: 2026-12-11
+- [ ] https://job-boards.greenhouse.io/cssmerge/jobs/8982046002 | Cssmerge | Software Engineer - Networking | San Francisco, CA | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/Clera/03286169-2a35-41db-b096-0044c13cfe44 | Clera | AI Engineer, Core Product | remote | posted: 2026-12-12
+- [ ] https://harriscomputer.wd3.myworkdayjobs.com/1/job/Remote---UK/Platform-Engineer_R0475443 | Harris Computer | Platform Engineer | Remote - UK | posted: 2026-12-12
+- [ ] https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/IL---Chicago/Data-Engineer_R0056853-1 | Health Care Service Corporation | Data Engineer | 3 Locations | posted: 2026-12-12
+- [ ] https://jobs.ashbyhq.com/Blee/18d456d1-587a-4cb2-8faa-5f43af7f700a | Blee | Full Stack Engineer | New York City · San Francisco · United States | posted: 2026-12-12
+- [ ] https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Cambridge/Data-Engineer_R0193906 | Takeda | Data Engineer | USA - MA - Cambridge | posted: 2026-12-12
+- [ ] https://jobs.ashbyhq.com/nace.ai/e6c7278f-6ad6-41f8-8190-e638b58c2504 | Nace AI | DevOps Engineer EU (Portugal, Poland, Spain) | Portugal, Poland, Spain · Remote | posted: 2026-12-11
+- [ ] https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Backend-Engineer--Fraud-Protection_R0139331 | PayPal | Backend Engineer, Fraud Protection | San Jose, California, United States of America | posted: 2026-12-12
+- [ ] https://job-boards.greenhouse.io/zone5technologies/jobs/5509341008 | Zone 5 Technologies | AI Assisted Software Engineer | United States | posted: 2026-12-12
+- [ ] https://job-boards.greenhouse.io/karmanspacedefense/jobs/4547540009 | Karman Space & Defense | Digital Engineering Software Engineer | Seattle, Washington | posted: 2026-12-12
+
 ## Processed
