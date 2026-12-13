@@ -35338,6 +35338,16 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Riot Games"
+    careers_url: https://job-boards.greenhouse.io/riotgames
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 196 live jobs confirmed)
+  - name: "Solace"
+    careers_url: https://jobs.ashbyhq.com/solace
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 12 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
