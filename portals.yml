@@ -35298,6 +35298,21 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "84.51˚"
+    careers_url: https://job-boards.greenhouse.io/8451
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 24 live jobs confirmed)
+  - name: "ARQ"
+    careers_url: https://jobs.ashbyhq.com/arq
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 37 live jobs confirmed)
+  - name: "Finix"
+    careers_url: https://jobs.lever.co/finix
+    provider: lever
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 28 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
