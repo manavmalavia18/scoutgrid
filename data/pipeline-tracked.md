@@ -3495,4 +3495,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/zone5technologies/jobs/5509341008 | Zone 5 Technologies | AI Assisted Software Engineer | United States | posted: 2026-12-12
 - [ ] https://job-boards.greenhouse.io/karmanspacedefense/jobs/4547540009 | Karman Space & Defense | Digital Engineering Software Engineer | Seattle, Washington | posted: 2026-12-12
 
+- [ ] https://job-boards.greenhouse.io/twilio/jobs/8476922 | Twilio | Machine Learning Engineer L2 | Remote - US | posted: 2026-12-12
+- [ ] https://job-boards.greenhouse.io/twilio/jobs/8476926 | Twilio | Machine Learning Engineer L3 | Remote - US | posted: 2026-12-12
+- [ ] https://job-boards.greenhouse.io/twilio/jobs/8476924 | Twilio | Software Engineer (L2) | Remote - US | posted: 2026-12-12
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017413136 | City of New York | Appian Dev-Reporting & Analytics | New York, NY, United States | posted: 2026-12-12
+- [ ] https://tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/AI-Engineer----Platforms---Agents_REQ377163 | T-Mobile | AI Engineer - Platforms & Agents | 2 Locations | posted: 2026-12-12
+
 ## Processed
