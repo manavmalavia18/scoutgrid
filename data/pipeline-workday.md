@@ -1604,4 +1604,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://candescent.wd501.myworkdayjobs.com/hiring/job/US---Georgia---Virtual/AWS-Platform-Engineer_R0002583 | candescent | AWS Platform Engineer | US - Georgia - Virtual | posted: 2026-12-12
 
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131-2 | boeing | Associate Software Engineer | USA - Berkeley, MO | posted: 2026-12-13
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Berkeley-MO/Experienced-Software-Engineer_JR2026529058 | boeing | Experienced Software Engineer | USA - Berkeley, MO | posted: 2026-12-12
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Berkeley-MO/Associate-Real-Time-Software-Engineer_JR2026530281 | boeing | Associate Real Time Software Engineer | USA - Berkeley, MO | posted: 2026-12-12
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Berkeley-MO/Software-Engineer--Machine-Learning--Associate-or-Experienced-_JR2026529343 | boeing | Software Engineer, Machine Learning (Associate or Experienced) | 2 Locations | posted: 2026-12-12
+- [ ] https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/Remote---VA/AI-Engineer_JR2026001501 | appliedis | AI Engineer | Remote - VA | posted: 2026-12-12
+- [ ] https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 | appliedis | AI assisted Full Stack Developer | Client Site - Washington, D.C. | posted: 2026-12-12
+
 ## Processed
