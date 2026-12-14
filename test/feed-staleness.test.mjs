@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { isStale, ageMinutesOf, fetchedAtFromFeedJson, WATCHED_FEEDS } from '../lib/feed-staleness.mjs';
+import { isStale, ageMinutesOf, fetchedAtFromFeedJson, WATCHED_FEEDS, isGenuinelyActive } from '../lib/feed-staleness.mjs';
 
 test('isStale is false for a feed well within its threshold', () => {
   const now = Date.parse('2026-10-30T14:00:00Z');
@@ -100,4 +100,36 @@ test('WATCHED_FEEDS also covers the non-Tailscale self-hosted-runner workflows h
     assert.ok(byWorkflow[wf].thresholdMinutes >= 20 && byWorkflow[wf].thresholdMinutes <= 90,
       `${wf} threshold ${byWorkflow[wf].thresholdMinutes}min should be in a sane 20-90min range`);
   }
+});
+
+// Confirmed live 2026-12-14: 6 workflow runs from 2026-12-07 (a full week
+// earlier) are permanently stuck in GitHub's "queued" state -- the
+// cancel-run and delete-run REST endpoints both reject them with
+// confusing/contradictory errors ("not been queued yet" / 403), a known
+// GitHub platform bug with no API-side remedy. check-feed-staleness.mjs's
+// hasActiveRun() treated ANY queued/in_progress run as proof a workflow
+// was "already running," so these zombies PERMANENTLY blocked the
+// watchdog from ever retriggering jobright.yml/nextplay.yml/scan.yml/
+// workday.yml/tracked.yml -- the watchdog looked like it was working
+// (logged "already-running", no error) but silently never actually healed
+// anything for these 5 workflows, the entire time it's existed for them.
+// No real run legitimately stays queued/in_progress for anywhere near this
+// long (every workflow here has a timeout-minutes well under 60), so an
+// age ceiling distinguishes a genuine in-flight run from a GitHub-side
+// ghost.
+test('isGenuinelyActive treats a recent queued/in_progress run as active', () => {
+  const now = Date.parse('2026-12-14T20:00:00Z');
+  assert.equal(isGenuinelyActive({ created_at: '2026-12-14T19:50:00Z' }, now), true);
+});
+
+test('isGenuinelyActive treats a run queued for days as a GitHub-side zombie, not active', () => {
+  const now = Date.parse('2026-12-14T20:00:00Z');
+  assert.equal(isGenuinelyActive({ created_at: '2026-12-07T19:29:15Z' }, now), false);
+});
+
+test('isGenuinelyActive fails safe (treats as active) when created_at is missing/unparseable', () => {
+  const now = Date.parse('2026-12-14T20:00:00Z');
+  assert.equal(isGenuinelyActive({ created_at: 'garbage' }, now), true);
+  assert.equal(isGenuinelyActive({}, now), true);
+  assert.equal(isGenuinelyActive(null, now), false, 'no run at all means nothing is active');
 });

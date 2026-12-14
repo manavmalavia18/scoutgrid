@@ -24,7 +24,7 @@ import { readFileSync, existsSync } from 'fs';
 import { dirname, resolve } from 'path';
 import { fileURLToPath } from 'url';
 
-import { isStale, ageMinutesOf, fetchedAtFromFeedJson, WATCHED_FEEDS } from './lib/feed-staleness.mjs';
+import { isStale, ageMinutesOf, fetchedAtFromFeedJson, WATCHED_FEEDS, isGenuinelyActive } from './lib/feed-staleness.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const DRY_RUN = process.argv.includes('--dry-run');
@@ -57,17 +57,22 @@ async function ghApi(path, opts = {}) {
   return res;
 }
 
-/** True if the given workflow already has a run in progress/queued — avoids piling up duplicate retries. */
+/** True if the given workflow already has a run in progress/queued — avoids piling up duplicate retries.
+ * Ignores GitHub-side "ghost" runs stuck non-terminal for way longer than
+ * any real run here ever takes (see isGenuinelyActive's doc comment) --
+ * confirmed live 2026-12-14 that without this, a single week-old stuck
+ * queued run permanently blocked this function from ever reporting false
+ * for that workflow, silently disabling all future retriggers. */
 async function hasActiveRun(workflowFile) {
   const res = await ghApi(`/repos/${OWNER}/${REPO}/actions/workflows/${workflowFile}/runs?status=in_progress&per_page=1`);
   if (res.ok) {
     const body = await res.json();
-    if ((body.total_count || 0) > 0) return true;
+    if (isGenuinelyActive(body.workflow_runs?.[0])) return true;
   }
   const res2 = await ghApi(`/repos/${OWNER}/${REPO}/actions/workflows/${workflowFile}/runs?status=queued&per_page=1`);
   if (res2.ok) {
     const body2 = await res2.json();
-    if ((body2.total_count || 0) > 0) return true;
+    if (isGenuinelyActive(body2.workflow_runs?.[0])) return true;
   }
   return false;
 }
