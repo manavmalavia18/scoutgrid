@@ -1611,4 +1611,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/Remote---VA/AI-Engineer_JR2026001501 | appliedis | AI Engineer | Remote - VA | posted: 2026-12-12
 - [ ] https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 | appliedis | AI assisted Full Stack Developer | Client Site - Washington, D.C. | posted: 2026-12-12
 
+- [ ] https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Machine-Learning-Enginerr_R-52742 | crowe | Machine Learning Engineer | 2 Locations | posted: 2026-12-14
+- [ ] https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/AI-Platform-Engineer_R-52743 | crowe | AI Platform Engineer | 2 Locations | posted: 2026-12-14
+
 ## Processed
