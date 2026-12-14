@@ -2595,4 +2595,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/grvty/jobs/4540894009 | grvty | Junior Software Engineer | Denver, CO; Sterling, Virginia, United States | posted: 2026-12-08
 - [ ] https://job-boards.greenhouse.io/grvty/jobs/4540911009 | grvty | Software Engineer - Mid Level | Denver, CO; Sterling, Virginia, United States | posted: 2026-12-08
 
+- [ ] https://jobs.ashbyhq.com/general-medicine/fd910db8-211a-4a6e-8d32-075b2298538a | general-medicine | Software Engineer, Infrastructure (SF) | San Francisco | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/general-medicine/c40a13f5-1585-41f0-a7d4-957d7c3ceab2 | general-medicine | Software Engineer, Infrastructure (Boston) | Boston | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/Mapbox/e1df11e8-94f4-4f02-8036-8869ad7dff2d | mapbox | Software Development Engineer II (Data), Roads | Finland · Remote | posted: 2026-12-14
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8955474002 | gitlab | Associate Backend Engineer | Remote, United Kingdom | posted: 2026-12-09
+
 ## Processed
