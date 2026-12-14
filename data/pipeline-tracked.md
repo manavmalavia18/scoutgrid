@@ -3501,4 +3501,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017413136 | City of New York | Appian Dev-Reporting & Analytics | New York, NY, United States | posted: 2026-12-12
 - [ ] https://tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/AI-Engineer----Platforms---Agents_REQ377163 | T-Mobile | AI Engineer - Platforms & Agents | 2 Locations | posted: 2026-12-12
 
+- [ ] https://transunion.wd5.myworkdayjobs.com/transunion/job/Chicago-Illinois/DevOps-Engineer--Cloud---Hybrid-Infrastructure-_19043198 | Transunion | DevOps Engineer (Cloud & Hybrid Infrastructure) | 4 Locations | posted: 2026-12-13
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210816164 | JPMorgan Chase | Software Engineer III - AIML | Jersey City, NJ, United States | posted: 2026-12-13
+
 ## Processed
