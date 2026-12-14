@@ -3504,4 +3504,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://transunion.wd5.myworkdayjobs.com/transunion/job/Chicago-Illinois/DevOps-Engineer--Cloud---Hybrid-Infrastructure-_19043198 | Transunion | DevOps Engineer (Cloud & Hybrid Infrastructure) | 4 Locations | posted: 2026-12-13
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210816164 | JPMorgan Chase | Software Engineer III - AIML | Jersey City, NJ, United States | posted: 2026-12-13
 
+- [ ] https://jobs.smartrecruiters.com/Eurofins/744000166950959 | Eurofins | Financial Business Analyst with Power BI / Data Analysis experience | Remote | posted: 2026-12-14
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210813283 | JPMorgan Chase | Quant Analytics \[Multiple Positions Available\] | New York, NY, United States | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/general-medicine/c40a13f5-1585-41f0-a7d4-957d7c3ceab2 | General Medicine | Software Engineer, Infrastructure (Boston) | Boston | posted: 2026-12-14
+- [ ] https://job-boards.greenhouse.io/appian/jobs/8476867 | Appian | Software Engineer II - Cloud Operations | McLean, Virginia | posted: 2026-12-14
+
 ## Processed
