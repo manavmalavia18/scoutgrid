@@ -1614,4 +1614,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Machine-Learning-Enginerr_R-52742 | crowe | Machine Learning Engineer | 2 Locations | posted: 2026-12-14
 - [ ] https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/AI-Platform-Engineer_R-52743 | crowe | AI Platform Engineer | 2 Locations | posted: 2026-12-14
 
+- [ ] https://procore.wd12.myworkdayjobs.com/procore_external_careers/job/US---Texas---Austin/Software-Engineer_R0019205 | procore | Software Engineer | US - Texas - Austin | posted: 2026-12-14
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Chicago-IL/Full-Stack-Engineer-4---Managing-Individual-Contributor---Enterprise-Technologies--Java--Jenkins--Kubernetes-_R1007598-1 | capitalone | Full Stack Engineer 4 - Managing Individual Contributor - Enterprise Technologies (Java, Jenkins, Kubernetes) | Chicago, IL | posted: 2026-12-14
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Site-Reliability-Engineer-5--Bank-Tech-_R1007449-2 | capitalone | Site Reliability Engineer 5 (Bank Tech) | 2 Locations | posted: 2026-12-14
+
 ## Processed
