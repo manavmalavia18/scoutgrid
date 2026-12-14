@@ -48,7 +48,7 @@ test('fetchedAtFromFeedJson handles missing/malformed input safely', () => {
   assert.equal(fetchedAtFromFeedJson('not an object'), null);
 });
 
-test('WATCHED_FEEDS covers every Tailscale-dependent workflow, no duplicates', () => {
+test('WATCHED_FEEDS covers every originally-Tailscale-dependent workflow, no duplicates', () => {
   const workflows = WATCHED_FEEDS.map((f) => f.workflow);
   assert.equal(new Set(workflows).size, workflows.length, 'no workflow should be watched twice');
   for (const expected of ['hc.yml', 'hc-data.yml', 'jobright.yml', 'nextplay.yml', 'linkedin.yml']) {
@@ -65,4 +65,39 @@ test('WATCHED_FEEDS thresholds are all meaningfully larger than a single missed 
   }
   const linkedin = WATCHED_FEEDS.find((f) => f.workflow === 'linkedin.yml');
   assert.ok(linkedin.thresholdMinutes >= 120, 'linkedin threshold must be well above its 2h cadence');
+});
+
+// Confirmed live 2026-12-14: scan.yml/workday.yml/tracked.yml heartbeats
+// are shaped `{"at": "<iso>", ...}`, NOT `{"fetchedAt": ...}` -- the
+// watchdog needs to recognize both shapes so these workflows can be
+// watched without a separate parsing path.
+test('fetchedAtFromFeedJson falls back to the "at" field (scan/workday/tracked heartbeat shape)', () => {
+  assert.equal(fetchedAtFromFeedJson({ at: '2026-12-14T10:00:00Z', exitCode: 0 }), '2026-12-14T10:00:00Z');
+});
+
+test('fetchedAtFromFeedJson prefers fetchedAt over at when both are somehow present', () => {
+  assert.equal(fetchedAtFromFeedJson({ fetchedAt: '2026-12-14T10:00:00Z', at: '2026-12-14T09:00:00Z' }), '2026-12-14T10:00:00Z');
+});
+
+// Confirmed live 2026-12-14: GitHub's native schedule trigger went ~9-14
+// hours between firings for scan.yml/workday.yml/tracked.yml despite a
+// */5- or /15-minute cron spec -- the EXACT SAME "native cron is
+// unreliable on this repo" pattern already documented above for
+// hc/hc-data (only 3 of the last 30 hc.yml runs were genuinely
+// cron-triggered). Those three just hadn't been added to WATCHED_FEEDS
+// yet because they don't depend on Tailscale, the watchdog's original
+// motivating cause -- but the underlying problem (GitHub's own scheduler,
+// not the self-hosted runner or Tailscale) affects them identically.
+test('WATCHED_FEEDS also covers the non-Tailscale self-hosted-runner workflows hit by the same native-cron unreliability', () => {
+  const byWorkflow = Object.fromEntries(WATCHED_FEEDS.map((f) => [f.workflow, f]));
+  assert.ok(byWorkflow['scan.yml'], 'scan.yml (GHAL, */5min cron) must be watched');
+  assert.equal(byWorkflow['scan.yml'].file, 'data/scan-ghal-heartbeat.json');
+  assert.ok(byWorkflow['workday.yml'], 'workday.yml (*/15min cron) must be watched');
+  assert.equal(byWorkflow['workday.yml'].file, 'data/scan-workday-heartbeat.json');
+  assert.ok(byWorkflow['tracked.yml'], 'tracked.yml (*/15min cron) must be watched');
+  assert.equal(byWorkflow['tracked.yml'].file, 'data/scan-tracked-heartbeat.json');
+  for (const wf of ['scan.yml', 'workday.yml', 'tracked.yml']) {
+    assert.ok(byWorkflow[wf].thresholdMinutes >= 20 && byWorkflow[wf].thresholdMinutes <= 90,
+      `${wf} threshold ${byWorkflow[wf].thresholdMinutes}min should be in a sane 20-90min range`);
+  }
 });
