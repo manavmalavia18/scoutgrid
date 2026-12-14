@@ -3509,4 +3509,39 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/general-medicine/c40a13f5-1585-41f0-a7d4-957d7c3ceab2 | General Medicine | Software Engineer, Infrastructure (Boston) | Boston | posted: 2026-12-14
 - [ ] https://job-boards.greenhouse.io/appian/jobs/8476867 | Appian | Software Engineer II - Cloud Operations | McLean, Virginia | posted: 2026-12-14
 
+- [ ] https://jobs.ashbyhq.com/Plaud/36b5d86d-6a3b-46a3-a67e-247a62db7569 | Plaud | Backend Engineer, API & Real-time Infrastructure | San Francisco | posted: 2026-12-14
+- [ ] https://redhat.wd5.myworkdayjobs.com/jobs/job/Boston/Software-Engineer_R-061086 | Redhat | Software Engineer | Boston | posted: 2026-12-14
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Washington---Bellevue/Software-Engineering---MTS--Identity-Access-Management--Mulesoft-_JR371481-1 | Salesforce | Software Engineering, (MTS) Identity Access Management (Mulesoft) | 2 Locations | posted: 2026-12-14
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4551351009 | GRVTY | AI/ML Engineer | McLean, Virginia, United States | posted: 2026-12-14
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4551287009 | GRVTY | Web Developer | Tysons, Virginia, United States | posted: 2026-12-14
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210813232 | JPMorgan Chase | Automation Test Software Engineer III - Accessibility / ADA Testing | New York, NY, United States | posted: 2026-12-14
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210813248 | JPMorgan Chase | Full Stack Software Engineer III - React/Typescript/Java | New York, NY, United States | posted: 2026-12-14
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210814082 | JPMorgan Chase | Applied Artificial Intelligence and Machine Learning Engineer | Jersey City, NJ, United States | posted: 2026-12-14
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210817069 | JPMorgan Chase | Software Engineer II (Full Stack) | Jersey City, NJ, United States | posted: 2026-12-14
+- [ ] https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_VA_Herndon/DevOps-Engineer-II_JR501035 | Everfox | DevOps Engineer II | USA_VA_Herndon | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2 | OpenAI | Software Engineer, Delivery / CD | San Francisco · New York City · New York · United States · Seattle | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/openai/579595e5-0b16-485e-b7c5-102fc7467def | OpenAI | Data Engineer, People Innovation Labs | San Francisco | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09 | OpenAI | Software Engineer, Model Serving Platform (Performance) | San Francisco | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1 | Ramp | Software Engineer, Backend, Billing | New York, NY (HQ) | posted: 2026-12-14
+- [ ] https://job-boards.greenhouse.io/clearstreet/jobs/8201325 | Clear Street | Software Engineer - Market Data | New York, NY | posted: 2026-12-14
+- [ ] https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004 | Figma | AI Engineer | San Francisco, CA • New York, NY • United States | posted: 2026-12-14
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Chicago-IL/Full-Stack-Engineer-4---Managing-Individual-Contributor---Enterprise-Technologies--Java--Jenkins--Kubernetes-_R1007598-1 | Capital One | Full Stack Engineer 4 - Managing Individual Contributor - Enterprise Technologies (Java, Jenkins, Kubernetes) | Chicago, IL | posted: 2026-12-14
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Site-Reliability-Engineer-5--Bank-Tech-_R1007449-2 | Capital One | Site Reliability Engineer 5 (Bank Tech) | 2 Locations | posted: 2026-12-14
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324105007?gh_jid=5324105007 | Anduril Industries | Software Engineer, Rust | Waltham, Massachusetts, United States | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/outset/55d672a5-823b-4ad3-9e06-5c7f8aff529a | Outset | Backend Software Engineer | San Francisco | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/outset/9aa84548-cab6-44b2-8bed-2627f234262f | Outset | Frontend Software Engineer | San Francisco | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/Cyberhaven/8c1230f6-e5d0-4fd5-aec0-80357eeed459 | Cyberhaven | Software Development Engineer in Test | EU Remote | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/bobyard/f2b5dc3a-0b8c-454b-acf9-13510e5bc980 | Bobyard | Product Analyst | San Francisco | posted: 2026-12-14
+- [ ] https://thehartford.wd5.myworkdayjobs.com/careers_external/job/United-States---Remote/Consultant-Performance-Analytics---General-Liability_R2627627 | The Hartford | Consultant Performance Analytics – General Liability | United States - Remote | posted: 2026-12-14
+- [ ] https://job-boards.greenhouse.io/appian/jobs/8485159 | Appian | Machine Learning Engineer, Security Assurance, McLean, VA | McLean, Virginia | posted: 2026-12-14
+- [ ] https://job-boards.greenhouse.io/verisign/jobs/8231530003 | Verisign | Oracle Database - Platform Engineer | Reston,Virginia,United States | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/85e54fec-15b3-4985-80c6-946c31101c8a | Spring Health | Data Analyst II, Provider Operations | Remote | posted: 2026-12-14
+- [ ] https://procore.wd12.myworkdayjobs.com/procore_external_careers/job/US---Texas---Austin/Software-Engineer_R0019205 | Procore | Software Engineer | US - Texas - Austin | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/terac/cd881c63-8378-4820-bac0-cf8b1274a26e | Terac | Data Professionals: Interview on Analytics Platforms and Workflows | United States · Remote | posted: 2026-12-14
+- [ ] https://genpt.wd1.myworkdayjobs.com/careers/job/Birmingham-AL-USA/Site-Reliability-Engineer-III_R26_0000002143 | Genuine Parts Company | Site Reliability Engineer | Birmingham, AL, USA | posted: 2026-12-14
+- [ ] https://job-boards.greenhouse.io/icapitalnetwork/jobs/8983728002 | iCapital | Analytics Engineer - Associate | Salt Lake City, Utah, United States | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/january/26901465-0cd7-4d2d-a201-318b46037c90 | January | Applied Scientist, Machine Learning | New York City | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/oneapp/fbc0f334-5613-41fc-b5d7-87f2e5a20bee | OnePay | Platform Engineer, Builder Experience | United States (Remote) | posted: 2026-12-14
+- [ ] https://job-boards.greenhouse.io/enova/jobs/8485348 | Enova International | Site Reliability Engineer - Incident Management/Resiliency (Hybrid) | Chicago, IL | posted: 2026-12-14
+
 ## Processed
