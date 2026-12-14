@@ -3053,3 +3053,21 @@
 - [ ] https://jobs.lever.co/provectus/0ace7e70-b83d-44e1-b895-b9176662fbf2 | provectus | Junior AI Engineer | New York; New Jersey; Connecticut | posted: 2026-12-14
 - [ ] https://jobs.ashbyhq.com/general-medicine/fd910db8-211a-4a6e-8d32-075b2298538a | general-medicine | Software Engineer, Infrastructure (SF) | San Francisco | posted: 2026-12-14
 - [ ] https://jobs.ashbyhq.com/general-medicine/c40a13f5-1585-41f0-a7d4-957d7c3ceab2 | general-medicine | Software Engineer, Infrastructure (Boston) | Boston | posted: 2026-12-14
+
+- [ ] https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2 | openai | Software Engineer, Delivery / CD | San Francisco · New York City · New York · United States · Seattle | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/people-culture-talent/71533ecf-47a6-45c5-bde9-3dea79b19a7a | people-culture-talent | Applied AI Engineer | San Francisco, CA | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/oneapp/fbc0f334-5613-41fc-b5d7-87f2e5a20bee | oneapp | Platform Engineer, Builder Experience | United States (Remote) | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09 | openai | Software Engineer, Model Serving Platform (Performance) | San Francisco | posted: 2026-12-14
+- [ ] https://job-boards.greenhouse.io/appian/jobs/8485159 | appian | Machine Learning Engineer, Security Assurance, McLean, VA | McLean, Virginia | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/people-culture-talent/af814647-d15d-476e-88d6-c9bcae7877ce | people-culture-talent | Software Engineer, Data Infrastructure | San Francisco, CA | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1 | ramp | Software Engineer, Backend, Billing | New York, NY (HQ) | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/blp-digital/d1de0806-bc08-44e4-9a67-8b46643e0231 | blp-digital | Software Engineer | Spain · Poland · Warsaw · Ireland · Dublin · Remote | posted: 2026-12-14
+- [ ] https://jobs.lever.co/corbalt/63093085-a8c1-4cb9-a4cb-78793ed096f9 | corbalt | Software Engineer - Contingent | Remote | posted: 2026-12-14
+- [ ] https://jobs.lever.co/gridware/60d4ea34-08c4-43ef-8101-40137f2dc6e2 | gridware | Software Engineer, Data Platform | San Francisco, CA | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/outset/9aa84548-cab6-44b2-8bed-2627f234262f | outset | Frontend Software Engineer | San Francisco | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/outset/55d672a5-823b-4ad3-9e06-5c7f8aff529a | outset | Backend Software Engineer | San Francisco | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/Plaud/36b5d86d-6a3b-46a3-a67e-247a62db7569 | plaud | Backend Engineer, API & Real-time Infrastructure | San Francisco | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/Cyberhaven/8c1230f6-e5d0-4fd5-aec0-80357eeed459 | cyberhaven | Software Development Engineer in Test | EU Remote | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/mirage/beabae05-f8ac-458b-9bf6-23ae5c9d8ed0 | mirage | Software Engineer, Agents | Union Square, New York City | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/mirage/bb13a1bc-be92-4131-8391-d07413dd4a50 | mirage | Software Engineer, AI Developer Platform | Union Square, New York City | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/mirage/2b5ffd85-c5b8-4bca-bcbd-0de4ca1eb53d | mirage | Software Engineer, Backend | Union Square, New York City | posted: 2026-12-14
