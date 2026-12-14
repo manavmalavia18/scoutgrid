@@ -3046,3 +3046,10 @@
 - [ ] https://www.fanduel.careers/open-positions?gh_jid=8430228 | fanduel | Software Engineer | Atlanta, Georgia, United States | posted: 2026-12-08
 - [ ] https://job-boards.greenhouse.io/grvty/jobs/4540894009 | grvty | Junior Software Engineer | Denver, CO; Sterling, Virginia, United States | posted: 2026-12-08
 - [ ] https://job-boards.greenhouse.io/grvty/jobs/4540911009 | grvty | Software Engineer - Mid Level | Denver, CO; Sterling, Virginia, United States | posted: 2026-12-08
+
+- [ ] https://jobs.ashbyhq.com/block-labs/c1594e88-f963-4438-998e-17327b2d9dec | block-labs | Applied AI Engineer | Portugal · Albania · Georgia · Greece · Bulgaria · Kosovo · Bosnia and Herzegovina · Bosnia & Herzegovina · Armenia · Italy · Spain · Malaga · Malta · Romania · Ireland · Croatia · Serbia · Montenegro · Remote | posted: 2026-12-14
+- [ ] https://job-boards.greenhouse.io/appian/jobs/8476867 | appian | Software Engineer II - Cloud Operations | McLean, Virginia | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/joko/d687c763-2eb5-4a76-991a-7fef251b65ce | joko | Platform Engineer | Paris · Barcelona · Spain · Remote | posted: 2026-12-14
+- [ ] https://jobs.lever.co/provectus/0ace7e70-b83d-44e1-b895-b9176662fbf2 | provectus | Junior AI Engineer | New York; New Jersey; Connecticut | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/general-medicine/fd910db8-211a-4a6e-8d32-075b2298538a | general-medicine | Software Engineer, Infrastructure (SF) | San Francisco | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/general-medicine/c40a13f5-1585-41f0-a7d4-957d7c3ceab2 | general-medicine | Software Engineer, Infrastructure (Boston) | Boston | posted: 2026-12-14
