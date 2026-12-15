@@ -3643,4 +3643,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-El-Segundo/Software-Engineer---Security-Verification_R10264378 | Northrop Grumman | Software Engineer - Security Verification | United States-California-El Segundo | posted: 2026-12-15
 - [ ] https://aah.wd115.myworkdayjobs.com/external/job/Remote/Business-Analyst--Strategic-Analytics_R290038 | Advocate Health | Business Analyst, Strategic Analytics | Remote | posted: 2026-12-15
 
+- [ ] https://r1rcm.wd1.myworkdayjobs.com/r1rcm/job/Remote-USA/Product-Analyst_R260000008744 | R1 RCM | Product Analyst | Remote, USA | posted: 2026-12-15
+
 ## Processed
