@@ -3632,4 +3632,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://honorhealth.wd12.myworkdayjobs.com/honorhealth_careers/job/Virtual-Arizona/Developer-II---Business-Intelligence_JR14417 | HonorHealth | Developer II - Business Intelligence | Virtual Arizona | posted: 2026-12-15
 - [ ] https://jobs.ashbyhq.com/atalanta/5724b436-168d-44a4-acfb-5746e4dd3826 | Atalanta Technologies | Software Engineer | Washington D.C. | posted: 2026-12-15
 
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/Quality-Lead---Global-Vehicle-Hardware-Engineering_JR-202623783 | General Motors | Warranty & Quality Analytics Engineer | Warren, Michigan, United States of America | posted: 2026-12-15
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5327905007?gh_jid=5327905007 | Anduril Industries | Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-15
+- [ ] https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers/job/San-Francisco/Software-Engineer-II---Java-AWS--Contract-_REQ20261192 | Early Warning Services | Software Engineer II - Java/AWS (Contract) | San Francisco | posted: 2026-12-15
+- [ ] https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Grafton-Wisconsin-United-States/AI-Engineer--Applied-AI_R26_06648 | Regal Rexnord | AI Engineer, Applied AI | 2 Locations | posted: 2026-12-15
+- [ ] https://cree.wd108.myworkdayjobs.com/ext/job/Marcy-New-York/Front-End-Nights-Etch-PM-Techinician_26-1200 | Wolfspeed | Front End Nights Etch PM Techinician | Marcy, New York | posted: 2026-12-15
+- [ ] https://finastra.wd3.myworkdayjobs.com/finc/job/Atlanta/DevOps-Engineer_REQ1126_0038545 | Finastra | DevOps Engineer | Atlanta | posted: 2026-12-15
+
 ## Processed
