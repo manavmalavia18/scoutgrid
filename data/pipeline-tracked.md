@@ -3578,4 +3578,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008 | DMC, Inc. | Entry Level Software Engineer (Texas A&M Spring 2027) | Chicago (Headquarters); Seattle | posted: 2026-12-15
 - [ ] https://job-boards.eu.greenhouse.io/cognite/jobs/5032814101 | Cognite | Software Engineer | USA (Phoenix) | posted: 2026-12-15
 
+- [ ] https://synechron.wd1.myworkdayjobs.com/synechroncareers/job/New-York-NY/SRE---Application-Support-Engineer_JR1046207 | Synechron | SRE / Application Support Engineer | New York, NY | posted: 2026-12-15
+- [ ] https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659 | Vermeer | IT Software Engineer | USA - Remote | posted: 2026-12-15
+
 ## Processed
