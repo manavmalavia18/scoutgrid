@@ -2626,4 +2626,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/joko/d687c763-2eb5-4a76-991a-7fef251b65ce | joko | Platform Engineer | Paris · Barcelona · Spain · Remote | posted: 2026-12-14
 - [ ] https://jobs.lever.co/provectus/0ace7e70-b83d-44e1-b895-b9176662fbf2 | provectus | Junior AI Engineer | New York; New Jersey; Connecticut | posted: 2026-12-14
 
+- [ ] https://job-boards.greenhouse.io/altentechnologyusa/jobs/5327218007 | altentechnologyusa | ADAS- Software Engineer | Troy, Michigan, United States | posted: 2026-12-15
+- [ ] https://jobs.ashbyhq.com/carwow/e5dfb8cd-6d03-4173-b0a0-8912530257c7 | carwow | Software Engineer (SDE 3) | United Kingdom - Remote · Portugal - Remote · Portugal | posted: 2026-12-15
+- [ ] https://jobs.ashbyhq.com/gem-technologies/0148dffe-539b-498b-8e45-925786d614b8 | gem-technologies | OpenShift Platform Engineer | Los Alamos, NM (LANL) · Remote | posted: 2026-12-14
+
 ## Processed
