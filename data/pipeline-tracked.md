@@ -3569,4 +3569,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://remitly.wd5.myworkdayjobs.com/remitly_careers/job/Seattle-Washington-United-States/Software-Development-Engineer-II--Regional-Experience_R_107141 | Remitly | Software Development Engineer II, Regional Experience | Seattle, Washington United States | posted: 2026-12-14
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210795634 | JPMorgan Chase | Full-Stack Java/Python React Software Engineer III | Jersey City, NJ, United States | posted: 2026-12-15
 
+- [ ] https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/AI-Engineer_R-51999 | Bcbst | AI Engineer | USA, TN, Chattanooga, Remote | posted: 2026-12-14
+
 ## Processed
