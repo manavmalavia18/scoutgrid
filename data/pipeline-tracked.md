@@ -3571,4 +3571,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/AI-Engineer_R-51999 | Bcbst | AI Engineer | USA, TN, Chattanooga, Remote | posted: 2026-12-14
 
+- [ ] https://baldwin.wd1.myworkdayjobs.com/baldwin/job/Remote-US/Software-Engineer---Obie-Insurance_JR110456 | The Baldwin Group | Software Engineer - Obie Insurance | Remote US | posted: 2026-12-15
+
 ## Processed
