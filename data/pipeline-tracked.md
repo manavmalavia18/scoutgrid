@@ -3581,4 +3581,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://synechron.wd1.myworkdayjobs.com/synechroncareers/job/New-York-NY/SRE---Application-Support-Engineer_JR1046207 | Synechron | SRE / Application Support Engineer | New York, NY | posted: 2026-12-15
 - [ ] https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659 | Vermeer | IT Software Engineer | USA - Remote | posted: 2026-12-15
 
+- [ ] https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333 | Shield AI | June 2027 Co-Op Software Engineer - Hardware Test - 6381 | Seattle, WA, US | posted: 2026-12-15
+
 ## Processed
