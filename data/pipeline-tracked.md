@@ -3595,4 +3595,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://msk.wd108.myworkdayjobs.com/mskcc_careers_primary/job/New-York-NY/Cellular-Therapy-Data-Engineer_101754 | Memorial Sloan Kettering Cancer Center | Cellular Therapy Data Engineer | New York, NY | posted: 2026-12-15
 - [ ] https://jci.wd5.myworkdayjobs.com/jci/job/New-Freedom-Pennsylvania-United-States-of-America/AI-ML-Engineer_WD30286803 | Johnson Controls | AI/ML Engineer | New Freedom-Pennsylvania-United States of America | posted: 2026-12-14
 
+- [ ] https://pwc.wd3.myworkdayjobs.com/us_experienced_careers/job/TX-Austin/ServiceNow-Solution-Consultant---AI-Engineer---Experienced-Associate_778132WD-1 | PwC | ServiceNow Solution Consultant - AI Engineer – Experienced Associate | 13 Locations | posted: 2026-12-14
+- [ ] https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Pittsburgh-Pennsylvania-USA/Data-Engineer_R-01372756 | Thermo Fisher Scientific | Data Engineer | Pittsburgh, Pennsylvania, USA | posted: 2026-12-15
+- [ ] https://job-boards.greenhouse.io/mediaalpha/jobs/8987183002 | MediaAlpha | Data Analyst II | Los Angeles, CA | posted: 2026-12-15
+
 ## Processed
