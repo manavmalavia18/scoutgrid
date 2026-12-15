@@ -3589,4 +3589,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://sec.wd3.myworkdayjobs.com/samsung_careers/job/1530-FM-973-Taylor-TX-USA/Platform-Engineer_R122929 | Samsung Electronics | Platform Engineer | 1530 FM 973 Taylor, TX, USA | posted: 2026-12-15
 - [ ] https://austintexas.wd5.myworkdayjobs.com/coa_careers/job/Austin-City-Hall/Business-Intelligence-Consultant--Austin-Budget-and-Organizational-Excellence-_JR106137-1 | City of Austin | Business Intelligence Consultant (Austin Budget and Organizational Excellence) | Austin City Hall | posted: 2026-12-15
 
+- [ ] https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101 | Nordsonhcm | Software Engineer I | USA - California - Carlsbad | posted: 2026-12-15
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210801495 | JPMorgan Chase | Wholesale Payments Operations - Applied AI ML Associate | Jersey City, NJ, United States | posted: 2026-12-15
+- [ ] https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Illinois-Remote-Work/Data-Analyst---Customer-Journey---Attribution_R69818 | Motorola Solutions | Data Analyst / Customer Journey & Attribution | Illinois Remote Work, More... | posted: 2026-12-15
+- [ ] https://msk.wd108.myworkdayjobs.com/mskcc_careers_primary/job/New-York-NY/Cellular-Therapy-Data-Engineer_101754 | Memorial Sloan Kettering Cancer Center | Cellular Therapy Data Engineer | New York, NY | posted: 2026-12-15
+- [ ] https://jci.wd5.myworkdayjobs.com/jci/job/New-Freedom-Pennsylvania-United-States-of-America/AI-ML-Engineer_WD30286803 | Johnson Controls | AI/ML Engineer | New Freedom-Pennsylvania-United States of America | posted: 2026-12-14
+
 ## Processed
