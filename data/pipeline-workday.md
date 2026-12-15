@@ -1620,4 +1620,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/United-States---Remote/Software-Engineer-II---Storefront-Services-Team_JR102931 | bigcommerce | Software Engineer II - Storefront Services Team | United States - Remote | posted: 2026-12-15
 
+- [ ] https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/AI-Engineer_R-51999 | bcbst | AI Engineer | USA, TN, Chattanooga, Remote | posted: 2026-12-14
+
 ## Processed
