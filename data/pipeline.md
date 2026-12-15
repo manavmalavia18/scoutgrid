@@ -3087,3 +3087,5 @@
 - [ ] https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b | elevenlabs | Full-Stack Engineer (Backend Leaning) - Poland | Poland · Warsaw · Remote | posted: 2026-12-15
 - [ ] https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df | elevenlabs | Full-Stack Engineer (Front-End Leaning) - Poland | Poland · Warsaw · Remote | posted: 2026-12-15
 - [ ] https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b | elevenlabs | Full-Stack Engineer - Poland | Poland · Warsaw · Remote | posted: 2026-12-15
+
+- [ ] https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f | openai | Software Engineer, Youth Well-Being | San Francisco | posted: 2026-12-15
