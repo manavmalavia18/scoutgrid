@@ -3628,4 +3628,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/happyrobot.ai/5c4a3dce-db0d-42ff-b86b-adca9abaac99 | HappyRobot | Machine Learning Systems Engineer - Training & Inference | San Francisco | posted: 2026-12-15
 - [ ] https://job-boards.greenhouse.io/judihealth/jobs/5504969008 | Judi Health | Analyst, Analytics - Corporate Insights | Charlotte, North Carolina, United States; Denver, Colorado, United States; New York, New York, United States | posted: 2026-12-15
 
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/75823 | Ford Motor Company | SRE Engineer | Dearborn, MI, United States | posted: 2026-12-15
+- [ ] https://honorhealth.wd12.myworkdayjobs.com/honorhealth_careers/job/Virtual-Arizona/Developer-II---Business-Intelligence_JR14417 | HonorHealth | Developer II - Business Intelligence | Virtual Arizona | posted: 2026-12-15
+- [ ] https://jobs.ashbyhq.com/atalanta/5724b436-168d-44a4-acfb-5746e4dd3826 | Atalanta Technologies | Software Engineer | Washington D.C. | posted: 2026-12-15
+
 ## Processed
