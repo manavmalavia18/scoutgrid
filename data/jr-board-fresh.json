@@ -1,17 +1,12 @@
 {
-  "fetchedAt": "2026-12-15T19:55:35.287Z",
+  "fetchedAt": "2026-12-15T20:19:55.715Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 2,
+  "jobCount": 3,
   "boards": [
     {
       "key": "greenhouse:xai",
       "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:stepstone",
-      "fetched": 63,
       "kept": 0
     },
     {
@@ -20,13 +15,23 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:taketwo",
+      "fetched": 31,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:stepstone",
+      "fetched": 63,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:fashionnova",
       "fetched": 89,
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 70,
+      "key": "greenhouse:affirm",
+      "fetched": 217,
       "kept": 0
     },
     {
@@ -40,11 +45,6 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 31,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:careers",
       "fetched": 0,
       "kept": 0
@@ -55,13 +55,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:baselayer",
-      "fetched": 16,
+      "key": "greenhouse:knack-direct-applicants",
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:knack-direct-applicants",
-      "fetched": 0,
+      "key": "greenhouse:baselayer",
+      "fetched": 16,
       "kept": 0
     },
     {
@@ -70,23 +70,13 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:podium81",
+      "fetched": 70,
+      "kept": 0
+    },
+    {
       "key": "ashby:reducto",
       "fetched": 40,
-      "kept": 0
-    },
-    {
-      "key": "ashby:plaid",
-      "fetched": 134,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:affirm",
-      "fetched": 217,
-      "kept": 0
-    },
-    {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
       "kept": 0
     },
     {
@@ -105,9 +95,24 @@
       "kept": 0
     },
     {
+      "key": "ashby:hockeystack",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "ashby:plaid",
+      "fetched": 134,
+      "kept": 0
+    },
+    {
       "key": "ashby:baseten",
       "fetched": 111,
       "kept": 0
+    },
+    {
+      "key": "ashby:snowflake",
+      "fetched": 404,
+      "kept": 2
     },
     {
       "key": "ashby:mercor",
@@ -120,23 +125,18 @@
       "kept": 0
     },
     {
-      "key": "ashby:snowflake",
-      "fetched": 403,
-      "kept": 1
-    },
-    {
       "key": "lever:zoox",
       "fetched": 260,
       "kept": 0
     },
     {
       "key": "greenhouse:doordashusa",
-      "fetched": 395,
+      "fetched": 394,
       "kept": 0
     },
     {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
-      "fetched": 20,
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -150,17 +150,12 @@
       "kept": 0
     },
     {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 0,
       "kept": 0
     },
     {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
       "fetched": 0,
       "kept": 0
     },
@@ -171,6 +166,11 @@
     },
     {
       "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
       "fetched": 0,
       "kept": 0
     }
@@ -185,6 +185,16 @@
       "salary": "",
       "ats": "Ashby",
       "board": "langchain"
+    },
+    {
+      "title": "Software Engineering Manager - Storage",
+      "url": "https://jobs.ashbyhq.com/snowflake/ec3a2950-4e2d-4bc5-a4cf-361e44cfc333",
+      "company": "Snowflake",
+      "location": "US-WA-Bellevue",
+      "postedAt": "2026-12-15T20:01:48.357Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "snowflake"
     },
     {
       "title": "Principal Software Engineer, Enterprise Applications",
