@@ -3573,4 +3573,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://baldwin.wd1.myworkdayjobs.com/baldwin/job/Remote-US/Software-Engineer---Obie-Insurance_JR110456 | The Baldwin Group | Software Engineer - Obie Insurance | Remote US | posted: 2026-12-15
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/San-Francisco--CA/Full-stack-Engineer-4--EDT-_R1007032-1 | Capital One | Full-stack Engineer 4 (EDT) | 3 Locations | posted: 2026-12-15
+- [ ] https://mdtkangaroo.wd108.myworkdayjobs.com/minimedcareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737 | Medtronic | Software Engineer I - Mobile Apps | San Diego, California, United States of America | posted: 2026-12-15
+- [ ] https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008 | DMC, Inc. | Entry Level Software Engineer (Texas A&M Spring 2027) | Chicago (Headquarters); Seattle | posted: 2026-12-15
+- [ ] https://job-boards.eu.greenhouse.io/cognite/jobs/5032814101 | Cognite | Software Engineer | USA (Phoenix) | posted: 2026-12-15
+
 ## Processed
