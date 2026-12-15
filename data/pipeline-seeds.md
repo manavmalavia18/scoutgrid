@@ -2600,4 +2600,30 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/Mapbox/e1df11e8-94f4-4f02-8036-8869ad7dff2d | mapbox | Software Development Engineer II (Data), Roads | Finland · Remote | posted: 2026-12-14
 - [ ] https://job-boards.greenhouse.io/gitlab/jobs/8955474002 | gitlab | Associate Backend Engineer | Remote, United Kingdom | posted: 2026-12-09
 
+- [ ] https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411 | openai | Software Engineer, API SDK | San Francisco | posted: 2026-12-15
+- [ ] https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c | palantir | Full Stack Software Engineer - Sovereign AI Platform | New York, NY | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2 | openai | Software Engineer, Delivery / CD | San Francisco · New York City · New York · United States · Seattle | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/people-culture-talent/71533ecf-47a6-45c5-bde9-3dea79b19a7a | people-culture-talent | Applied AI Engineer | San Francisco, CA | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/oneapp/fbc0f334-5613-41fc-b5d7-87f2e5a20bee | oneapp | Platform Engineer, Builder Experience | United States (Remote) | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09 | openai | Software Engineer, Model Serving Platform (Performance) | San Francisco | posted: 2026-12-14
+- [ ] https://job-boards.greenhouse.io/appian/jobs/8485159 | appian | Machine Learning Engineer, Security Assurance, McLean, VA | McLean, Virginia | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/people-culture-talent/af814647-d15d-476e-88d6-c9bcae7877ce | people-culture-talent | Software Engineer, Data Infrastructure | San Francisco, CA | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1 | ramp | Software Engineer, Backend, Billing | New York, NY (HQ) | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/blp-digital/d1de0806-bc08-44e4-9a67-8b46643e0231 | blp-digital | Software Engineer | Spain · Poland · Warsaw · Ireland · Dublin · Remote | posted: 2026-12-14
+- [ ] https://jobs.lever.co/corbalt/63093085-a8c1-4cb9-a4cb-78793ed096f9 | corbalt | Software Engineer - Contingent | Remote | posted: 2026-12-14
+- [ ] https://jobs.lever.co/gridware/60d4ea34-08c4-43ef-8101-40137f2dc6e2 | gridware | Software Engineer, Data Platform | San Francisco, CA | posted: 2026-12-14
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324107007?gh_jid=5324107007 | andurilindustries | Software Engineer, Rust | Broomfield, Colorado, United States | posted: 2026-12-14
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324105007?gh_jid=5324105007 | andurilindustries | Software Engineer, Rust | Waltham, Massachusetts, United States | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/outset/9aa84548-cab6-44b2-8bed-2627f234262f | outset | Frontend Software Engineer | San Francisco | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/outset/55d672a5-823b-4ad3-9e06-5c7f8aff529a | outset | Backend Software Engineer | San Francisco | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/Plaud/36b5d86d-6a3b-46a3-a67e-247a62db7569 | plaud | Backend Engineer, API & Real-time Infrastructure | San Francisco | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/Cyberhaven/8c1230f6-e5d0-4fd5-aec0-80357eeed459 | cyberhaven | Software Development Engineer in Test | EU Remote | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/mirage/beabae05-f8ac-458b-9bf6-23ae5c9d8ed0 | mirage | Software Engineer, Agents | Union Square, New York City | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/mirage/bb13a1bc-be92-4131-8391-d07413dd4a50 | mirage | Software Engineer, AI Developer Platform | Union Square, New York City | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/mirage/2b5ffd85-c5b8-4bca-bcbd-0de4ca1eb53d | mirage | Software Engineer, Backend | Union Square, New York City | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/block-labs/c1594e88-f963-4438-998e-17327b2d9dec | block-labs | Applied AI Engineer | Portugal · Albania · Georgia · Greece · Bulgaria · Kosovo · Bosnia and Herzegovina · Bosnia & Herzegovina · Armenia · Italy · Spain · Malaga · Malta · Romania · Ireland · Croatia · Serbia · Montenegro · Remote | posted: 2026-12-14
+- [ ] https://job-boards.greenhouse.io/appian/jobs/8476867 | appian | Software Engineer II - Cloud Operations | McLean, Virginia | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/joko/d687c763-2eb5-4a76-991a-7fef251b65ce | joko | Platform Engineer | Paris · Barcelona · Spain · Remote | posted: 2026-12-14
+- [ ] https://jobs.lever.co/provectus/0ace7e70-b83d-44e1-b895-b9176662fbf2 | provectus | Junior AI Engineer | New York; New Jersey; Connecticut | posted: 2026-12-14
+
 ## Processed
