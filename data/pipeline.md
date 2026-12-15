@@ -3089,3 +3089,5 @@
 - [ ] https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b | elevenlabs | Full-Stack Engineer - Poland | Poland · Warsaw · Remote | posted: 2026-12-15
 
 - [ ] https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f | openai | Software Engineer, Youth Well-Being | San Francisco | posted: 2026-12-15
+
+- [ ] https://jobs.ashbyhq.com/quilter/2b86fe2e-f018-419f-b8a6-320cbc53ecfb | quilter | AI Engineer, Evaluation | Remote - US | posted: 2026-12-15
