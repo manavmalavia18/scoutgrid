@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-15T18:52:28.168Z",
+  "fetchedAt": "2026-12-15T19:11:45.063Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 1,
+  "jobCount": 2,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -20,28 +20,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 64,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:fashionnova",
       "fetched": 89,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:podium81",
-      "fetched": 70,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:quantifind",
-      "fetched": 13,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:careers",
-      "fetched": 0,
       "kept": 0
     },
     {
@@ -50,8 +30,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 217,
+      "key": "greenhouse:quantifind",
+      "fetched": 13,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:stepstone",
+      "fetched": 64,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:careers",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -60,23 +50,23 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:podium81",
+      "fetched": 70,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:knack-direct-applicants",
       "fetched": 0,
       "kept": 0
     },
     {
+      "key": "greenhouse:affirm",
+      "fetched": 217,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:baselayer",
       "fetched": 16,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:doordashusa",
-      "fetched": 393,
-      "kept": 0
-    },
-    {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
       "kept": 0
     },
     {
@@ -90,6 +80,11 @@
       "kept": 0
     },
     {
+      "key": "ashby:hockeystack",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "ashby:clark",
       "fetched": 10,
       "kept": 0
@@ -100,18 +95,13 @@
       "kept": 1
     },
     {
-      "key": "ashby:plaid",
-      "fetched": 134,
-      "kept": 0
-    },
-    {
       "key": "ashby:harmonic",
       "fetched": 12,
       "kept": 0
     },
     {
-      "key": "ashby:mercor",
-      "fetched": 93,
+      "key": "ashby:plaid",
+      "fetched": 134,
       "kept": 0
     },
     {
@@ -120,8 +110,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:snowflake",
-      "fetched": 401,
+      "key": "ashby:mercor",
+      "fetched": 93,
       "kept": 0
     },
     {
@@ -130,13 +120,18 @@
       "kept": 0
     },
     {
-      "key": "lever:zoox",
-      "fetched": 260,
+      "key": "ashby:snowflake",
+      "fetched": 403,
+      "kept": 1
+    },
+    {
+      "key": "greenhouse:doordashusa",
+      "fetched": 393,
       "kept": 0
     },
     {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 20,
+      "key": "lever:zoox",
+      "fetched": 260,
       "kept": 0
     },
     {
@@ -145,7 +140,22 @@
       "kept": 0
     },
     {
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
       "fetched": 0,
       "kept": 0
     },
@@ -163,16 +173,6 @@
       "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
       "fetched": 0,
       "kept": 0
-    },
-    {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 20,
-      "kept": 0
     }
   ],
   "jobs": [
@@ -185,6 +185,16 @@
       "salary": "",
       "ats": "Ashby",
       "board": "langchain"
+    },
+    {
+      "title": "Principal Software Engineer, Enterprise Applications",
+      "url": "https://jobs.ashbyhq.com/snowflake/a7e02b19-d103-4ebe-9346-4f7be0b89949",
+      "company": "Snowflake",
+      "location": "US-CA-Menlo Park · US-CA-Dublin · Dublin · United States",
+      "postedAt": "2026-12-15T19:01:59.254Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "snowflake"
     }
   ],
   "leadSources": [
