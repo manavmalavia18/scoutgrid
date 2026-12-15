@@ -3074,3 +3074,6 @@
 
 - [ ] https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411 | openai | Software Engineer, API SDK | San Francisco | posted: 2026-12-15
 - [ ] https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c | palantir | Full Stack Software Engineer - Sovereign AI Platform | New York, NY | posted: 2026-12-14
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324107007?gh_jid=5324107007 | andurilindustries | Software Engineer, Rust | Broomfield, Colorado, United States | posted: 2026-12-14
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324105007?gh_jid=5324105007 | andurilindustries | Software Engineer, Rust | Waltham, Massachusetts, United States | posted: 2026-12-14
