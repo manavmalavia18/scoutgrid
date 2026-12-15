@@ -3071,3 +3071,6 @@
 - [ ] https://jobs.ashbyhq.com/mirage/beabae05-f8ac-458b-9bf6-23ae5c9d8ed0 | mirage | Software Engineer, Agents | Union Square, New York City | posted: 2026-12-14
 - [ ] https://jobs.ashbyhq.com/mirage/bb13a1bc-be92-4131-8391-d07413dd4a50 | mirage | Software Engineer, AI Developer Platform | Union Square, New York City | posted: 2026-12-14
 - [ ] https://jobs.ashbyhq.com/mirage/2b5ffd85-c5b8-4bca-bcbd-0de4ca1eb53d | mirage | Software Engineer, Backend | Union Square, New York City | posted: 2026-12-14
+
+- [ ] https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411 | openai | Software Engineer, API SDK | San Francisco | posted: 2026-12-15
+- [ ] https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c | palantir | Full Stack Software Engineer - Sovereign AI Platform | New York, NY | posted: 2026-12-14
