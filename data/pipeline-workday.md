@@ -1622,4 +1622,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/AI-Engineer_R-51999 | bcbst | AI Engineer | USA, TN, Chattanooga, Remote | posted: 2026-12-14
 
+- [ ] https://independencepetgroup.wd12.myworkdayjobs.com/careers/job/Chicago-IL/Data-Platform-Engineer---Advanced_JR103325 | independencepetgroup | Data Platform Engineer - Advanced | 8 Locations | posted: 2026-12-15
+
 ## Processed
