@@ -3555,4 +3555,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890 | Robinhood | Software Engineer II, Backend | Menlo Park, CA; New York, NY | posted: 2026-12-15
 - [ ] https://republic.wd5.myworkdayjobs.com/republic/job/Birmingham-AL-USA/Front-End-Loader-Driver--CDL-B_R-189820-1 | Republic Services | Front End Loader Driver- CDL B | Birmingham, AL, USA | posted: 2026-12-14
 
+- [ ] https://job-boards.greenhouse.io/reddit/jobs/8486997 | Reddit | Machine Learning Platform Engineer | Remote - United States | posted: 2026-12-15
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017448293 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | New York, NY, United States | posted: 2026-12-15
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/Data-Analyst_40807 | Guidehouse | Data Analyst | US - DC, Washington | posted: 2026-12-14
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---Remote-Any-location/Healthcare-Financial-Transformation---Automation---Analytics---Consultant_47437 | Guidehouse | Healthcare Financial Transformation - Automation & Analytics - Consultant | US - Remote (Any location) | posted: 2026-12-14
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/Junior-Cloud-DevOps-Engineer_47286 | Guidehouse | Junior Cloud DevOps Engineer | 3 Locations | posted: 2026-12-14
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/UAS-Data-Analyst---Application-Processor_47418 | Guidehouse | UAS Data Analyst & Application Processor | 3 Locations | posted: 2026-12-14
+
 ## Processed
