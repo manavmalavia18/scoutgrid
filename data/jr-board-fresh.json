@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-15T22:38:04.797Z",
+  "fetchedAt": "2026-12-15T22:59:49.571Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 3,
+  "jobCount": 4,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -15,8 +15,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 89,
+      "key": "greenhouse:taketwo",
+      "fetched": 31,
       "kept": 0
     },
     {
@@ -25,18 +25,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 31,
+      "key": "greenhouse:fashionnova",
+      "fetched": 89,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:podium81",
+      "fetched": 72,
       "kept": 0
     },
     {
       "key": "greenhouse:applovin",
       "fetched": 34,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:careers",
-      "fetched": 0,
       "kept": 0
     },
     {
@@ -46,21 +46,16 @@
     },
     {
       "key": "greenhouse:affirm",
-      "fetched": 218,
+      "fetched": 219,
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 72,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:en-us",
+      "key": "greenhouse:careers",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:knack-direct-applicants",
+      "key": "greenhouse:en-us",
       "fetched": 0,
       "kept": 0
     },
@@ -70,13 +65,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 395,
+      "key": "greenhouse:knack-direct-applicants",
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
+      "key": "greenhouse:doordashusa",
+      "fetched": 396,
       "kept": 0
     },
     {
@@ -85,8 +80,18 @@
       "kept": 0
     },
     {
+      "key": "ashby:hockeystack",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "ashby:reducto",
       "fetched": 40,
+      "kept": 0
+    },
+    {
+      "key": "ashby:harmonic",
+      "fetched": 12,
       "kept": 0
     },
     {
@@ -101,13 +106,13 @@
     },
     {
       "key": "ashby:plaid",
-      "fetched": 135,
+      "fetched": 134,
       "kept": 0
     },
     {
-      "key": "ashby:harmonic",
-      "fetched": 12,
-      "kept": 0
+      "key": "ashby:snowflake",
+      "fetched": 405,
+      "kept": 2
     },
     {
       "key": "ashby:mercor",
@@ -120,11 +125,6 @@
       "kept": 0
     },
     {
-      "key": "ashby:snowflake",
-      "fetched": 405,
-      "kept": 2
-    },
-    {
       "key": "lever:avivesolutions",
       "fetched": 10,
       "kept": 0
@@ -135,7 +135,12 @@
       "kept": 0
     },
     {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "fetched": 20,
+      "kept": 1
+    },
+    {
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
       "fetched": 0,
       "kept": 0
     },
@@ -145,17 +150,12 @@
       "kept": 0
     },
     {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
       "fetched": 0,
       "kept": 0
     },
     {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 0,
       "kept": 0
     },
@@ -205,6 +205,17 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
+    },
+    {
+      "title": "Senior Power Platform Engineer (w/m/x) - Schwerpunkt Power Pages",
+      "url": "https://accenture.wd103.myworkdayjobs.com/avanadecareers/job/Stuttgart/Senior-Power-Platform-Engineer--w-m-x----Schwerpunkt-Power-Pages_R00334877",
+      "company": "Avanade",
+      "location": "3 Locations",
+      "postedAt": "2026-12-15T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "avanadecareers",
+      "postedAtSource": "workday-detail"
     }
   ],
   "leadSources": [
