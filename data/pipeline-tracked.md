@@ -3610,4 +3610,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007 | Anduril Industries | Software Engineer, Radar | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-15
 - [ ] https://cdw.wd5.myworkdayjobs.com/careers/job/Virtual---Illinois/Azure-AI-Engineer---Managed-Services---7-positions-available_R26_00003700 | CDW | Azure AI Engineer – Managed Services - 7 positions available | 2 Locations | posted: 2026-12-15
 
+- [ ] https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-3 | Hewlett Packard Enterprise | Software Engineer GenAI | Andover, Massachusetts, United States of America | posted: 2026-12-15
+- [ ] https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/A-PS-Pricing-and-Business-Analytics_1218505 | Hewlett Packard Enterprise | A&PS Pricing and Business Analytics | 2 Locations | posted: 2026-12-15
+- [ ] https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550 | Hpe | Software Engineer GenAI | Andover, Massachusetts, United States of America | posted: 2026-12-15
+- [ ] https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Spring-Texas-United-States-of-America/A-PS-Pricing-and-Business-Analytics_1218505-1 | Hpe | A&PS Pricing and Business Analytics | 2 Locations | posted: 2026-12-15
+- [ ] https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/United-States/Data-Platform-Engineer_R014653 | Sailpoint | Data Platform Engineer | 2 Locations | posted: 2026-12-15
+- [ ] https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Irving-Texas/AWS-Platform-Engineer_R0000408764 | Caterpillar Inc. | AWS Platform Engineer | 2 Locations | posted: 2026-12-15
+- [ ] https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/IL---Chicago/Advanced-Analytics-Consultant_R0056719-1 | Health Care Service Corporation | Advanced Analytics Consultant | 5 Locations | posted: 2026-12-14
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-TX/Data-Analyst-II--Population-Health_1675195-1 | Centene Corporation | Data Analyst II, Population Health | 49 Locations | posted: 2026-12-15
+- [ ] https://abb.wd3.myworkdayjobs.com/external_career_page/job/Houston-Texas-United-States-of-America/Quality-Systems---Data-Analyst_JR00054251 | ABB | Quality Systems & Data Analyst | Houston, Texas, United States of America | posted: 2026-12-15
+- [ ] https://unum.wd1.myworkdayjobs.com/external/job/Chattanooga-Tennessee-USA/Software-Engineer-II---AI-Products_836695 | Unum Group | Software Engineer II - AI Products | 3 Locations | posted: 2026-12-14
+
 ## Processed
