@@ -3621,4 +3621,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://abb.wd3.myworkdayjobs.com/external_career_page/job/Houston-Texas-United-States-of-America/Quality-Systems---Data-Analyst_JR00054251 | ABB | Quality Systems & Data Analyst | Houston, Texas, United States of America | posted: 2026-12-15
 - [ ] https://unum.wd1.myworkdayjobs.com/external/job/Chattanooga-Tennessee-USA/Software-Engineer-II---AI-Products_836695 | Unum Group | Software Engineer II - AI Products | 3 Locations | posted: 2026-12-14
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210816070 | JPMorgan Chase | Software Engineer III -Java with Agentic AI | Chicago, IL, United States | posted: 2026-12-15
+- [ ] https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Davidson-North-Carolina/ERP-Database-Administrator_JR-21231 | Trane Technologies | ERP Database Administrator | 2 Locations | posted: 2026-12-15
+- [ ] https://www.mongodb.com/careers/job/?gh_jid=8383896 | MongoDB | Software Engineer 2, Atlas Growth Partner Integrations | New York City | posted: 2026-12-15
+
 ## Processed
