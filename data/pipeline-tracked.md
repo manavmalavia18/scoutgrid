@@ -3583,4 +3583,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333 | Shield AI | June 2027 Co-Op Software Engineer - Hardware Test - 6381 | Seattle, WA, US | posted: 2026-12-15
 
+- [ ] https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Atlanta-GA/Software-Engineer-2--Quality-engineering-_2026-0034100 | U.S. Bank | Software Engineer 2 (Quality engineering) | Atlanta, GA | posted: 2026-12-15
+- [ ] https://cox.wd1.myworkdayjobs.com/cox_external_career_site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202680858-1 | Cox Enterprises | Entry Level Software Engineer - Atlanta, GA | Atlanta GA | posted: 2026-12-15
+- [ ] https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Irving-Texas/Talent-Management---Analytics-Partner_R0000409570 | Caterpillar Inc. | Talent Management & Analytics Partner | Irving, Texas | posted: 2026-12-15
+- [ ] https://sec.wd3.myworkdayjobs.com/samsung_careers/job/1530-FM-973-Taylor-TX-USA/Platform-Engineer_R122929 | Samsung Electronics | Platform Engineer | 1530 FM 973 Taylor, TX, USA | posted: 2026-12-15
+- [ ] https://austintexas.wd5.myworkdayjobs.com/coa_careers/job/Austin-City-Hall/Business-Intelligence-Consultant--Austin-Budget-and-Organizational-Excellence-_JR106137-1 | City of Austin | Business Intelligence Consultant (Austin Budget and Organizational Excellence) | Austin City Hall | posted: 2026-12-15
+
 ## Processed
