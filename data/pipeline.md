@@ -3077,3 +3077,7 @@
 
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324107007?gh_jid=5324107007 | andurilindustries | Software Engineer, Rust | Broomfield, Colorado, United States | posted: 2026-12-14
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324105007?gh_jid=5324105007 | andurilindustries | Software Engineer, Rust | Waltham, Massachusetts, United States | posted: 2026-12-14
+
+- [ ] https://job-boards.greenhouse.io/altentechnologyusa/jobs/5327218007 | altentechnologyusa | Resident Software Engineer | Troy, Michigan, United States | posted: 2026-12-15
+- [ ] https://jobs.ashbyhq.com/carwow/e5dfb8cd-6d03-4173-b0a0-8912530257c7 | carwow | Software Engineer (SDE 3) | United Kingdom - Remote · Portugal - Remote · Portugal | posted: 2026-12-15
+- [ ] https://jobs.ashbyhq.com/gem-technologies/0148dffe-539b-498b-8e45-925786d614b8 | gem-technologies | OpenShift Platform Engineer | Los Alamos, NM (LANL) · Remote | posted: 2026-12-14
