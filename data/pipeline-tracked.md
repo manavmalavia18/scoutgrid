@@ -3562,4 +3562,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/Junior-Cloud-DevOps-Engineer_47286 | Guidehouse | Junior Cloud DevOps Engineer | 3 Locations | posted: 2026-12-14
 - [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/UAS-Data-Analyst---Application-Processor_47418 | Guidehouse | UAS Data Analyst & Application Processor | 3 Locations | posted: 2026-12-14
 
+- [ ] https://sec.wd3.myworkdayjobs.com/samsung_careers/job/12100-Samsung-Blvd-Austin-TX-USA/Engineer--Site-Reliability-Engineering_R122860 | Samsung Electronics | Engineer, Site Reliability Engineering | 12100 Samsung Blvd, Austin, TX, USA | posted: 2026-12-14
+- [ ] https://southstatebank.wd5.myworkdayjobs.com/external/job/Remote-Worker/FIU-Fraud-Data-Analyst_R-06815 | SouthState Bank | FIU Fraud Data Analyst | Remote Worker | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/radical-health/b45a4041-309a-4086-ad51-ecba054f2d9c | Radical Health | Software Engineer | San Francisco | posted: 2026-12-15
+
 ## Processed
