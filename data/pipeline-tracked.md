@@ -3625,4 +3625,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Davidson-North-Carolina/ERP-Database-Administrator_JR-21231 | Trane Technologies | ERP Database Administrator | 2 Locations | posted: 2026-12-15
 - [ ] https://www.mongodb.com/careers/job/?gh_jid=8383896 | MongoDB | Software Engineer 2, Atlas Growth Partner Integrations | New York City | posted: 2026-12-15
 
+- [ ] https://jobs.ashbyhq.com/happyrobot.ai/5c4a3dce-db0d-42ff-b86b-adca9abaac99 | HappyRobot | Machine Learning Systems Engineer - Training & Inference | San Francisco | posted: 2026-12-15
+- [ ] https://job-boards.greenhouse.io/judihealth/jobs/5504969008 | Judi Health | Analyst, Analytics - Corporate Insights | Charlotte, North Carolina, United States; Denver, Colorado, United States; New York, New York, United States | posted: 2026-12-15
+
 ## Processed
