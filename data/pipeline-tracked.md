@@ -3599,4 +3599,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Pittsburgh-Pennsylvania-USA/Data-Engineer_R-01372756 | Thermo Fisher Scientific | Data Engineer | Pittsburgh, Pennsylvania, USA | posted: 2026-12-15
 - [ ] https://job-boards.greenhouse.io/mediaalpha/jobs/8987183002 | MediaAlpha | Data Analyst II | Los Angeles, CA | posted: 2026-12-15
 
+- [ ] https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f | OpenAI | Software Engineer, Youth Well-Being | San Francisco | posted: 2026-12-15
+
 ## Processed
