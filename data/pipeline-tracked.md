@@ -3601,4 +3601,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f | OpenAI | Software Engineer, Youth Well-Being | San Francisco | posted: 2026-12-15
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/San-Francisco--CA/Full-Stack-Engineer-4--Java--Python--AWS-_R1007060-1 | Capital One | Full Stack Engineer 4 (Java, Python, AWS) | San Francisco, CA | posted: 2026-12-15
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---Remote-Any-location/AI-ML-Software-Engineer_47301 | Guidehouse | AI/ML Software Engineer | US - Remote (Any location) | posted: 2026-12-15
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---Remote-Any-location/Palantir-Application-Developer_47300 | Guidehouse | Palantir Application Developer | US - Remote (Any location) | posted: 2026-12-15
+- [ ] https://jobs.ashbyhq.com/P-1%20AI/26ccdac4-270a-42d5-b4d1-368e4b785445 | P-1 AI | AI Engineer | San Francisco Bay Area | posted: 2026-12-15
+- [ ] https://jobs.ashbyhq.com/quilter/2b86fe2e-f018-419f-b8a6-320cbc53ecfb | Quilter | AI Engineer, Evaluation | Remote - US | posted: 2026-12-15
+
 ## Processed
