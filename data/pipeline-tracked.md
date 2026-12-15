@@ -3544,4 +3544,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/oneapp/fbc0f334-5613-41fc-b5d7-87f2e5a20bee | OnePay | Platform Engineer, Builder Experience | United States (Remote) | posted: 2026-12-14
 - [ ] https://job-boards.greenhouse.io/enova/jobs/8485348 | Enova International | Site Reliability Engineer - Incident Management/Resiliency (Hybrid) | Chicago, IL | posted: 2026-12-14
 
+- [ ] https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c | Palantir Technologies | Full Stack Software Engineer - Sovereign AI Platform | New York, NY | posted: 2026-12-14
+- [ ] https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891 | Expedia | Software Development Engineer II - Marketplace Technology | Washington - Seattle Campus | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411 | OpenAI | Software Engineer, API SDK | San Francisco | posted: 2026-12-15
+- [ ] https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a | OpenAI | Data Engineer, Capacity Analysis & Tooling | San Francisco | posted: 2026-12-15
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/Data-Analyst---Vehicle-Safety_JR-202625271 | General Motors | Data Analyst - Vehicle Safety | Warren, Michigan, United States of America | posted: 2026-12-14
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Data-Analyst-II-Healthcare-Analytics--Medical-Economics_1672428 | Centene Corporation | Data Analyst II Healthcare Analytics, Medical Economics | Remote-MO | posted: 2026-12-14
+- [ ] https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-NC-Fort-Bragg/Full-Stack-Engineer--DevOps-Focus-_RQ232088-1 | General Dynamics Information Technology | Full Stack Engineer (DevOps Focus) | USA NC Fort Bragg | posted: 2026-12-14
+- [ ] https://jobs.ashbyhq.com/amplitude/10e009bb-1c27-4e01-8221-a706fc065e58 | Amplitude | Software Engineer II, Session Replay - Product Engineering | San Francisco | posted: 2026-12-14
+- [ ] https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890 | Robinhood | Software Engineer II, Backend | Menlo Park, CA; New York, NY | posted: 2026-12-15
+- [ ] https://republic.wd5.myworkdayjobs.com/republic/job/Birmingham-AL-USA/Front-End-Loader-Driver--CDL-B_R-189820-1 | Republic Services | Front End Loader Driver- CDL B | Birmingham, AL, USA | posted: 2026-12-14
+
 ## Processed
