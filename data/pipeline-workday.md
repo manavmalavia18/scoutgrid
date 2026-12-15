@@ -1618,4 +1618,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Chicago-IL/Full-Stack-Engineer-4---Managing-Individual-Contributor---Enterprise-Technologies--Java--Jenkins--Kubernetes-_R1007598-1 | capitalone | Full Stack Engineer 4 - Managing Individual Contributor - Enterprise Technologies (Java, Jenkins, Kubernetes) | Chicago, IL | posted: 2026-12-14
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Site-Reliability-Engineer-5--Bank-Tech-_R1007449-2 | capitalone | Site Reliability Engineer 5 (Bank Tech) | 2 Locations | posted: 2026-12-14
 
+- [ ] https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/United-States---Remote/Software-Engineer-II---Storefront-Services-Team_JR102931 | bigcommerce | Software Engineer II - Storefront Services Team | United States - Remote | posted: 2026-12-15
+
 ## Processed
