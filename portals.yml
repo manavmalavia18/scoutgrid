@@ -35443,6 +35443,21 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Arkana Laboratories"
+    careers_url: https://job-boards.greenhouse.io/arkanalaboratories
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 15 live jobs confirmed)
+  - name: "Divergent"
+    careers_url: https://job-boards.greenhouse.io/divergent
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 152 live jobs confirmed)
+  - name: "Evertune AI"
+    careers_url: https://jobs.ashbyhq.com/evertune
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 4 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
