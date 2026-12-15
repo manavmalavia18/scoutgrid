@@ -3639,4 +3639,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://cree.wd108.myworkdayjobs.com/ext/job/Marcy-New-York/Front-End-Nights-Etch-PM-Techinician_26-1200 | Wolfspeed | Front End Nights Etch PM Techinician | Marcy, New York | posted: 2026-12-15
 - [ ] https://finastra.wd3.myworkdayjobs.com/finc/job/Atlanta/DevOps-Engineer_REQ1126_0038545 | Finastra | DevOps Engineer | Atlanta | posted: 2026-12-15
 
+- [ ] https://myhrabc.wd5.myworkdayjobs.com/global/job/Remote-USA/Business-Intelligence-Analyst---GPO_R2621095 | Cencora | Business Intelligence Analyst - GPO | Remote, USA | posted: 2026-12-15
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-El-Segundo/Software-Engineer---Security-Verification_R10264378 | Northrop Grumman | Software Engineer - Security Verification | United States-California-El Segundo | posted: 2026-12-15
+- [ ] https://aah.wd115.myworkdayjobs.com/external/job/Remote/Business-Analyst--Strategic-Analytics_R290038 | Advocate Health | Business Analyst, Strategic Analytics | Remote | posted: 2026-12-15
+
 ## Processed
