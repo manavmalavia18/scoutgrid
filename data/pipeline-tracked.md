@@ -3607,4 +3607,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/P-1%20AI/26ccdac4-270a-42d5-b4d1-368e4b785445 | P-1 AI | AI Engineer | San Francisco Bay Area | posted: 2026-12-15
 - [ ] https://jobs.ashbyhq.com/quilter/2b86fe2e-f018-419f-b8a6-320cbc53ecfb | Quilter | AI Engineer, Evaluation | Remote - US | posted: 2026-12-15
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007 | Anduril Industries | Software Engineer, Radar | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-15
+- [ ] https://cdw.wd5.myworkdayjobs.com/careers/job/Virtual---Illinois/Azure-AI-Engineer---Managed-Services---7-positions-available_R26_00003700 | CDW | Azure AI Engineer – Managed Services - 7 positions available | 2 Locations | posted: 2026-12-15
+
 ## Processed
