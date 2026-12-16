@@ -3681,4 +3681,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/strivehealth/jobs/4736662006 | Strive Health | Data Analyst | Denver, CO | posted: 2026-12-16
 - [ ] https://chop.wd108.myworkdayjobs.com/chopexternalcareers/job/HomeRemote-Office-Location/Epic-Front-End-Revenue-Cycle-Business-Process-Consultant_1028220-1 | Children’s Hospital of Philadelphia (CHOP) | Epic Front End Revenue Cycle Business Process Consultant | Home/Remote Office Location | posted: 2026-12-16
 
+- [ ] https://manulife.wd3.myworkdayjobs.com/mfcjh_adminjobs/job/Boston-Massachusetts/AI-Engineer---Hybrid_JR26080140 | Manulife | AI Engineer - Hybrid | 2 Locations | posted: 2026-12-16
+- [ ] https://uw.wd5.myworkdayjobs.com/uwhires/job/Seattle-WA/Technical-Product-Analyst-3---UW-Medicine-IT-Services--100--FTE--100--remote--Days-_REQ-0000139731-1 | University of Washington | Technical Product Analyst 3 - UW Medicine IT Services (100% FTE, 100% remote, Days) | Seattle, WA | posted: 2026-12-16
+- [ ] https://gnw.wd1.myworkdayjobs.com/gnw/job/Richmond-Virginia/Software-Engineer_REQ-260468 | Genworth Financial | Software Engineer | 2 Locations | posted: 2026-12-16
+
 ## Processed
