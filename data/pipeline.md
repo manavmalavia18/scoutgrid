@@ -3098,3 +3098,5 @@
 
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5327905007?gh_jid=5327905007 | andurilindustries | Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-15
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007 | andurilindustries | Software Engineer, Radar | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-15
+
+- [ ] https://jobs.ashbyhq.com/factory/3012b856-9dda-48b7-b497-8895de58ce55 | factory | Software Engineer, Data and AI | San Francisco, CA | posted: 2026-12-16
