@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-16T02:33:09.908Z",
+  "fetchedAt": "2026-12-16T02:57:51.102Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 5,
+  "jobCount": 8,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -12,6 +12,11 @@
     {
       "key": "greenhouse:fieldwire",
       "fetched": 23,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:stepstone",
+      "fetched": 63,
       "kept": 0
     },
     {
@@ -25,8 +30,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 63,
+      "key": "greenhouse:podium81",
+      "fetched": 71,
       "kept": 0
     },
     {
@@ -38,6 +43,11 @@
       "key": "greenhouse:quantifind",
       "fetched": 13,
       "kept": 0
+    },
+    {
+      "key": "greenhouse:affirm",
+      "fetched": 220,
+      "kept": 1
     },
     {
       "key": "greenhouse:careers",
@@ -60,8 +70,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 71,
+      "key": "greenhouse:doordashusa",
+      "fetched": 394,
       "kept": 0
     },
     {
@@ -70,9 +80,9 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 220,
-      "kept": 1
+      "key": "ashby:hockeystack",
+      "fetched": 0,
+      "kept": 0
     },
     {
       "key": "ashby:reducto",
@@ -80,28 +90,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:harmonic",
-      "fetched": 14,
-      "kept": 0
-    },
-    {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "ashby:langchain",
-      "fetched": 106,
-      "kept": 1
-    },
-    {
       "key": "ashby:clark",
       "fetched": 10,
-      "kept": 0
-    },
-    {
-      "key": "ashby:mercor",
-      "fetched": 93,
       "kept": 0
     },
     {
@@ -110,18 +100,23 @@
       "kept": 0
     },
     {
+      "key": "ashby:langchain",
+      "fetched": 106,
+      "kept": 1
+    },
+    {
+      "key": "ashby:harmonic",
+      "fetched": 14,
+      "kept": 0
+    },
+    {
       "key": "ashby:baseten",
       "fetched": 110,
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 394,
-      "kept": 0
-    },
-    {
-      "key": "lever:avivesolutions",
-      "fetched": 9,
+      "key": "ashby:mercor",
+      "fetched": 93,
       "kept": 0
     },
     {
@@ -130,7 +125,22 @@
       "kept": 2
     },
     {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "key": "lever:zoox",
+      "fetched": 265,
+      "kept": 0
+    },
+    {
+      "key": "lever:avivesolutions",
+      "fetched": 9,
+      "kept": 0
+    },
+    {
+      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
       "fetched": 0,
       "kept": 0
     },
@@ -140,18 +150,13 @@
       "kept": 0
     },
     {
-      "key": "lever:zoox",
-      "fetched": 263,
-      "kept": 0
-    },
-    {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
-      "fetched": 20,
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -162,12 +167,7 @@
     {
       "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
       "fetched": 80,
-      "kept": 1
-    },
-    {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 20,
-      "kept": 0
+      "kept": 4
     },
     {
       "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
@@ -222,6 +222,39 @@
       "company": "Thomson Reuters",
       "location": "United States of America Eagan Minnesota",
       "postedAt": "2026-12-15T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "external_career_site",
+      "postedAtSource": "workday-detail"
+    },
+    {
+      "title": "Senior Software Engineer, Desktop Applications",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Senior-Software-Engineer--Desktop-Applications_JREQ206672",
+      "company": "Thomson Reuters",
+      "location": "United States of America Eagan Minnesota",
+      "postedAt": "2026-12-15T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "external_career_site",
+      "postedAtSource": "workday-detail"
+    },
+    {
+      "title": "Senior AI Engineer",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-McLean-Virginia/Senior-AI-Engineer_JREQ206468",
+      "company": "Thomson Reuters",
+      "location": "United States of America McLean Virginia",
+      "postedAt": "2026-12-14T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "external_career_site",
+      "postedAtSource": "workday-detail"
+    },
+    {
+      "title": "Principal Software Engineer",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-New-York-New-York/Principal-Engineer_JREQ199743",
+      "company": "Thomson Reuters",
+      "location": "United States of America New York New York",
+      "postedAt": "2026-12-14T12:00:00.000Z",
       "salary": "",
       "ats": "Workday",
       "board": "external_career_site",
