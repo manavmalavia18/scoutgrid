@@ -2655,4 +2655,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5328927007?gh_jid=5328927007 | andurilindustries | Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-16
 - [ ] https://www.akunacapital.com/careers/job/8403931/?gh_jid=8403931 | akunacapital | Software Engineer - Python, Agentic Systems | Chicago, IL | posted: 2026-12-16
 
+- [ ] https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198 | multiplylabs | Software Engineer, Planning | San Francisco | posted: 2026-12-16
+- [ ] https://jobs.ashbyhq.com/terac/8a1e22be-d1ec-4ebe-8611-50df520aba13 | terac | LLM and Data Engineers: Interview on AI-Native Development | United States · Remote | posted: 2026-12-16
+- [ ] https://jobs.ashbyhq.com/benchling/036ce141-6461-4a5c-9a4f-4b3c2652fd7a | benchling | Software Engineer, Cloud Infrastructure | San Francisco, CA | posted: 2026-12-16
+- [ ] https://jobs.ashbyhq.com/benchling/23329cd4-9160-4ada-ae28-ce45449a2618 | benchling | Software Engineer, Cloud Infrastructure | San Francisco, CA | posted: 2026-12-16
+- [ ] https://jobs.ashbyhq.com/jamssoftware/77eb454a-e699-47a8-a758-0c89040be971 | jamssoftware | Software Engineer - Integrations | Armenia · Remote | posted: 2026-12-11
+- [ ] https://jobs.ashbyhq.com/jamssoftware/44e680f9-ae23-4c2a-a9f2-cd886974c193 | jamssoftware | Software Engineer - Integrations | United States · Remote | posted: 2026-12-11
+
 ## Processed
