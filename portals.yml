@@ -36193,6 +36193,21 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "BridgeBio"
+    careers_url: https://job-boards.greenhouse.io/bridgebio
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 84 live jobs confirmed)
+  - name: "Clerkie"
+    careers_url: https://job-boards.greenhouse.io/clerkie
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 3 live jobs confirmed)
+  - name: "Lean TECHniques"
+    careers_url: https://jobs.ashbyhq.com/leantechniques
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 4 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
