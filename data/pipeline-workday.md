@@ -1633,4 +1633,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://republic.wd5.myworkdayjobs.com/republic/job/N-Charleston-SC-USA/Front-End-Loader-Driver---CDL--B-_R-190299 | republic | Front End Loader Driver - CDL (B) | N Charleston, SC, USA | posted: 2026-12-15
 
+- [ ] https://consertus.wd501.myworkdayjobs.com/consertuscareers/job/CO-Remote/Mid-Level-Integration-Software-Developer_JR1790 | consertus | Mid-Level Integration/Software Developer | 3 Locations | posted: 2026-12-16
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/San-Francisco--CA/Full-Stack-Engineer-4_R1007050-1 | capitalone | Full Stack Engineer 4 | San Francisco, CA | posted: 2026-12-16
+
 ## Processed
