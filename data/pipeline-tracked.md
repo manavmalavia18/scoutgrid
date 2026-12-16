@@ -3670,4 +3670,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/formic/jobs/4736745006 | Formic | Full Stack Software Engineer - Robotics | Chicago, IL // Bolingbrook, IL | posted: 2026-12-16
 
+- [ ] https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/requisitions/preview/129081 | Honeywell International | Data Analytics Specialist II | Torrance, CA, United States | posted: 2026-12-16
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Virginia-Dulles/Software-Engineer--3-4----Mission-Planning---Scheduling--MPS--AHT_R10264446 | Northrop Grumman | Software Engineer (3/4) – Mission Planning & Scheduling (MPS) AHT | United States-Virginia-Dulles | posted: 2026-12-16
+
 ## Processed
