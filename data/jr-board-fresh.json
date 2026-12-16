@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T15:01:03.498Z",
+  "fetchedAt": "2026-12-16T15:23:44.430Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 4,
@@ -10,8 +10,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 63,
+      "key": "greenhouse:fieldwire",
+      "fetched": 23,
       "kept": 0
     },
     {
@@ -20,8 +20,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fieldwire",
-      "fetched": 23,
+      "key": "greenhouse:applovin",
+      "fetched": 34,
       "kept": 0
     },
     {
@@ -30,18 +30,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 34,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:quantifind",
-      "fetched": 13,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:podium81",
-      "fetched": 71,
+      "key": "greenhouse:stepstone",
+      "fetched": 63,
       "kept": 0
     },
     {
@@ -50,13 +40,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 219,
-      "kept": 1
-    },
-    {
       "key": "greenhouse:en-us",
       "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:quantifind",
+      "fetched": 13,
       "kept": 0
     },
     {
@@ -70,12 +60,12 @@
       "kept": 0
     },
     {
-      "key": "ashby:evenup",
-      "fetched": 0,
+      "key": "greenhouse:podium81",
+      "fetched": 71,
       "kept": 0
     },
     {
-      "key": "ashby:hockeystack",
+      "key": "ashby:evenup",
       "fetched": 0,
       "kept": 0
     },
@@ -85,23 +75,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 105,
-      "kept": 1
-    },
-    {
-      "key": "ashby:clark",
-      "fetched": 10,
-      "kept": 0
-    },
-    {
-      "key": "ashby:baseten",
-      "fetched": 110,
-      "kept": 0
-    },
-    {
-      "key": "ashby:plaid",
-      "fetched": 134,
+      "key": "ashby:hockeystack",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -110,8 +85,28 @@
       "kept": 0
     },
     {
+      "key": "ashby:clark",
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "key": "ashby:langchain",
+      "fetched": 105,
+      "kept": 1
+    },
+    {
+      "key": "ashby:baseten",
+      "fetched": 110,
+      "kept": 0
+    },
+    {
       "key": "ashby:mercor",
       "fetched": 93,
+      "kept": 0
+    },
+    {
+      "key": "ashby:plaid",
+      "fetched": 134,
       "kept": 0
     },
     {
@@ -120,9 +115,9 @@
       "kept": 2
     },
     {
-      "key": "lever:avivesolutions",
-      "fetched": 9,
-      "kept": 0
+      "key": "greenhouse:affirm",
+      "fetched": 219,
+      "kept": 1
     },
     {
       "key": "lever:zoox",
@@ -160,7 +155,7 @@
       "kept": 0
     },
     {
-      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
       "fetched": 0,
       "kept": 0
     },
@@ -170,22 +165,17 @@
       "kept": 0
     },
     {
-      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
+      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
       "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "lever:avivesolutions",
+      "fetched": 9,
       "kept": 0
     }
   ],
   "jobs": [
-    {
-      "title": "Staff Software Engineer, Backend (AI Enablement)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
-      "company": "Affirm",
-      "location": "Remote US",
-      "postedAt": "2026-12-15T23:08:38.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "affirm"
-    },
     {
       "title": "Software Engineering Manager, Enterprise Readiness & Identity",
       "url": "https://jobs.ashbyhq.com/langchain/385e8811-858e-422c-aa4b-155b582d27e4",
@@ -215,6 +205,16 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
+    },
+    {
+      "title": "Staff Software Engineer, Backend (AI Enablement)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
+      "company": "Affirm",
+      "location": "Remote US",
+      "postedAt": "2026-12-15T23:08:38.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "affirm"
     }
   ],
   "leadSources": [
