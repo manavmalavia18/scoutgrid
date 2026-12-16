@@ -3106,3 +3106,5 @@
 - [ ] https://jobs.lever.co/logz/dcc4709c-9f4f-4899-9df7-661de5c7b7b0 | logz | Full-Stack Engineer (Mid-Level): Product Application Team | Remote | posted: 2026-12-13
 
 - [ ] https://www.akunacapital.com/careers/job/8403931/?gh_jid=8403931 | akunacapital | Software Engineer - Python, Agentic Systems | Chicago, IL | posted: 2026-12-16
+
+- [ ] https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0 | quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote - Multiple Locations · United States · Canada | posted: 2026-12-16
