@@ -1631,4 +1631,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/SOFTWARE-ENGINEER---TeraWave---RF-and-Optical-Systems_R77173 | blueorigin | SOFTWARE ENGINEER – TeraWave – RF and Optical Systems | 2 Locations | posted: 2026-12-15
 
+- [ ] https://republic.wd5.myworkdayjobs.com/republic/job/N-Charleston-SC-USA/Front-End-Loader-Driver---CDL--B-_R-190299 | republic | Front End Loader Driver - CDL (B) | N Charleston, SC, USA | posted: 2026-12-15
+
 ## Processed
