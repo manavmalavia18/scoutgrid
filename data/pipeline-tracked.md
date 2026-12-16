@@ -3685,4 +3685,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://uw.wd5.myworkdayjobs.com/uwhires/job/Seattle-WA/Technical-Product-Analyst-3---UW-Medicine-IT-Services--100--FTE--100--remote--Days-_REQ-0000139731-1 | University of Washington | Technical Product Analyst 3 - UW Medicine IT Services (100% FTE, 100% remote, Days) | Seattle, WA | posted: 2026-12-16
 - [ ] https://gnw.wd1.myworkdayjobs.com/gnw/job/Richmond-Virginia/Software-Engineer_REQ-260468 | Genworth Financial | Software Engineer | 2 Locations | posted: 2026-12-16
 
+- [ ] https://boards.greenhouse.io/spacex/jobs/8983424002?gh_jid=8983424002 | SpaceX | Full Stack Analyst, Marketing | San Francisco, CA | posted: 2026-12-16
+- [ ] https://tempus.wd5.myworkdayjobs.com/tempus_careers/job/Chicago/Analyst--Feasibility-AI-Apps_JR202601073-1 | Tempus AI | Data Analyst, AI Apps | Chicago | posted: 2026-12-16
+- [ ] https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States/Retail-Software-Engineer_3169047-1 | HP Inc. | Retail Software Engineer | Spring, Texas, United States | posted: 2026-12-16
+
 ## Processed
