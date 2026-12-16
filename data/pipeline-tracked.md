@@ -3659,4 +3659,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/factory/3012b856-9dda-48b7-b497-8895de58ce55 | Factory | Software Engineer, Data and AI | San Francisco, CA | posted: 2026-12-16
 - [ ] https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028 | Coinbase | Software Engineer (Prime Spot) | Remote - USA | posted: 2026-12-16
 
+- [ ] https://job-boards.greenhouse.io/reddit/jobs/8263445 | Reddit, Inc. | Backend Engineer III, User Safety | Remote - United States | posted: 2026-12-16
+
 ## Processed
