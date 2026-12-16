@@ -3719,4 +3719,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/leantechniques/86ac3fb9-f70f-4c80-98a7-32100f89a54e | Lean TECHniques | Front End Engineer - React | Remote | posted: 2026-12-15
 - [ ] https://jobs.ashbyhq.com/leantechniques/0cd3a861-10d8-47cf-895c-201d42c9cc95 | Lean TECHniques | Software Engineer I - React | Remote | posted: 2026-12-16
 
+- [ ] https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/AI-Software-Engineer_R028267 | Broadcom | AI Software Engineer | 2 Locations | posted: 2026-12-15
+- [ ] https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/National-Remote/Enterprise-Data-Analyst_R0055511 | Health Care Service Corporation | Enterprise Data Analyst | National Remote | posted: 2026-12-16
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Data-Analyst-II_1671799-1 | Centene Corporation | Data Analyst II | 7 Locations | posted: 2026-12-16
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-TN/Data-Analyst-III_1680190-1 | Centene Corporation | Data Analyst III | Remote-TN | posted: 2026-12-16
+- [ ] https://abb.wd3.myworkdayjobs.com/external_career_page/job/Bartlesville-Oklahoma-United-States-of-America/R-D-Software-Engineer_JR00047145 | ABB | R&D Software Engineer | Bartlesville, Oklahoma, United States of America | posted: 2026-12-16
+
 ## Processed
