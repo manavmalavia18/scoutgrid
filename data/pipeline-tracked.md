@@ -3700,4 +3700,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/anrok/d0087910-ab06-4ee7-a6c4-47ab9283780d | Anrok | Software Engineer | Remote · San Francisco · USA · Salt Lake City · United States · New York City | posted: 2026-12-16
 - [ ] https://jobs.ashbyhq.com/anrok/5228fe46-62f7-4950-aac4-c72a54c849ee | Anrok | Data Engineer | San Francisco · Salt Lake City · United States · New York City · Remote | posted: 2026-12-16
 
+- [ ] https://arrowstreetcapital.wd5.myworkdayjobs.com/arrowstreet/job/Boston/Application-Developer--Trading-Systems-and-Trade-Compliance_R1584 | Arrowstreetcapital | Application Developer, Trading Systems and Trade Compliance | Boston | posted: 2026-12-16
+- [ ] https://jobs.smartrecruiters.com/WellmarkInc/744000167517149 | WellmarkInc | Software Engineer | Des Moines, IA, United States | posted: 2026-12-16
+- [ ] https://jobs.ashbyhq.com/terac/8a1e22be-d1ec-4ebe-8611-50df520aba13 | Terac | LLM and Data Engineers: Interview on AI-Native Development | United States · Remote | posted: 2026-12-16
+- [ ] https://cree.wd108.myworkdayjobs.com/ext/job/Marcy-New-York/Engineering-Technician-Supervisor--Front-End-Nights-_26-1204-1 | Wolfspeed | Engineering Technician Supervisor (Front End Nights) | Marcy, New York | posted: 2026-12-16
+- [ ] https://republic.wd5.myworkdayjobs.com/republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283 | Republic Services | Full Stack Engineer I | Remote - USA | posted: 2026-12-16
+- [ ] https://republic.wd5.myworkdayjobs.com/republic/job/Pensacola-FL-USA/Front-End-Loader---Helper_R-190405 | Republic Services | Front End Loader - Helper | Pensacola, FL, USA | posted: 2026-12-16
+
 ## Processed
