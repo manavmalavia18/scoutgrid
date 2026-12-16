@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T21:34:50.419Z",
+  "fetchedAt": "2026-12-16T21:56:33.057Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 5,
@@ -15,18 +15,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 35,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:stepstone",
       "fetched": 65,
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 73,
+      "key": "greenhouse:taketwo",
+      "fetched": 36,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:applovin",
+      "fetched": 34,
       "kept": 0
     },
     {
@@ -35,14 +35,14 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 91,
+      "key": "greenhouse:podium81",
+      "fetched": 73,
       "kept": 0
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 34,
-      "kept": 0
+      "key": "greenhouse:affirm",
+      "fetched": 218,
+      "kept": 1
     },
     {
       "key": "greenhouse:careers",
@@ -55,13 +55,18 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:baselayer",
+      "fetched": 16,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:knack-direct-applicants",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:baselayer",
-      "fetched": 16,
+      "key": "greenhouse:fashionnova",
+      "fetched": 90,
       "kept": 0
     },
     {
@@ -75,18 +80,23 @@
       "kept": 0
     },
     {
-      "key": "ashby:plaid",
-      "fetched": 133,
-      "kept": 0
-    },
-    {
       "key": "ashby:langchain",
       "fetched": 106,
       "kept": 1
     },
     {
+      "key": "ashby:plaid",
+      "fetched": 133,
+      "kept": 0
+    },
+    {
       "key": "ashby:hockeystack",
       "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "ashby:clark",
+      "fetched": 10,
       "kept": 0
     },
     {
@@ -100,16 +110,6 @@
       "kept": 0
     },
     {
-      "key": "ashby:clark",
-      "fetched": 10,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:doordashusa",
-      "fetched": 401,
-      "kept": 0
-    },
-    {
       "key": "ashby:mercor",
       "fetched": 94,
       "kept": 1
@@ -120,9 +120,9 @@
       "kept": 2
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 218,
-      "kept": 1
+      "key": "greenhouse:doordashusa",
+      "fetched": 401,
+      "kept": 0
     },
     {
       "key": "lever:avivesolutions",
@@ -131,7 +131,7 @@
     },
     {
       "key": "lever:zoox",
-      "fetched": 263,
+      "fetched": 266,
       "kept": 0
     },
     {
@@ -140,12 +140,12 @@
       "kept": 0
     },
     {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
       "fetched": 0,
       "kept": 0
     },
@@ -176,6 +176,16 @@
     }
   ],
   "jobs": [
+    {
+      "title": "Staff Software Engineer, Backend (AI Enablement)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
+      "company": "Affirm",
+      "location": "Remote US",
+      "postedAt": "2026-12-15T23:08:38.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "affirm"
+    },
     {
       "title": "Senior Backend Engineer, Enterprise Readiness & Identity",
       "url": "https://jobs.ashbyhq.com/langchain/6f32998b-111c-447b-b593-2b64c7de245d",
@@ -215,16 +225,6 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
-    },
-    {
-      "title": "Staff Software Engineer, Backend (AI Enablement)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
-      "company": "Affirm",
-      "location": "Remote US",
-      "postedAt": "2026-12-15T23:08:38.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "affirm"
     }
   ],
   "leadSources": [
