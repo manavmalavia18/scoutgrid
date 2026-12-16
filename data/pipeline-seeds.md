@@ -2646,4 +2646,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/leantechniques/0cd3a861-10d8-47cf-895c-201d42c9cc95 | leantechniques | Software Engineer I - React | Remote | posted: 2026-12-16
 - [ ] https://jobs.ashbyhq.com/factory/3012b856-9dda-48b7-b497-8895de58ce55 | factory | Software Engineer, Data and AI | San Francisco, CA | posted: 2026-12-16
 
+- [ ] https://jobs.lever.co/logz/dcc4709c-9f4f-4899-9df7-661de5c7b7b0 | logz | Full-Stack Engineer (Mid-Level): Product Application Team | Remote | posted: 2026-12-13
+
 ## Processed
