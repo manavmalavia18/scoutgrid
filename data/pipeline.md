@@ -3108,3 +3108,5 @@
 - [ ] https://www.akunacapital.com/careers/job/8403931/?gh_jid=8403931 | akunacapital | Software Engineer - Python, Agentic Systems | Chicago, IL | posted: 2026-12-16
 
 - [ ] https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0 | quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote - Multiple Locations · United States · Canada | posted: 2026-12-16
+
+- [ ] https://jobs.ashbyhq.com/anrok/d0087910-ab06-4ee7-a6c4-47ab9283780d | anrok | Software Engineer | Remote · San Francisco · USA · Salt Lake City · United States · New York City | posted: 2026-12-16
