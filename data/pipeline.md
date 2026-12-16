@@ -3095,3 +3095,6 @@
 - [ ] https://jobs.ashbyhq.com/nylas/50fb88e9-4bc0-4812-8651-bbfafb043a50 | nylas | Site Reliability Engineer II | Remote - Toronto, Ontario · Remote - Denver · Denver · United States | posted: 2026-12-15
 
 - [ ] https://jobs.ashbyhq.com/brettonai/4216c365-eaff-4334-9e17-1554d8db80d3 | brettonai | Software Engineer, Infrastructure | San Francisco, CA | posted: 2026-12-15
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5327905007?gh_jid=5327905007 | andurilindustries | Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-15
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007 | andurilindustries | Software Engineer, Radar | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-15
