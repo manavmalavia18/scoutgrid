@@ -3725,4 +3725,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-TN/Data-Analyst-III_1680190-1 | Centene Corporation | Data Analyst III | Remote-TN | posted: 2026-12-16
 - [ ] https://abb.wd3.myworkdayjobs.com/external_career_page/job/Bartlesville-Oklahoma-United-States-of-America/R-D-Software-Engineer_JR00047145 | ABB | R&D Software Engineer | Bartlesville, Oklahoma, United States of America | posted: 2026-12-16
 
+- [ ] https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-I-in-Test--SDET---Onsite_R83967-2 | Medtronic | Software Development Engineer I in Test (SDET)- Onsite | Fridley, Minnesota, United States of America | posted: 2026-12-16
+- [ ] https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/Madison-WI/Front-end-Developer_JR10017529-1 | Universities of Wisconsin | Front-end Developer | University of Wisconsin Madison | posted: 2026-12-16
+- [ ] https://wgu.wd5.myworkdayjobs.com/external/job/United-States/XMLNAME--1099--Subject-Matter-Expert---Introduction-to-AI-Engineering_JR-026919 | Western Governors University | (1099) Subject Matter Expert - Introduction to AI Engineering | United States | posted: 2026-12-16
+
 ## Processed
