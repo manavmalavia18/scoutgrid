@@ -3661,4 +3661,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/reddit/jobs/8263445 | Reddit, Inc. | Backend Engineer III, User Safety | Remote - United States | posted: 2026-12-16
 
+- [ ] https://jobs.ashbyhq.com/larridin/686352f4-4218-407e-b373-38a67d2f4cac | Larridin, Inc. | AI Native Software Engineer | South San Francisco | posted: 2026-12-15
+- [ ] https://jobs.ashbyhq.com/nylas/50fb88e9-4bc0-4812-8651-bbfafb043a50 | Nylas | Site Reliability Engineer II | Remote - Toronto, Ontario · Remote - Denver · Denver · United States | posted: 2026-12-15
+
 ## Processed
