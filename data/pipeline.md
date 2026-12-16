@@ -3117,3 +3117,6 @@
 - [ ] https://jobs.ashbyhq.com/benchling/23329cd4-9160-4ada-ae28-ce45449a2618 | benchling | Software Engineer, Cloud Infrastructure | San Francisco, CA | posted: 2026-12-16
 
 - [ ] https://jobs.ashbyhq.com/terac/8a1e22be-d1ec-4ebe-8611-50df520aba13 | terac | LLM and Data Engineers: Interview on AI-Native Development | United States · Remote | posted: 2026-12-16
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5328926007?gh_jid=5328926007 | andurilindustries | Deployed Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-16
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5328927007?gh_jid=5328927007 | andurilindustries | Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-16
