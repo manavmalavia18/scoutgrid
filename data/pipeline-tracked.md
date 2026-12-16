@@ -3673,4 +3673,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/requisitions/preview/129081 | Honeywell International | Data Analytics Specialist II | Torrance, CA, United States | posted: 2026-12-16
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Virginia-Dulles/Software-Engineer--3-4----Mission-Planning---Scheduling--MPS--AHT_R10264446 | Northrop Grumman | Software Engineer (3/4) – Mission Planning & Scheduling (MPS) AHT | United States-Virginia-Dulles | posted: 2026-12-16
 
+- [ ] https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/US---Tennessee/Software-Engineer-III_JR115727 | Varsity Brands | Software Engineer III | US - Tennessee | posted: 2026-12-16
+
 ## Processed
