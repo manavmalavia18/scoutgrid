@@ -3666,4 +3666,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://nelnet.wd1.myworkdayjobs.com/mynelnet/job/Remote/IT-Software-Engineer_R23515 | Nelnet | IT Software Engineer | Remote | posted: 2026-12-16
 
+- [ ] https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886 | Amainc | Data Analyst | Remote - Indiana | posted: 2026-12-16
+
 ## Processed
