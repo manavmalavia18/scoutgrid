@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T22:21:44.757Z",
+  "fetchedAt": "2026-12-16T22:47:02.123Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 5,
@@ -15,11 +15,6 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 65,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:taketwo",
       "fetched": 36,
       "kept": 0
@@ -30,13 +25,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 73,
+      "key": "greenhouse:stepstone",
+      "fetched": 65,
       "kept": 0
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 34,
+      "key": "greenhouse:careers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:podium81",
+      "fetched": 73,
       "kept": 0
     },
     {
@@ -45,13 +45,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 218,
-      "kept": 1
-    },
-    {
-      "key": "greenhouse:careers",
-      "fetched": 0,
+      "key": "greenhouse:applovin",
+      "fetched": 34,
       "kept": 0
     },
     {
@@ -63,6 +58,11 @@
       "key": "greenhouse:knack-direct-applicants",
       "fetched": 0,
       "kept": 0
+    },
+    {
+      "key": "greenhouse:affirm",
+      "fetched": 218,
+      "kept": 1
     },
     {
       "key": "greenhouse:baselayer",
@@ -85,19 +85,14 @@
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 106,
-      "kept": 1
-    },
-    {
-      "key": "greenhouse:doordashusa",
-      "fetched": 400,
-      "kept": 0
-    },
-    {
       "key": "ashby:clark",
       "fetched": 10,
       "kept": 0
+    },
+    {
+      "key": "ashby:langchain",
+      "fetched": 106,
+      "kept": 1
     },
     {
       "key": "ashby:plaid",
@@ -115,19 +110,24 @@
       "kept": 0
     },
     {
-      "key": "ashby:snowflake",
-      "fetched": 405,
-      "kept": 2
-    },
-    {
       "key": "ashby:mercor",
       "fetched": 94,
       "kept": 1
     },
     {
+      "key": "greenhouse:doordashusa",
+      "fetched": 400,
+      "kept": 0
+    },
+    {
       "key": "lever:avivesolutions",
       "fetched": 9,
       "kept": 0
+    },
+    {
+      "key": "ashby:snowflake",
+      "fetched": 405,
+      "kept": 2
     },
     {
       "key": "lever:zoox",
@@ -136,6 +136,11 @@
     },
     {
       "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 0,
       "kept": 0
     },
@@ -150,11 +155,6 @@
       "kept": 0
     },
     {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
       "fetched": 0,
       "kept": 0
@@ -165,13 +165,13 @@
       "kept": 0
     },
     {
-      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
+      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
-      "fetched": 0,
+      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
+      "fetched": 20,
       "kept": 0
     }
   ],
@@ -197,6 +197,16 @@
       "board": "langchain"
     },
     {
+      "title": "Software Engineer, Frontier Data Products ",
+      "url": "https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728",
+      "company": "Mercor",
+      "location": "San Francisco",
+      "postedAt": "2026-12-16T19:25:24.303Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "mercor"
+    },
+    {
       "title": "Software Engineering Manager - Storage",
       "url": "https://jobs.ashbyhq.com/snowflake/ec3a2950-4e2d-4bc5-a4cf-361e44cfc333",
       "company": "Snowflake",
@@ -215,16 +225,6 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
-    },
-    {
-      "title": "Software Engineer, Frontier Data Products ",
-      "url": "https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728",
-      "company": "Mercor",
-      "location": "San Francisco",
-      "postedAt": "2026-12-16T19:25:24.303Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "mercor"
     }
   ],
   "leadSources": [
