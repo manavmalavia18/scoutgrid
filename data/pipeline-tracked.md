@@ -3668,4 +3668,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886 | Amainc | Data Analyst | Remote - Indiana | posted: 2026-12-16
 
+- [ ] https://job-boards.greenhouse.io/formic/jobs/4736745006 | Formic | Full Stack Software Engineer - Robotics | Chicago, IL // Bolingbrook, IL | posted: 2026-12-16
+
 ## Processed
