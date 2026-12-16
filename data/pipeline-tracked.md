@@ -3675,4 +3675,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/US---Tennessee/Software-Engineer-III_JR115727 | Varsity Brands | Software Engineer III | US - Tennessee | posted: 2026-12-16
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210817924 | JPMorgan Chase | Consumer and Community Banking - United States - Software Engineers - 2027 ReEntry Program | New York, NY, United States | posted: 2026-12-16
+- [ ] https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/USA---TX---Irving---Walnut-Hill/Data-Engineer_R0000408853 | Caterpillar Inc. | Data Engineer | USA - TX - Irving - Walnut Hill | posted: 2026-12-16
+- [ ] https://job-boards.greenhouse.io/backblaze/jobs/5499232008 | Backblaze | Site Reliability Engineer II | Remote - Colombia ; Remote - Costa Rica ; Remote - Mexico | posted: 2026-12-16
+- [ ] https://job-boards.greenhouse.io/strivehealth/jobs/4736662006 | Strive Health | Data Analyst | Denver, CO | posted: 2026-12-16
+- [ ] https://chop.wd108.myworkdayjobs.com/chopexternalcareers/job/HomeRemote-Office-Location/Epic-Front-End-Revenue-Cycle-Business-Process-Consultant_1028220-1 | Children’s Hospital of Philadelphia (CHOP) | Epic Front End Revenue Cycle Business Process Consultant | Home/Remote Office Location | posted: 2026-12-16
+
 ## Processed
