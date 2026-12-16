@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-16T20:50:51.373Z",
+  "fetchedAt": "2026-12-16T21:13:24.243Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 4,
+  "jobCount": 5,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -15,13 +15,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 64,
+      "key": "greenhouse:taketwo",
+      "fetched": 35,
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 35,
+      "key": "greenhouse:applovin",
+      "fetched": 34,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:stepstone",
+      "fetched": 65,
       "kept": 0
     },
     {
@@ -30,13 +35,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 73,
+      "key": "greenhouse:careers",
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:careers",
-      "fetched": 0,
+      "key": "greenhouse:podium81",
+      "fetched": 73,
       "kept": 0
     },
     {
@@ -45,8 +50,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 34,
+      "key": "greenhouse:knack-direct-applicants",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -60,16 +65,6 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:knack-direct-applicants",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:doordashusa",
-      "fetched": 401,
-      "kept": 0
-    },
-    {
       "key": "ashby:evenup",
       "fetched": 0,
       "kept": 0
@@ -77,11 +72,6 @@
     {
       "key": "ashby:reducto",
       "fetched": 40,
-      "kept": 0
-    },
-    {
-      "key": "ashby:langchain",
-      "fetched": 105,
       "kept": 0
     },
     {
@@ -95,19 +85,19 @@
       "kept": 0
     },
     {
-      "key": "ashby:clark",
-      "fetched": 10,
-      "kept": 0
-    },
-    {
       "key": "ashby:harmonic",
       "fetched": 14,
       "kept": 0
     },
     {
-      "key": "ashby:mercor",
-      "fetched": 94,
+      "key": "ashby:langchain",
+      "fetched": 106,
       "kept": 1
+    },
+    {
+      "key": "ashby:clark",
+      "fetched": 10,
+      "kept": 0
     },
     {
       "key": "ashby:baseten",
@@ -115,9 +105,9 @@
       "kept": 0
     },
     {
-      "key": "ashby:snowflake",
-      "fetched": 406,
-      "kept": 2
+      "key": "ashby:mercor",
+      "fetched": 94,
+      "kept": 1
     },
     {
       "key": "greenhouse:affirm",
@@ -131,16 +121,31 @@
     },
     {
       "key": "lever:zoox",
-      "fetched": 264,
+      "fetched": 263,
       "kept": 0
     },
     {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 0,
+      "key": "ashby:snowflake",
+      "fetched": 405,
+      "kept": 2
+    },
+    {
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "fetched": 20,
       "kept": 0
     },
     {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "key": "greenhouse:doordashusa",
+      "fetched": 401,
+      "kept": 0
+    },
+    {
+      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 0,
       "kept": 0
     },
@@ -150,17 +155,17 @@
       "kept": 0
     },
     {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 0,
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 20,
       "kept": 0
     },
     {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
-      "fetched": 0,
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 40,
       "kept": 0
     },
     {
-      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
       "fetched": 0,
       "kept": 0
     },
@@ -168,14 +173,19 @@
       "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
       "fetched": 0,
       "kept": 0
-    },
-    {
-      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
-      "fetched": 0,
-      "kept": 0
     }
   ],
   "jobs": [
+    {
+      "title": "Senior Backend Engineer, Enterprise Readiness & Identity",
+      "url": "https://jobs.ashbyhq.com/langchain/6f32998b-111c-447b-b593-2b64c7de245d",
+      "company": "LangChain",
+      "location": "New York, NY",
+      "postedAt": "2026-12-16T21:02:44.231Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "langchain"
+    },
     {
       "title": "Software Engineer, Frontier Data Products ",
       "url": "https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728",
@@ -185,6 +195,16 @@
       "salary": "",
       "ats": "Ashby",
       "board": "mercor"
+    },
+    {
+      "title": "Staff Software Engineer, Backend (AI Enablement)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
+      "company": "Affirm",
+      "location": "Remote US",
+      "postedAt": "2026-12-15T23:08:38.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "affirm"
     },
     {
       "title": "Software Engineering Manager - Storage",
@@ -205,16 +225,6 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
-    },
-    {
-      "title": "Staff Software Engineer, Backend (AI Enablement)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
-      "company": "Affirm",
-      "location": "Remote US",
-      "postedAt": "2026-12-15T23:08:38.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "affirm"
     }
   ],
   "leadSources": [
