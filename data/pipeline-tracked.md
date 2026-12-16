@@ -3693,4 +3693,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/26868 | Photon | Java Full Stack Developer - Dallas, TX | United States | posted: 2026-12-16
 - [ ] https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0 | Quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote - Multiple Locations · United States · Canada | posted: 2026-12-16
 
+- [ ] https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-II_REQ54123 | Nordson | Software Engineer II | USA - California - Carlsbad | posted: 2026-12-16
+- [ ] https://jobs.ashbyhq.com/numeral/85397912-3c70-4384-bd24-34c3f4dc2cbf | Numeral | Software Engineer, Infrastructure | San Francisco (HQ) | posted: 2026-12-16
+- [ ] https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5076523101 | StubHub | Software Engineer II - AI Enablement | Aliso Viejo, California, United States | posted: 2026-12-16
+- [ ] https://job-boards.greenhouse.io/scoutmotors/jobs/5327273007 | Scout Motors Inc. | DevOps Engineer | Charlotte, North Carolina, United States | posted: 2026-12-16
+- [ ] https://jobs.ashbyhq.com/anrok/d0087910-ab06-4ee7-a6c4-47ab9283780d | Anrok | Software Engineer | Remote · San Francisco · USA · Salt Lake City · United States · New York City | posted: 2026-12-16
+- [ ] https://jobs.ashbyhq.com/anrok/5228fe46-62f7-4950-aac4-c72a54c849ee | Anrok | Data Engineer | San Francisco · Salt Lake City · United States · New York City · Remote | posted: 2026-12-16
+
 ## Processed
