@@ -3093,3 +3093,5 @@
 - [ ] https://jobs.ashbyhq.com/quilter/2b86fe2e-f018-419f-b8a6-320cbc53ecfb | quilter | AI Engineer, Evaluation | Remote - US | posted: 2026-12-15
 
 - [ ] https://jobs.ashbyhq.com/nylas/50fb88e9-4bc0-4812-8651-bbfafb043a50 | nylas | Site Reliability Engineer II | Remote - Toronto, Ontario · Remote - Denver · Denver · United States | posted: 2026-12-15
+
+- [ ] https://jobs.ashbyhq.com/brettonai/4216c365-eaff-4334-9e17-1554d8db80d3 | brettonai | Software Engineer, Infrastructure | San Francisco, CA | posted: 2026-12-15
