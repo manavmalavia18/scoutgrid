@@ -3652,4 +3652,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Quantum-Software-Developer--Junior_R0255132 | Booz Allen Hamilton | Quantum Software Developer, Junior | 2 Locations | posted: 2026-12-15
 - [ ] https://lplfinancial.wd1.myworkdayjobs.com/external/job/Austin-TX/AVP--DevOps-Engineer_R-054427-1 | LPL Financial | AVP, Site Reliability Engineer | 2 Locations | posted: 2026-12-15
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210817215 | JPMorgan Chase | Software Engineer III - React UI/Python/AI | Plano, TX, United States | posted: 2026-12-16
+- [ ] https://job-boards.greenhouse.io/fashionnova/jobs/8490153 | Fashion Nova | Analytics Engineer | Beverly Hills, California, United States | posted: 2026-12-16
+
 ## Processed
