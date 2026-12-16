@@ -3729,4 +3729,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/Madison-WI/Front-end-Developer_JR10017529-1 | Universities of Wisconsin | Front-end Developer | University of Wisconsin Madison | posted: 2026-12-16
 - [ ] https://wgu.wd5.myworkdayjobs.com/external/job/United-States/XMLNAME--1099--Subject-Matter-Expert---Introduction-to-AI-Engineering_JR-026919 | Western Governors University | (1099) Subject Matter Expert - Introduction to AI Engineering | United States | posted: 2026-12-16
 
+- [ ] https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Redmond-WA/Software-Engineer-III---Release--STaRQ--Hybrid-_R30474 | CrowdStrike | Software Engineer III - Release, STaRQ (Hybrid) | 4 Locations | posted: 2026-12-16
+
 ## Processed
