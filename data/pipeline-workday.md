@@ -1629,4 +1629,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-stack-Engineer-4_R1007767-2 | capitalone | Full-stack Engineer 4 | New York, NY | posted: 2026-12-16
 
+- [ ] https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/SOFTWARE-ENGINEER---TeraWave---RF-and-Optical-Systems_R77173 | blueorigin | SOFTWARE ENGINEER – TeraWave – RF and Optical Systems | 2 Locations | posted: 2026-12-15
+
 ## Processed
