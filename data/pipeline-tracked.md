@@ -3648,4 +3648,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/347365 | Oracle | Data Analyst (IC3) | United States | posted: 2026-12-15
 - [ ] https://jobs.ashbyhq.com/brettonai/4216c365-eaff-4334-9e17-1554d8db80d3 | Bretton AI | Software Engineer, Infrastructure | San Francisco, CA | posted: 2026-12-15
 
+- [ ] https://fanniemae.wd1.myworkdayjobs.com/fanniemaecareers/job/Washington-DC/Campus---Analytics---Modeling-Program-Associate_JR2816-1 | Fannie Mae | Campus – Analytics & Modeling Program Associate | Washington, DC | posted: 2026-12-16
+- [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Quantum-Software-Developer--Junior_R0255132 | Booz Allen Hamilton | Quantum Software Developer, Junior | 2 Locations | posted: 2026-12-15
+- [ ] https://lplfinancial.wd1.myworkdayjobs.com/external/job/Austin-TX/AVP--DevOps-Engineer_R-054427-1 | LPL Financial | AVP, Site Reliability Engineer | 2 Locations | posted: 2026-12-15
+
 ## Processed
