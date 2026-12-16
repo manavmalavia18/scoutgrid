@@ -3707,4 +3707,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://republic.wd5.myworkdayjobs.com/republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283 | Republic Services | Full Stack Engineer I | Remote - USA | posted: 2026-12-16
 - [ ] https://republic.wd5.myworkdayjobs.com/republic/job/Pensacola-FL-USA/Front-End-Loader---Helper_R-190405 | Republic Services | Front End Loader - Helper | Pensacola, FL, USA | posted: 2026-12-16
 
+- [ ] https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497 | Symbotic | Software Engineer, Integrated Testing | USA Wilmington, MA - ITC | posted: 2026-12-16
+
 ## Processed
