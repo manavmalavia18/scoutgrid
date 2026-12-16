@@ -1627,4 +1627,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/San-Francisco--CA/Full-Stack-Engineer-4--Java--Python--AWS-_R1007060-1 | capitalone | Full Stack Engineer 4 (Java, Python, AWS) | San Francisco, CA | posted: 2026-12-15
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/San-Francisco--CA/Full-stack-Engineer-4--EDT-_R1007032-1 | capitalone | Full-stack Engineer 4 (EDT) | 3 Locations | posted: 2026-12-15
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-stack-Engineer-4_R1007767-2 | capitalone | Full-stack Engineer 4 | New York, NY | posted: 2026-12-16
+
 ## Processed
