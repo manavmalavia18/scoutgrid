@@ -3645,4 +3645,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://r1rcm.wd1.myworkdayjobs.com/r1rcm/job/Remote-USA/Product-Analyst_R260000008744 | R1 RCM | Product Analyst | Remote, USA | posted: 2026-12-15
 
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/347365 | Oracle | Data Analyst (IC3) | United States | posted: 2026-12-15
+- [ ] https://jobs.ashbyhq.com/brettonai/4216c365-eaff-4334-9e17-1554d8db80d3 | Bretton AI | Software Engineer, Infrastructure | San Francisco, CA | posted: 2026-12-15
+
 ## Processed
