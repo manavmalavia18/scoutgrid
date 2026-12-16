@@ -3709,4 +3709,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497 | Symbotic | Software Engineer, Integrated Testing | USA Wilmington, MA - ITC | posted: 2026-12-16
 
+- [ ] https://jj.wd5.myworkdayjobs.com/jj/job/Jacksonville-Florida-United-States-of-America/Data-Analyst--CX-Insights_R-112054-1 | Jj | Data Analyst, CX Insights | Jacksonville, Florida, United States of America | posted: 2026-12-16
+- [ ] https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Berkeley-MO/Associate-Flight-Simulation-Software-Engineer_JR2026532125 | Boeing | Associate Flight Simulation Software Engineer | USA - Berkeley, MO | posted: 2026-12-16
+- [ ] https://allegion.wd5.myworkdayjobs.com/careers/job/Colorado-Springs-CO/Software-Engineer_JR38650 | Allegion | Software Engineer | Colorado Springs, CO | posted: 2026-12-16
+- [ ] https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Data-Engineer_R10022327 | RaceTrac | Retail Data Engineer | 200 Galleria Parkway SE Suite 900 Atlanta, GA 30339 | posted: 2026-12-16
+- [ ] https://gsk.wd5.myworkdayjobs.com/gskcareers/job/USA---California---San-Francisco/AI-ML-Engineer----Foundation-Models-of-Medicine_453077 | GSK | AI/ML Engineer, Foundation Models of Medicine | 2 Locations | posted: 2026-12-16
+- [ ] http://getfiber.ai/careers?gh_jid=5327768007 | Clerkie | Backend Engineer | Remote · Clerkie | posted: 2026-12-15 | trust: 85 company_domain_mismatch
+- [ ] http://getfiber.ai/careers?gh_jid=5327775007 | Clerkie | Full-Stack Engineer | Remote · Clerkie | posted: 2026-12-15 | trust: 85 company_domain_mismatch
+- [ ] https://jobs.ashbyhq.com/leantechniques/86ac3fb9-f70f-4c80-98a7-32100f89a54e | Lean TECHniques | Front End Engineer - React | Remote | posted: 2026-12-15
+- [ ] https://jobs.ashbyhq.com/leantechniques/0cd3a861-10d8-47cf-895c-201d42c9cc95 | Lean TECHniques | Software Engineer I - React | Remote | posted: 2026-12-16
+
 ## Processed
