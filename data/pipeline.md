@@ -3120,3 +3120,5 @@
 
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5328926007?gh_jid=5328926007 | andurilindustries | Deployed Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-16
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5328927007?gh_jid=5328927007 | andurilindustries | Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-16
+
+- [ ] https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198 | multiplylabs | Software Engineer, Planning | San Francisco | posted: 2026-12-16
