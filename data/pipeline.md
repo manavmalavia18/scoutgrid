@@ -3115,3 +3115,5 @@
 
 - [ ] https://jobs.ashbyhq.com/benchling/036ce141-6461-4a5c-9a4f-4b3c2652fd7a | benchling | Software Engineer, Cloud Infrastructure | San Francisco, CA | posted: 2026-12-16
 - [ ] https://jobs.ashbyhq.com/benchling/23329cd4-9160-4ada-ae28-ce45449a2618 | benchling | Software Engineer, Cloud Infrastructure | San Francisco, CA | posted: 2026-12-16
+
+- [ ] https://jobs.ashbyhq.com/terac/8a1e22be-d1ec-4ebe-8611-50df520aba13 | terac | LLM and Data Engineers: Interview on AI-Native Development | United States · Remote | posted: 2026-12-16
