@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-16T00:52:32.209Z",
+  "fetchedAt": "2026-12-16T01:18:12.245Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 5,
+  "jobCount": 4,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -25,24 +25,14 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 71,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:quantifind",
-      "fetched": 13,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:stepstone",
       "fetched": 63,
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 220,
-      "kept": 1
+      "key": "greenhouse:applovin",
+      "fetched": 34,
+      "kept": 0
     },
     {
       "key": "greenhouse:careers",
@@ -55,8 +45,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 34,
+      "key": "greenhouse:podium81",
+      "fetched": 71,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:quantifind",
+      "fetched": 13,
       "kept": 0
     },
     {
@@ -75,28 +70,13 @@
       "kept": 0
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "ashby:reducto",
       "fetched": 40,
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 106,
-      "kept": 1
-    },
-    {
-      "key": "ashby:clark",
-      "fetched": 10,
-      "kept": 0
-    },
-    {
-      "key": "ashby:plaid",
-      "fetched": 134,
+      "key": "ashby:hockeystack",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -105,13 +85,28 @@
       "kept": 0
     },
     {
-      "key": "ashby:baseten",
-      "fetched": 110,
+      "key": "ashby:plaid",
+      "fetched": 134,
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 394,
+      "key": "ashby:clark",
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:affirm",
+      "fetched": 220,
+      "kept": 1
+    },
+    {
+      "key": "ashby:langchain",
+      "fetched": 106,
+      "kept": 1
+    },
+    {
+      "key": "ashby:baseten",
+      "fetched": 110,
       "kept": 0
     },
     {
@@ -120,14 +115,14 @@
       "kept": 0
     },
     {
-      "key": "ashby:snowflake",
-      "fetched": 406,
-      "kept": 2
-    },
-    {
       "key": "lever:avivesolutions",
       "fetched": 10,
       "kept": 0
+    },
+    {
+      "key": "ashby:snowflake",
+      "fetched": 406,
+      "kept": 2
     },
     {
       "key": "lever:zoox",
@@ -135,13 +130,13 @@
       "kept": 0
     },
     {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 40,
-      "kept": 1
+      "key": "greenhouse:doordashusa",
+      "fetched": 394,
+      "kept": 0
     },
     {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 80,
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -150,8 +145,18 @@
       "kept": 0
     },
     {
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 20,
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -162,11 +167,6 @@
     {
       "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
       "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
-      "fetched": 20,
       "kept": 0
     },
     {
@@ -215,17 +215,6 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
-    },
-    {
-      "title": "Full Stack Software Engineer",
-      "url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649",
-      "company": "KLA",
-      "location": "Ann Arbor, MI",
-      "postedAt": "2026-12-15T12:00:00.000Z",
-      "salary": "",
-      "ats": "Workday",
-      "board": "search",
-      "postedAtSource": "workday-detail"
     }
   ],
   "leadSources": [
