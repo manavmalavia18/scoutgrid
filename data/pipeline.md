@@ -3112,3 +3112,6 @@
 - [ ] https://jobs.ashbyhq.com/anrok/d0087910-ab06-4ee7-a6c4-47ab9283780d | anrok | Software Engineer | Remote · San Francisco · USA · Salt Lake City · United States · New York City | posted: 2026-12-16
 
 - [ ] https://jobs.ashbyhq.com/numeral/85397912-3c70-4384-bd24-34c3f4dc2cbf | numeral | Software Engineer, Infrastructure | San Francisco (HQ) | posted: 2026-12-16
+
+- [ ] https://jobs.ashbyhq.com/benchling/036ce141-6461-4a5c-9a4f-4b3c2652fd7a | benchling | Software Engineer, Cloud Infrastructure | San Francisco, CA | posted: 2026-12-16
+- [ ] https://jobs.ashbyhq.com/benchling/23329cd4-9160-4ada-ae28-ce45449a2618 | benchling | Software Engineer, Cloud Infrastructure | San Francisco, CA | posted: 2026-12-16
