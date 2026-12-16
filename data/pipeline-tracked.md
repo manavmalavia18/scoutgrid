@@ -3731,4 +3731,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Redmond-WA/Software-Engineer-III---Release--STaRQ--Hybrid-_R30474 | CrowdStrike | Software Engineer III - Release, STaRQ (Hybrid) | 4 Locations | posted: 2026-12-16
 
+- [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Application-Developer--Mid_R0255446 | Booz Allen Hamilton | Application Developer, Mid | Washington, DC | posted: 2026-12-16
+- [ ] https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198 | Multiply Labs | Software Engineer, Planning | San Francisco | posted: 2026-12-16
+
 ## Processed
