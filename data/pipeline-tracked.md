@@ -3689,4 +3689,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://tempus.wd5.myworkdayjobs.com/tempus_careers/job/Chicago/Analyst--Feasibility-AI-Apps_JR202601073-1 | Tempus AI | Data Analyst, AI Apps | Chicago | posted: 2026-12-16
 - [ ] https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States/Retail-Software-Engineer_3169047-1 | HP Inc. | Retail Software Engineer | Spring, Texas, United States | posted: 2026-12-16
 
+- [ ] https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Developer_335186 | CACI | Software Developer | 2 Locations | posted: 2026-12-16
+- [ ] https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/26868 | Photon | Java Full Stack Developer - Dallas, TX | United States | posted: 2026-12-16
+- [ ] https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0 | Quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote - Multiple Locations · United States · Canada | posted: 2026-12-16
+
 ## Processed
