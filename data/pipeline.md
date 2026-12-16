@@ -3110,3 +3110,5 @@
 - [ ] https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0 | quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote - Multiple Locations · United States · Canada | posted: 2026-12-16
 
 - [ ] https://jobs.ashbyhq.com/anrok/d0087910-ab06-4ee7-a6c4-47ab9283780d | anrok | Software Engineer | Remote · San Francisco · USA · Salt Lake City · United States · New York City | posted: 2026-12-16
+
+- [ ] https://jobs.ashbyhq.com/numeral/85397912-3c70-4384-bd24-34c3f4dc2cbf | numeral | Software Engineer, Infrastructure | San Francisco (HQ) | posted: 2026-12-16
