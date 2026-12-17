@@ -3154,3 +3154,5 @@
 - [ ] https://boards.greenhouse.io/spacex/jobs/8989101002?gh_jid=8989101002 | spacex | Full Stack Analyst, Marketing | New York City, NY | posted: 2026-12-16
 - [ ] https://boards.greenhouse.io/spacex/jobs/8983424002?gh_jid=8983424002 | spacex | Full Stack Analyst, Marketing | San Francisco, CA | posted: 2026-12-16
 - [ ] https://jobs.ashbyhq.com/ambrook/5c7cebf8-4d25-43a3-a258-c50811fd23e1 | ambrook | Software Engineer, Security | New York · Denver · United States · Remote · San Francisco | posted: 2026-12-16
+
+- [ ] https://jobs.ashbyhq.com/triumph-arcade/1f42f234-ec11-451a-8b42-fc46a5bc3c0f | triumph-arcade | Software Engineer (Operations Technology & Automation) | San Francisco HQ | posted: 2026-12-17
