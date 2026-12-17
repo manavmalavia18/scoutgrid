@@ -3785,4 +3785,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/1026954 | First Solar | Software Engineer- MES II USA | OH, United States | posted: 2026-12-17
 - [ ] https://job-boards.greenhouse.io/arrivelogistics/jobs/4558512009 | Arrive Logistics | Platform Engineer | Chicago | posted: 2026-12-17
 
+- [ ] https://rackspace.wd1.myworkdayjobs.com/External/job/IND-Work-from-Home-Remote/Software-Developer-IV-IN_R-23067 | Rackspace | Software Developer IV ( Python + Openstack) | IND-Work from Home-Remote
+- [ ] https://jobs.ashbyhq.com/runetech/ec8d2198-52b2-4186-ba31-6323e9fd3b76 | RUNE | Backend Software Engineer - Simulations | Rosslyn, VA · Seattle, WA · Seattle · United States | posted: 2026-12-17
+- [ ] https://osu.wd1.myworkdayjobs.com/osucareers/job/Remote-Location/Reporting-and-Analytics-Specialist_R164446-1 | The Ohio State University | Reporting and Analytics Specialist | Remote Location | posted: 2026-12-17
+- [ ] https://jobs.ashbyhq.com/moderntreasury/3fdb44fa-8285-4080-b840-bc645f8fef05 | Modern Treasury | Software Engineer - Infrastructure | San Francisco · New York · USA | posted: 2026-12-17
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Florida-Melbourne/Software-Engineer---Infrastructure_R10264439 | Northrop Grumman | Software Engineer - Infrastructure | United States-Florida-Melbourne | posted: 2026-12-17
+- [ ] https://creditacceptance.wd5.myworkdayjobs.com/credit_acceptance/job/Michigan---Southfield-Office---Hybrid/Software-Engineer-II--Data-and-MLOps_R14360 | Credit Acceptance | Software Engineer II, Data and MLOps | Michigan - Southfield Office - Hybrid | posted: 2026-12-17
+
 ## Processed
