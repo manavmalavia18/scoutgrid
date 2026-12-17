@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T07:14:29.736Z",
+  "fetchedAt": "2026-12-17T07:37:12.328Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 7,
@@ -15,18 +15,23 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:stepstone",
+      "fetched": 65,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:applovin",
+      "fetched": 36,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:taketwo",
       "fetched": 35,
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 89,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:stepstone",
-      "fetched": 65,
+      "key": "greenhouse:quantifind",
+      "fetched": 13,
       "kept": 0
     },
     {
@@ -35,23 +40,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 218,
-      "kept": 1
+      "key": "greenhouse:fashionnova",
+      "fetched": 89,
+      "kept": 0
     },
     {
-      "key": "greenhouse:quantifind",
-      "fetched": 13,
+      "key": "greenhouse:careers",
+      "fetched": 0,
       "kept": 0
     },
     {
       "key": "greenhouse:en-us",
       "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:applovin",
-      "fetched": 36,
       "kept": 0
     },
     {
@@ -65,11 +65,6 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:careers",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "ashby:evenup",
       "fetched": 0,
       "kept": 0
@@ -80,23 +75,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 107,
-      "kept": 2
-    },
-    {
-      "key": "ashby:plaid",
-      "fetched": 133,
-      "kept": 0
-    },
-    {
       "key": "ashby:hockeystack",
       "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "ashby:clark",
-      "fetched": 10,
       "kept": 0
     },
     {
@@ -105,9 +85,19 @@
       "kept": 0
     },
     {
-      "key": "ashby:mercor",
-      "fetched": 94,
-      "kept": 1
+      "key": "ashby:plaid",
+      "fetched": 133,
+      "kept": 0
+    },
+    {
+      "key": "ashby:langchain",
+      "fetched": 107,
+      "kept": 2
+    },
+    {
+      "key": "ashby:clark",
+      "fetched": 10,
+      "kept": 0
     },
     {
       "key": "ashby:baseten",
@@ -118,6 +108,16 @@
       "key": "greenhouse:doordashusa",
       "fetched": 396,
       "kept": 0
+    },
+    {
+      "key": "ashby:mercor",
+      "fetched": 94,
+      "kept": 1
+    },
+    {
+      "key": "greenhouse:affirm",
+      "fetched": 218,
+      "kept": 1
     },
     {
       "key": "ashby:snowflake",
@@ -135,11 +135,6 @@
       "kept": 0
     },
     {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
       "fetched": 0,
       "kept": 0
@@ -150,13 +145,18 @@
       "kept": 0
     },
     {
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
       "fetched": 0,
       "kept": 0
     },
     {
       "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
-      "fetched": 20,
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -176,16 +176,6 @@
     }
   ],
   "jobs": [
-    {
-      "title": "Staff Software Engineer, Backend (AI Enablement)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
-      "company": "Affirm",
-      "location": "Remote US",
-      "postedAt": "2026-12-15T23:08:38.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "affirm"
-    },
     {
       "title": "Senior Frontend Engineer, Enterprise Readiness & Identity ",
       "url": "https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208",
@@ -215,6 +205,16 @@
       "salary": "",
       "ats": "Ashby",
       "board": "mercor"
+    },
+    {
+      "title": "Staff Software Engineer, Backend (AI Enablement)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
+      "company": "Affirm",
+      "location": "Remote US",
+      "postedAt": "2026-12-15T23:08:38.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "affirm"
     },
     {
       "title": "Staff Software Engineer",
