@@ -3792,4 +3792,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Florida-Melbourne/Software-Engineer---Infrastructure_R10264439 | Northrop Grumman | Software Engineer - Infrastructure | United States-Florida-Melbourne | posted: 2026-12-17
 - [ ] https://creditacceptance.wd5.myworkdayjobs.com/credit_acceptance/job/Michigan---Southfield-Office---Hybrid/Software-Engineer-II--Data-and-MLOps_R14360 | Credit Acceptance | Software Engineer II, Data and MLOps | Michigan - Southfield Office - Hybrid | posted: 2026-12-17
 
+- [ ] https://truist.wd1.myworkdayjobs.com/careers/job/Atlanta-GA/Java--JEE-Backend---Software-Engineer---Transaction-Monitoring_R0122978 | Truist | Java/ JEE Backend - Software Engineer - Transaction Monitoring | 3 Locations | posted: 2026-12-17
+- [ ] https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23 | OpenAI | Software Engineer, Distributed Systems Reliability | Seattle · San Francisco · United States · Mountain View | posted: 2026-12-17
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5326074007?gh_jid=5326074007 | Anduril Industries | Mission Software Engineer, C++ | Costa Mesa, California, United States | posted: 2026-12-17
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5326065007?gh_jid=5326065007 | Anduril Industries | Mission Software Engineer, Missiles | Costa Mesa, California, United States | posted: 2026-12-17
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007 | Anduril Industries | Mission Software Engineer, Robotics | Costa Mesa, California, United States | posted: 2026-12-17
+- [ ] https://jobs.ashbyhq.com/triumph-arcade/1f42f234-ec11-451a-8b42-fc46a5bc3c0f | Triumph Labs | Software Engineer (Operations Technology & Automation) | San Francisco HQ | posted: 2026-12-17
+
 ## Processed
