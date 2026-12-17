@@ -3779,4 +3779,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5329850007?gh_jid=5329850007 | Anduril Industries | Production Software Engineer, DevOps | Waltham, Massachusetts, United States | posted: 2026-12-17
 - [ ] https://job-boards.greenhouse.io/rvohealth/jobs/4765429005 | RVO Health | Data Analyst | Remote- US | posted: 2026-12-17
 
+- [ ] https://job-boards.greenhouse.io/clear/jobs/8486476 | Clear | Data Engineer I | New York, NY, United States | posted: 2026-12-17
+- [ ] https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be | Rivet Industries | AI Platform Engineer | Los Angeles, CA · Washington, DC · Washington · United States · Bellevue, WA · Bellevue · San Jose, CA · San Jose | posted: 2026-12-17
+
 ## Processed
