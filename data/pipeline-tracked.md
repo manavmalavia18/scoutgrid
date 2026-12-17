@@ -3755,4 +3755,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-NC/Data-Analyst-IV_1679666 | Centene Corporation | Data Analyst IV | Remote-NC | posted: 2026-12-17
 
+- [ ] https://interpublic.wd5.myworkdayjobs.com/OMC/job/New-York-New-York-United-States-of-America/Analyst--Weber-Analytics_R18780 | Interpublic Group | Analyst, Weber Analytics | New York, New York, United States of America | posted: 2026-12-17
+
 ## Processed
