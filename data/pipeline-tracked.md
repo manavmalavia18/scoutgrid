@@ -3771,4 +3771,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b | Palantir Technologies | Software Engineer - Connectivity Platform and Product | New York, NY | posted: 2026-12-17
 - [ ] https://job-boards.greenhouse.io/starburst/jobs/5513586008 | Starburst | Software Engineer | Boston, MA | posted: 2026-12-17
 
+- [ ] https://caci.wd1.myworkdayjobs.com/external/job/Denver-CO-US/Software-Engineer_334143 | CACI | Software Engineer | Denver, CO, US | posted: 2026-12-17
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Virginia-Sterling/Simulation-Software-Engineer--Hardware-in-the-Loop----Level-3-or-4_R10264539 | Northrop Grumman | Simulation Software Engineer (Hardware-in-the-Loop) – Level 3 or 4 | United States-Virginia-Sterling | posted: 2026-12-17
+- [ ] https://republic.wd5.myworkdayjobs.com/republic/job/Birmingham-AL-USA/Front-End-Loader-Driver---CDL--B-_R-190001 | Republic Services | Front End Loader Driver - CDL (B) Sign On Bonus | Birmingham, AL, USA | posted: 2026-12-17
+
 ## Processed
