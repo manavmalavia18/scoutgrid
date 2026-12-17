@@ -3823,4 +3823,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5059525101 | StubHub | Analytics Engineer I - FinTech | New York, New York, United States | posted: 2026-12-17
 - [ ] https://jobs.ashbyhq.com/vClusterLabs/3e372ebf-b7d7-4bec-bf9c-3e77f049bbb0 | vCluster Labs | People Engineer (AI Engineer for HR) | United States · Remote | posted: 2026-12-17
 
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Java-Software-Engineer--Risk-Technology_261011562 | Citi | Java Software Engineer, Risk Technology | Irving Texas United States | posted: 2026-12-17
+- [ ] https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Spring-Texas-United-States/Data-Engineer_3172251 | HP Inc. | Data Engineer | 2 Locations | posted: 2026-12-17
+
 ## Processed
