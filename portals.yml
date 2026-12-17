@@ -36828,6 +36828,26 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "CarGurus"
+    careers_url: https://job-boards.greenhouse.io/cargurus
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 48 live jobs confirmed)
+  - name: "Foundation Health"
+    careers_url: https://jobs.ashbyhq.com/foundation
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 4 live jobs confirmed)
+  - name: "Maven Clinic"
+    careers_url: https://job-boards.greenhouse.io/mavenclinic
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 31 live jobs confirmed)
+  - name: "Sierra Pacific Company"
+    careers_url: https://jobs.ashbyhq.com/sierra
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 197 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
