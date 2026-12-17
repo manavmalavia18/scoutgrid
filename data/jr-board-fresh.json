@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-17T17:34:06.226Z",
+  "fetchedAt": "2026-12-17T17:59:19.077Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 7,
+  "jobCount": 8,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -25,11 +25,6 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 89,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:podium81",
       "fetched": 74,
       "kept": 0
@@ -40,14 +35,14 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:quantifind",
-      "fetched": 13,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:affirm",
       "fetched": 216,
       "kept": 1
+    },
+    {
+      "key": "greenhouse:quantifind",
+      "fetched": 13,
+      "kept": 0
     },
     {
       "key": "greenhouse:careers",
@@ -60,13 +55,18 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:knack-direct-applicants",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:baselayer",
       "fetched": 16,
       "kept": 0
     },
     {
-      "key": "greenhouse:knack-direct-applicants",
-      "fetched": 0,
+      "key": "greenhouse:fashionnova",
+      "fetched": 89,
       "kept": 0
     },
     {
@@ -75,13 +75,18 @@
       "kept": 0
     },
     {
+      "key": "ashby:hockeystack",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "ashby:evenup",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
+      "key": "ashby:harmonic",
+      "fetched": 14,
       "kept": 0
     },
     {
@@ -95,19 +100,14 @@
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 106,
-      "kept": 2
-    },
-    {
-      "key": "ashby:harmonic",
-      "fetched": 14,
-      "kept": 0
-    },
-    {
       "key": "ashby:plaid",
       "fetched": 133,
       "kept": 0
+    },
+    {
+      "key": "ashby:langchain",
+      "fetched": 106,
+      "kept": 2
     },
     {
       "key": "ashby:mercor",
@@ -116,7 +116,7 @@
     },
     {
       "key": "ashby:baseten",
-      "fetched": 110,
+      "fetched": 111,
       "kept": 0
     },
     {
@@ -125,28 +125,18 @@
       "kept": 3
     },
     {
-      "key": "lever:zoox",
-      "fetched": 272,
-      "kept": 0
-    },
-    {
       "key": "lever:avivesolutions",
       "fetched": 9,
       "kept": 0
     },
     {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
-      "fetched": 0,
+      "key": "lever:zoox",
+      "fetched": 272,
       "kept": 0
     },
     {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 0,
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "fetched": 20,
       "kept": 0
     },
     {
@@ -155,9 +145,9 @@
       "kept": 0
     },
     {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 0,
-      "kept": 0
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 79,
+      "kept": 1
     },
     {
       "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
@@ -165,13 +155,23 @@
       "kept": 0
     },
     {
-      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
+      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
-      "fetched": 0,
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 40,
+      "kept": 0
+    },
+    {
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
+      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
+      "fetched": 40,
       "kept": 0
     }
   ],
@@ -245,6 +245,17 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
+    },
+    {
+      "title": "Agentic AI Engineer, Vice President",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/global/job/Quincy-Massachusetts/Agentic-AI-Engineer--Vice-President_R-799081-1",
+      "company": "State Street",
+      "location": "3 Locations",
+      "postedAt": "2026-12-17T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "global",
+      "postedAtSource": "workday-detail"
     }
   ],
   "leadSources": [
