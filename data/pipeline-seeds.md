@@ -2673,4 +2673,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5329850007?gh_jid=5329850007 | andurilindustries | Production Software Engineer, DevOps | Waltham, Massachusetts, United States | posted: 2026-12-17
 - [ ] https://jobs.ashbyhq.com/ambrook/5c7cebf8-4d25-43a3-a258-c50811fd23e1 | ambrook | Software Engineer, Security | New York · Denver · United States · Remote · San Francisco | posted: 2026-12-16
 
+- [ ] https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23 | openai | Software Engineer, Distributed Systems Reliability | Seattle · San Francisco · United States · Mountain View | posted: 2026-12-17
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007 | andurilindustries | Mission Software Engineer, Robotics | Costa Mesa, California, United States | posted: 2026-12-17
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5326065007?gh_jid=5326065007 | andurilindustries | Mission Software Engineer, Missiles | Costa Mesa, California, United States | posted: 2026-12-17
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5326074007?gh_jid=5326074007 | andurilindustries | Mission Software Engineer, C++ | Costa Mesa, California, United States | posted: 2026-12-17
+- [ ] https://jobs.ashbyhq.com/triumph-arcade/1f42f234-ec11-451a-8b42-fc46a5bc3c0f | triumph-arcade | Software Engineer (Operations Technology & Automation) | San Francisco HQ | posted: 2026-12-17
+
 ## Processed
