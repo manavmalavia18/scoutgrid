@@ -3147,3 +3147,10 @@
 
 - [ ] https://jobs.ashbyhq.com/moderntreasury/3fdb44fa-8285-4080-b840-bc645f8fef05 | moderntreasury | Software Engineer - Infrastructure | San Francisco · New York · USA | posted: 2026-12-17
 - [ ] https://jobs.ashbyhq.com/runetech/ec8d2198-52b2-4186-ba31-6323e9fd3b76 | runetech | Backend Software Engineer - Simulations | Rosslyn, VA · Seattle, WA · Seattle · United States | posted: 2026-12-17
+
+- [ ] https://job-boards.greenhouse.io/starburst/jobs/5513586008 | starburst | Software Engineer | Boston, MA | posted: 2026-12-17
+- [ ] https://job-boards.greenhouse.io/scoutmotors/jobs/5327273007 | scoutmotors | DevOps Engineer | Charlotte, North Carolina, United States | posted: 2026-12-16
+- [ ] https://boards.greenhouse.io/spacex/jobs/8989102002?gh_jid=8989102002 | spacex | Full Stack Analyst, Marketing | Austin, TX | posted: 2026-12-16
+- [ ] https://boards.greenhouse.io/spacex/jobs/8989101002?gh_jid=8989101002 | spacex | Full Stack Analyst, Marketing | New York City, NY | posted: 2026-12-16
+- [ ] https://boards.greenhouse.io/spacex/jobs/8983424002?gh_jid=8983424002 | spacex | Full Stack Analyst, Marketing | San Francisco, CA | posted: 2026-12-16
+- [ ] https://jobs.ashbyhq.com/ambrook/5c7cebf8-4d25-43a3-a258-c50811fd23e1 | ambrook | Software Engineer, Security | New York · Denver · United States · Remote · San Francisco | posted: 2026-12-16
