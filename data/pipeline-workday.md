@@ -1638,4 +1638,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://cree.wd108.myworkdayjobs.com/ext/job/Marcy-New-York/Engineering-Technician-Supervisor--Front-End-Nights-_26-1204-1 | cree | Engineering Technician Supervisor (Front End Nights) | Marcy, New York | posted: 2026-12-17
 
+- [ ] https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/US---Tennessee/Software-Engineer-III_JR115727 | varsitybrands | Software Engineer III | US - Tennessee | posted: 2026-12-16
+
 ## Processed
