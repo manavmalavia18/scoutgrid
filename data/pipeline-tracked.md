@@ -3753,4 +3753,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://spgi.wd5.myworkdayjobs.com/kensho_careers/job/New-York-NY/Software-Engineer-II_332945-1 | S&P Global Inc. | Software Engineer II | 2 Locations | posted: 2026-12-17
 - [ ] https://csiweb.wd1.myworkdayjobs.com/csi_careers/job/Remote-USA/AI-Engineer-II_R-100714 | CSI | AI Engineer II | Remote, USA | posted: 2026-12-16
 
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-NC/Data-Analyst-IV_1679666 | Centene Corporation | Data Analyst IV | Remote-NC | posted: 2026-12-17
+
 ## Processed
