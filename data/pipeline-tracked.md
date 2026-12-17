@@ -3810,4 +3810,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-REMOTE/OSCQ-Data-Science-and-Analytics-Engineer_01895066 | RTX | OSCQ Data Science and Analytics Engineer | US-TX-REMOTE | posted: 2026-12-17
 - [ ] https://jobs.ashbyhq.com/PAR%20Technology/5019267a-84cf-4cea-9878-1057ec2b3a71 | PAR Technology | Software Engineer | Remote United States · Champaign, IL · United States | posted: 2026-12-17
 
+- [ ] https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1220070-1 | Hpe | Software Engineer 2 | Sunnyvale, California, United States of America | posted: 2026-12-17
+- [ ] https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Cybersecurity-Assessment-Data-Analyst_331684 | CACI | Cybersecurity Assessment Data Analyst | Remote (Any State) | posted: 2026-12-17
+- [ ] https://jobs.ashbyhq.com/lumin-digital/47845da3-8251-47e4-84b4-c5aa2e711bf4 | Lumin Digital | Security Software Engineer | Remote - United States | posted: 2026-12-17
+- [ ] https://boards.greenhouse.io/bugcrowd/jobs/8210245?gh_jid=8210245 | Bugcrowd | Software Engineer III | Remote - India | posted: 2026-12-17
+- [ ] https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Scientist--AI-ML-for-Biologics-Design_R0057224-1 | Gilead Sciences | Scientist, AI/ML for Biologics Design | United States - California - Foster City | posted: 2026-12-17
+
 ## Processed
