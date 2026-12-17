@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-17T13:42:15.306Z",
+  "fetchedAt": "2026-12-17T14:06:52.283Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 8,
+  "jobCount": 7,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -20,23 +20,28 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 89,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:stepstone",
       "fetched": 65,
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 73,
+      "key": "greenhouse:fashionnova",
+      "fetched": 89,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:applovin",
+      "fetched": 36,
       "kept": 0
     },
     {
       "key": "greenhouse:quantifind",
       "fetched": 13,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:podium81",
+      "fetched": 73,
       "kept": 0
     },
     {
@@ -50,6 +55,11 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:affirm",
+      "fetched": 218,
+      "kept": 1
+    },
+    {
       "key": "greenhouse:knack-direct-applicants",
       "fetched": 0,
       "kept": 0
@@ -60,8 +70,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 36,
+      "key": "greenhouse:doordashusa",
+      "fetched": 402,
+      "kept": 0
+    },
+    {
+      "key": "ashby:hockeystack",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -75,8 +90,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:plaid",
-      "fetched": 133,
+      "key": "ashby:clark",
+      "fetched": 10,
       "kept": 0
     },
     {
@@ -85,8 +100,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
+      "key": "ashby:plaid",
+      "fetched": 133,
       "kept": 0
     },
     {
@@ -95,9 +110,9 @@
       "kept": 2
     },
     {
-      "key": "ashby:clark",
-      "fetched": 10,
-      "kept": 0
+      "key": "ashby:mercor",
+      "fetched": 94,
+      "kept": 1
     },
     {
       "key": "ashby:baseten",
@@ -105,24 +120,9 @@
       "kept": 0
     },
     {
-      "key": "ashby:mercor",
-      "fetched": 94,
-      "kept": 1
-    },
-    {
-      "key": "greenhouse:affirm",
-      "fetched": 218,
-      "kept": 1
-    },
-    {
       "key": "ashby:snowflake",
       "fetched": 408,
       "kept": 3
-    },
-    {
-      "key": "greenhouse:doordashusa",
-      "fetched": 401,
-      "kept": 0
     },
     {
       "key": "lever:avivesolutions",
@@ -136,17 +136,7 @@
     },
     {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 19,
-      "kept": 0
-    },
-    {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 20,
-      "kept": 1
-    },
-    {
-      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
-      "fetched": 0,
       "kept": 0
     },
     {
@@ -155,13 +145,13 @@
       "kept": 0
     },
     {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
       "fetched": 20,
       "kept": 0
     },
     {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 20,
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -173,9 +163,29 @@
       "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
       "fetched": 0,
       "kept": 0
+    },
+    {
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 20,
+      "kept": 0
     }
   ],
   "jobs": [
+    {
+      "title": "Staff Software Engineer, Backend (AI Enablement)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
+      "company": "Affirm",
+      "location": "Remote US",
+      "postedAt": "2026-12-15T23:08:38.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "affirm"
+    },
     {
       "title": "Senior Frontend Engineer, Enterprise Readiness & Identity ",
       "url": "https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208",
@@ -207,16 +217,6 @@
       "board": "mercor"
     },
     {
-      "title": "Staff Software Engineer, Backend (AI Enablement)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
-      "company": "Affirm",
-      "location": "Remote US",
-      "postedAt": "2026-12-15T23:08:38.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "affirm"
-    },
-    {
       "title": "Staff Software Engineer",
       "url": "https://jobs.ashbyhq.com/snowflake/598fc9c7-9d2d-4b94-8557-80b3cdfd76d3",
       "company": "Snowflake",
@@ -245,17 +245,6 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
-    },
-    {
-      "title": "AI Software Engineer (GenAI, Virtual Agent, MS Copilot)",
-      "url": "https://accenture.wd103.myworkdayjobs.com/avanadecareers/job/Assago-Via-del-Mulino-11a/AI-Software-Engineer--GenAI--Virtual-Agent--MS-Copilot-_R00338277-1",
-      "company": "Avanade",
-      "location": "8 Locations",
-      "postedAt": "2026-12-17T12:00:00.000Z",
-      "salary": "",
-      "ats": "Workday",
-      "board": "avanadecareers",
-      "postedAtSource": "workday-detail"
     }
   ],
   "leadSources": [
