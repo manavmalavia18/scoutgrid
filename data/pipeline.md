@@ -3144,3 +3144,6 @@
 - [ ] https://jobs.ashbyhq.com/hellohera/b4ec72cb-8bfe-4748-9648-2cc4ae9f8b6f | hellohera | Software Engineer, Foundations | New York, New York | posted: 2026-12-17
 
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5329850007?gh_jid=5329850007 | andurilindustries | Production Software Engineer, DevOps | Waltham, Massachusetts, United States | posted: 2026-12-17
+
+- [ ] https://jobs.ashbyhq.com/moderntreasury/3fdb44fa-8285-4080-b840-bc645f8fef05 | moderntreasury | Software Engineer - Infrastructure | San Francisco · New York · USA | posted: 2026-12-17
+- [ ] https://jobs.ashbyhq.com/runetech/ec8d2198-52b2-4186-ba31-6323e9fd3b76 | runetech | Backend Software Engineer - Simulations | Rosslyn, VA · Seattle, WA · Seattle · United States | posted: 2026-12-17
