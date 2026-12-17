@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T00:29:11.700Z",
+  "fetchedAt": "2026-12-17T00:44:33.275Z",
   "provider": "hiringcafe",
   "window": "96h",
   "hcDaysRequested": 2,
@@ -19,24 +19,133 @@
     "product analyst"
   ],
   "days": 2,
-  "pagesFetched": 10,
+  "pagesFetched": 11,
   "truncated": false,
   "transport": "patchright",
   "hcTotals": {
     "data analyst": null,
-    "data scientist": null,
-    "etl developer": 8,
+    "data scientist": 1,
+    "etl developer": 7,
     "power bi developer": 5,
-    "database administrator": 13,
-    "business intelligence engineer": 2,
+    "database administrator": 16,
+    "business intelligence engineer": 3,
     "business intelligence analyst": 1,
-    "analytics engineer": 62,
-    "ai ml engineer": 15,
-    "data warehouse engineer": 1,
-    "product analyst": 3
+    "analytics engineer": 68,
+    "ai ml engineer": 18,
+    "data warehouse engineer": 2,
+    "product analyst": 4
   },
-  "count": 533,
+  "count": 545,
   "jobs": [
+    {
+      "title": "Applications Analyst",
+      "url": "https://hiringcafe.com/applyclick/0/zmphgsg92gaps1sa",
+      "company": "Carteret County Government",
+      "location": "Morehead City, North Carolina, United States",
+      "postedAt": 1797467232899,
+      "salary": "$61k-$68k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Bachelor's degree in IT, computer science, MIS, business administration or related field; 2-4 years enterprise application administration or database reporting experience; valid NC driver's license; flexible hours, weekends, on-call rotations, and emergency duty required.",
+      "tools": [
+        "Microsoft SQL Server",
+        "T-SQL",
+        "ODBC",
+        "JDBC",
+        "REST",
+        "SOAP",
+        "SFTP",
+        "IIS",
+        "SSRS",
+        "Crystal Reports",
+        "Power BI",
+        "Tyler Technologies Munis"
+      ],
+      "company_tagline": "A county government providing public services and IT support across departments.",
+      "ats_source": "saashr",
+      "discoveredAt": "2026-12-17T00:44:33.260Z",
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
+    },
+    {
+      "title": "Systems Administrator (AUSTIN, TX, US, 78751)",
+      "url": "https://hiringcafe.com/applyclick/0/fcu9eedu7djgaqh8",
+      "company": "Texas Health and Human Services Commission",
+      "location": "Austin, Texas, United States",
+      "postedAt": 1797466355280,
+      "salary": "$70k-$92k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Full-time experience administering IT solutions with analytical IT business, cloud, data, application, network, or security background; 2+ years customer service; legally authorized to work in the U.S. without sponsorship; willing to work from HHS office in Austin.",
+      "tools": [
+        "Azure",
+        "AWS",
+        "Google Cloud Platform (GCP)",
+        "Oracle Cloud Infrastructure (OCI)",
+        "Kubernetes",
+        "CICD",
+        "YAML",
+        "JSON",
+        "XML",
+        "Bash",
+        "PowerShell",
+        "SQL"
+      ],
+      "company_tagline": "A state agency providing health and human services to Texans.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-17T00:44:33.260Z",
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
+    },
+    {
+      "title": "Operations Support Analyst II",
+      "url": "https://hiringcafe.com/applyclick/0/eow1p5m444jv3ut3",
+      "company": "Intercontinental Exchange",
+      "location": "Atlanta, Georgia, United States",
+      "postedAt": 1797466167197,
+      "salary": "$65k-$80k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "1+ YOE",
+      "summary": "1+ years production support or IT operations experience; hands-on Linux and command line; strong initiative and teamwork; ability to lead projects; preferred Bachelor's in IT/CS or equivalent; monitoring tools exposure preferred.",
+      "tools": [
+        "Linux",
+        "BigPanda",
+        "Splunk"
+      ],
+      "company_tagline": "An exchange and clearing house operator connecting companies to global capital and derivative markets.",
+      "ats_source": "icims2",
+      "discoveredAt": "2026-12-17T00:44:33.260Z",
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
+    },
+    {
+      "title": "Financial IT Projects Specialist",
+      "url": "https://hiringcafe.com/applyclick/0/m1z9v63qp7tcmhyu",
+      "company": "Kuehne+Nagel",
+      "location": "United States",
+      "postedAt": 1797466126870,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Strong Python development experience, AI/ML experience including LLM integration and prompt engineering, AWS or comparable cloud experience, Java knowledge, and strong analytical and communication skills.",
+      "tools": [
+        "Python",
+        "Java",
+        "AWS",
+        "Docker",
+        "CI/CD",
+        "Postgres",
+        "MongoDB",
+        "Oracle",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "company_tagline": "A global logistics provider offering end-to-end supply chain solutions.",
+      "ats_source": "successfactors",
+      "discoveredAt": "2026-12-17T00:44:33.260Z",
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
+    },
     {
       "title": "Application Developer (Salesforce)",
       "url": "https://hiringcafe.com/applyclick/0/vkkegkiq3p3mq0ea",
@@ -57,7 +166,7 @@
       "company_tagline": "A financial institution providing banking services and technology solutions.",
       "ats_source": "taleo_selectminds",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Capital Project Engineer",
@@ -74,7 +183,7 @@
       "company_tagline": "A natural men's personal care company manufacturing high-performance soap and personal care products.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Copy of Production Planning & Manufacturing Intern",
@@ -91,7 +200,7 @@
       "company_tagline": "A leader in the design and manufacturing of custom-built overhead bridge cranes.",
       "ats_source": "paylocity",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "R&D Software Engineering, Intern",
@@ -117,7 +226,7 @@
       "company_tagline": "A technology company delivering breakthroughs in electronic design, simulation, prototyping, test, manufacturing, and optimization.",
       "ats_source": "icims2",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Entry - Test Engineer-M325I16",
@@ -137,7 +246,30 @@
       "company_tagline": "A global company providing manufacturing and engineering solutions.",
       "ats_source": "adprecruiting",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
+    },
+    {
+      "title": "Mechanical Design Engineer",
+      "url": "https://hiringcafe.com/applyclick/0/36jsdcphhlxj7zol",
+      "company": "International Cooling Tower",
+      "location": "Minneapolis, Minnesota, United States",
+      "postedAt": 1797456746335,
+      "salary": "$75k-$90k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "1+ YOE",
+      "summary": "Four-year engineering degree preferred; 1-3 years related experience required; strong analytical and communication skills; working knowledge of boiler design and fabrication; advanced CAD skills; Microsoft Office proficiency.",
+      "tools": [
+        "AutoCAD",
+        "Microsoft Word",
+        "Microsoft Excel",
+        "Microsoft Outlook",
+        "Microsoft Teams"
+      ],
+      "company_tagline": "An engineering company designing boilers and pressure vessels for industrial applications.",
+      "ats_source": "ultipro",
+      "discoveredAt": "2026-12-17T00:44:33.260Z",
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Design Engineer",
@@ -156,7 +288,37 @@
       "company_tagline": "A global engineering and technology services company.",
       "ats_source": "ripplehire",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
+    },
+    {
+      "title": "Software Engineer - Market Solutions (Open to hiring at the senior level)",
+      "url": "https://hiringcafe.com/applyclick/0/b5566dblq7iz6guf",
+      "company": "Wellmark Blue Cross Blue Shield",
+      "location": "Des Moines, Iowa, United States",
+      "postedAt": 1797454683355,
+      "salary": "",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "1+ YOE",
+      "summary": "Bachelor's in Computer Science, MIS or related field with 1+ year software development experience, or 5+ years applicable experience; strong analytical and problem-solving skills; ability to communicate and mentor.",
+      "tools": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "Node.js",
+        "SQL",
+        "AWS",
+        "Lambda",
+        "S3",
+        "SQS",
+        "SNS",
+        "Git",
+        "Angular"
+      ],
+      "company_tagline": "A mutual insurance company owned by policyholders across Iowa and South Dakota, focused on member well-being.",
+      "ats_source": "smartrecruiters",
+      "discoveredAt": "2026-12-17T00:44:33.260Z",
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "System Administrator 3 TX",
@@ -177,7 +339,7 @@
       "company_tagline": "A public research university offering academic programs and research opportunities.",
       "ats_source": "icims2",
       "discoveredAt": "2026-12-16T23:45:05.781Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI/ML Engineer PhD Intern",
@@ -200,7 +362,7 @@
       "company_tagline": "A global company specializing in energy management and automation, offering internships in data and AI.",
       "ats_source": "icims2",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "ACE - Software Developer (IT AI Center of Excellence)",
@@ -230,7 +392,32 @@
       "company_tagline": "A leading provider of advanced technology for the energy industry, innovating the future of energy.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://hiringcafe.com/applyclick/0/fihdo55umditcwie",
+      "company": "Wellmark Blue Cross Blue Shield",
+      "location": "Des Moines, Iowa, United States",
+      "postedAt": 1797452861568,
+      "salary": "",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "1+ YOE",
+      "summary": "Bachelor's in Computer Science, MIS, or related field with 1+ year software development experience, or 5+ years applicable experience; strong analytical, problem-solving, and communication skills; ability to work in fast-paced environment.",
+      "tools": [
+        "Angular",
+        "NodeJS",
+        "TypeScript",
+        "C++",
+        ".NET",
+        "Java",
+        "SQL"
+      ],
+      "company_tagline": "A mutual insurance company owned by policyholders across Iowa and South Dakota, focused on member well-being.",
+      "ats_source": "smartrecruiters",
+      "discoveredAt": "2026-12-17T00:44:33.260Z",
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Intern (Bachelor's) - Mechanical Engineer",
@@ -247,7 +434,7 @@
       "company_tagline": "A leading global specialty materials company advancing science for smarter outcomes.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Development Engineer I - Reliability",
@@ -264,7 +451,7 @@
       "company_tagline": "A solar technology company focused on thin film solar cell performance and manufacturing cost reduction.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Fall 2027 Engineering Co-Op (Crossett, AR)",
@@ -281,7 +468,7 @@
       "company_tagline": "A leading manufacturer of building products, tissue, packaging, paper, cellulose, and related chemicals.",
       "ats_source": "avature",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineer 2",
@@ -311,7 +498,7 @@
       "company_tagline": "An advertising technology company building data pipelines and AI workloads.",
       "ats_source": "ashby",
       "discoveredAt": "2026-12-16T23:45:05.781Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Senior AI (Artificial Intelligence) Solutions Analyst",
@@ -336,7 +523,7 @@
       "company_tagline": "A leading home appliance company in constant pursuit of improving life at home.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-12-16T23:45:05.781Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "PACS Administrator- Onsite",
@@ -355,7 +542,37 @@
       "company_tagline": "A healthcare system operating hospitals and providing medical services.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-16T23:45:05.781Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
+    },
+    {
+      "title": "AI & ML Engineer",
+      "url": "https://hiringcafe.com/applyclick/0/ris3pqipkr3o8cqp",
+      "company": "NeuroHire",
+      "location": "United States",
+      "postedAt": 1797448176339,
+      "salary": "",
+      "workplace": "Remote",
+      "commitment": "Full Time",
+      "yoe": "0+ YOE",
+      "summary": "Master's degree in AI, ML, computer science, data science, or related field; 0-1 year experience; strong Python; knowledge of ML algorithms, statistics, linear algebra; SQL; data preprocessing and model evaluation.",
+      "tools": [
+        "Python",
+        "NumPy",
+        "Pandas",
+        "Scikit-learn",
+        "SQL",
+        "TensorFlow",
+        "PyTorch",
+        "Keras",
+        "Hugging Face Transformers",
+        "Git",
+        "GitHub",
+        "Docker"
+      ],
+      "company_tagline": "A technology company developing AI and machine learning solutions.",
+      "ats_source": "workable",
+      "discoveredAt": "2026-12-17T00:44:33.260Z",
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Production Support Engineer",
@@ -385,7 +602,7 @@
       "company_tagline": "A global IT services and consulting company offering technology solutions and business transformation.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Production Planning & Manufacturing Intern",
@@ -405,7 +622,7 @@
       "company_tagline": "A manufacturing company offering internships in production planning and manufacturing.",
       "ats_source": "paylocity",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Systems Engineer, AI Safety Validation",
@@ -425,7 +642,7 @@
       "company_tagline": "A company powering the future of physical AI with digital infrastructure for intelligent machines.",
       "ats_source": "ashby",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Manufacturing Engineering Intern",
@@ -452,7 +669,7 @@
       "company_tagline": "A manufacturing company providing electrical products and solutions.",
       "ats_source": "adp",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "EHR Systems Administrator",
@@ -482,7 +699,7 @@
       "company_tagline": "A Christ-centered organization providing services to vulnerable children and struggling families.",
       "ats_source": "adp",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "SAP Key User",
@@ -503,7 +720,7 @@
       "company_tagline": "A manufacturer of fans and ventilation systems, providing logistics and SAP process support.",
       "ats_source": "adp",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "(Senior) Forward Deployed AI Engineer - AI Safety, United States - BCG X",
@@ -528,7 +745,7 @@
       "company_tagline": "A global management consulting firm partnering with leaders to tackle challenges and drive transformation.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "IT Technical Engineer (Des Moines, IA)",
@@ -553,7 +770,7 @@
       "company_tagline": "A financial services company offering retirement, investment, and insurance products.",
       "ats_source": "icims2",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Marketing Systems Engineer",
@@ -583,7 +800,7 @@
       "company_tagline": "A company developing technologies for space exploration and building super intelligence to help humanity understand the universe.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-16T22:00:35.878Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Industrial Engineer (Part Time)",
@@ -609,7 +826,7 @@
       "company_tagline": "A manufacturing company focused on operational excellence and continuous improvement.",
       "ats_source": "paycor",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Industrial Engineer – General Assembly",
@@ -635,7 +852,7 @@
       "company_tagline": "A transportation manufacturer specializing in heavy-duty buses, shuttles, and cargo vehicles.",
       "ats_source": "paycor",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Summer 2027 AI Engineering Intern",
@@ -660,7 +877,7 @@
       "company_tagline": "A wireless and technology company that disrupted the industry with 5G and customer service innovation.",
       "ats_source": "paradox",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "OneStream Systems Analyst",
@@ -683,7 +900,7 @@
       "company_tagline": "A technology company providing digital solutions, AI, cloud, cybersecurity, and networking services.",
       "ats_source": "ultipro",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Systems Developer II - San Antonio, TX",
@@ -707,7 +924,7 @@
       "company_tagline": "A grocery retailer with digital systems development operations.",
       "ats_source": "icims2",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Technical Information Specialist",
@@ -758,7 +975,7 @@
       "company_tagline": "A diversified energy company headquartered near Buffalo, NY, serving Western NY, Northwest PA, and Southwest Ohio.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T16:10:01.174Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Developer 3",
@@ -788,7 +1005,7 @@
       "company_tagline": "A technology company providing data, infrastructure, applications, and AI-embedded products and services.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Systems Administrator (24444)",
@@ -818,7 +1035,7 @@
       "company_tagline": "A state agency providing health and human services to Texans.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineer AI/ML – Data Engineering & System Integration – Onsite in Venice, FL",
@@ -844,7 +1061,7 @@
       "company_tagline": "A worldwide leader in the enzyme supplement industry, making great health easier for everyone.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T16:10:01.174Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Test Engineer",
@@ -870,7 +1087,7 @@
       "company_tagline": "A semiconductor company driving innovations in automotive and industrial end-markets.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Technology Product Owner – Talent Acquisition",
@@ -911,7 +1128,7 @@
       "company_tagline": "A healthcare organization providing medical services and patient care.",
       "ats_source": "paradox",
       "discoveredAt": "2026-12-16T17:39:28.227Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Systems Engineer Sr",
@@ -928,7 +1145,7 @@
       "company_tagline": "A medical center providing healthcare services.",
       "ats_source": "paradox",
       "discoveredAt": "2026-12-16T14:23:13.212Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Technology Product Owner – Talent Acquisition",
@@ -952,7 +1169,7 @@
       "company_tagline": "A bank providing financial services and technology solutions.",
       "ats_source": "talentbrew",
       "discoveredAt": "2026-12-17T00:14:11.328Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Assoc Development Engineer - Engine Systems",
@@ -976,7 +1193,7 @@
       "company_tagline": "A leading provider of railroad products, services, and technologies, part of Caterpillar Inc.",
       "ats_source": "brassring",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Engineer",
@@ -997,7 +1214,7 @@
       "company_tagline": "A Florida-based bank investing in people and communities, offering banking and financial services.",
       "ats_source": "talentbrew",
       "discoveredAt": "2026-12-16T21:44:07.914Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI Engineer",
@@ -1022,7 +1239,7 @@
       "company_tagline": "A global hospitality and entertainment company creating show-stopping guest experiences.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T20:58:28.951Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Engineer, Central InfraOps Analytics Team",
@@ -1052,7 +1269,7 @@
       "company_tagline": "A data engineering team enabling data-driven and AI-powered decision making across AWS data center infrastructure operations.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Assoc Development Engineer",
@@ -1072,7 +1289,7 @@
       "company_tagline": "A provider of railroad products, services, and technologies, part of Caterpillar Inc.",
       "ats_source": "brassring",
       "discoveredAt": "2026-12-16T18:20:49.230Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "ML Engineer, Global Operations, AI",
@@ -1097,7 +1314,7 @@
       "company_tagline": "A technology company applying AI and robotics to industrial automation at global scale.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T15:23:37.883Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Machine Learning Engineer, Physics Simulation",
@@ -1117,7 +1334,7 @@
       "company_tagline": "An AI-native engine company for chip design, building physics simulation and verification tools.",
       "ats_source": "ashby",
       "discoveredAt": "2026-12-16T14:22:43.003Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Electrical and Fire Protection Engineer",
@@ -1138,7 +1355,7 @@
       "company_tagline": "A municipal agency responsible for ensuring safe and lawful building use through code enforcement and development.",
       "ats_source": "smartrecruiters",
       "discoveredAt": "2026-12-16T13:52:58.873Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Applied Scientist II, Alexa Sensitive Content Intelligence (ASCI)",
@@ -1159,7 +1376,7 @@
       "company_tagline": "A technology company building AI safety systems for conversational assistants.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T13:09:36.071Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Sr Engineer - NOC",
@@ -1185,7 +1402,7 @@
       "company_tagline": "A technology company that invents, develops, and delivers technologies for entertainment experiences at home and on the go.",
       "ats_source": "jobvite",
       "discoveredAt": "2026-12-16T13:09:36.071Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Legal AI & Automation Analyst",
@@ -1215,7 +1432,7 @@
       "company_tagline": "A global fintech leader providing insurance, reinsurance, payroll, benefits, cybersecurity, and real estate services.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Senior Business Analyst",
@@ -1241,7 +1458,7 @@
       "company_tagline": "A financial services company providing wealth management platforms and technology for independent financial professionals.",
       "ats_source": "dayforce",
       "discoveredAt": "2026-12-16T18:20:49.230Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Salesforce Marketing Cloud Administrator",
@@ -1271,7 +1488,7 @@
       "company_tagline": "A family of brands serving the transportation and logistics industries with factoring, financing, logistics, fuel cards, and trucking technology.",
       "ats_source": "dayforce",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Process Engineering Internship: Hunstville, AL",
@@ -1293,7 +1510,7 @@
       "company_tagline": "An award-winning automotive plastics company that molds, paints, and assembles interior plastic parts.",
       "ats_source": "dayforce",
       "discoveredAt": "2026-12-16T14:53:42.428Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "SME - IBM DB2 for z/OS",
@@ -1312,7 +1529,7 @@
       "company_tagline": "A global IT services and technology company delivering digital, engineering, cloud, and AI solutions.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-16T13:09:36.071Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "SME - Azure DevOps, Terraform",
@@ -1333,7 +1550,7 @@
       "company_tagline": "A global IT services and technology company delivering digital, engineering, cloud, and AI solutions.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-16T13:09:36.071Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI & Data Innovation Intern (Graduate)",
@@ -1361,7 +1578,7 @@
       "company_tagline": "A running footwear and apparel company hosting internships at its Seattle headquarters.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-12-16T13:09:36.071Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineer, Machine Learning",
@@ -1391,7 +1608,7 @@
       "company_tagline": "A technology company building technologies that help people connect, find communities, and grow businesses.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T13:10:51.888Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Mechanical Engineering Intern",
@@ -1412,7 +1629,7 @@
       "company_tagline": "A global technology leader in fire and life safety solutions, protecting people and property worldwide.",
       "ats_source": "dayforce",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "HCS Analytics & Interoperability Developer",
@@ -1435,7 +1652,7 @@
       "company_tagline": "A healthcare system providing shared services and improving community health across North Carolina.",
       "ats_source": "ttcportals",
       "discoveredAt": "2026-12-16T13:09:36.071Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Platform Engineer",
@@ -1461,7 +1678,7 @@
       "company_tagline": "An AI company building a platform to synthesize information from medical records and reduce friction in healthcare.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-16T13:10:51.888Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Production Engineer",
@@ -1491,7 +1708,7 @@
       "company_tagline": "A technology company building apps and services that help people connect, find communities, and grow businesses.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T01:40:39.133Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineer, Product",
@@ -1517,7 +1734,7 @@
       "company_tagline": "A technology company building products that help people connect, find communities, and grow businesses.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T01:40:39.133Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineer, Machine Learning",
@@ -1547,7 +1764,7 @@
       "company_tagline": "A technology company that builds platforms for connection, community, and business growth.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T01:40:05.083Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineer (Product)",
@@ -1577,7 +1794,7 @@
       "company_tagline": "A technology company that builds technologies to help people connect, find communities, and grow businesses.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T01:40:39.133Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI ML Engineer",
@@ -1599,7 +1816,7 @@
       "company_tagline": "A global IT services and consulting company.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T01:40:39.133Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineer, Data and AI",
@@ -1620,7 +1837,7 @@
       "company_tagline": "A platform for self-improving software development, helping enterprise engineering teams automate coding, testing, and deployment.",
       "ats_source": "ashby",
       "discoveredAt": "2026-12-16T13:09:36.071Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Systems Engineer Sr",
@@ -1682,7 +1899,7 @@
       "company_tagline": "A global distributor of semiconductors and electronic components serving over 650,000 customers in 223 countries.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-16T00:40:21.101Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Database Administrator MS Access (User Support & Developer), Emerging Talent Intern (Summer)",
@@ -1704,7 +1921,7 @@
       "company_tagline": "A public transportation authority operating and maintaining the subway infrastructure system.",
       "ats_source": "jobvite",
       "discoveredAt": "2026-12-16T00:55:25.726Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Process Improvement Intern",
@@ -1723,7 +1940,7 @@
       "company_tagline": "A building materials manufacturer offering roofing products.",
       "ats_source": "csodsaba",
       "discoveredAt": "2026-12-16T00:55:25.726Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Wireless Engineer,  Intern",
@@ -1744,7 +1961,113 @@
       "company_tagline": "A mission-critical design enablement partner helping organizations solve complex engineering challenges.",
       "ats_source": "icims2",
       "discoveredAt": "2026-12-16T00:55:25.726Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
+    },
+    {
+      "title": "Business Intelligence Developer - On-Site",
+      "url": "https://hiringcafe.com/applyclick/0/en5i7ipw75dgou8k",
+      "company": "Agrace",
+      "location": "Madison, Wisconsin, United States",
+      "postedAt": 1797379200000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Associate's degree in IT, computer science, math or business (or equivalent experience); advanced analytical skills; proficiency in one or more programming languages; API management tools; data governance; Power BI; data warehouse experience.",
+      "tools": [
+        "Power BI",
+        "Snowflake",
+        "Java",
+        "Python",
+        "RESTful APIs",
+        "EHR"
+      ],
+      "company_tagline": "A nationally recognized nonprofit leader in hospice and palliative care.",
+      "ats_source": "paycom",
+      "discoveredAt": "2026-12-17T00:44:33.260Z",
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
+    },
+    {
+      "title": "IT Platform Admin (Edifecs)",
+      "url": "https://hiringcafe.com/applyclick/0/cx2naz47bht8yv8h",
+      "company": "Excellus BlueCross BlueShield",
+      "location": "Rochester or Albany or Binghamton or Buffalo or San Diego or Dewitt or Waterloo",
+      "postedAt": 1797379200000,
+      "salary": "$60k-$158k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Associate's degree in computer science, IT, MIS, business, analytics or related field, or 3 years related experience; knowledge of operating systems, scripting, databases, cloud platforms, ITIL, and monitoring tools; on-call rotation.",
+      "tools": [
+        "Linux",
+        "Windows",
+        "PowerShell",
+        "Python",
+        "Bash",
+        "SQL",
+        "Oracle",
+        "SQL Server",
+        "AWS Redshift",
+        "Azure",
+        "AWS",
+        "Salesforce"
+      ],
+      "company_tagline": "A health insurance company providing coverage and wellness programs.",
+      "ats_source": "phenompeople",
+      "discoveredAt": "2026-12-17T00:44:33.260Z",
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
+    },
+    {
+      "title": "Humana Technology Internship – Summer 2027",
+      "url": "https://hiringcafe.com/applyclick/0/9xnhv231f7oqs58w",
+      "company": "Humana",
+      "location": "Louisville, Kentucky, United States",
+      "postedAt": 1797379200000,
+      "salary": "$37k-$97k/yr",
+      "workplace": "Onsite",
+      "commitment": "Internship · Part Time",
+      "yoe": "",
+      "summary": "Current full-time undergraduate or graduate student in Computer Science, IT, Engineering, Data Analytics, Cybersecurity or related; expected graduation Dec 2027-Summer 2028; must not require sponsorship; must complete CodeVue technical assessment; available full-time on-site in Louisville, KY for 12 weeks.",
+      "tools": [
+        "C++",
+        "Java",
+        "HTML",
+        "SQL",
+        "C#",
+        "Python",
+        "Agile",
+        "Scrum",
+        "Power BI",
+        "Salesforce",
+        "JavaScript",
+        "CSS"
+      ],
+      "company_tagline": "A leading U.S. healthcare company providing insurance and healthcare services.",
+      "ats_source": "phenompeople",
+      "discoveredAt": "2026-12-17T00:44:33.260Z",
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
+    },
+    {
+      "title": "AI/ML Engineer,   Foundation Models of Medicine",
+      "url": "https://hiringcafe.com/applyclick/0/ocxo46m3h89vh7su",
+      "company": "GSK",
+      "location": "San Francisco or Cambridge",
+      "postedAt": 1797379200000,
+      "salary": "$136k-$227k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "4+ YOE",
+      "summary": "BS+4yrs, MS+2yrs, or PhD+0yrs in computer science, software engineering, physics, applied math, or related field; 1+ year simulation/dynamic systems experience; 2+ years Python programming; must have delivered simulation projects and debugging work.",
+      "tools": [
+        "Python",
+        "C++",
+        "JAX",
+        "PyTorch"
+      ],
+      "company_tagline": "A global biopharma company uniting science, technology and talent to get ahead of disease together.",
+      "ats_source": "phenompeople",
+      "discoveredAt": "2026-12-17T00:44:33.260Z",
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Engineer",
@@ -1770,7 +2093,7 @@
       "company_tagline": "A technology company building enterprise-scale data platforms and delivering business intelligence, analytics, and AI capabilities.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Global Project Engineer",
@@ -1796,7 +2119,7 @@
       "company_tagline": "A world leader in high-speed, high-bandwidth electrical connectors and cable assemblies for the telecom and datacom market.",
       "ats_source": "acquiretm",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Global Project Engineer",
@@ -1842,7 +2165,7 @@
       "company_tagline": "A leading American retailer focused on offering value, inspiration, and an exceptional guest experience.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Process & Chemical Engineer",
@@ -1859,7 +2182,7 @@
       "company_tagline": "A metal finishing company delivering high-performance coating, plating, and surface treatment solutions since 1987.",
       "ats_source": "isolvedhire",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "R&D Engineering Specialist (MWL Sound)",
@@ -1876,7 +2199,7 @@
       "company_tagline": "A global manufacturer of construction and mining equipment, diesel and natural gas engines, industrial gas turbines and diesel-electric locomotives.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Customer Service Engineer- Orlando, Florida",
@@ -1893,7 +2216,7 @@
       "company_tagline": "A global expert in industrial printers and digital printing presses, providing traceability solutions across diverse sectors.",
       "ats_source": "salesforce",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "UI/UX Developer",
@@ -1920,7 +2243,7 @@
       "company_tagline": "A business-led, systems-driven think-and-do tank focused on regional prosperity and enterprise growth.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-17T00:01:15.527Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "(Senior) Forward Deployed AI Engineer - AI Safety, United States - BCG X",
@@ -1969,7 +2292,7 @@
       "company_tagline": "A biopharmaceutical company discovering antibodies and protein medicines, building AI-driven labs.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-12-16T23:59:39.500Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI Engineer",
@@ -1993,7 +2316,7 @@
       "company_tagline": "A global contract research and manufacturing organization helping pharma and biotech companies bring new therapies to life.",
       "ats_source": "isolvedhire",
       "discoveredAt": "2026-12-16T23:44:25.128Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Engineer",
@@ -2019,7 +2342,7 @@
       "company_tagline": "A technology company providing data engineering and IT solutions.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "BI Developer",
@@ -2046,7 +2369,7 @@
       "company_tagline": "A technology company providing analytics and data solutions to support national security missions.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Administrator (Support & Operations) (184363)",
@@ -2067,7 +2390,7 @@
       "company_tagline": "A global IT services and technology company delivering AI, engineering, and cloud solutions.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Food and Nutrition System Administrator",
@@ -2093,7 +2416,7 @@
       "company_tagline": "A large independent not-for-profit hospital in South Florida providing comprehensive healthcare services.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "SAP Analytics Cloud Developer",
@@ -2113,7 +2436,7 @@
       "company_tagline": "A technology consulting and software development company delivering enterprise solutions across the United States.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Pega BPM Developer",
@@ -2132,7 +2455,7 @@
       "company_tagline": "A technology consulting and software development company delivering enterprise solutions across the United States.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Automation & Analytics Specialist",
@@ -2156,7 +2479,7 @@
       "company_tagline": "A fashion retailer offering affordable women's clothing with inclusive sizing.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Brewing Process Engineer",
@@ -2173,7 +2496,7 @@
       "company_tagline": "A leading American brewer and beverage company producing iconic beer and beyond beer brands.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Industrial Engineer",
@@ -2194,7 +2517,7 @@
       "company_tagline": "An automotive company leading the change toward zero crashes, zero emissions, and zero congestion.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Controls Engineer, General Assembly",
@@ -2211,7 +2534,7 @@
       "company_tagline": "An automotive company leading the change toward zero crashes, zero emissions, and zero congestion.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Factory Applications Engineer, New College Graduate, (Teradyne, North Reading, MA)",
@@ -2234,7 +2557,7 @@
       "company_tagline": "A global test and automation specialist powering next-generation technologies through sophisticated solutions.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Experienced Optimizely Developer",
@@ -2264,7 +2587,7 @@
       "company_tagline": "A healthcare digital consultancy helping organizations define, design, and deliver experiences that foster engagement and trust.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Fleet Engineering Intern",
@@ -2286,7 +2609,7 @@
       "company_tagline": "The largest manufacturer, lessor and maintainer of railcars in North America, backed by Berkshire Hathaway.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Mechanical Engineering Intern",
@@ -2307,7 +2630,7 @@
       "company_tagline": "A global leader in smart, healthy and sustainable buildings, reimagining building performance to serve people, places and the planet.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Mechanical Engineering Intern",
@@ -2354,7 +2677,7 @@
       "company_tagline": "A packaging machinery company powering processing and packaging machines behind consumer goods and everyday products.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Technical Information Specialist",
@@ -2371,7 +2694,7 @@
       "company_tagline": "A manufacturer of agricultural, construction, and forestry machinery and technology.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Analyst Tech Prod Mgmt",
@@ -2390,7 +2713,7 @@
       "company_tagline": "A healthcare company developing innovative medicines and medical technologies to prevent, treat, and cure complex diseases.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Technical Information Specialist",
@@ -2430,7 +2753,7 @@
       "company_tagline": "A health system committed to improving lives through quality care and supportive environments.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI Engineer - Hybrid",
@@ -2460,7 +2783,7 @@
       "company_tagline": "A leading international financial services provider helping people make decisions easier and lives better.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Jr Autonomy and Applied AI Software Engineer",
@@ -2490,7 +2813,7 @@
       "company_tagline": "A technology company developing intelligent maritime platforms and applied AI software.",
       "ats_source": "paycom",
       "discoveredAt": "2026-12-16T20:42:08.381Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Jr Autonomy and Applied AI Software Engineer",
@@ -2550,7 +2873,7 @@
       "company_tagline": "A financial services company focused on insurance and wealth management.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T20:35:50.938Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Engineer / SCADA Developer",
@@ -2580,7 +2903,7 @@
       "company_tagline": "A controls and SCADA systems integrator serving municipalities, water and irrigation districts, and private utilities since 1972.",
       "ats_source": "applicantpro",
       "discoveredAt": "2026-12-16T20:35:50.938Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Intern - TSE KEG Engineer",
@@ -2600,7 +2923,7 @@
       "company_tagline": "A world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-12-16T18:20:49.230Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Engineer Assc - Engineer",
@@ -2619,7 +2942,7 @@
       "company_tagline": "An energy company delivering safe, reliable, and innovative energy solutions.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-16T16:10:01.174Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Engineer Assc - Engineer",
@@ -2668,7 +2991,7 @@
       "company_tagline": "A global manufacturer of construction and mining equipment, diesel and natural gas engines, industrial gas turbines, and diesel-electric locomotives.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T14:23:13.212Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Systems Development Engineer",
@@ -2689,7 +3012,7 @@
       "company_tagline": "An international company developing automotive thermal systems and refrigeration technology.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-12-16T13:09:36.071Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineer",
@@ -2719,7 +3042,7 @@
       "company_tagline": "A Disney business creating world-class entertainment and technological experiences.",
       "ats_source": "talentbrew",
       "discoveredAt": "2026-12-16T13:09:36.071Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Development Engineer, AI/ML",
@@ -2738,7 +3061,7 @@
       "company_tagline": "A leading producer and provider of audio storytelling, creating immersive cinematic experiences for listeners.",
       "ats_source": "talentbrew",
       "discoveredAt": "2026-12-16T04:59:32.569Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Process Improvement Intern",
@@ -2832,7 +3155,7 @@
       "company_tagline": "A global social platform for play and user-generated gaming experiences.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-16T01:40:05.083Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Intern, Manufacturing Engineering (TN)",
@@ -3044,7 +3367,7 @@
       "company_tagline": "A grocery delivery and technology company transforming the grocery industry through e-commerce, advertising, and fulfillment.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-16T02:40:30.578Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Lead AI/ML Engineer",
@@ -3086,7 +3409,7 @@
       "company_tagline": "A grocery delivery platform that connects customers with personal shoppers.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-16T02:40:30.578Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Technical Support Engineer - Point of Sale Solutions",
@@ -3130,7 +3453,7 @@
       "company_tagline": "A technology platform helping organizations securely manage, protect, and get value from their information.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-15T22:09:59.326Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI Engineer - Agentic Underwriter",
@@ -3151,7 +3474,7 @@
       "company_tagline": "A technology-led provider of small business insurance building AI-driven underwriting systems.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-15T22:09:59.326Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "ML Engineer, II - Tracking",
@@ -3174,7 +3497,7 @@
       "company_tagline": "A leader in autonomous driving, developing software for automated trucks.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-15T22:09:59.326Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Process Engineer",
@@ -3221,7 +3544,7 @@
       "company_tagline": "A global automotive company focused on freedom of movement and future mobility.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-12-16T00:55:25.726Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Full Stack Data Engineer",
@@ -3251,7 +3574,7 @@
       "company_tagline": "A global automotive company focused on freedom of movement and future mobility.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-16T00:55:25.726Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Construction Technology Specialist - AI Researcher",
@@ -3500,7 +3823,7 @@
       "company_tagline": "The MTA's center of excellence in the management, usage and sharing of transit data.",
       "ats_source": "jobvite",
       "discoveredAt": "2026-12-15T20:39:26.404Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI Engineer Intern",
@@ -3530,7 +3853,7 @@
       "company_tagline": "A provider of procure-to-pay solutions, controls, audit, and analytics software for global clients.",
       "ats_source": "rippling",
       "discoveredAt": "2026-12-16T00:54:53.488Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Cyber Security Architect/Engineer II",
@@ -3589,7 +3912,7 @@
       "company_tagline": "A best-in-class city government offering diverse career opportunities and public services.",
       "ats_source": "smartrecruiters",
       "discoveredAt": "2026-12-16T00:24:40.161Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Textile Engineering Intern",
@@ -3990,7 +4313,7 @@
       "company_tagline": "A theme park and entertainment resort offering immersive experiences.",
       "ats_source": "pageup",
       "discoveredAt": "2026-12-15T20:55:04.447Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "CRM Specialist",
@@ -4031,7 +4354,7 @@
       "company_tagline": "A technology company developing next-generation products and services for billions of users.",
       "ats_source": "google",
       "discoveredAt": "2026-12-15T19:54:21.412Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Open Data Engineer, Emerging Talent Intern (Summer)",
@@ -4051,7 +4374,7 @@
       "company_tagline": "The MTA's center of excellence in the management, usage and sharing of transit data.",
       "ats_source": "ttcportals",
       "discoveredAt": "2026-12-15T20:24:14.445Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Machine Learning Platform Engineer (Internship)",
@@ -4076,7 +4399,7 @@
       "company_tagline": "A Toyota company enabling the transformation into a mobility company through human-centric innovation.",
       "ats_source": "lever",
       "discoveredAt": "2026-12-15T19:54:21.412Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Enrollment CRM Specialist",
@@ -4311,7 +4634,7 @@
       "company_tagline": "A healthcare technology company that streamlines treatment approvals from health insurers.",
       "ats_source": "ashby",
       "discoveredAt": "2026-12-15T20:55:04.447Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Database Administrator",
@@ -4552,7 +4875,7 @@
       "company_tagline": "The largest not-for-profit healthcare system in Texas, promoting well-being for all individuals, families, and communities.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-12-15T22:40:28.524Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Engineer II - Civil Design/Land Development",
@@ -4638,7 +4961,7 @@
       "company_tagline": "A company designing intelligent systems for cats, including the Litter-Robot product line.",
       "ats_source": "paylocity",
       "discoveredAt": "2026-12-15T17:08:05.772Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Reliability Engineer I",
@@ -4683,7 +5006,7 @@
       "company_tagline": "A global aerospace and defense company that keeps people safe and solves complex challenges.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-12-15T15:53:31.260Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Engineer- Intern",
@@ -4709,7 +5032,7 @@
       "company_tagline": "A global aerospace and defense company that keeps people safe and solves complex challenges.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-12-15T15:37:37.322Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Enterprise Business Intelligence and Data Governance Analyst",
@@ -4935,7 +5258,7 @@
       "company_tagline": "A leading producer and provider of audio storytelling, creating immersive audio experiences for millions of global listeners.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-15T22:25:00.108Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude)",
@@ -4965,7 +5288,7 @@
       "company_tagline": "A financial services company focused on technology and data-driven solutions.",
       "ats_source": "talentbrew",
       "discoveredAt": "2026-12-15T22:09:59.326Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Industrial Engineer II",
@@ -5198,7 +5521,7 @@
       "company_tagline": "A community of communities built on shared interests, passion, and trust, hosting open and authentic conversations.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-15T13:24:39.359Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineer",
@@ -5334,7 +5657,7 @@
       "company_tagline": "The world's largest job marketplace, helping people get jobs.",
       "ats_source": "icims2",
       "discoveredAt": "2026-12-16T00:54:53.488Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Machine Learning Engineer I",
@@ -5358,7 +5681,7 @@
       "company_tagline": "The world's largest job marketplace helping people get jobs.",
       "ats_source": "icims2",
       "discoveredAt": "2026-12-16T00:54:53.488Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineer - Machine Learning",
@@ -5387,7 +5710,7 @@
       "company_tagline": "A technology company that builds technologies to help people connect, find communities, and grow businesses.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-15T02:12:47.593Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineer, Machine Learning",
@@ -5417,7 +5740,7 @@
       "company_tagline": "A technology company building technologies that help people connect, find communities, and grow businesses.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-15T02:12:47.593Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Developer I",
@@ -5725,7 +6048,7 @@
       "company_tagline": "A financial services organization empowering members to achieve financial security through competitive products and exceptional service.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T02:55:29.417Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Informatica Developer",
@@ -5941,7 +6264,7 @@
       "company_tagline": "A global professional services firm providing advisory, tax, and assurance services.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-12-16T01:55:16.679Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Process Improvement Intern",
@@ -5990,7 +6313,7 @@
       "company_tagline": "A biotechnology company revolutionizing drug discovery with AI techniques.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-12-16T01:40:05.083Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "ETL Developer",
@@ -6014,7 +6337,7 @@
       "company_tagline": "A financial services company empowering members to achieve financial security through competitive products, exceptional service, and trusted advice.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-12-16T01:10:30.518Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI Engineer, Applied AI",
@@ -6044,7 +6367,7 @@
       "company_tagline": "A global industrial manufacturer providing sustainable solutions that power, transmit and control motion.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T01:10:30.518Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI/ML ASIC Design and Implementation Automation Intern - Summer 2027",
@@ -6066,7 +6389,7 @@
       "company_tagline": "A world leader in secure connectivity solutions for embedded applications, pushing boundaries in automotive, industrial, IoT, mobile, and communication infrastructure markets.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-16T01:10:30.518Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Systems Software Engineer - New College Grad 2026",
@@ -6351,7 +6674,7 @@
       "company_tagline": "A global leader in stored energy solutions for industrial, infrastructure, and defense customers.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-16T00:55:25.726Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Functional Analyst II",
@@ -6588,7 +6911,7 @@
       "company_tagline": "A technology company designing cutting-edge packages and printed circuit boards for strategic platforms.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-12-16T00:10:16.603Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI Engineer, Technology Infrastructure",
@@ -6611,7 +6934,7 @@
       "company_tagline": "A global, diversified alternative investment firm focused on delivering results for investors.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-12-16T00:10:16.603Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Library Web Administrator",
@@ -7112,7 +7435,7 @@
       "company_tagline": "A financial services company offering banking and credit products.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-15T22:25:00.108Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Business Intelligence Architect",
@@ -7198,7 +7521,7 @@
       "company_tagline": "A leader in identity security for the cloud enterprise, providing AI-powered identity security solutions.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T21:39:43.757Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Applied AI Engineer",
@@ -7219,7 +7542,7 @@
       "company_tagline": "A technology protection and support company serving millions of customers.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-12-15T21:25:02.312Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude)",
@@ -7249,7 +7572,7 @@
       "company_tagline": "A leading information-based technology company bringing ingenuity, simplicity, and humanity to banking.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T20:55:04.447Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AML and Sanctions - AI Developer - Senior Associate",
@@ -7300,7 +7623,7 @@
       "company_tagline": "A global financial information services provider delivering credit and risk insights, data, and tools.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-15T20:39:26.404Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Engineer (Hybrid)",
@@ -7328,7 +7651,7 @@
       "company_tagline": "A financial services company focused on building trust and helping clients achieve financial security.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T20:24:45.855Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Applied AI Engineer",
@@ -7348,7 +7671,7 @@
       "company_tagline": "A global tech solutions leader creating products and services for nearly 300 million customers worldwide.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T20:24:14.445Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure",
@@ -7378,7 +7701,7 @@
       "company_tagline": "A member of the Roche group and founder of the biotechnology industry, dedicated to discovering and developing medicines for serious and life-threatening diseases.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T20:24:14.445Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Machine Learning Software Engineer, L4 - GenAI Engineering, AI Strategy and Innovation",
@@ -7408,7 +7731,7 @@
       "company_tagline": "A leading entertainment service offering TV series, films, games, and live programming.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-12-15T18:24:18.883Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Engineer and Analyst Intern (Databricks)",
@@ -7438,7 +7761,7 @@
       "company_tagline": "An international biotechnology company developing innovative antibody therapeutics to transform the lives of people with cancer and other serious diseases.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-12-15T17:39:10.904Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Oracle Analytics Cloud Developer",
@@ -7458,7 +7781,7 @@
       "company_tagline": "A technology consulting and software development company delivering enterprise solutions across the United States.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-12-15T17:23:37.014Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Oracle Fusion Technical Developer",
@@ -7582,7 +7905,7 @@
       "company_tagline": "A global aerospace and defense company that keeps people safe and solves complex challenges.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-15T16:53:40.447Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Engineer-Intern",
@@ -7608,7 +7931,7 @@
       "company_tagline": "A global aerospace and defense company that keeps people safe and solves complex challenges.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-15T16:53:40.447Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Senior Software Engineer",
@@ -7667,7 +7990,7 @@
       "company_tagline": "A long-term care pharmacy company delivering customized medication management solutions.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T15:53:31.260Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Quality Engineer I",
@@ -7813,7 +8136,7 @@
       "company_tagline": "A land-grant research university in Fayetteville, Arkansas, offering education, research, and outreach.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T15:53:31.260Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Petroleum Engineering Technician/ SAM Associate I",
@@ -7863,7 +8186,7 @@
       "company_tagline": "A technology company providing advanced inspection tools, metrology systems, process solutions, and computational analytics for the electronics industry.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T15:53:31.260Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI/ML Software Engineer - Intern",
@@ -7888,7 +8211,7 @@
       "company_tagline": "A technology company providing advanced inspection tools, metrology systems, and process solutions for the electronics industry.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T15:53:31.260Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Technology Operations Analyst- Based in Fairfield, CT",
@@ -8120,7 +8443,7 @@
       "company_tagline": "A technology company providing data engineering and enterprise solutions.",
       "ats_source": "ultipro",
       "discoveredAt": "2026-12-15T13:21:46.426Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI Engineer",
@@ -8142,7 +8465,7 @@
       "company_tagline": "A bioanalytical services company supporting new medicine breakthroughs with best-in-class services.",
       "ats_source": "lever",
       "discoveredAt": "2026-12-15T01:27:32.662Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Senior Database Platform Engineer",
@@ -8311,7 +8634,7 @@
       "company_tagline": "A leading integrated academic health system providing patient care, research, and education.",
       "ats_source": "icims2",
       "discoveredAt": "2026-12-14T23:12:01.824Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Engineer II",
@@ -8341,7 +8664,7 @@
       "company_tagline": "A captive finance subsidiary of General Motors providing auto finance and leasing solutions globally.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-15T01:12:39.608Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Technology, HR Systems Engineering - Intern",
@@ -8669,7 +8992,7 @@
       "company_tagline": "A leader in trust infrastructure for AI and machines, securing digital interactions for enterprises and government agencies.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-14T23:26:58.357Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Machine Learning Engineer, Security Assurance, McLean, VA",
@@ -8689,7 +9012,7 @@
       "company_tagline": "A software company providing AI automation for business processes at large organizations.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-14T22:26:52.249Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Technology, Merchandising - Intern",
@@ -8763,7 +9086,7 @@
       "company_tagline": "A global financial services company providing charge and credit cards, travel, and banking products.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-15T01:13:13.353Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Data Engineer Intern - Cloud Data Platform, ML & AI",
@@ -8788,7 +9111,7 @@
       "company_tagline": "A wholesale bank financing agriculture and rural America for over 100 years.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-14T23:28:35.665Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Machine Learning Performance Engineer",
@@ -8815,7 +9138,7 @@
       "company_tagline": "A technology company delivering breakthroughs in electronic design, simulation, prototyping, test, manufacturing, and optimization.",
       "ats_source": "icims2",
       "discoveredAt": "2026-12-14T22:26:52.249Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Applied Artificial Intelligence and Machine Learning Engineer",
@@ -8835,7 +9158,7 @@
       "company_tagline": "A global financial institution offering innovative financial solutions to consumers, businesses, and institutions.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-14T22:27:22.591Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Continuous Improvement Intern",
@@ -8905,7 +9228,7 @@
       "company_tagline": "A best-in-class city that attracts best-in-class talent, offering boundless opportunities to make an impact.",
       "ats_source": "smartrecruiters",
       "discoveredAt": "2026-12-14T22:27:22.591Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "IT Retail L2 Support Intern",
@@ -9087,7 +9410,7 @@
       "company_tagline": "A San Francisco-based technology company dedicated to protecting and enhancing the electrical grid through active grid response.",
       "ats_source": "lever",
       "discoveredAt": "2026-12-14T22:26:52.249Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Research Engineer, Polaris, DeepMind",
@@ -9201,7 +9524,7 @@
       "company_tagline": "A global coffee company known for its coffee and connection, developing leaders and building enterprise data services.",
       "ats_source": "eightfold",
       "discoveredAt": "2026-12-14T22:27:22.591Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Site Reliability Engineer - Incident Management/Resiliency (Hybrid)",
@@ -9341,7 +9664,7 @@
       "company_tagline": "A world-renowned science and engineering institute addressing fundamental scientific questions.",
       "ats_source": "taleo_rss",
       "discoveredAt": "2026-12-14T22:26:52.249Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Front-End Developer Summer 2027 Internship – Austin or Dallas, TX",
@@ -9449,7 +9772,7 @@
       "company_tagline": "A financial services company providing card, banking, and payment products.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-14T17:49:34.645Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Operations Engineer Sr - E3",
@@ -9564,7 +9887,7 @@
       "company_tagline": "A full-service clinical contract research organization providing Phase I-IV clinical development services.",
       "ats_source": "icims2",
       "discoveredAt": "2026-12-14T17:49:34.645Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Product Engineer, AI",
@@ -9766,7 +10089,7 @@
       "company_tagline": "A financial services company focused on technology and data-driven solutions.",
       "ats_source": "talentbrew",
       "discoveredAt": "2026-12-15T08:50:37.212Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Global Engineering Capital Projects Intern",
@@ -9893,7 +10216,7 @@
       "company_tagline": "A joint venture between Comcast and Charter Communications developing a next-generation streaming platform for the entertainment industry.",
       "ats_source": "talentbrew",
       "discoveredAt": "2026-12-14T23:42:03.752Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Support Engineer IV - AMZ10590876",
@@ -10012,7 +10335,7 @@
       "company_tagline": "A global coffee company known for its coffeehouses and technology-driven operations.",
       "ats_source": "taleo_careersection",
       "discoveredAt": "2026-12-14T23:26:58.357Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Industrial Engineering Tech III",
@@ -10103,7 +10426,7 @@
       "company_tagline": "A state agency responsible for developing, implementing, and coordinating transportation policies and projects for Massachusetts.",
       "ats_source": "taleo_careersection",
       "discoveredAt": "2026-12-14T22:27:22.591Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Forward Deployed AI Engineer",
@@ -10129,7 +10452,7 @@
       "company_tagline": "A company building automated vehicle inspection systems powered by AI and advanced imaging.",
       "ats_source": "sparkhire",
       "discoveredAt": "2026-12-14T12:22:05.234Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "IT Technology Services Specialist (multiple positions available)",
@@ -10211,7 +10534,7 @@
       "company_tagline": "A technology company developing next-generation software and AI solutions.",
       "ats_source": "google",
       "discoveredAt": "2026-12-14T12:21:17.584Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Solutions Support Engineer - BLOX",
@@ -10463,7 +10786,7 @@
       "company_tagline": "A full-service clinical contract research organization providing Phase I-IV clinical development services.",
       "ats_source": "icims2",
       "discoveredAt": "2026-12-14T18:19:44.349Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Environmental Engineering Intern",
@@ -10540,7 +10863,7 @@
       "company_tagline": "A financial services company focused on technology-driven banking and credit products.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-15T22:25:00.108Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Process Engineer (FIV)",
@@ -10589,7 +10912,7 @@
       "company_tagline": "A global media and technology company providing comprehensive ad platforms and data solutions.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T02:45:27.060Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Database Administrator",
@@ -10677,7 +11000,7 @@
       "company_tagline": "A global professional services firm providing assurance, tax, and consulting services.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T02:28:34.095Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Developer",
@@ -10868,7 +11191,7 @@
       "company_tagline": "A non-profit organization promoting emotional well-being through technology-enabled services, community programs, and advocacy.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T02:28:34.095Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineering Intern – Tooling Analytics & Automation",
@@ -10890,7 +11213,7 @@
       "company_tagline": "A company providing advanced inspection tools, metrology systems, and process solutions for electronics manufacturing.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T02:28:34.095Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineering Intern – Tooling Analytics & Automation",
@@ -10912,7 +11235,7 @@
       "company_tagline": "A company providing advanced inspection tools, metrology systems, and process solutions for the electronics industry.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T02:28:34.095Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Global Institute Software Developer",
@@ -11116,7 +11439,7 @@
       "company_tagline": "An employee-owned company that invents, designs, and builds digital products and systems to protect power grids worldwide.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-15T02:28:34.095Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Software Engineer",
@@ -11169,7 +11492,7 @@
       "company_tagline": "A leading international financial services provider helping people make decisions easier and live better.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-12-15T02:27:53.587Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI Engineer / Data Scientist, AI Experienced Associate",
@@ -11188,7 +11511,7 @@
       "company_tagline": "A global professional services firm providing assurance, tax, and consulting services.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-12-15T02:14:45.418Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Coordinating Engineer- Accident Reconstruction (B.S., M.S. Levels) (58763)",
@@ -11227,7 +11550,7 @@
       "company_tagline": "A global professional services firm providing consulting, advisory, and technology solutions.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-12-15T02:12:47.593Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Engineer - Warehouse Operations",
@@ -11363,7 +11686,7 @@
       "company_tagline": "A technology consulting and software development company delivering cloud, AI, data, and enterprise solutions.",
       "ats_source": "jazzhr",
       "discoveredAt": "2026-12-14T22:27:22.591Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Redshift Engineer",
@@ -11959,7 +12282,7 @@
       "company_tagline": "A joint venture between Comcast and Charter Communications developing a next-generation streaming platform for the entertainment industry.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-14T22:26:52.249Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI Engineer",
@@ -11982,7 +12305,7 @@
       "company_tagline": "A leading international financial services provider helping people make decisions easier and lives better.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-14T22:26:52.249Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "AI Engineer",
@@ -12009,7 +12332,7 @@
       "company_tagline": "Tennessee's largest health benefit plan company helping Tennesseans find paths to good health since 1945.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-14T22:26:52.249Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Operations Engineer Sr - E3",
@@ -12193,7 +12516,7 @@
       "company_tagline": "A financial services company providing advice, investment, and protection solutions for over 130 years.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-14T17:34:45.903Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Mechanical Design Engineer - Vacuum Systems (Contract Role)",
@@ -12299,7 +12622,7 @@
       "company_tagline": "North America's largest privately held developer, owner, and operator of power infrastructure.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-14T17:34:16.765Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Associate Automation & AI Engineer",
@@ -12329,7 +12652,7 @@
       "company_tagline": "A food company with a rich heritage of making great food and iconic brands.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-14T17:34:16.765Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Full Stack Development Engineer (Mid/Senior/Staff) - Engineering Analytics & Modeling",
@@ -12404,7 +12727,7 @@
       "company_tagline": "A food company with a rich heritage of making great food and iconic brands.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-12-14T17:18:55.557Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Remote Machine Learning Engineer",
@@ -12433,7 +12756,7 @@
       "company_tagline": "A software company building AI/ML services and pipelines for global clients.",
       "ats_source": "zohorecruit",
       "discoveredAt": "2026-12-14T13:04:50.342Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Product Analyst, As HUB (AI Product)",
@@ -12606,7 +12929,7 @@
       "company_tagline": "North America's largest privately held developer, owner, and operator of power infrastructure.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-14T12:21:17.584Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     },
     {
       "title": "Scientific Solution Architect",
@@ -12674,7 +12997,7 @@
       "company_tagline": "One of the oldest financial institutions offering innovative financial solutions to consumers, businesses, and institutional clients.",
       "ats_source": "oraclecloud",
       "discoveredAt": "2026-12-14T12:22:05.234Z",
-      "lastSeenAt": "2026-12-17T00:29:11.694Z"
+      "lastSeenAt": "2026-12-17T00:44:33.260Z"
     }
   ]
 }
