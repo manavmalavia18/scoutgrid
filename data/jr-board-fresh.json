@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T06:15:03.111Z",
+  "fetchedAt": "2026-12-17T06:31:33.162Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 7,
@@ -10,23 +10,28 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fieldwire",
-      "fetched": 23,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:stepstone",
       "fetched": 65,
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 35,
+      "key": "greenhouse:fashionnova",
+      "fetched": 89,
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 89,
+      "key": "greenhouse:fieldwire",
+      "fetched": 23,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:affirm",
+      "fetched": 218,
+      "kept": 1
+    },
+    {
+      "key": "greenhouse:taketwo",
+      "fetched": 35,
       "kept": 0
     },
     {
@@ -50,11 +55,6 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 218,
-      "kept": 1
-    },
-    {
       "key": "greenhouse:en-us",
       "fetched": 0,
       "kept": 0
@@ -70,12 +70,12 @@
       "kept": 0
     },
     {
-      "key": "ashby:hockeystack",
+      "key": "ashby:evenup",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "ashby:evenup",
+      "key": "ashby:hockeystack",
       "fetched": 0,
       "kept": 0
     },
@@ -85,23 +85,18 @@
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 107,
-      "kept": 2
-    },
-    {
-      "key": "greenhouse:doordashusa",
-      "fetched": 397,
-      "kept": 0
-    },
-    {
       "key": "ashby:plaid",
       "fetched": 133,
       "kept": 0
     },
     {
-      "key": "ashby:clark",
-      "fetched": 10,
+      "key": "ashby:langchain",
+      "fetched": 107,
+      "kept": 2
+    },
+    {
+      "key": "ashby:harmonic",
+      "fetched": 14,
       "kept": 0
     },
     {
@@ -110,9 +105,19 @@
       "kept": 0
     },
     {
-      "key": "ashby:harmonic",
-      "fetched": 14,
+      "key": "ashby:clark",
+      "fetched": 10,
       "kept": 0
+    },
+    {
+      "key": "greenhouse:doordashusa",
+      "fetched": 397,
+      "kept": 0
+    },
+    {
+      "key": "ashby:snowflake",
+      "fetched": 408,
+      "kept": 3
     },
     {
       "key": "ashby:mercor",
@@ -120,23 +125,8 @@
       "kept": 1
     },
     {
-      "key": "ashby:snowflake",
-      "fetched": 405,
-      "kept": 3
-    },
-    {
       "key": "lever:avivesolutions",
       "fetched": 9,
-      "kept": 0
-    },
-    {
-      "key": "lever:zoox",
-      "fetched": 270,
-      "kept": 0
-    },
-    {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 0,
       "kept": 0
     },
     {
@@ -150,12 +140,17 @@
       "kept": 0
     },
     {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
       "fetched": 0,
       "kept": 0
     },
     {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 0,
       "kept": 0
     },
@@ -172,6 +167,11 @@
     {
       "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
       "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "lever:zoox",
+      "fetched": 270,
       "kept": 0
     }
   ],
@@ -207,16 +207,6 @@
       "board": "langchain"
     },
     {
-      "title": "Software Engineer, Frontier Data Products ",
-      "url": "https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728",
-      "company": "Mercor",
-      "location": "San Francisco",
-      "postedAt": "2026-12-16T19:25:24.303Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "mercor"
-    },
-    {
       "title": "Staff Software Engineer",
       "url": "https://jobs.ashbyhq.com/snowflake/598fc9c7-9d2d-4b94-8557-80b3cdfd76d3",
       "company": "Snowflake",
@@ -245,6 +235,16 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
+    },
+    {
+      "title": "Software Engineer, Frontier Data Products ",
+      "url": "https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728",
+      "company": "Mercor",
+      "location": "San Francisco",
+      "postedAt": "2026-12-16T19:25:24.303Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "mercor"
     }
   ],
   "leadSources": [
