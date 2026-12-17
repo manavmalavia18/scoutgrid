@@ -2662,4 +2662,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/jamssoftware/77eb454a-e699-47a8-a758-0c89040be971 | jamssoftware | Software Engineer - Integrations | Armenia · Remote | posted: 2026-12-11
 - [ ] https://jobs.ashbyhq.com/jamssoftware/44e680f9-ae23-4c2a-a9f2-cd886974c193 | jamssoftware | Software Engineer - Integrations | United States · Remote | posted: 2026-12-11
 
+- [ ] https://jobs.ashbyhq.com/playpowerlabs/2d4eb20a-ab12-488e-bbdc-e0e2a49850a5 | playpowerlabs | Backend Software Engineer | Fully Remote - India Only | posted: 2026-12-11
+
 ## Processed
