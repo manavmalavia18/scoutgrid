@@ -3747,4 +3747,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/4c9e87f9-6fa1-4969-90bf-1cab630a0275 | Superhuman | Data Engineer, Finance | Hub - San Francisco · Hub - Seattle · Seattle · United States | posted: 2026-12-17
 - [ ] https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525 | Superhuman | Data Engineer, Business Units - Go | Hub - San Francisco · Hub - Seattle · Seattle · United States | posted: 2026-12-17
 
+- [ ] https://wf.wd1.myworkdayjobs.com/wellsfargojobs/job/NEW-YORK-NY/Data-Engineer---Scientist---Researcher--Spread-Products-AI-ML---Quantitative-Pricing_R-592479 | Wells Fargo | Data Engineer & Scientist / Researcher, Spread Products AI/ML & Quantitative Pricing | NEW YORK, NY | posted: 2026-12-17
+
 ## Processed
