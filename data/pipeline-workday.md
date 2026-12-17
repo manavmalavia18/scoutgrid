@@ -1640,4 +1640,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/US---Tennessee/Software-Engineer-III_JR115727 | varsitybrands | Software Engineer III | US - Tennessee | posted: 2026-12-16
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Chicago-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1007914-1 | capitalone | Full Stack Engineer 4 (Global Payment Network) | 4 Locations | posted: 2026-12-17
+
 ## Processed
