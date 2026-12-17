@@ -3138,3 +3138,5 @@
 - [ ] https://job-boards.greenhouse.io/pingidentity/jobs/8975015002 | pingidentity | Site Reliability Engineer | UK - Remote | posted: 2026-12-13
 
 - [ ] https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565 | gauntlet | Software Engineer (Early Career) | New York City / San Francisco / Los Angeles / Remote | posted: 2026-12-17
+
+- [ ] https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b | palantir | Software Engineer - Connectivity Platform and Product | New York, NY | posted: 2026-12-17
