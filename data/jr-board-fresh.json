@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-17T19:05:05.560Z",
+  "fetchedAt": "2026-12-17T19:27:26.710Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 7,
+  "jobCount": 11,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -20,14 +20,14 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 65,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:fashionnova",
       "fetched": 87,
       "kept": 0
+    },
+    {
+      "key": "greenhouse:affirm",
+      "fetched": 215,
+      "kept": 1
     },
     {
       "key": "greenhouse:podium81",
@@ -35,18 +35,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 34,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:affirm",
-      "fetched": 217,
-      "kept": 1
-    },
-    {
-      "key": "greenhouse:careers",
-      "fetched": 0,
+      "key": "greenhouse:stepstone",
+      "fetched": 65,
       "kept": 0
     },
     {
@@ -55,7 +45,22 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:applovin",
+      "fetched": 34,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:careers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:en-us",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:knack-direct-applicants",
       "fetched": 0,
       "kept": 0
     },
@@ -65,28 +70,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:knack-direct-applicants",
+      "key": "ashby:evenup",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 405,
-      "kept": 0
-    },
-    {
-      "key": "ashby:evenup",
+      "key": "ashby:hockeystack",
       "fetched": 0,
       "kept": 0
     },
     {
       "key": "ashby:reducto",
       "fetched": 40,
-      "kept": 0
-    },
-    {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
       "kept": 0
     },
     {
@@ -105,11 +100,6 @@
       "kept": 0
     },
     {
-      "key": "ashby:mercor",
-      "fetched": 93,
-      "kept": 1
-    },
-    {
       "key": "ashby:harmonic",
       "fetched": 14,
       "kept": 0
@@ -120,29 +110,14 @@
       "kept": 0
     },
     {
-      "key": "ashby:snowflake",
-      "fetched": 407,
-      "kept": 2
-    },
-    {
-      "key": "lever:zoox",
-      "fetched": 273,
+      "key": "ashby:mercor",
+      "fetched": 93,
       "kept": 1
     },
     {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 0,
-      "kept": 0
+      "key": "ashby:snowflake",
+      "fetched": 407,
+      "kept": 2
     },
     {
       "key": "lever:avivesolutions",
@@ -150,9 +125,29 @@
       "kept": 0
     },
     {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 0,
+      "key": "greenhouse:doordashusa",
+      "fetched": 405,
       "kept": 0
+    },
+    {
+      "key": "lever:zoox",
+      "fetched": 273,
+      "kept": 1
+    },
+    {
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 80,
+      "kept": 0
+    },
+    {
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 40,
+      "kept": 1
     },
     {
       "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
@@ -160,18 +155,23 @@
       "kept": 0
     },
     {
-      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
+      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
       "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 80,
+      "kept": 3
+    },
+    {
+      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
+      "fetched": 40,
       "kept": 0
     },
     {
       "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
-      "fetched": 0,
+      "fetched": 40,
       "kept": 0
     }
   ],
@@ -245,6 +245,50 @@
       "salary": "",
       "ats": "Lever",
       "board": "zoox"
+    },
+    {
+      "title": "Senior Systems Software Engineer (C++)",
+      "url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Senior-Systems-Software-Engineer--C---_2637703-1",
+      "company": "KLA",
+      "location": "Ann Arbor, MI",
+      "postedAt": "2026-12-17T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "search",
+      "postedAtSource": "workday-detail"
+    },
+    {
+      "title": "CDAIO Agentic AI Engineer - Assistant Vice President",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/global/job/Quincy-Massachusetts/CDAIO-Agentic-AI-Engineer---Assistant-Vice-President_R-795371",
+      "company": "State Street",
+      "location": "Quincy, Massachusetts",
+      "postedAt": "2026-12-17T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "global",
+      "postedAtSource": "workday-detail"
+    },
+    {
+      "title": "Agentic AI Engineer, Vice President",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/global/job/Quincy-Massachusetts/Agentic-AI-Engineer--Vice-President_R-799081-1",
+      "company": "State Street",
+      "location": "3 Locations",
+      "postedAt": "2026-12-17T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "global",
+      "postedAtSource": "workday-detail"
+    },
+    {
+      "title": "Cryptographic Platform Engineer, Vice President",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/global/job/Quincy-Massachusetts/Cryptographic-Key-Management-Operations-Engineer_R-795011-1",
+      "company": "State Street",
+      "location": "8 Locations",
+      "postedAt": "2026-12-17T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "global",
+      "postedAtSource": "workday-detail"
     }
   ],
   "leadSources": [
