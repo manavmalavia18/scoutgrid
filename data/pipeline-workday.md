@@ -1636,4 +1636,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://consertus.wd501.myworkdayjobs.com/consertuscareers/job/CO-Remote/Mid-Level-Integration-Software-Developer_JR1790 | consertus | Mid-Level Integration/Software Developer | 3 Locations | posted: 2026-12-16
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/San-Francisco--CA/Full-Stack-Engineer-4_R1007050-1 | capitalone | Full Stack Engineer 4 | San Francisco, CA | posted: 2026-12-16
 
+- [ ] https://cree.wd108.myworkdayjobs.com/ext/job/Marcy-New-York/Engineering-Technician-Supervisor--Front-End-Nights-_26-1204-1 | cree | Engineering Technician Supervisor (Front End Nights) | Marcy, New York | posted: 2026-12-17
+
 ## Processed
