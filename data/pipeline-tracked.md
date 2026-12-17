@@ -3749,4 +3749,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://wf.wd1.myworkdayjobs.com/wellsfargojobs/job/NEW-YORK-NY/Data-Engineer---Scientist---Researcher--Spread-Products-AI-ML---Quantitative-Pricing_R-592479 | Wells Fargo | Data Engineer & Scientist / Researcher, Spread Products AI/ML & Quantitative Pricing | NEW YORK, NY | posted: 2026-12-17
 
+- [ ] https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-IL-Lisle-Warrenville-Road/R-D-Software-Development-Engineer-in-Test--SDET-_R028250 | Broadcom | R&D Software Development Engineer in Test (SDET) | USA-IL Lisle Warrenville Road | posted: 2026-12-16
+- [ ] https://spgi.wd5.myworkdayjobs.com/kensho_careers/job/New-York-NY/Software-Engineer-II_332945-1 | S&P Global Inc. | Software Engineer II | 2 Locations | posted: 2026-12-17
+- [ ] https://csiweb.wd1.myworkdayjobs.com/csi_careers/job/Remote-USA/AI-Engineer-II_R-100714 | CSI | AI Engineer II | Remote, USA | posted: 2026-12-16
+
 ## Processed
