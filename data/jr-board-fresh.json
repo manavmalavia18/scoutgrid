@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-17T01:17:05.548Z",
+  "fetchedAt": "2026-12-17T01:42:14.062Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 6,
+  "jobCount": 5,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -15,18 +15,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 65,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:taketwo",
       "fetched": 36,
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 73,
+      "key": "greenhouse:stepstone",
+      "fetched": 65,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:fashionnova",
+      "fetched": 89,
       "kept": 0
     },
     {
@@ -35,9 +35,9 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 218,
-      "kept": 1
+      "key": "greenhouse:podium81",
+      "fetched": 73,
+      "kept": 0
     },
     {
       "key": "greenhouse:careers",
@@ -50,13 +50,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:en-us",
-      "fetched": 0,
-      "kept": 0
+      "key": "greenhouse:affirm",
+      "fetched": 218,
+      "kept": 1
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 89,
+      "key": "greenhouse:en-us",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -90,13 +90,18 @@
       "kept": 1
     },
     {
+      "key": "ashby:plaid",
+      "fetched": 133,
+      "kept": 0
+    },
+    {
       "key": "ashby:clark",
       "fetched": 10,
       "kept": 0
     },
     {
-      "key": "ashby:plaid",
-      "fetched": 133,
+      "key": "greenhouse:doordashusa",
+      "fetched": 396,
       "kept": 0
     },
     {
@@ -105,14 +110,14 @@
       "kept": 0
     },
     {
-      "key": "ashby:baseten",
-      "fetched": 110,
-      "kept": 0
-    },
-    {
       "key": "ashby:mercor",
       "fetched": 94,
       "kept": 1
+    },
+    {
+      "key": "ashby:baseten",
+      "fetched": 110,
+      "kept": 0
     },
     {
       "key": "ashby:snowflake",
@@ -120,13 +125,13 @@
       "kept": 2
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 396,
+      "key": "lever:avivesolutions",
+      "fetched": 9,
       "kept": 0
     },
     {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
-      "fetched": 20,
+      "key": "lever:zoox",
+      "fetched": 269,
       "kept": 0
     },
     {
@@ -145,7 +150,17 @@
       "kept": 0
     },
     {
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
       "fetched": 0,
       "kept": 0
     },
@@ -155,24 +170,9 @@
       "kept": 0
     },
     {
-      "key": "lever:zoox",
-      "fetched": 269,
-      "kept": 0
-    },
-    {
-      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
       "fetched": 0,
       "kept": 0
-    },
-    {
-      "key": "lever:avivesolutions",
-      "fetched": 9,
-      "kept": 0
-    },
-    {
-      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
-      "fetched": 60,
-      "kept": 1
     }
   ],
   "jobs": [
@@ -225,17 +225,6 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
-    },
-    {
-      "title": "Senior Software Engineer, AI Enablement - .NET, Angular",
-      "url": "https://mtb.wd5.myworkdayjobs.com/mtb/job/Buffalo-NY/Senior-Software-Engineer--AI-Enablement---NET--Angular_R92109",
-      "company": "M&T Bank",
-      "location": "Buffalo, NY",
-      "postedAt": "2026-12-16T12:00:00.000Z",
-      "salary": "",
-      "ats": "Workday",
-      "board": "mtb",
-      "postedAtSource": "workday-detail"
     }
   ],
   "leadSources": [
