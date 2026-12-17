@@ -3820,4 +3820,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/twitch/jobs/8986120002 | Twitch Interactive | Software Engineer I, Creator Monetization | San Francisco, CA | posted: 2026-12-17
 - [ ] https://job-boards.greenhouse.io/gusto/jobs/8193619 | Gusto | Client Platform Engineer | Denver, CO - Hybrid | posted: 2026-12-17
 
+- [ ] https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5059525101 | StubHub | Analytics Engineer I - FinTech | New York, New York, United States | posted: 2026-12-17
+- [ ] https://jobs.ashbyhq.com/vClusterLabs/3e372ebf-b7d7-4bec-bf9c-3e77f049bbb0 | vCluster Labs | People Engineer (AI Engineer for HR) | United States · Remote | posted: 2026-12-17
+
 ## Processed
