@@ -3782,4 +3782,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/clear/jobs/8486476 | Clear | Data Engineer I | New York, NY, United States | posted: 2026-12-17
 - [ ] https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be | Rivet Industries | AI Platform Engineer | Los Angeles, CA · Washington, DC · Washington · United States · Bellevue, WA · Bellevue · San Jose, CA · San Jose | posted: 2026-12-17
 
+- [ ] https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/1026954 | First Solar | Software Engineer- MES II USA | OH, United States | posted: 2026-12-17
+- [ ] https://job-boards.greenhouse.io/arrivelogistics/jobs/4558512009 | Arrive Logistics | Platform Engineer | Chicago | posted: 2026-12-17
+
 ## Processed
