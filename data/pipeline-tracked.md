@@ -3805,4 +3805,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/New-York-City/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458 | Roche | Machine Learning Scientist, Frontier Research, AI for Drug Discovery | New York City | posted: 2026-12-17
 
+- [ ] https://omnissa.wd501.myworkdayjobs.com/omnissa_external_career_site/job/Mountain-View-California-Office/AI-Application-Software-Engineer--Keystone-_R-102662 | Omnissa | AI Application Software Engineer (Keystone) | 2 Locations | posted: 2026-12-17
+- [ ] https://job-boards.greenhouse.io/woolpert/jobs/4541376009 | Woolpert | Business Intelligence Developer | Remote - United States | posted: 2026-12-17
+- [ ] https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-REMOTE/OSCQ-Data-Science-and-Analytics-Engineer_01895066 | RTX | OSCQ Data Science and Analytics Engineer | US-TX-REMOTE | posted: 2026-12-17
+- [ ] https://jobs.ashbyhq.com/PAR%20Technology/5019267a-84cf-4cea-9878-1057ec2b3a71 | PAR Technology | Software Engineer | Remote United States · Champaign, IL · United States | posted: 2026-12-17
+
 ## Processed
