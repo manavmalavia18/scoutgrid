@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T05:50:35.574Z",
+  "fetchedAt": "2026-12-17T06:15:03.111Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 7,
@@ -25,8 +25,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:quantifind",
-      "fetched": 13,
+      "key": "greenhouse:fashionnova",
+      "fetched": 89,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:podium81",
+      "fetched": 73,
       "kept": 0
     },
     {
@@ -35,14 +40,19 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 89,
+      "key": "greenhouse:quantifind",
+      "fetched": 13,
       "kept": 0
     },
     {
       "key": "greenhouse:careers",
       "fetched": 0,
       "kept": 0
+    },
+    {
+      "key": "greenhouse:affirm",
+      "fetched": 218,
+      "kept": 1
     },
     {
       "key": "greenhouse:en-us",
@@ -60,8 +70,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 73,
+      "key": "ashby:hockeystack",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -75,29 +85,19 @@
       "kept": 0
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
+      "key": "ashby:langchain",
+      "fetched": 107,
+      "kept": 2
+    },
+    {
+      "key": "greenhouse:doordashusa",
+      "fetched": 397,
       "kept": 0
     },
     {
       "key": "ashby:plaid",
       "fetched": 133,
       "kept": 0
-    },
-    {
-      "key": "ashby:harmonic",
-      "fetched": 14,
-      "kept": 0
-    },
-    {
-      "key": "ashby:langchain",
-      "fetched": 107,
-      "kept": 2
-    },
-    {
-      "key": "greenhouse:affirm",
-      "fetched": 218,
-      "kept": 1
     },
     {
       "key": "ashby:clark",
@@ -107,6 +107,11 @@
     {
       "key": "ashby:baseten",
       "fetched": 110,
+      "kept": 0
+    },
+    {
+      "key": "ashby:harmonic",
+      "fetched": 14,
       "kept": 0
     },
     {
@@ -120,8 +125,8 @@
       "kept": 3
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 397,
+      "key": "lever:avivesolutions",
+      "fetched": 9,
       "kept": 0
     },
     {
@@ -130,8 +135,8 @@
       "kept": 0
     },
     {
-      "key": "lever:avivesolutions",
-      "fetched": 9,
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -140,7 +145,7 @@
       "kept": 0
     },
     {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
       "fetched": 0,
       "kept": 0
     },
@@ -155,16 +160,6 @@
       "kept": 0
     },
     {
-      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
       "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
       "fetched": 0,
       "kept": 0
@@ -173,9 +168,24 @@
       "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
       "fetched": 0,
       "kept": 0
+    },
+    {
+      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "fetched": 0,
+      "kept": 0
     }
   ],
   "jobs": [
+    {
+      "title": "Staff Software Engineer, Backend (AI Enablement)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
+      "company": "Affirm",
+      "location": "Remote US",
+      "postedAt": "2026-12-15T23:08:38.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "affirm"
+    },
     {
       "title": "Senior Frontend Engineer, Enterprise Readiness & Identity ",
       "url": "https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208",
@@ -195,16 +205,6 @@
       "salary": "",
       "ats": "Ashby",
       "board": "langchain"
-    },
-    {
-      "title": "Staff Software Engineer, Backend (AI Enablement)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
-      "company": "Affirm",
-      "location": "Remote US",
-      "postedAt": "2026-12-15T23:08:38.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "affirm"
     },
     {
       "title": "Software Engineer, Frontier Data Products ",
