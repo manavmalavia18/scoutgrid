@@ -3816,4 +3816,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/bugcrowd/jobs/8210245?gh_jid=8210245 | Bugcrowd | Software Engineer III | Remote - India | posted: 2026-12-17
 - [ ] https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Scientist--AI-ML-for-Biologics-Design_R0057224-1 | Gilead Sciences | Scientist, AI/ML for Biologics Design | United States - California - Foster City | posted: 2026-12-17
 
+- [ ] https://mckesson.wd3.myworkdayjobs.com/external_careers/job/USA-VA-Richmond/Software-Engineer---Finance-Systems_JR0158752 | McKesson Corporation | Software Engineer - Finance Systems | 2 Locations | posted: 2026-12-17
+- [ ] https://job-boards.greenhouse.io/twitch/jobs/8986120002 | Twitch Interactive | Software Engineer I, Creator Monetization | San Francisco, CA | posted: 2026-12-17
+- [ ] https://job-boards.greenhouse.io/gusto/jobs/8193619 | Gusto | Client Platform Engineer | Denver, CO - Hybrid | posted: 2026-12-17
+
 ## Processed
