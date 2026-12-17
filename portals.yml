@@ -36453,6 +36453,16 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Atticus"
+    careers_url: https://jobs.ashbyhq.com/atticus
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 22 live jobs confirmed)
+  - name: "Bandwidth Inc."
+    careers_url: https://job-boards.greenhouse.io/bandwidth
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 40 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
