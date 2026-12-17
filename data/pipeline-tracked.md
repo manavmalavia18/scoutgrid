@@ -3757,4 +3757,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://interpublic.wd5.myworkdayjobs.com/OMC/job/New-York-New-York-United-States-of-America/Analyst--Weber-Analytics_R18780 | Interpublic Group | Analyst, Weber Analytics | New York, New York, United States of America | posted: 2026-12-17
 
+- [ ] https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/Remote--US/EverPro---Software-Engineering-Operations-Specialist--Remote--US-_R-106782 | EverCommerce | EverPro - Software Engineering Operations Specialist (Remote, US) | Remote- US | posted: 2026-12-17
+
 ## Processed
