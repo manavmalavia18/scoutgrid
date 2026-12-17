@@ -3775,4 +3775,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Virginia-Sterling/Simulation-Software-Engineer--Hardware-in-the-Loop----Level-3-or-4_R10264539 | Northrop Grumman | Simulation Software Engineer (Hardware-in-the-Loop) – Level 3 or 4 | United States-Virginia-Sterling | posted: 2026-12-17
 - [ ] https://republic.wd5.myworkdayjobs.com/republic/job/Birmingham-AL-USA/Front-End-Loader-Driver---CDL--B-_R-190001 | Republic Services | Front End Loader Driver - CDL (B) Sign On Bonus | Birmingham, AL, USA | posted: 2026-12-17
 
+- [ ] https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-REMOTE/Supply-Chain-Data-Analyst_01895061 | RTX | Supply Chain Data Analyst | US-TX-REMOTE | posted: 2026-12-17
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5329850007?gh_jid=5329850007 | Anduril Industries | Production Software Engineer, DevOps | Waltham, Massachusetts, United States | posted: 2026-12-17
+- [ ] https://job-boards.greenhouse.io/rvohealth/jobs/4765429005 | RVO Health | Data Analyst | Remote- US | posted: 2026-12-17
+
 ## Processed
