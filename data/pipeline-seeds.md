@@ -2664,4 +2664,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/playpowerlabs/2d4eb20a-ab12-488e-bbdc-e0e2a49850a5 | playpowerlabs | Backend Software Engineer | Fully Remote - India Only | posted: 2026-12-11
 
+- [ ] https://jobs.ashbyhq.com/hellohera/b4ec72cb-8bfe-4748-9648-2cc4ae9f8b6f | hellohera | Software Engineer, Foundations | New York, New York | posted: 2026-12-17
+- [ ] https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b | palantir | Software Engineer - Connectivity Platform and Product | New York, NY | posted: 2026-12-17
+- [ ] https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565 | gauntlet | Software Engineer (Early Career) | New York City / San Francisco / Los Angeles / Remote | posted: 2026-12-17
+
 ## Processed
