@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T08:27:14.220Z",
+  "fetchedAt": "2026-12-17T08:52:17.309Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 7,
@@ -15,8 +15,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 65,
+      "key": "greenhouse:fashionnova",
+      "fetched": 89,
       "kept": 0
     },
     {
@@ -25,13 +25,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 89,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:podium81",
-      "fetched": 73,
+      "key": "greenhouse:stepstone",
+      "fetched": 65,
       "kept": 0
     },
     {
@@ -50,13 +45,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:en-us",
-      "fetched": 0,
+      "key": "greenhouse:podium81",
+      "fetched": 73,
       "kept": 0
     },
     {
-      "key": "greenhouse:baselayer",
-      "fetched": 16,
+      "key": "greenhouse:en-us",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -65,13 +60,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 218,
-      "kept": 1
-    },
-    {
-      "key": "greenhouse:doordashusa",
-      "fetched": 397,
+      "key": "greenhouse:baselayer",
+      "fetched": 16,
       "kept": 0
     },
     {
@@ -85,11 +75,6 @@
       "kept": 0
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "ashby:langchain",
       "fetched": 107,
       "kept": 2
@@ -100,13 +85,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:mercor",
-      "fetched": 94,
-      "kept": 1
-    },
-    {
-      "key": "ashby:clark",
-      "fetched": 10,
+      "key": "ashby:hockeystack",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -115,8 +95,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:baseten",
-      "fetched": 110,
+      "key": "ashby:clark",
+      "fetched": 10,
       "kept": 0
     },
     {
@@ -125,13 +105,33 @@
       "kept": 3
     },
     {
+      "key": "ashby:mercor",
+      "fetched": 94,
+      "kept": 1
+    },
+    {
+      "key": "ashby:baseten",
+      "fetched": 110,
+      "kept": 0
+    },
+    {
       "key": "lever:avivesolutions",
       "fetched": 9,
       "kept": 0
     },
     {
+      "key": "greenhouse:affirm",
+      "fetched": 218,
+      "kept": 1
+    },
+    {
       "key": "lever:zoox",
       "fetched": 270,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:doordashusa",
+      "fetched": 398,
       "kept": 0
     },
     {
@@ -145,17 +145,17 @@
       "kept": 0
     },
     {
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
       "key": "workday:kla.wd1.myworkdayjobs.com/search",
       "fetched": 0,
       "kept": 0
     },
     {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 0,
       "kept": 0
     },
@@ -177,16 +177,6 @@
   ],
   "jobs": [
     {
-      "title": "Staff Software Engineer, Backend (AI Enablement)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
-      "company": "Affirm",
-      "location": "Remote US",
-      "postedAt": "2026-12-15T23:08:38.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "affirm"
-    },
-    {
       "title": "Senior Frontend Engineer, Enterprise Readiness & Identity ",
       "url": "https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208",
       "company": "LangChain",
@@ -205,16 +195,6 @@
       "salary": "",
       "ats": "Ashby",
       "board": "langchain"
-    },
-    {
-      "title": "Software Engineer, Frontier Data Products ",
-      "url": "https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728",
-      "company": "Mercor",
-      "location": "San Francisco",
-      "postedAt": "2026-12-16T19:25:24.303Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "mercor"
     },
     {
       "title": "Staff Software Engineer",
@@ -245,6 +225,26 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
+    },
+    {
+      "title": "Software Engineer, Frontier Data Products ",
+      "url": "https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728",
+      "company": "Mercor",
+      "location": "San Francisco",
+      "postedAt": "2026-12-16T19:25:24.303Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "mercor"
+    },
+    {
+      "title": "Staff Software Engineer, Backend (AI Enablement)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
+      "company": "Affirm",
+      "location": "Remote US",
+      "postedAt": "2026-12-15T23:08:38.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "affirm"
     }
   ],
   "leadSources": [
