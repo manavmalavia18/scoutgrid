@@ -3764,4 +3764,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8 | Mistral Ai | Site Reliability Engineer, Fleet Health & Delivery | Paris · New York · United States · Montreal · Canada · Austin · USA · Toronto · Remote | posted: 2026-12-17
 - [ ] https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565 | Gauntlet | Software Engineer (Early Career) | New York City / San Francisco / Los Angeles / Remote | posted: 2026-12-17
 
+- [ ] https://travelers.wd5.myworkdayjobs.com/external/job/GA---Atlanta/Data-Engineer-II---Technical-Lead--AWS--Databricks-_R-54099 | Travelers | Data Engineer II (AWS, Databricks) | 2 Locations | posted: 2026-12-17
+- [ ] https://travelers.wd5.myworkdayjobs.com/external/job/GA---Atlanta/Software-Engineer--Workday-Integration-Engineer-_R-53563-1 | Travelers | Software Engineer (Workday Integration Engineer) | 2 Locations | posted: 2026-12-17
+- [ ] https://waystar.wd1.myworkdayjobs.com/waystar/job/Atlanta-GA/Data-Analyst_R3440 | Waystar | Data Analyst | Atlanta, GA | posted: 2026-12-17
+
 ## Processed
