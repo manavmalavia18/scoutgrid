@@ -3740,4 +3740,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/gibsondunn/jobs/4556176009 | Gibson, Dunn & Crutcher | ServiceNow Platform Engineer | Washington, D.C. | posted: 2026-12-17
 - [ ] https://jobs.ashbyhq.com/norm/aa2c5279-8461-4a75-9916-f1a189e4c6be | Norm Ai | Applied AI Engineer | New York City | posted: 2026-12-17
 
+- [ ] https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Austin-Texas-United-States/Camera-System-Software-Engineer_3163189 | HP Inc. | Camera System Software Engineer | Austin, Texas, United States | posted: 2026-12-17
+
 ## Processed
