@@ -3742,4 +3742,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Austin-Texas-United-States/Camera-System-Software-Engineer_3163189 | HP Inc. | Camera System Software Engineer | Austin, Texas, United States | posted: 2026-12-17
 
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Utah-Roy/Sentinel-Software-Engineer---20421_R10264005-1 | Northrop Grumman | Sentinel Software Engineer - 20421 | United States-Utah-Roy | posted: 2026-12-17
+
 ## Processed
