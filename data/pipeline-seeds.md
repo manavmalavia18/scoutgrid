@@ -2668,4 +2668,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b | palantir | Software Engineer - Connectivity Platform and Product | New York, NY | posted: 2026-12-17
 - [ ] https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565 | gauntlet | Software Engineer (Early Career) | New York City / San Francisco / Los Angeles / Remote | posted: 2026-12-17
 
+- [ ] https://jobs.ashbyhq.com/moderntreasury/3fdb44fa-8285-4080-b840-bc645f8fef05 | moderntreasury | Software Engineer - Infrastructure | San Francisco · New York · USA | posted: 2026-12-17
+- [ ] https://jobs.ashbyhq.com/runetech/ec8d2198-52b2-4186-ba31-6323e9fd3b76 | runetech | Backend Software Engineer - Simulations | Rosslyn, VA · Seattle, WA · Seattle · United States | posted: 2026-12-17
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5329850007?gh_jid=5329850007 | andurilindustries | Production Software Engineer, DevOps | Waltham, Massachusetts, United States | posted: 2026-12-17
+- [ ] https://jobs.ashbyhq.com/ambrook/5c7cebf8-4d25-43a3-a258-c50811fd23e1 | ambrook | Software Engineer, Security | New York · Denver · United States · Remote · San Francisco | posted: 2026-12-16
+
 ## Processed
