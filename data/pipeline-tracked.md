@@ -3768,4 +3768,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://travelers.wd5.myworkdayjobs.com/external/job/GA---Atlanta/Software-Engineer--Workday-Integration-Engineer-_R-53563-1 | Travelers | Software Engineer (Workday Integration Engineer) | 2 Locations | posted: 2026-12-17
 - [ ] https://waystar.wd1.myworkdayjobs.com/waystar/job/Atlanta-GA/Data-Analyst_R3440 | Waystar | Data Analyst | Atlanta, GA | posted: 2026-12-17
 
+- [ ] https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b | Palantir Technologies | Software Engineer - Connectivity Platform and Product | New York, NY | posted: 2026-12-17
+- [ ] https://job-boards.greenhouse.io/starburst/jobs/5513586008 | Starburst | Software Engineer | Boston, MA | posted: 2026-12-17
+
 ## Processed
