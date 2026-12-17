@@ -3162,3 +3162,6 @@
 - [ ] https://jobs.ashbyhq.com/HighlightTA/996fee40-dc67-4abe-91cd-42743ea1d610 | highlightta | Software Engineer, DevOps | Canada · Remote | posted: 2026-12-17
 
 - [ ] https://jobs.ashbyhq.com/workwhilejobs/ddfcba4d-4ddf-4102-a18e-45e9cdaaa963 | workwhilejobs | Software Engineer, Backend (Worker Experience & Fintech) | Toronto · New York · New York City · United States · San Francisco | posted: 2026-12-17
+
+- [ ] https://job-boards.greenhouse.io/alarmcom/jobs/8965468002 | alarmcom | Software Engineer II | Needham, Massachusetts | posted: 2026-12-17
+- [ ] https://job-boards.greenhouse.io/alarmcom/jobs/8980964002 | alarmcom | Software Engineer | Needham, Massachusetts | posted: 2026-12-17
