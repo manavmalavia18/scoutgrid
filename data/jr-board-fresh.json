@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-17T00:01:54.599Z",
+  "fetchedAt": "2026-12-17T00:24:16.139Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 5,
+  "jobCount": 8,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -15,8 +15,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 36,
+      "key": "greenhouse:fieldwire",
+      "fetched": 23,
       "kept": 0
     },
     {
@@ -25,24 +25,19 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fieldwire",
-      "fetched": 23,
+      "key": "greenhouse:podium81",
+      "fetched": 73,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:taketwo",
+      "fetched": 36,
       "kept": 0
     },
     {
       "key": "greenhouse:applovin",
       "fetched": 35,
       "kept": 0
-    },
-    {
-      "key": "greenhouse:podium81",
-      "fetched": 73,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:affirm",
-      "fetched": 218,
-      "kept": 1
     },
     {
       "key": "greenhouse:careers",
@@ -70,17 +65,7 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 397,
-      "kept": 0
-    },
-    {
       "key": "ashby:evenup",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "ashby:hockeystack",
       "fetched": 0,
       "kept": 0
     },
@@ -90,11 +75,6 @@
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 106,
-      "kept": 1
-    },
-    {
       "key": "ashby:plaid",
       "fetched": 133,
       "kept": 0
@@ -102,6 +82,21 @@
     {
       "key": "ashby:harmonic",
       "fetched": 14,
+      "kept": 0
+    },
+    {
+      "key": "ashby:langchain",
+      "fetched": 106,
+      "kept": 1
+    },
+    {
+      "key": "ashby:hockeystack",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "ashby:baseten",
+      "fetched": 110,
       "kept": 0
     },
     {
@@ -115,13 +110,18 @@
       "kept": 1
     },
     {
+      "key": "greenhouse:affirm",
+      "fetched": 218,
+      "kept": 1
+    },
+    {
       "key": "ashby:snowflake",
       "fetched": 407,
       "kept": 2
     },
     {
-      "key": "ashby:baseten",
-      "fetched": 110,
+      "key": "lever:zoox",
+      "fetched": 267,
       "kept": 0
     },
     {
@@ -130,32 +130,22 @@
       "kept": 0
     },
     {
-      "key": "lever:zoox",
-      "fetched": 267,
+      "key": "greenhouse:doordashusa",
+      "fetched": 397,
+      "kept": 0
+    },
+    {
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "fetched": 20,
       "kept": 0
     },
     {
       "key": "workday:kla.wd1.myworkdayjobs.com/search",
       "fetched": 40,
-      "kept": 0
-    },
-    {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
-      "fetched": 80,
-      "kept": 0
-    },
-    {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 0,
-      "kept": 0
+      "kept": 1
     },
     {
       "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
-      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
       "fetched": 0,
       "kept": 0
     },
@@ -165,27 +155,27 @@
       "kept": 0
     },
     {
-      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
+      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
       "fetched": 0,
       "kept": 0
     },
     {
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
+      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
+      "fetched": 60,
+      "kept": 2
+    },
+    {
       "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 40,
+      "fetched": 20,
       "kept": 0
     }
   ],
   "jobs": [
-    {
-      "title": "Staff Software Engineer, Backend (AI Enablement)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
-      "company": "Affirm",
-      "location": "Remote US",
-      "postedAt": "2026-12-15T23:08:38.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "affirm"
-    },
     {
       "title": "Senior Backend Engineer, Enterprise Readiness & Identity",
       "url": "https://jobs.ashbyhq.com/langchain/6f32998b-111c-447b-b593-2b64c7de245d",
@@ -207,6 +197,16 @@
       "board": "mercor"
     },
     {
+      "title": "Staff Software Engineer, Backend (AI Enablement)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
+      "company": "Affirm",
+      "location": "Remote US",
+      "postedAt": "2026-12-15T23:08:38.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "affirm"
+    },
+    {
       "title": "Software Engineering Manager - Storage",
       "url": "https://jobs.ashbyhq.com/snowflake/ec3a2950-4e2d-4bc5-a4cf-361e44cfc333",
       "company": "Snowflake",
@@ -225,6 +225,39 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
+    },
+    {
+      "title": "Full Stack Software Engineer",
+      "url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649",
+      "company": "KLA",
+      "location": "Ann Arbor, MI",
+      "postedAt": "2026-12-15T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "search",
+      "postedAtSource": "workday-detail"
+    },
+    {
+      "title": "Senior Software Engineer, AI Enablement - .NET, Angular",
+      "url": "https://mtb.wd5.myworkdayjobs.com/mtb/job/Buffalo-NY/Senior-Software-Engineer--AI-Enablement---NET--Angular_R92109",
+      "company": "M&T Bank",
+      "location": "Buffalo, NY",
+      "postedAt": "2026-12-16T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "mtb",
+      "postedAtSource": "workday-detail"
+    },
+    {
+      "title": "Sr. Software Engineer - .Net Full Stack",
+      "url": "https://mtb.wd5.myworkdayjobs.com/mtb/job/Wilmington-DE/Sr-Software-Engineer---Net-Full-Stack_R89766",
+      "company": "M&T Bank",
+      "location": "Wilmington, DE",
+      "postedAt": "2026-12-15T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "mtb",
+      "postedAtSource": "workday-detail"
     }
   ],
   "leadSources": [
