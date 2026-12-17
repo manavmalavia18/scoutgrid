@@ -3803,4 +3803,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/spacex/jobs/8980338002?gh_jid=8980338002 | SpaceX | Software Engineer (Starshield SI) | Washington, DC | posted: 2026-12-17
 - [ ] https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/DB2-Database-Administrator_J287707 | Highmark Health | DB2 Database Administrator | 51 Locations | posted: 2026-12-17
 
+- [ ] https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/New-York-City/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458 | Roche | Machine Learning Scientist, Frontier Research, AI for Drug Discovery | New York City | posted: 2026-12-17
+
 ## Processed
