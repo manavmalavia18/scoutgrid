@@ -3122,3 +3122,15 @@
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5328927007?gh_jid=5328927007 | andurilindustries | Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-16
 
 - [ ] https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198 | multiplylabs | Software Engineer, Planning | San Francisco | posted: 2026-12-16
+
+- [ ] https://careers.roblox.com/jobs/8431246?gh_jid=8431246 | roblox | Software Engineer, Subscriptions | San Mateo, CA, United States | posted: 2026-12-16
+- [ ] https://job-boards.greenhouse.io/reddit/jobs/8263445 | reddit | Backend Engineer III, User Safety | Remote - United States | posted: 2026-12-16
+- [ ] https://careers.roblox.com/jobs/8435831?gh_jid=8435831 | roblox | \[2027\] Engine Software Engineer, Early Career | San Mateo, CA, United States | posted: 2026-12-15
+- [ ] https://careers.roblox.com/jobs/8430269?gh_jid=8430269 | roblox | \[2027\] Frontend Software Engineer, Early Career | San Mateo, CA, United States | posted: 2026-12-15
+- [ ] https://careers.roblox.com/jobs/8431693?gh_jid=8431693 | roblox | \[2027\] Security Software Engineer, Early Career | San Mateo, CA, United States | posted: 2026-12-15
+- [ ] https://careers.roblox.com/jobs/8486186?gh_jid=8486186 | roblox | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA, United States | posted: 2026-12-15
+- [ ] https://job-boards.eu.greenhouse.io/plos/jobs/5079753101 | plos | Software Engineer- 18 month FTC | US-Remote | posted: 2026-12-15
+- [ ] https://job-boards.greenhouse.io/reddit/jobs/8486997 | reddit | Machine Learning Platform Engineer | Remote - United States | posted: 2026-12-15
+- [ ] https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890 | robinhood | Software Engineer II, Backend | Menlo Park, CA; New York, NY | posted: 2026-12-15
+- [ ] https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126 | robinhood | Software Engineer | New York, NY | posted: 2026-12-14
+- [ ] https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099 | robinhood | Software Engineer | New York, NY | posted: 2026-12-14
