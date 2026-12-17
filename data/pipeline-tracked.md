@@ -3734,4 +3734,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Application-Developer--Mid_R0255446 | Booz Allen Hamilton | Application Developer, Mid | Washington, DC | posted: 2026-12-16
 - [ ] https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198 | Multiply Labs | Software Engineer, Planning | San Francisco | posted: 2026-12-16
 
+- [ ] https://jj.wd5.myworkdayjobs.com/displacedemployees/job/Jacksonville-Florida-United-States-of-America/Data-Analyst--CX-Insights_R-112054 | Johnson & Johnson | Data Analyst, CX Insights | Jacksonville, Florida, United States of America | posted: 2026-12-17
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Remote/AI-Software-Engineer_R10263913 | Northrop Grumman | AI Software Engineer | United States-Remote | posted: 2026-12-17
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670 | Northrop Grumman | Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT) | United States-California-Manhattan Beach | posted: 2026-12-17
+- [ ] https://job-boards.greenhouse.io/gibsondunn/jobs/4556176009 | Gibson, Dunn & Crutcher | ServiceNow Platform Engineer | Washington, D.C. | posted: 2026-12-17
+- [ ] https://jobs.ashbyhq.com/norm/aa2c5279-8461-4a75-9916-f1a189e4c6be | Norm Ai | Applied AI Engineer | New York City | posted: 2026-12-17
+
 ## Processed
