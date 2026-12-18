@@ -3893,4 +3893,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/twitch/jobs/8993679002 | Twitch Interactive | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | posted: 2026-12-18
 - [ ] https://job-boards.greenhouse.io/climatecabinet/jobs/5331546007 | Climate Cabinet | Data Engineer | Remote · Climate Cabinet | posted: 2026-12-18
 
+- [ ] https://caci.wd1.myworkdayjobs.com/external/job/Washington-DC-US/Full-Stack-Developer_336383 | CACI | Full Stack Developer | Washington, DC, US | posted: 2026-12-18
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/354519 | Oracle | Platform Software Engineer | United States | posted: 2026-12-17
+
 ## Processed
