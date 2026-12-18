@@ -1642,4 +1642,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/Chicago-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1007914-1 | capitalone | Full Stack Engineer 4 (Global Payment Network) | 4 Locations | posted: 2026-12-17
 
+- [ ] https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1220070 | hpe | Software Engineer 2 | Sunnyvale, California, United States of America | posted: 2026-12-17
+
 ## Processed
