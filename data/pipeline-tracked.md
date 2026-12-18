@@ -3899,4 +3899,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/quindar/6710dedf-ddd0-4568-8e02-ca6739a48feb | Quindar | Data Engineer | Denver, CO · Seattle, WA · Seattle · United States · Washington, DC · Washington | posted: 2026-12-18
 - [ ] https://www.jumptrading.com/hr/job?gh_jid=8499282 | Jump Trading | Software Engineer / UI Platform | Chicago | posted: 2026-12-17
 
+- [ ] https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a | Lambda | Software Engineer – Identity & Access Management | Bellevue Office · San Jose Office (First St) · San Jose · United States · San Francisco Office (Fremont St) · San Francisco | posted: 2026-12-18
+- [ ] https://remitly.wd5.myworkdayjobs.com/remitly_careers/job/Seattle-Washington-United-States/Software-Development-Engineer-II--New-Markets_R_107142 | Remitly | Software Development Engineer II, New Markets | Seattle, Washington United States | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005 | Benchling | Software Engineer, Data Platform | San Francisco, CA | posted: 2026-12-18
+- [ ] https://waystar.wd1.myworkdayjobs.com/waystar/job/Atlanta-GA/Specialist-Database-Administrator_R3466-1 | Waystar | Specialist Database Administrator | 3 Locations | posted: 2026-12-18
+
 ## Processed
