@@ -3862,4 +3862,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Data-Engineer_261015618 | Citi | Data Engineer | Irving Texas United States | posted: 2026-12-17
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Colorado-Boulder/R10251455-Software-Engineer-Level-2-or-3--AHT-_R10251461 | Northrop Grumman | Software Engineer Level 2 or 3 (AHT) | United States-Colorado-Boulder | posted: 2026-12-18
 
+- [ ] https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/Grand-Rapids-MI-United-States/Software-Engineer---Warehouse-Control-Systems--WCS-_JR-0099298 | KION Group | Software Engineer - Warehouse Control Systems (WCS) | 4 Locations | posted: 2026-12-17
+- [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Quantum-Software-Developer--Mid_R0255616 | Booz Allen Hamilton | Quantum Software Developer, Mid | Washington, DC | posted: 2026-12-18
+- [ ] https://starfish.wd501.myworkdayjobs.com/careers/job/Colorado---Remote/Full-Stack-Developer_R2313 | Torch Technologies | Full Stack Developer | Colorado - Remote | posted: 2026-12-18
+
 ## Processed
