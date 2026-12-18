@@ -1651,4 +1651,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://creditacceptance.wd5.myworkdayjobs.com/credit_acceptance/job/California---San-Jose---Hybrid/Software-Engineer-II--Data_R13795-1 | creditacceptance | Software Engineer II, Data | 3 Locations | posted: 2026-12-17
 - [ ] https://creditacceptance.wd5.myworkdayjobs.com/credit_acceptance/job/Michigan---Southfield-Office---Hybrid/Software-Engineer-II--Data-and-MLOps_R14360 | creditacceptance | Software Engineer II, Data and MLOps | Michigan - Southfield Office - Hybrid | posted: 2026-12-17
 
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Robotics-Software-Engineer---Systems-Integration--Secondary-Driving-System_JR-202625189-1 | generalmotors | Robotics Software Engineer - Systems Integration, Secondary Driving System | 3 Locations | posted: 2026-12-18
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Machine-Learning-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001617-1 | capitalone | Machine Learning Engineer 4 - Intelligent Foundations and Experiences (IFX) | New York, NY | posted: 2026-12-18
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Machine-Learning-Engineer-5---Finance-Tech_R1008048-2 | capitalone | Machine Learning Engineer 5 - Finance Tech | 4 Locations | posted: 2026-12-18
+
 ## Processed
