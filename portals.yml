@@ -37438,6 +37438,26 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Edwin"
+    careers_url: https://jobs.ashbyhq.com/edwin
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 2 live jobs confirmed)
+  - name: "Innodata Inc."
+    careers_url: https://jobs.lever.co/innodata
+    provider: lever
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 3 live jobs confirmed)
+  - name: "Jump Trading"
+    careers_url: https://job-boards.greenhouse.io/jumptrading
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 57 live jobs confirmed)
+  - name: "Pippin Title"
+    careers_url: https://job-boards.greenhouse.io/pippintitle
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 4 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
