@@ -3176,3 +3176,5 @@
 
 - [ ] https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91 | cohere | Software Engineer, Product Infrastructure — Performance and Scalability | Canada · Toronto · Remote | posted: 2026-12-18
 - [ ] https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c | cohere | Software Engineer, Product Infrastructure — Reliability & Observability | Toronto · Canada · Remote | posted: 2026-12-18
+
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5446014008 | anthropic | Associate Applied AI, Rotational Program | San Francisco, CA | posted: 2026-12-18
