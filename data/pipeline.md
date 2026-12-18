@@ -3182,3 +3182,5 @@
 - [ ] https://jobs.ashbyhq.com/mednet/7dfb6143-182a-49f0-b232-46bf1ded0da1 | mednet | Full Stack Engineer | New York City, NY, USA | posted: 2026-12-18
 
 - [ ] https://jobs.ashbyhq.com/verdance/fe5376dd-caf4-45a3-b1f6-1a5b29bc46a6 | verdance | Fullstack Software Engineer, Data Focused (Congress) | Washington, DC metro area | posted: 2026-12-18
+
+- [ ] https://jobs.ashbyhq.com/ditto/b0dcef02-36a6-434f-aaf3-0f8f689554db | ditto | Software Engineer, Networking | Remote (Atlanta, Washington DC, San Francisco, | posted: 2026-12-18
