@@ -1646,4 +1646,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://starfish.wd501.myworkdayjobs.com/careers/job/Colorado---Remote/Full-Stack-Developer_R2313 | starfish | Full Stack Developer | Colorado - Remote | posted: 2026-12-18
 
+- [ ] https://fiserv.wd5.myworkdayjobs.com/ext/job/Berkeley-Heights-New-Jersey/Software-Development-Engineering---Advisor-II_R-10408860 | fiserv | Software Development Engineering - Advisor II | Berkeley Heights, New Jersey | posted: 2026-12-18
+
 ## Processed
