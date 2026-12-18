@@ -3169,3 +3169,5 @@
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007 | andurilindustries | Mission Software Engineer, Robotics | Costa Mesa, California, United States | posted: 2026-12-17
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5326065007?gh_jid=5326065007 | andurilindustries | Mission Software Engineer, Missiles | Costa Mesa, California, United States | posted: 2026-12-17
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5326074007?gh_jid=5326074007 | andurilindustries | Mission Software Engineer, C++ | Costa Mesa, California, United States | posted: 2026-12-17
+
+- [ ] https://jobs.ashbyhq.com/triumph-arcade/e31c8de8-aecc-49a6-b4e2-3e28b5e5c0b2 | triumph-arcade | Software Engineer (Operations Technology & Automation) | San Francisco HQ | posted: 2026-12-18
