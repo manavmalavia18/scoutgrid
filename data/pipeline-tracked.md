@@ -3882,4 +3882,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/Remote--US/EverHealth---Software-Engineer--Remote--US-_R-106799 | EverCommerce | EverHealth - Software Engineer (Remote, US) | Remote- US | posted: 2026-12-18
 - [ ] https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/Remote--US/EverHealth---Data-Engineer--Remote--US-_R-106798 | EverCommerce | EverHealth - Data Engineer (Remote, US) | Remote- US | posted: 2026-12-18
 
+- [ ] https://job-boards.greenhouse.io/twilio/jobs/8494651 | Twilio | Software Engineer (L2) Supernetwork | Remote - Estonia | posted: 2026-12-18
+- [ ] https://job-boards.greenhouse.io/redcellpartners/jobs/5331450007 | Red Cell Partners | Software Engineer - Full Stack | Remote · RCP HQ (McLean, VA) | posted: 2026-12-18
+- [ ] https://job-boards.greenhouse.io/andesite/jobs/5331449007 | Andesite AI | Software Engineer - Full Stack | Remote (USA) | posted: 2026-12-18
+- [ ] https://ameresco.wd5.myworkdayjobs.com/ameresco/job/United-States---Massachusetts---Framingham/Data-Engineer_R4186 | Ameresco | Data Engineer | 2 Locations | posted: 2026-12-18
+
 ## Processed
