@@ -3826,4 +3826,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Java-Software-Engineer--Risk-Technology_261011562 | Citi | Java Software Engineer, Risk Technology | Irving Texas United States | posted: 2026-12-17
 - [ ] https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Spring-Texas-United-States/Data-Engineer_3172251 | HP Inc. | Data Engineer | 2 Locations | posted: 2026-12-17
 
+- [ ] https://job-boards.greenhouse.io/clockworksystems/jobs/6299524004 | Clockworksystems | DevOps Engineer | On Site, Palo Alto, California | posted: 2026-12-18
+- [ ] https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1220070 | Hewlett Packard Enterprise | Software Engineer 2 | Sunnyvale, California, United States of America | posted: 2026-12-18
+- [ ] https://job-boards.greenhouse.io/gradial/jobs/4559412009 | Gradial | Software Engineer, AI Agents | Seattle, WA | posted: 2026-12-17
+- [ ] https://jobs.smartrecruiters.com/AbbVie/3743990017525706 | AbbVie | Software Engineer, Manufacturing Business Technology Solutions | Tempe, AZ, United States | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/Arcfront/7a013c4f-b95a-4b71-b114-55fe5cd3dac8 | Evaratus | Software Engineer | San Francisco | posted: 2026-12-18
+
 ## Processed
