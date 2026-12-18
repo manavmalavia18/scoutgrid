@@ -3832,4 +3832,21 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.smartrecruiters.com/AbbVie/3743990017525706 | AbbVie | Software Engineer, Manufacturing Business Technology Solutions | Tempe, AZ, United States | posted: 2026-12-18
 - [ ] https://jobs.ashbyhq.com/Arcfront/7a013c4f-b95a-4b71-b114-55fe5cd3dac8 | Evaratus | Software Engineer | San Francisco | posted: 2026-12-18
 
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8973357002 | Gitlab | Intermediate Backend Engineer (Python), AI Platform: Evaluations | Remote, Canada; Remote, United States | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91 | Cohere | Software Engineer, Product Infrastructure — Performance and Scalability | Canada · Toronto · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8 | Cohere | Software Engineer, Product Infrastructure — Cloud Platform | Canada · Ottawa · Toronto · Montreal · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c | Cohere | Software Engineer, Product Infrastructure — Reliability & Observability | Toronto · Canada · Remote | posted: 2026-12-18
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017529664 | City of New York | Back-End Programmer/Developer | New York City, NY, United States | posted: 2026-12-18
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017529926 | City of New York | Front-End Programmer/Developer | New York City, NY, United States | posted: 2026-12-18
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017529627 | City of New York | Sustainability Data Analyst | New York, NY, United States | posted: 2026-12-18
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017529906 | City of New York | Business Intelligence Analyst | Queens, NY, United States | posted: 2026-12-18
+- [ ] https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Atlanta-GA/Software-Engineer-1-2026-0034153-Associate-Software-Engineer--Back-end-Distributed-systems-_2026-0038960 | U.S. Bank | Software Engineer 1 2026-0034153 Associate Software Engineer (Back-end Distributed systems) | Atlanta, GA | posted: 2026-12-18
+- [ ] https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/XMLNAME-100198---Software-Engineer-I-TR6_JREQ206320 | Thomson Reuters | 100198 - Software Engineer I TR6 | United States of America Eagan Minnesota | posted: 2026-12-18
+- [ ] https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/New-York-NY/Product-Analyst--Fixed-Income-Pricing_333208-1 | S&P Global Inc. | Product Analyst, Fixed Income Pricing | New York, NY | posted: 2026-12-18
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Redondo-Beach/Software-Developer--Command---Control----Level-3-or-4--AHT-_R10264894 | Northrop Grumman | Software Developer (Command & Control) - Level 3 or 4 (AHT) | 2 Locations | posted: 2026-12-17
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Redondo-Beach/Software-Engineer---External-Interfaces-and-Integration--Level-3-or-4--AHT_R10264879 | Northrop Grumman | Software Engineer – External Interfaces and Integration (Level 3 or 4) AHT | 2 Locations | posted: 2026-12-17
+- [ ] https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/79600330-b831-4874-b2ae-dcb3ded59bef | Superhuman | Software Engineer, Back-End (Open Application) | Remote - Ukraine · Hub - Kyiv · Kyiv · Ukraine | posted: 2026-12-18
+- [ ] https://job-boards.greenhouse.io/canonical/jobs/8456286 | Canonical | Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu | Home based - Worldwide | posted: 2026-12-18
+- [ ] https://job-boards.eu.greenhouse.io/ewor/jobs/5083978101 | EWOR | Applied AI Co-Founder / CTO (100 % remote) (m/f/d) | Zagreb, Croatia | posted: 2026-12-18
+
 ## Processed
