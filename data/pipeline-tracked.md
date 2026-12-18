@@ -3868,4 +3868,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://integritymarketing.wd1.myworkdayjobs.com/integrity/job/Orange-CA/Data-Analyst_JR5177 | Integrity Marketing Group | Data Analyst (Remote) | Orange, CA | posted: 2026-12-17
 
+- [ ] https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Robotics-Software-Engineer---Systems-Integration--Secondary-Driving-System_JR-202625189-1 | General Motors | Robotics Software Engineer - Systems Integration, Secondary Driving System | 3 Locations | posted: 2026-12-18
+- [ ] https://jci.wd5.myworkdayjobs.com/jci/job/Milwaukee-Wisconsin-United-States-of-America/Data-Engineer_WD30286853 | Johnson Controls | Data Engineer | Milwaukee-Wisconsin-United States of America | posted: 2026-12-18
+- [ ] https://healthcare.wd1.myworkdayjobs.com/search/job/Remote---New-York/Advanced-Software-Engineer_R01135880 | Solventum | Advanced Software Engineer | Remote - New York | posted: 2026-12-18
+- [ ] https://magna.wd3.myworkdayjobs.com/magna/job/Troy-Michigan-US/Software-Engineer--Industrial-IOT_R00251490-1 | Magna International | Software Engineer, Industrial IOT | 2 Locations | posted: 2026-12-18
+
 ## Processed
