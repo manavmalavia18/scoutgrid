@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T00:50:09.603Z",
+  "fetchedAt": "2026-12-18T01:11:35.963Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 5,
@@ -25,13 +25,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 34,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:podium81",
-      "fetched": 74,
+      "key": "greenhouse:fashionnova",
+      "fetched": 87,
       "kept": 0
     },
     {
@@ -40,8 +35,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 87,
+      "key": "greenhouse:affirm",
+      "fetched": 215,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:applovin",
+      "fetched": 34,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:podium81",
+      "fetched": 74,
       "kept": 0
     },
     {
@@ -55,23 +60,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:knack-direct-applicants",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:baselayer",
       "fetched": 16,
       "kept": 0
     },
     {
-      "key": "ashby:evenup",
+      "key": "greenhouse:knack-direct-applicants",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 404,
+      "key": "ashby:evenup",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -85,8 +85,23 @@
       "kept": 0
     },
     {
+      "key": "ashby:plaid",
+      "fetched": 133,
+      "kept": 0
+    },
+    {
+      "key": "ashby:langchain",
+      "fetched": 102,
+      "kept": 2
+    },
+    {
       "key": "ashby:clark",
       "fetched": 10,
+      "kept": 0
+    },
+    {
+      "key": "ashby:baseten",
+      "fetched": 111,
       "kept": 0
     },
     {
@@ -100,39 +115,24 @@
       "kept": 1
     },
     {
-      "key": "ashby:baseten",
-      "fetched": 111,
+      "key": "ashby:snowflake",
+      "fetched": 405,
+      "kept": 1
+    },
+    {
+      "key": "greenhouse:doordashusa",
+      "fetched": 403,
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 215,
-      "kept": 0
-    },
-    {
-      "key": "ashby:langchain",
-      "fetched": 102,
-      "kept": 2
-    },
-    {
-      "key": "ashby:plaid",
-      "fetched": 133,
+      "key": "lever:avivesolutions",
+      "fetched": 9,
       "kept": 0
     },
     {
       "key": "lever:zoox",
       "fetched": 273,
       "kept": 1
-    },
-    {
-      "key": "ashby:snowflake",
-      "fetched": 405,
-      "kept": 1
-    },
-    {
-      "key": "lever:avivesolutions",
-      "fetched": 9,
-      "kept": 0
     },
     {
       "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
@@ -150,12 +150,12 @@
       "kept": 0
     },
     {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 0,
       "kept": 0
     },
@@ -177,16 +177,6 @@
   ],
   "jobs": [
     {
-      "title": "Software Engineer, Frontier Data Products ",
-      "url": "https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728",
-      "company": "Mercor",
-      "location": "San Francisco",
-      "postedAt": "2026-12-16T19:25:24.303Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "mercor"
-    },
-    {
       "title": "Senior Frontend Engineer, Enterprise Readiness & Identity ",
       "url": "https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208",
       "company": "LangChain",
@@ -207,14 +197,14 @@
       "board": "langchain"
     },
     {
-      "title": "Senior/Staff Embedded Software Engineer",
-      "url": "https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4",
-      "company": "Zoox",
-      "location": "Foster City, CA",
-      "postedAt": "2026-12-17T18:21:45.253Z",
+      "title": "Software Engineer, Frontier Data Products ",
+      "url": "https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728",
+      "company": "Mercor",
+      "location": "San Francisco",
+      "postedAt": "2026-12-16T19:25:24.303Z",
       "salary": "",
-      "ats": "Lever",
-      "board": "zoox"
+      "ats": "Ashby",
+      "board": "mercor"
     },
     {
       "title": "Staff Software Engineer",
@@ -225,6 +215,16 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
+    },
+    {
+      "title": "Senior/Staff Embedded Software Engineer",
+      "url": "https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4",
+      "company": "Zoox",
+      "location": "Foster City, CA",
+      "postedAt": "2026-12-17T18:21:45.253Z",
+      "salary": "",
+      "ats": "Lever",
+      "board": "zoox"
     }
   ],
   "leadSources": [
