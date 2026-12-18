@@ -2683,4 +2683,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/alarmcom/jobs/8980964002 | alarmcom | Software Engineer | Needham, Massachusetts | posted: 2026-12-17
 - [ ] https://jobs.ashbyhq.com/workwhilejobs/ddfcba4d-4ddf-4102-a18e-45e9cdaaa963 | workwhilejobs | Software Engineer, Backend (Worker Experience & Fintech) | Toronto · New York · New York City · United States · San Francisco | posted: 2026-12-17
 
+- [ ] https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91 | cohere | Software Engineer, Product Infrastructure — Performance and Scalability | Canada · Toronto · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c | cohere | Software Engineer, Product Infrastructure — Reliability & Observability | Toronto · Canada · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8 | cohere | Software Engineer, Product Infrastructure — Cloud Platform | Canada · Ottawa · Toronto · Montreal · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/triumph-arcade/e31c8de8-aecc-49a6-b4e2-3e28b5e5c0b2 | triumph-arcade | Software Engineer (Operations Technology & Automation) | San Francisco HQ | posted: 2026-12-18
+
 ## Processed
