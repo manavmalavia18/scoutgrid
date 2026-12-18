@@ -3852,4 +3852,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://firstam.wd1.myworkdayjobs.com/firstamericancareers/job/USA-California-Santa-Ana/Chief-Financial-Officer--Data---Analytics--Hybrid-_R059925 | First American Financial | Chief Financial Officer, Data & Analytics (Hybrid) | USA, California, Santa Ana | posted: 2026-12-17
 - [ ] https://nba.wd108.myworkdayjobs.com/nbacareers/job/New-York-USA/Team-Solutions-Engineer--Team-Strategy---Analytics_JR001239 | National Basketball Association | Team Solutions Engineer, Team Strategy & Analytics | New York, USA | posted: 2026-12-18
 
+- [ ] https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452 | Cloudflare | Software Engineer, Application Security | Hybrid · Austin, TX · Lisbon, Portugal · London, United Kingdom · New York, NY | posted: 2026-12-18
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/75461 | Ford Motor Company | Cybersecurity AI Engineer | Allen Park, MI, United States | posted: 2026-12-18
+
 ## Processed
