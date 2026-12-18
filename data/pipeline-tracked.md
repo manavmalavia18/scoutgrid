@@ -3876,4 +3876,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://labcorp.wd1.myworkdayjobs.com/external/job/Remote_United-States/Database-Administrator_2642647 | Labcorp | Database Administrator | Remote_United States | posted: 2026-12-18
 - [ ] https://epiqsystems.wd503.myworkdayjobs.com/epiq_careers/job/USA-Chicago-IL-311-S-Wacker-Dr-Suite-350/Data-Engineer_R0035506 | Epiq | Data Engineer | USA-Chicago-IL-311 S Wacker Dr, Suite 350 | posted: 2026-12-18
 
+- [ ] https://jobs.ashbyhq.com/ditto/b0dcef02-36a6-434f-aaf3-0f8f689554db | Ditto | Software Engineer, Networking | Remote (Atlanta, Washington DC, San Francisco, | posted: 2026-12-18
+
 ## Processed
