@@ -3855,4 +3855,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452 | Cloudflare | Software Engineer, Application Security | Hybrid · Austin, TX · Lisbon, Portugal · London, United Kingdom · New York, NY | posted: 2026-12-18
 - [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/75461 | Ford Motor Company | Cybersecurity AI Engineer | Allen Park, MI, United States | posted: 2026-12-18
 
+- [ ] https://truist.wd1.myworkdayjobs.com/careers/job/Atlanta-GA/Java-JEE-Software-Engineer_R0122991 | Truist | Java/JEE Software Engineer | 3 Locations | posted: 2026-12-18
+- [ ] https://inspirebrands.wd5.myworkdayjobs.com/InspireCareers/job/Atlanta-Support-Center/Analyst--Brand-Analytics--Arby-s_JR42419 | Inspire Brands | Analyst, Brand Analytics- Arby's | Atlanta Support Center | posted: 2026-12-18
+- [ ] https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/Remote/Machine-Learning-Engineer_R4050887-1 | GE HealthCare | Machine Learning Engineer | Remote | posted: 2026-12-18
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Low-Latency-Rust-Software-Engineer_261016849-1 | Citi | Low Latency Rust Software Engineer | New York New York United States | posted: 2026-12-18
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Data-Engineer_261015618 | Citi | Data Engineer | Irving Texas United States | posted: 2026-12-17
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Colorado-Boulder/R10251455-Software-Engineer-Level-2-or-3--AHT-_R10251461 | Northrop Grumman | Software Engineer Level 2 or 3 (AHT) | United States-Colorado-Boulder | posted: 2026-12-18
+
 ## Processed
