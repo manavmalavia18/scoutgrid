@@ -3184,3 +3184,6 @@
 - [ ] https://jobs.ashbyhq.com/verdance/fe5376dd-caf4-45a3-b1f6-1a5b29bc46a6 | verdance | Fullstack Software Engineer, Data Focused (Congress) | Washington, DC metro area | posted: 2026-12-18
 
 - [ ] https://jobs.ashbyhq.com/ditto/b0dcef02-36a6-434f-aaf3-0f8f689554db | ditto | Software Engineer, Networking | Remote (Atlanta, Washington DC, San Francisco, | posted: 2026-12-18
+
+- [ ] https://jobs.ashbyhq.com/resend/4b01be56-1d0e-4ca0-9b49-2dfafeeb5617 | resend | Software Engineer | Europe · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/resend/2e0dc09e-72be-4f3f-add3-769a43537ab8 | resend | Software Engineer | Americas · Remote | posted: 2026-12-18
