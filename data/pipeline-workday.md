@@ -1646,6 +1646,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://starfish.wd501.myworkdayjobs.com/careers/job/Colorado---Remote/Full-Stack-Developer_R2313 | starfish | Full Stack Developer | Colorado - Remote | posted: 2026-12-18
 
+- [ ] https://starrcompanies.wd1.myworkdayjobs.com/careers/job/399-Park-Avenue-New-York-NY/Senior-AI-ML-Engineer_JR4658 | starrcompanies | AI/ML Engineer | 399 Park Avenue-New York, NY | posted: 2026-12-18
 - [ ] https://fiserv.wd5.myworkdayjobs.com/ext/job/Berkeley-Heights-New-Jersey/Software-Development-Engineering---Advisor-II_R-10408860 | fiserv | Software Development Engineering - Advisor II | Berkeley Heights, New Jersey | posted: 2026-12-18
+- [ ] https://creditacceptance.wd5.myworkdayjobs.com/credit_acceptance/job/California---San-Jose---Hybrid/Software-Engineer-II--Data_R13795-1 | creditacceptance | Software Engineer II, Data | 3 Locations | posted: 2026-12-17
+- [ ] https://creditacceptance.wd5.myworkdayjobs.com/credit_acceptance/job/Michigan---Southfield-Office---Hybrid/Software-Engineer-II--Data-and-MLOps_R14360 | creditacceptance | Software Engineer II, Data and MLOps | Michigan - Southfield Office - Hybrid | posted: 2026-12-17
 
 ## Processed
