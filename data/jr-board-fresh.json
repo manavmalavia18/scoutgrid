@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T01:43:56.773Z",
+  "fetchedAt": "2026-12-18T02:04:52.502Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 7,
@@ -15,13 +15,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 38,
+      "key": "greenhouse:stepstone",
+      "fetched": 65,
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 65,
+      "key": "greenhouse:taketwo",
+      "fetched": 38,
       "kept": 0
     },
     {
@@ -30,18 +30,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 215,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:careers",
-      "fetched": 0,
+      "key": "greenhouse:applovin",
+      "fetched": 34,
       "kept": 0
     },
     {
       "key": "greenhouse:quantifind",
       "fetched": 13,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:careers",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -52,11 +52,6 @@
     {
       "key": "greenhouse:en-us",
       "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:applovin",
-      "fetched": 34,
       "kept": 0
     },
     {
@@ -75,7 +70,17 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:affirm",
+      "fetched": 215,
+      "kept": 0
+    },
+    {
       "key": "ashby:evenup",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "ashby:hockeystack",
       "fetched": 0,
       "kept": 0
     },
@@ -95,8 +100,8 @@
       "kept": 2
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
+      "key": "ashby:harmonic",
+      "fetched": 13,
       "kept": 0
     },
     {
@@ -105,18 +110,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:harmonic",
-      "fetched": 13,
-      "kept": 0
-    },
-    {
       "key": "ashby:mercor",
       "fetched": 95,
-      "kept": 1
-    },
-    {
-      "key": "ashby:snowflake",
-      "fetched": 405,
       "kept": 1
     },
     {
@@ -125,8 +120,8 @@
       "kept": 0
     },
     {
-      "key": "lever:zoox",
-      "fetched": 274,
+      "key": "ashby:snowflake",
+      "fetched": 405,
       "kept": 1
     },
     {
@@ -135,14 +130,14 @@
       "kept": 0
     },
     {
+      "key": "lever:zoox",
+      "fetched": 274,
+      "kept": 1
+    },
+    {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
       "fetched": 20,
       "kept": 0
-    },
-    {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 40,
-      "kept": 1
     },
     {
       "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
@@ -155,24 +150,29 @@
       "kept": 0
     },
     {
-      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
       "fetched": 0,
       "kept": 0
     },
     {
+      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
       "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 60,
+      "fetched": 20,
       "kept": 0
     },
     {
       "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
-      "fetched": 60,
-      "kept": 1
+      "fetched": 80,
+      "kept": 2
     }
   ],
   "jobs": [
@@ -227,22 +227,22 @@
       "board": "zoox"
     },
     {
-      "title": "Senior Systems Software Engineer (C++)",
-      "url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Senior-Systems-Software-Engineer--C---_2637703-1",
-      "company": "KLA",
-      "location": "Ann Arbor, MI",
-      "postedAt": "2026-12-17T12:00:00.000Z",
-      "salary": "",
-      "ats": "Workday",
-      "board": "search",
-      "postedAtSource": "workday-detail"
-    },
-    {
       "title": "Lead Cloud Platform Engineer",
       "url": "https://mtb.wd5.myworkdayjobs.com/mtb/job/Buffalo-NY/Lead-Cloud-Platform-Engineer_R92686",
       "company": "M&T Bank",
       "location": "Buffalo, NY",
       "postedAt": "2026-12-17T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "mtb",
+      "postedAtSource": "workday-detail"
+    },
+    {
+      "title": "Senior Software Engineer, AI Enablement - .NET, Angular",
+      "url": "https://mtb.wd5.myworkdayjobs.com/mtb/job/Buffalo-NY/Senior-Software-Engineer--AI-Enablement---NET--Angular_R92109",
+      "company": "M&T Bank",
+      "location": "Buffalo, NY",
+      "postedAt": "2026-12-16T12:00:00.000Z",
       "salary": "",
       "ats": "Workday",
       "board": "mtb",
