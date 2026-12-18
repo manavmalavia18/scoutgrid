@@ -3873,4 +3873,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://healthcare.wd1.myworkdayjobs.com/search/job/Remote---New-York/Advanced-Software-Engineer_R01135880 | Solventum | Advanced Software Engineer | Remote - New York | posted: 2026-12-18
 - [ ] https://magna.wd3.myworkdayjobs.com/magna/job/Troy-Michigan-US/Software-Engineer--Industrial-IOT_R00251490-1 | Magna International | Software Engineer, Industrial IOT | 2 Locations | posted: 2026-12-18
 
+- [ ] https://labcorp.wd1.myworkdayjobs.com/external/job/Remote_United-States/Database-Administrator_2642647 | Labcorp | Database Administrator | Remote_United States | posted: 2026-12-18
+- [ ] https://epiqsystems.wd503.myworkdayjobs.com/epiq_careers/job/USA-Chicago-IL-311-S-Wacker-Dr-Suite-350/Data-Engineer_R0035506 | Epiq | Data Engineer | USA-Chicago-IL-311 S Wacker Dr, Suite 350 | posted: 2026-12-18
+
 ## Processed
