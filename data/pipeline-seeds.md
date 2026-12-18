@@ -2688,4 +2688,23 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8 | cohere | Software Engineer, Product Infrastructure — Cloud Platform | Canada · Ottawa · Toronto · Montreal · Remote | posted: 2026-12-18
 - [ ] https://jobs.ashbyhq.com/triumph-arcade/e31c8de8-aecc-49a6-b4e2-3e28b5e5c0b2 | triumph-arcade | Software Engineer (Operations Technology & Automation) | San Francisco HQ | posted: 2026-12-18
 
+- [ ] https://jobs.ashbyhq.com/Blossom-Health/93c5eb42-cac3-4c46-9f6f-956b38d05de9 | blossom-health | Software Engineer | New York City | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/Blossom-Health/f8873ce8-378d-4933-b119-6d7c31933659 | blossom-health | Applied AI Engineer | New York City | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/everai/6879ee6e-3a2c-4fd6-ab41-52b4d3d1b46f | everai | LLM Engineer — Post-Training (Remote - Turkey) | Turkey · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/everai/22d0f77f-3bf9-463e-ac67-27fa76d1ead8 | everai | LLM Engineer — Post-Training (Remote - Georgia) | Georgia · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/everai/f2170211-6b14-424b-af21-9cffbd347e5d | everai | LLM Engineer — Post-Training (Remote - Armenia) | Armenia · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/everai/9fdbbaea-6234-448f-988c-ac4cf2d4e61a | everai | LLM Engineer — Post-Training (Remote - Serbia) | Serbia · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/everai/c9c80f8f-7ed6-4bc4-a93d-8fe716959a61 | everai | LLM Engineer — Post-Training (Remote - Greece) | Greece · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/everai/d86e0d84-82d3-4bd9-8b16-dd72fabdd074 | everai | LLM Engineer — Post-Training (Remote - Ireland) | Ireland · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/everai/99a612a3-aa8f-4e56-b095-99ee95bae706 | everai | LLM Engineer — Post-Training (Remote - Ukraine) | Ukraine · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/everai/97b6cf2d-4dde-448a-88cf-84a4baee7927 | everai | LLM Engineer — Post-Training (Remote - Czech Republic) | Czech Republic · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/everai/639876de-b375-4437-a2e8-6ec252695bc7 | everai | LLM Engineer — Post-Training (Remote - Romania) | Romania · Remote | posted: 2026-12-18
+- [ ] https://job-boards.greenhouse.io/andesite/jobs/5331449007 | andesite | Software Engineer - Full Stack | Remote (USA) | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/resend/4b01be56-1d0e-4ca0-9b49-2dfafeeb5617 | resend | Software Engineer | Europe · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/resend/2e0dc09e-72be-4f3f-add3-769a43537ab8 | resend | Software Engineer | Americas · Remote | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/ditto/b0dcef02-36a6-434f-aaf3-0f8f689554db | ditto | Software Engineer, Networking | Remote (Atlanta, Washington DC, San Francisco, | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/verdance/fe5376dd-caf4-45a3-b1f6-1a5b29bc46a6 | verdance | Fullstack Software Engineer, Data Focused (Congress) | Washington, DC metro area | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/mednet/7dfb6143-182a-49f0-b232-46bf1ded0da1 | mednet | Full Stack Engineer | New York City, NY, USA | posted: 2026-12-18
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5446014008 | anthropic | Associate Applied AI, Rotational Program | San Francisco, CA | posted: 2026-12-18
+
 ## Processed
