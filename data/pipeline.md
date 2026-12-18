@@ -3199,3 +3199,6 @@
 - [ ] https://jobs.ashbyhq.com/everai/99a612a3-aa8f-4e56-b095-99ee95bae706 | everai | LLM Engineer — Post-Training (Remote - Ukraine) | Ukraine · Remote | posted: 2026-12-18
 - [ ] https://jobs.ashbyhq.com/everai/97b6cf2d-4dde-448a-88cf-84a4baee7927 | everai | LLM Engineer — Post-Training (Remote - Czech Republic) | Czech Republic · Remote | posted: 2026-12-18
 - [ ] https://jobs.ashbyhq.com/everai/639876de-b375-4437-a2e8-6ec252695bc7 | everai | LLM Engineer — Post-Training (Remote - Romania) | Romania · Remote | posted: 2026-12-18
+
+- [ ] https://jobs.ashbyhq.com/Blossom-Health/93c5eb42-cac3-4c46-9f6f-956b38d05de9 | blossom-health | Software Engineer | New York City | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/Blossom-Health/f8873ce8-378d-4933-b119-6d7c31933659 | blossom-health | Applied AI Engineer | New York City | posted: 2026-12-18
