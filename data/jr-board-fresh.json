@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T18:47:35.640Z",
+  "fetchedAt": "2026-12-18T19:12:00.380Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 7,
@@ -15,28 +15,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 40,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:stepstone",
       "fetched": 65,
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 216,
-      "kept": 1
+      "key": "greenhouse:taketwo",
+      "fetched": 40,
+      "kept": 0
     },
     {
       "key": "greenhouse:applovin",
       "fetched": 35,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:quantifind",
-      "fetched": 13,
       "kept": 0
     },
     {
@@ -45,13 +35,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:en-us",
+      "key": "greenhouse:quantifind",
+      "fetched": 13,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:careers",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 87,
+      "key": "greenhouse:en-us",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -65,8 +60,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:careers",
-      "fetched": 0,
+      "key": "greenhouse:affirm",
+      "fetched": 216,
+      "kept": 1
+    },
+    {
+      "key": "greenhouse:fashionnova",
+      "fetched": 87,
       "kept": 0
     },
     {
@@ -85,24 +85,19 @@
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 102,
-      "kept": 2
-    },
-    {
       "key": "ashby:plaid",
       "fetched": 130,
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 403,
-      "kept": 1
-    },
-    {
       "key": "ashby:clark",
       "fetched": 10,
       "kept": 0
+    },
+    {
+      "key": "ashby:langchain",
+      "fetched": 102,
+      "kept": 2
     },
     {
       "key": "ashby:harmonic",
@@ -135,7 +130,22 @@
       "kept": 1
     },
     {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "key": "greenhouse:doordashusa",
+      "fetched": 404,
+      "kept": 1
+    },
+    {
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
       "fetched": 0,
       "kept": 0
     },
@@ -145,18 +155,13 @@
       "kept": 0
     },
     {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 20,
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "fetched": 0,
       "kept": 0
     },
     {
       "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
-      "fetched": 0,
+      "fetched": 20,
       "kept": 0
     },
     {
@@ -165,13 +170,8 @@
       "kept": 0
     },
     {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
-      "fetched": 60,
-      "kept": 0
-    },
-    {
       "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
-      "fetched": 0,
+      "fetched": 40,
       "kept": 0
     }
   ],
@@ -207,16 +207,6 @@
       "board": "langchain"
     },
     {
-      "title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235",
-      "company": "DoorDash",
-      "location": "Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C.",
-      "postedAt": "2026-12-18T16:56:06.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "doordashusa"
-    },
-    {
       "title": "Software Engineer, Frontier Data Products ",
       "url": "https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728",
       "company": "Mercor",
@@ -245,6 +235,16 @@
       "salary": "",
       "ats": "Lever",
       "board": "zoox"
+    },
+    {
+      "title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235",
+      "company": "DoorDash",
+      "location": "Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C.",
+      "postedAt": "2026-12-18T16:56:06.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "doordashusa"
     }
   ],
   "leadSources": [
