@@ -3204,3 +3204,7 @@
 - [ ] https://jobs.ashbyhq.com/Blossom-Health/f8873ce8-378d-4933-b119-6d7c31933659 | blossom-health | Applied AI Engineer | New York City | posted: 2026-12-18
 
 - [ ] https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a | lambda | Software Engineer – Identity & Access Management | Bellevue Office · San Jose Office (First St) · San Jose · United States · San Francisco Office (Fremont St) · San Francisco | posted: 2026-12-18
+
+- [ ] https://job-boards.greenhouse.io/clockworksystems/jobs/6299524004 | clockworksystems | DevOps Engineer | On Site, Palo Alto, California | posted: 2026-12-18
+- [ ] http://getfiber.ai/careers?gh_jid=5327775007 | clerkie | Full-Stack Engineer | Remote · Clerkie | posted: 2026-12-15
+- [ ] http://getfiber.ai/careers?gh_jid=5327768007 | clerkie | Backend Engineer | Remote · Clerkie | posted: 2026-12-15
