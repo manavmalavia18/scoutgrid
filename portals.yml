@@ -37068,6 +37068,26 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Alteva RCM"
+    careers_url: https://job-boards.greenhouse.io/altevarcm
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 59 live jobs confirmed)
+  - name: "iManage"
+    careers_url: https://job-boards.greenhouse.io/imanage
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 22 live jobs confirmed)
+  - name: "Octave"
+    careers_url: https://job-boards.greenhouse.io/octave
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 12 live jobs confirmed)
+  - name: "Twitch"
+    careers_url: https://job-boards.greenhouse.io/twitch
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 41 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
