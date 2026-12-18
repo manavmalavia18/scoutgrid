@@ -3849,4 +3849,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/canonical/jobs/8456286 | Canonical | Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu | Home based - Worldwide | posted: 2026-12-18
 - [ ] https://job-boards.eu.greenhouse.io/ewor/jobs/5083978101 | EWOR | Applied AI Co-Founder / CTO (100 % remote) (m/f/d) | Zagreb, Croatia | posted: 2026-12-18
 
+- [ ] https://firstam.wd1.myworkdayjobs.com/firstamericancareers/job/USA-California-Santa-Ana/Chief-Financial-Officer--Data---Analytics--Hybrid-_R059925 | First American Financial | Chief Financial Officer, Data & Analytics (Hybrid) | USA, California, Santa Ana | posted: 2026-12-17
+- [ ] https://nba.wd108.myworkdayjobs.com/nbacareers/job/New-York-USA/Team-Solutions-Engineer--Team-Strategy---Analytics_JR001239 | National Basketball Association | Team Solutions Engineer, Team Strategy & Analytics | New York, USA | posted: 2026-12-18
+
 ## Processed
