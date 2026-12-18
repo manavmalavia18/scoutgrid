@@ -3866,4 +3866,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Quantum-Software-Developer--Mid_R0255616 | Booz Allen Hamilton | Quantum Software Developer, Mid | Washington, DC | posted: 2026-12-18
 - [ ] https://starfish.wd501.myworkdayjobs.com/careers/job/Colorado---Remote/Full-Stack-Developer_R2313 | Torch Technologies | Full Stack Developer | Colorado - Remote | posted: 2026-12-18
 
+- [ ] https://integritymarketing.wd1.myworkdayjobs.com/integrity/job/Orange-CA/Data-Analyst_JR5177 | Integrity Marketing Group | Data Analyst (Remote) | Orange, CA | posted: 2026-12-17
+
 ## Processed
