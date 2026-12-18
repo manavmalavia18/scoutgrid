@@ -1655,4 +1655,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Machine-Learning-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001617-1 | capitalone | Machine Learning Engineer 4 - Intelligent Foundations and Experiences (IFX) | New York, NY | posted: 2026-12-18
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Machine-Learning-Engineer-5---Finance-Tech_R1008048-2 | capitalone | Machine Learning Engineer 5 - Finance Tech | 4 Locations | posted: 2026-12-18
 
+- [ ] https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Atlanta-GA/Software-Engineer-1-2026-0034153-Associate-Software-Engineer--Back-end-Distributed-systems-_2026-0038960 | usbank | Software Engineer 1 2026-0034153 Associate Software Engineer (Back-end Distributed systems) | Atlanta, GA | posted: 2026-12-18
+
 ## Processed
