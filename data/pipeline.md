@@ -3171,3 +3171,5 @@
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5326074007?gh_jid=5326074007 | andurilindustries | Mission Software Engineer, C++ | Costa Mesa, California, United States | posted: 2026-12-17
 
 - [ ] https://jobs.ashbyhq.com/triumph-arcade/e31c8de8-aecc-49a6-b4e2-3e28b5e5c0b2 | triumph-arcade | Software Engineer (Operations Technology & Automation) | San Francisco HQ | posted: 2026-12-18
+
+- [ ] https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8 | cohere | Software Engineer, Product Infrastructure — Cloud Platform | Canada · Ottawa · Toronto · Montreal · Remote | posted: 2026-12-18
