@@ -3887,4 +3887,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/andesite/jobs/5331449007 | Andesite AI | Software Engineer - Full Stack | Remote (USA) | posted: 2026-12-18
 - [ ] https://ameresco.wd5.myworkdayjobs.com/ameresco/job/United-States---Massachusetts---Framingham/Data-Engineer_R4186 | Ameresco | Data Engineer | 2 Locations | posted: 2026-12-18
 
+- [ ] https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/requisitions/preview/304685 | Uber | Machine Learning Engineer II | San Francisco, CA, United States | posted: 2026-12-18
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Machine-Learning-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001617-1 | Capital One | Machine Learning Engineer 4 - Intelligent Foundations and Experiences (IFX) | New York, NY | posted: 2026-12-18
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Machine-Learning-Engineer-5---Finance-Tech_R1008048-2 | Capital One | Machine Learning Engineer 5 - Finance Tech | 4 Locations | posted: 2026-12-18
+- [ ] https://job-boards.greenhouse.io/twitch/jobs/8993679002 | Twitch Interactive | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | posted: 2026-12-18
+- [ ] https://job-boards.greenhouse.io/climatecabinet/jobs/5331546007 | Climate Cabinet | Data Engineer | Remote · Climate Cabinet | posted: 2026-12-18
+
 ## Processed
