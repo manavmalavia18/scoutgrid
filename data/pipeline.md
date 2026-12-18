@@ -3208,3 +3208,5 @@
 - [ ] https://job-boards.greenhouse.io/clockworksystems/jobs/6299524004 | clockworksystems | DevOps Engineer | On Site, Palo Alto, California | posted: 2026-12-18
 - [ ] http://getfiber.ai/careers?gh_jid=5327775007 | clerkie | Full-Stack Engineer | Remote · Clerkie | posted: 2026-12-15
 - [ ] http://getfiber.ai/careers?gh_jid=5327768007 | clerkie | Backend Engineer | Remote · Clerkie | posted: 2026-12-15
+
+- [ ] https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005 | benchling | Software Engineer, Data Platform | San Francisco, CA | posted: 2026-12-18
