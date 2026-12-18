@@ -3187,3 +3187,5 @@
 
 - [ ] https://jobs.ashbyhq.com/resend/4b01be56-1d0e-4ca0-9b49-2dfafeeb5617 | resend | Software Engineer | Europe · Remote | posted: 2026-12-18
 - [ ] https://jobs.ashbyhq.com/resend/2e0dc09e-72be-4f3f-add3-769a43537ab8 | resend | Software Engineer | Americas · Remote | posted: 2026-12-18
+
+- [ ] https://job-boards.greenhouse.io/andesite/jobs/5331449007 | andesite | Software Engineer - Full Stack | Remote (USA) | posted: 2026-12-18
