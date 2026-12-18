@@ -1,17 +1,12 @@
 {
-  "fetchedAt": "2026-12-18T21:29:56.744Z",
+  "fetchedAt": "2026-12-18T21:51:26.413Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 6,
+  "jobCount": 8,
   "boards": [
     {
       "key": "greenhouse:xai",
       "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:fieldwire",
-      "fetched": 23,
       "kept": 0
     },
     {
@@ -20,8 +15,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 41,
+      "key": "greenhouse:fieldwire",
+      "fetched": 23,
       "kept": 0
     },
     {
@@ -35,8 +30,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:careers",
-      "fetched": 0,
+      "key": "greenhouse:taketwo",
+      "fetched": 41,
       "kept": 0
     },
     {
@@ -45,17 +40,22 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:en-us",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:quantifind",
       "fetched": 13,
       "kept": 0
     },
     {
-      "key": "greenhouse:knack-direct-applicants",
+      "key": "greenhouse:affirm",
+      "fetched": 219,
+      "kept": 2
+    },
+    {
+      "key": "greenhouse:careers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:en-us",
       "fetched": 0,
       "kept": 0
     },
@@ -65,7 +65,17 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:knack-direct-applicants",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "ashby:evenup",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "ashby:hockeystack",
       "fetched": 0,
       "kept": 0
     },
@@ -75,18 +85,13 @@
       "kept": 0
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "ashby:harmonic",
-      "fetched": 13,
-      "kept": 0
+      "key": "ashby:langchain",
+      "fetched": 102,
+      "kept": 1
     },
     {
       "key": "ashby:plaid",
-      "fetched": 128,
+      "fetched": 129,
       "kept": 0
     },
     {
@@ -95,33 +100,38 @@
       "kept": 0
     },
     {
+      "key": "ashby:harmonic",
+      "fetched": 13,
+      "kept": 0
+    },
+    {
+      "key": "ashby:mercor",
+      "fetched": 96,
+      "kept": 1
+    },
+    {
       "key": "ashby:baseten",
       "fetched": 112,
       "kept": 0
     },
     {
-      "key": "ashby:mercor",
-      "fetched": 95,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:doordashusa",
-      "fetched": 393,
-      "kept": 1
-    },
-    {
-      "key": "ashby:langchain",
-      "fetched": 102,
-      "kept": 1
-    },
-    {
-      "key": "greenhouse:affirm",
-      "fetched": 217,
-      "kept": 1
+      "key": "ashby:snowflake",
+      "fetched": 404,
+      "kept": 2
     },
     {
       "key": "lever:avivesolutions",
       "fetched": 9,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:doordashusa",
+      "fetched": 394,
+      "kept": 1
+    },
+    {
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -130,17 +140,7 @@
       "kept": 1
     },
     {
-      "key": "ashby:snowflake",
-      "fetched": 402,
-      "kept": 2
-    },
-    {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
       "fetched": 0,
       "kept": 0
     },
@@ -150,13 +150,13 @@
       "kept": 0
     },
     {
-      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
-      "fetched": 20,
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -165,36 +165,26 @@
       "kept": 0
     },
     {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 20,
+      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
+      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
       "fetched": 0,
       "kept": 0
     }
   ],
   "jobs": [
     {
-      "title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235",
-      "company": "DoorDash",
-      "location": "Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C.",
-      "postedAt": "2026-12-18T16:56:06.000Z",
+      "title": "Senior Software Engineer, Backend (Code Standards)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8230078003",
+      "company": "Affirm",
+      "location": "Remote US",
+      "postedAt": "2026-12-18T21:32:07.000Z",
       "salary": "",
       "ats": "Greenhouse",
-      "board": "doordashusa"
-    },
-    {
-      "title": "Senior Frontend Engineer, Enterprise Readiness & Identity ",
-      "url": "https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208",
-      "company": "LangChain",
-      "location": "San Francisco, CA",
-      "postedAt": "2026-12-17T02:04:35.175Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "langchain"
+      "board": "affirm"
     },
     {
       "title": "Senior Software Engineer, Backend (PBA - Core)",
@@ -207,14 +197,24 @@
       "board": "affirm"
     },
     {
-      "title": "Senior/Staff Embedded Software Engineer",
-      "url": "https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4",
-      "company": "Zoox",
-      "location": "Foster City, CA",
-      "postedAt": "2026-12-17T18:21:45.253Z",
+      "title": "Senior Frontend Engineer, Enterprise Readiness & Identity ",
+      "url": "https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208",
+      "company": "LangChain",
+      "location": "San Francisco, CA",
+      "postedAt": "2026-12-17T02:04:35.175Z",
       "salary": "",
-      "ats": "Lever",
-      "board": "zoox"
+      "ats": "Ashby",
+      "board": "langchain"
+    },
+    {
+      "title": "Backend Software Engineer, Infrastructure",
+      "url": "https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d",
+      "company": "Mercor",
+      "location": "San Francisco",
+      "postedAt": "2026-12-18T21:40:35.900Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "mercor"
     },
     {
       "title": "Principal Software Engineer - Data Lake ",
@@ -235,6 +235,26 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
+    },
+    {
+      "title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235",
+      "company": "DoorDash",
+      "location": "Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C.",
+      "postedAt": "2026-12-18T16:56:06.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "doordashusa"
+    },
+    {
+      "title": "Senior/Staff Embedded Software Engineer",
+      "url": "https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4",
+      "company": "Zoox",
+      "location": "Foster City, CA",
+      "postedAt": "2026-12-17T18:21:45.253Z",
+      "salary": "",
+      "ats": "Lever",
+      "board": "zoox"
     }
   ],
   "leadSources": [
