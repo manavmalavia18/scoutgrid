@@ -3202,3 +3202,5 @@
 
 - [ ] https://jobs.ashbyhq.com/Blossom-Health/93c5eb42-cac3-4c46-9f6f-956b38d05de9 | blossom-health | Software Engineer | New York City | posted: 2026-12-18
 - [ ] https://jobs.ashbyhq.com/Blossom-Health/f8873ce8-378d-4933-b119-6d7c31933659 | blossom-health | Applied AI Engineer | New York City | posted: 2026-12-18
+
+- [ ] https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a | lambda | Software Engineer – Identity & Access Management | Bellevue Office · San Jose Office (First St) · San Jose · United States · San Francisco Office (Fremont St) · San Francisco | posted: 2026-12-18
