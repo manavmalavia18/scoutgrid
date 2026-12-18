@@ -3878,4 +3878,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/ditto/b0dcef02-36a6-434f-aaf3-0f8f689554db | Ditto | Software Engineer, Networking | Remote (Atlanta, Washington DC, San Francisco, | posted: 2026-12-18
 
+- [ ] https://job-boards.greenhouse.io/addepar1/jobs/8985761002 | Addepar | Product Analyst | Remote, Canada | posted: 2026-12-18
+- [ ] https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/Remote--US/EverHealth---Software-Engineer--Remote--US-_R-106799 | EverCommerce | EverHealth - Software Engineer (Remote, US) | Remote- US | posted: 2026-12-18
+- [ ] https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/Remote--US/EverHealth---Data-Engineer--Remote--US-_R-106798 | EverCommerce | EverHealth - Data Engineer (Remote, US) | Remote- US | posted: 2026-12-18
+
 ## Processed
