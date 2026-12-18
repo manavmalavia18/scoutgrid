@@ -3896,4 +3896,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://caci.wd1.myworkdayjobs.com/external/job/Washington-DC-US/Full-Stack-Developer_336383 | CACI | Full Stack Developer | Washington, DC, US | posted: 2026-12-18
 - [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/354519 | Oracle | Platform Software Engineer | United States | posted: 2026-12-17
 
+- [ ] https://jobs.ashbyhq.com/quindar/6710dedf-ddd0-4568-8e02-ca6739a48feb | Quindar | Data Engineer | Denver, CO · Seattle, WA · Seattle · United States · Washington, DC · Washington | posted: 2026-12-18
+- [ ] https://www.jumptrading.com/hr/job?gh_jid=8499282 | Jump Trading | Software Engineer / UI Platform | Chicago | posted: 2026-12-17
+
 ## Processed
