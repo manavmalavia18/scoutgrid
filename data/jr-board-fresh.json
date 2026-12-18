@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T19:55:44.102Z",
+  "fetchedAt": "2026-12-18T20:20:44.320Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 6,
@@ -15,6 +15,11 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:taketwo",
+      "fetched": 39,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:stepstone",
       "fetched": 65,
       "kept": 0
@@ -25,23 +30,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 39,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:applovin",
       "fetched": 35,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:careers",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:en-us",
-      "fetched": 0,
       "kept": 0
     },
     {
@@ -50,8 +40,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:baselayer",
-      "fetched": 16,
+      "key": "greenhouse:careers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:podium81",
+      "fetched": 74,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:en-us",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -60,9 +60,14 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 74,
+      "key": "greenhouse:baselayer",
+      "fetched": 16,
       "kept": 0
+    },
+    {
+      "key": "greenhouse:affirm",
+      "fetched": 217,
+      "kept": 1
     },
     {
       "key": "ashby:evenup",
@@ -75,18 +80,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:plaid",
-      "fetched": 130,
-      "kept": 0
-    },
-    {
       "key": "ashby:hockeystack",
       "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "ashby:harmonic",
-      "fetched": 13,
       "kept": 0
     },
     {
@@ -95,13 +90,18 @@
       "kept": 2
     },
     {
-      "key": "ashby:baseten",
-      "fetched": 112,
+      "key": "ashby:clark",
+      "fetched": 10,
       "kept": 0
     },
     {
-      "key": "ashby:clark",
-      "fetched": 10,
+      "key": "ashby:plaid",
+      "fetched": 130,
+      "kept": 0
+    },
+    {
+      "key": "ashby:harmonic",
+      "fetched": 13,
       "kept": 0
     },
     {
@@ -110,23 +110,23 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 217,
-      "kept": 1
-    },
-    {
-      "key": "greenhouse:doordashusa",
-      "fetched": 396,
-      "kept": 1
-    },
-    {
-      "key": "lever:zoox",
-      "fetched": 272,
-      "kept": 1
+      "key": "ashby:baseten",
+      "fetched": 112,
+      "kept": 0
     },
     {
       "key": "ashby:snowflake",
-      "fetched": 402,
+      "fetched": 401,
+      "kept": 1
+    },
+    {
+      "key": "lever:avivesolutions",
+      "fetched": 9,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:doordashusa",
+      "fetched": 393,
       "kept": 1
     },
     {
@@ -136,11 +136,6 @@
     },
     {
       "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
       "fetched": 0,
       "kept": 0
     },
@@ -155,12 +150,17 @@
       "kept": 0
     },
     {
-      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
-      "fetched": 0,
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 20,
       "kept": 0
     },
     {
       "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "fetched": 40,
+      "kept": 0
+    },
+    {
+      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
       "fetched": 0,
       "kept": 0
     },
@@ -170,12 +170,22 @@
       "kept": 0
     },
     {
-      "key": "lever:avivesolutions",
-      "fetched": 9,
-      "kept": 0
+      "key": "lever:zoox",
+      "fetched": 270,
+      "kept": 1
     }
   ],
   "jobs": [
+    {
+      "title": "Senior Software Engineer, Backend (PBA - Core)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040404003",
+      "company": "Affirm",
+      "location": "Remote US",
+      "postedAt": "2026-12-18T17:26:49.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "affirm"
+    },
     {
       "title": "Senior Frontend Engineer, Enterprise Readiness & Identity ",
       "url": "https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208",
@@ -197,14 +207,14 @@
       "board": "langchain"
     },
     {
-      "title": "Senior Software Engineer, Backend (PBA - Core)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040404003",
-      "company": "Affirm",
-      "location": "Remote US",
-      "postedAt": "2026-12-18T17:26:49.000Z",
+      "title": "Staff Software Engineer",
+      "url": "https://jobs.ashbyhq.com/snowflake/598fc9c7-9d2d-4b94-8557-80b3cdfd76d3",
+      "company": "Snowflake",
+      "location": "US-CA-Menlo Park · US-WA-Bellevue · Bellevue · United States · CA-Ontario-Toronto · Toronto · Canada",
+      "postedAt": "2026-12-17T02:35:40.612Z",
       "salary": "",
-      "ats": "Greenhouse",
-      "board": "affirm"
+      "ats": "Ashby",
+      "board": "snowflake"
     },
     {
       "title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
@@ -225,16 +235,6 @@
       "salary": "",
       "ats": "Lever",
       "board": "zoox"
-    },
-    {
-      "title": "Staff Software Engineer",
-      "url": "https://jobs.ashbyhq.com/snowflake/598fc9c7-9d2d-4b94-8557-80b3cdfd76d3",
-      "company": "Snowflake",
-      "location": "US-CA-Menlo Park · US-WA-Bellevue · Bellevue · United States · CA-Ontario-Toronto · Toronto · Canada",
-      "postedAt": "2026-12-17T02:35:40.612Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "snowflake"
     }
   ],
   "leadSources": [
