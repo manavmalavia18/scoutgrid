@@ -3215,3 +3215,5 @@
 - [ ] https://jobs.ashbyhq.com/Serval/9b9316ed-c6e3-4bac-82ba-7af16f50822f | serval | Software Engineer, Backend, Public Sector | San Francisco | posted: 2026-12-19
 
 - [ ] https://boards.greenhouse.io/spacex/jobs/8980338002?gh_jid=8980338002 | spacex | Software Engineer (Starshield SI) | Washington, DC | posted: 2026-12-17
+
+- [ ] https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452 | cloudflare | Software Engineer, Application Security | Hybrid · Austin, TX · Lisbon, Portugal · London, United Kingdom · New York, NY | posted: 2026-12-18
