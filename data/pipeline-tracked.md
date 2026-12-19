@@ -3904,4 +3904,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005 | Benchling | Software Engineer, Data Platform | San Francisco, CA | posted: 2026-12-18
 - [ ] https://waystar.wd1.myworkdayjobs.com/waystar/job/Atlanta-GA/Specialist-Database-Administrator_R3466-1 | Waystar | Specialist Database Administrator | 3 Locations | posted: 2026-12-18
 
+- [ ] https://jobs.ashbyhq.com/Serval/a760beb3-ce7d-45da-a37e-91fefdfd2a1a | Serval | Software Engineer, Infrastructure, Public Sector | San Francisco | posted: 2026-12-19
+- [ ] https://jobs.ashbyhq.com/Serval/9b9316ed-c6e3-4bac-82ba-7af16f50822f | Serval | Software Engineer, Backend, Public Sector | San Francisco | posted: 2026-12-19
+- [ ] https://selinc.wd1.myworkdayjobs.com/sel/job/Washington---Pullman/Associate-Data-Analyst_2026-26093-1 | Schweitzer Engineering Laboratories | Associate Data Analyst | Washington - Pullman
+- [ ] https://pennant.wd1.myworkdayjobs.com/pennantservicescareersite/job/Remote-Utah/Analytics-Engineer_JR65238-1 | The Pennant Group | Analytics Engineer | 2 Locations | posted: 2026-12-18
+
 ## Processed
