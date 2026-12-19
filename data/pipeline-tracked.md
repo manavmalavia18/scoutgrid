@@ -3928,4 +3928,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://warnerbros.wd5.myworkdayjobs.com/global/job/NY-New-York-30-Hudson-Yards/Machine-Learning-Engineer-II---AI-Products_R000110338 | Warnerbros | Machine Learning Engineer II - AI Products | 3 Locations | posted: 2026-12-18
 
+- [ ] https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-Three-Nationwide-Plaza/Specialist-Software-Engineer---Fullstack_101664 | Nationwide | Specialist Software Engineer - Fullstack | Ohio Columbus Three Nationwide Plaza
+- [ ] https://pwc.wd3.myworkdayjobs.com/us_experienced_careers/job/NY-New-York/Acceleration-Center---Data-Engineer---Python---Experienced-Associate_781435WD | PwC | Acceleration Center - Data Engineer - Python - Experienced Associate | 15 Locations | posted: 2026-12-19
+
 ## Processed
