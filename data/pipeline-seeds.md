@@ -2707,4 +2707,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/mednet/7dfb6143-182a-49f0-b232-46bf1ded0da1 | mednet | Full Stack Engineer | New York City, NY, USA | posted: 2026-12-18
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5446014008 | anthropic | Associate Applied AI, Rotational Program | San Francisco, CA | posted: 2026-12-18
 
+- [ ] https://jobs.ashbyhq.com/Serval/a760beb3-ce7d-45da-a37e-91fefdfd2a1a | serval | Software Engineer, Infrastructure, Public Sector | San Francisco | posted: 2026-12-19
+- [ ] https://jobs.ashbyhq.com/Serval/9b9316ed-c6e3-4bac-82ba-7af16f50822f | serval | Software Engineer, Backend, Public Sector | San Francisco | posted: 2026-12-19
+- [ ] https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005 | benchling | Software Engineer, Data Platform | San Francisco, CA | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a | lambda | Software Engineer – Identity & Access Management | Bellevue Office · San Jose Office (First St) · San Jose · United States · San Francisco Office (Fremont St) · San Francisco | posted: 2026-12-18
+
 ## Processed
