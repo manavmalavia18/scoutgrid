@@ -1657,4 +1657,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Atlanta-GA/Software-Engineer-1-2026-0034153-Associate-Software-Engineer--Back-end-Distributed-systems-_2026-0038960 | usbank | Software Engineer 1 2026-0034153 Associate Software Engineer (Back-end Distributed systems) | Atlanta, GA | posted: 2026-12-18
 
+- [ ] https://fiserv.wd5.myworkdayjobs.com/ext/job/Berkeley-Heights-New-Jersey/Software-Development-Engineering---Advisor-I_R-10409036 | fiserv | Software Development Engineering - Advisor I | 2 Locations | posted: 2026-12-19
+- [ ] https://fiserv.wd5.myworkdayjobs.com/ext/job/Remote-Georgia/Software-Development-Engineering---Advisor-I_R-10408946 | fiserv | Software Development Engineering - Advisor I | Remote, Georgia | posted: 2026-12-19
+
 ## Processed
