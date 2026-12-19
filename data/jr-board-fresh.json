@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-19T00:02:35.034Z",
+  "fetchedAt": "2026-12-19T01:39:32.299Z",
   "days": 2,
   "leadCount": 32,
-  "jobCount": 1,
+  "jobCount": 0,
   "boards": [
     {
       "key": "greenhouse:stepstone",
@@ -65,17 +65,7 @@
       "kept": 0
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "ashby:langchain",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "ashby:reducto",
+      "key": "ashby:plaid",
       "fetched": 0,
       "kept": 0
     },
@@ -85,7 +75,17 @@
       "kept": 0
     },
     {
-      "key": "ashby:plaid",
+      "key": "ashby:langchain",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "ashby:hockeystack",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "ashby:reducto",
       "fetched": 0,
       "kept": 0
     },
@@ -93,11 +93,6 @@
       "key": "ashby:harmonic",
       "fetched": 0,
       "kept": 0
-    },
-    {
-      "key": "lever:zoox",
-      "fetched": 271,
-      "kept": 1
     },
     {
       "key": "ashby:baseten",
@@ -120,17 +115,12 @@
       "kept": 0
     },
     {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "key": "lever:zoox",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "key": "lever:avivesolutions",
       "fetched": 0,
       "kept": 0
     },
@@ -145,8 +135,23 @@
       "kept": 0
     },
     {
-      "key": "lever:avivesolutions",
-      "fetched": 9,
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -158,25 +163,9 @@
       "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
       "fetched": 0,
       "kept": 0
-    },
-    {
-      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
-      "fetched": 0,
-      "kept": 0
     }
   ],
-  "jobs": [
-    {
-      "title": "Senior/Staff Embedded Software Engineer",
-      "url": "https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4",
-      "company": "Zoox",
-      "location": "Foster City, CA",
-      "postedAt": "2026-12-17T18:21:45.253Z",
-      "salary": "",
-      "ats": "Lever",
-      "board": "zoox"
-    }
-  ],
+  "jobs": [],
   "leadSources": [
     "jobright-cache",
     "hiringcafe"
