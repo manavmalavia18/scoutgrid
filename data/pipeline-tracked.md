@@ -3912,4 +3912,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210795601 | JPMorgan Chase | Software Engineer III – MLOps | Plano, TX, United States | posted: 2026-12-18
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210817076 | JPMorgan Chase | Time Series Analytics - Market Risk - Analyst | Jersey City, NJ, United States | posted: 2026-12-18
 
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017550521 | City of New York | Data Analyst - Data Analytics and Reporting | New York, NY, United States | posted: 2026-12-19
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017550471 | City of New York | Software Engineer | New York City, NY, United States | posted: 2026-12-19
+- [ ] https://hitachi.wd1.myworkdayjobs.com/hitachi/job/South-Boston-Virginia-United-States-of-America/Application-Developer_R0154920 | Hitachi | Application Developer | 3 Locations | posted: 2026-12-18
+- [ ] https://oneok.wd1.myworkdayjobs.com/oneok_2/job/Remote/Data-Engineer-IV_R9327-1 | ONEOK | Data Engineer IV | Remote | posted: 2026-12-18
+
 ## Processed
