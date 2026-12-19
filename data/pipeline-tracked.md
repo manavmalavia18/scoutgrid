@@ -3926,4 +3926,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Palantir-Software-Engineer_R0255608 | Booz Allen Hamilton | Palantir Software Engineer | Washington, DC | posted: 2026-12-18
 
+- [ ] https://warnerbros.wd5.myworkdayjobs.com/global/job/NY-New-York-30-Hudson-Yards/Machine-Learning-Engineer-II---AI-Products_R000110338 | Warnerbros | Machine Learning Engineer II - AI Products | 3 Locations | posted: 2026-12-18
+
 ## Processed
