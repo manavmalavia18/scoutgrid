@@ -3920,4 +3920,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Business---Data-Analyst_JREQ206692 | Thomson Reuters | Business & Data Analyst | United States of America Eagan Minnesota | posted: 2026-12-18
 - [ ] https://jobs.ashbyhq.com/neural-earth/61cdc853-2b8f-4d15-83fe-6f6cdc3c9256 | Neural Earth | AI/ML Engineer II | United States · Remote | posted: 2026-12-19
 
+- [ ] https://job-boards.eu.greenhouse.io/macapital/jobs/5085139101 | MA Capital | Machine Learning Quantitative Researcher – Futures | Chicago | posted: 2026-12-19
+- [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Atlanta-GA/Front-End-Developer_R0255695 | Booz Allen Hamilton | Front End Developer | Atlanta, GA | posted: 2026-12-18
+- [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Aviation-DevOps-Engineer_R0255375 | Booz Allen Hamilton | Aviation DevOps Engineer | Washington, D.C. | posted: 2026-12-18
+
 ## Processed
