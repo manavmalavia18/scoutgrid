@@ -3924,4 +3924,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Atlanta-GA/Front-End-Developer_R0255695 | Booz Allen Hamilton | Front End Developer | Atlanta, GA | posted: 2026-12-18
 - [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Aviation-DevOps-Engineer_R0255375 | Booz Allen Hamilton | Aviation DevOps Engineer | Washington, D.C. | posted: 2026-12-18
 
+- [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Palantir-Software-Engineer_R0255608 | Booz Allen Hamilton | Palantir Software Engineer | Washington, DC | posted: 2026-12-18
+
 ## Processed
