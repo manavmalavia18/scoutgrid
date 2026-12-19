@@ -3917,4 +3917,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://hitachi.wd1.myworkdayjobs.com/hitachi/job/South-Boston-Virginia-United-States-of-America/Application-Developer_R0154920 | Hitachi | Application Developer | 3 Locations | posted: 2026-12-18
 - [ ] https://oneok.wd1.myworkdayjobs.com/oneok_2/job/Remote/Data-Engineer-IV_R9327-1 | ONEOK | Data Engineer IV | Remote | posted: 2026-12-18
 
+- [ ] https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Business---Data-Analyst_JREQ206692 | Thomson Reuters | Business & Data Analyst | United States of America Eagan Minnesota | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/neural-earth/61cdc853-2b8f-4d15-83fe-6f6cdc3c9256 | Neural Earth | AI/ML Engineer II | United States · Remote | posted: 2026-12-19
+
 ## Processed
