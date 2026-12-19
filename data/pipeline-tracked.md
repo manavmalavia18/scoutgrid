@@ -3909,4 +3909,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://selinc.wd1.myworkdayjobs.com/sel/job/Washington---Pullman/Associate-Data-Analyst_2026-26093-1 | Schweitzer Engineering Laboratories | Associate Data Analyst | Washington - Pullman
 - [ ] https://pennant.wd1.myworkdayjobs.com/pennantservicescareersite/job/Remote-Utah/Analytics-Engineer_JR65238-1 | The Pennant Group | Analytics Engineer | 2 Locations | posted: 2026-12-18
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210795601 | JPMorgan Chase | Software Engineer III – MLOps | Plano, TX, United States | posted: 2026-12-18
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210817076 | JPMorgan Chase | Time Series Analytics - Market Risk - Analyst | Jersey City, NJ, United States | posted: 2026-12-18
+
 ## Processed
