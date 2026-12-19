@@ -3210,3 +3210,6 @@
 - [ ] http://getfiber.ai/careers?gh_jid=5327768007 | clerkie | Backend Engineer | Remote · Clerkie | posted: 2026-12-15
 
 - [ ] https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005 | benchling | Software Engineer, Data Platform | San Francisco, CA | posted: 2026-12-18
+
+- [ ] https://jobs.ashbyhq.com/Serval/a760beb3-ce7d-45da-a37e-91fefdfd2a1a | serval | Software Engineer, Infrastructure, Public Sector | San Francisco | posted: 2026-12-19
+- [ ] https://jobs.ashbyhq.com/Serval/9b9316ed-c6e3-4bac-82ba-7af16f50822f | serval | Software Engineer, Backend, Public Sector | San Francisco | posted: 2026-12-19
