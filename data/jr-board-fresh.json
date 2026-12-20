@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T15:03:59.711Z",
+  "fetchedAt": "2026-12-20T15:26:13.200Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 5,
@@ -25,16 +25,6 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 88,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:podium81",
-      "fetched": 73,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:applovin",
       "fetched": 35,
       "kept": 0
@@ -55,8 +45,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:baselayer",
-      "fetched": 16,
+      "key": "greenhouse:fashionnova",
+      "fetched": 88,
       "kept": 0
     },
     {
@@ -65,14 +55,9 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 388,
-      "kept": 1
-    },
-    {
-      "key": "greenhouse:affirm",
-      "fetched": 218,
-      "kept": 2
+      "key": "greenhouse:baselayer",
+      "fetched": 16,
+      "kept": 0
     },
     {
       "key": "ashby:evenup",
@@ -90,8 +75,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 101,
+      "key": "ashby:harmonic",
+      "fetched": 13,
       "kept": 0
     },
     {
@@ -100,13 +85,18 @@
       "kept": 0
     },
     {
-      "key": "ashby:harmonic",
-      "fetched": 13,
+      "key": "ashby:clark",
+      "fetched": 10,
       "kept": 0
     },
     {
-      "key": "ashby:clark",
-      "fetched": 10,
+      "key": "ashby:langchain",
+      "fetched": 101,
+      "kept": 0
+    },
+    {
+      "key": "ashby:baseten",
+      "fetched": 111,
       "kept": 0
     },
     {
@@ -115,13 +105,8 @@
       "kept": 1
     },
     {
-      "key": "ashby:baseten",
-      "fetched": 111,
-      "kept": 0
-    },
-    {
-      "key": "ashby:snowflake",
-      "fetched": 404,
+      "key": "greenhouse:doordashusa",
+      "fetched": 388,
       "kept": 1
     },
     {
@@ -130,13 +115,13 @@
       "kept": 0
     },
     {
-      "key": "lever:zoox",
-      "fetched": 273,
-      "kept": 0
+      "key": "ashby:snowflake",
+      "fetched": 404,
+      "kept": 1
     },
     {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 0,
+      "key": "greenhouse:podium81",
+      "fetched": 73,
       "kept": 0
     },
     {
@@ -145,14 +130,14 @@
       "kept": 0
     },
     {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 0,
-      "kept": 0
+      "key": "greenhouse:affirm",
+      "fetched": 218,
+      "kept": 2
     },
     {
       "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
@@ -161,6 +146,21 @@
     },
     {
       "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
+      "key": "lever:zoox",
+      "fetched": 273,
+      "kept": 0
+    },
+    {
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
       "fetched": 0,
       "kept": 0
     },
@@ -177,6 +177,16 @@
   ],
   "jobs": [
     {
+      "title": "Backend Software Engineer, Infrastructure",
+      "url": "https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d",
+      "company": "Mercor",
+      "location": "San Francisco",
+      "postedAt": "2026-12-18T21:40:35.900Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "mercor"
+    },
+    {
       "title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235",
       "company": "DoorDash",
@@ -185,6 +195,16 @@
       "salary": "",
       "ats": "Greenhouse",
       "board": "doordashusa"
+    },
+    {
+      "title": "Principal Software Engineer - Data Lake ",
+      "url": "https://jobs.ashbyhq.com/snowflake/e2739aab-b0a2-4583-92c1-13bbd4fd9672",
+      "company": "Snowflake",
+      "location": "US-WA-Bellevue",
+      "postedAt": "2026-12-18T20:27:26.458Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "snowflake"
     },
     {
       "title": "Senior Software Engineer, Backend (Code Standards)",
@@ -205,26 +225,6 @@
       "salary": "",
       "ats": "Greenhouse",
       "board": "affirm"
-    },
-    {
-      "title": "Backend Software Engineer, Infrastructure",
-      "url": "https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d",
-      "company": "Mercor",
-      "location": "San Francisco",
-      "postedAt": "2026-12-18T21:40:35.900Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "mercor"
-    },
-    {
-      "title": "Principal Software Engineer - Data Lake ",
-      "url": "https://jobs.ashbyhq.com/snowflake/e2739aab-b0a2-4583-92c1-13bbd4fd9672",
-      "company": "Snowflake",
-      "location": "US-WA-Bellevue",
-      "postedAt": "2026-12-18T20:27:26.458Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "snowflake"
     }
   ],
   "leadSources": [
