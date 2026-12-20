@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T14:10:59.726Z",
+  "fetchedAt": "2026-12-20T14:32:50.397Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 5,
@@ -15,18 +15,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 88,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:stepstone",
       "fetched": 65,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:podium81",
-      "fetched": 73,
       "kept": 0
     },
     {
@@ -35,18 +25,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 35,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:affirm",
       "fetched": 218,
       "kept": 2
     },
     {
-      "key": "greenhouse:careers",
-      "fetched": 0,
+      "key": "greenhouse:applovin",
+      "fetched": 35,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:podium81",
+      "fetched": 73,
       "kept": 0
     },
     {
@@ -55,7 +45,17 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:en-us",
+      "key": "greenhouse:fashionnova",
+      "fetched": 88,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:careers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:knack-direct-applicants",
       "fetched": 0,
       "kept": 0
     },
@@ -65,7 +65,17 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:knack-direct-applicants",
+      "key": "greenhouse:en-us",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:doordashusa",
+      "fetched": 388,
+      "kept": 1
+    },
+    {
+      "key": "ashby:hockeystack",
       "fetched": 0,
       "kept": 0
     },
@@ -80,8 +90,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
+      "key": "ashby:langchain",
+      "fetched": 101,
       "kept": 0
     },
     {
@@ -90,9 +100,9 @@
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 101,
-      "kept": 0
+      "key": "ashby:mercor",
+      "fetched": 94,
+      "kept": 1
     },
     {
       "key": "ashby:clark",
@@ -105,28 +115,13 @@
       "kept": 0
     },
     {
-      "key": "ashby:baseten",
-      "fetched": 111,
-      "kept": 0
-    },
-    {
-      "key": "ashby:mercor",
-      "fetched": 94,
-      "kept": 1
-    },
-    {
       "key": "ashby:snowflake",
       "fetched": 404,
       "kept": 1
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 388,
-      "kept": 1
-    },
-    {
-      "key": "lever:avivesolutions",
-      "fetched": 9,
+      "key": "ashby:baseten",
+      "fetched": 111,
       "kept": 0
     },
     {
@@ -150,17 +145,22 @@
       "kept": 0
     },
     {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 0,
       "kept": 0
     },
     {
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
       "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "fetched": 20,
+      "kept": 0
+    },
+    {
+      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
       "fetched": 0,
       "kept": 0
     },
@@ -170,8 +170,8 @@
       "kept": 0
     },
     {
-      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
-      "fetched": 0,
+      "key": "lever:avivesolutions",
+      "fetched": 9,
       "kept": 0
     }
   ],
@@ -197,6 +197,16 @@
       "board": "affirm"
     },
     {
+      "title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235",
+      "company": "DoorDash",
+      "location": "Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C.",
+      "postedAt": "2026-12-18T16:56:06.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "doordashusa"
+    },
+    {
       "title": "Backend Software Engineer, Infrastructure",
       "url": "https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d",
       "company": "Mercor",
@@ -215,16 +225,6 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
-    },
-    {
-      "title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235",
-      "company": "DoorDash",
-      "location": "Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C.",
-      "postedAt": "2026-12-18T16:56:06.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "doordashusa"
     }
   ],
   "leadSources": [
