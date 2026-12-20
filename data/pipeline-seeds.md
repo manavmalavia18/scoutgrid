@@ -2712,4 +2712,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005 | benchling | Software Engineer, Data Platform | San Francisco, CA | posted: 2026-12-18
 - [ ] https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a | lambda | Software Engineer – Identity & Access Management | Bellevue Office · San Jose Office (First St) · San Jose · United States · San Francisco Office (Fremont St) · San Francisco | posted: 2026-12-18
 
+- [ ] https://jobs.ashbyhq.com/rainforest-pay/29bf40f3-43af-4117-965e-5c3ed022c521 | rainforest-pay | Software Engineer - Risk Team | Atlanta HQ | posted: 2026-12-20
+- [ ] https://jobs.ashbyhq.com/rainforest-pay/d1d92678-033d-45a8-a3b1-e8caecdb5c5a | rainforest-pay | Software Engineer - Experience Team | Atlanta HQ | posted: 2026-12-20
+
 ## Processed
