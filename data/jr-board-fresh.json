@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T15:26:13.200Z",
+  "fetchedAt": "2026-12-20T15:47:42.796Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 5,
@@ -15,13 +15,23 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:stepstone",
+      "fetched": 65,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:taketwo",
       "fetched": 41,
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 65,
+      "key": "greenhouse:fashionnova",
+      "fetched": 88,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:podium81",
+      "fetched": 73,
       "kept": 0
     },
     {
@@ -30,23 +40,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:quantifind",
-      "fetched": 11,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:careers",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:en-us",
-      "fetched": 0,
+      "key": "greenhouse:quantifind",
+      "fetched": 11,
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 88,
+      "key": "greenhouse:en-us",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -65,13 +70,13 @@
       "kept": 0
     },
     {
-      "key": "ashby:reducto",
-      "fetched": 39,
-      "kept": 0
+      "key": "greenhouse:affirm",
+      "fetched": 218,
+      "kept": 2
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
+      "key": "ashby:reducto",
+      "fetched": 39,
       "kept": 0
     },
     {
@@ -80,18 +85,23 @@
       "kept": 0
     },
     {
+      "key": "ashby:langchain",
+      "fetched": 101,
+      "kept": 0
+    },
+    {
       "key": "ashby:plaid",
       "fetched": 129,
       "kept": 0
     },
     {
-      "key": "ashby:clark",
-      "fetched": 10,
+      "key": "ashby:hockeystack",
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 101,
+      "key": "ashby:clark",
+      "fetched": 10,
       "kept": 0
     },
     {
@@ -110,18 +120,23 @@
       "kept": 1
     },
     {
-      "key": "lever:avivesolutions",
-      "fetched": 9,
-      "kept": 0
-    },
-    {
       "key": "ashby:snowflake",
       "fetched": 404,
       "kept": 1
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 73,
+      "key": "lever:zoox",
+      "fetched": 273,
+      "kept": 0
+    },
+    {
+      "key": "lever:avivesolutions",
+      "fetched": 9,
+      "kept": 0
+    },
+    {
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "fetched": 20,
       "kept": 0
     },
     {
@@ -135,28 +150,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 218,
-      "kept": 2
-    },
-    {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
       "fetched": 20,
       "kept": 0
     },
     {
-      "key": "lever:zoox",
-      "fetched": 273,
-      "kept": 0
-    },
-    {
       "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 0,
+      "fetched": 20,
       "kept": 0
     },
     {
@@ -176,6 +176,26 @@
     }
   ],
   "jobs": [
+    {
+      "title": "Senior Software Engineer, Backend (Code Standards)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8230078003",
+      "company": "Affirm",
+      "location": "Remote US",
+      "postedAt": "2026-12-18T21:32:07.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "affirm"
+    },
+    {
+      "title": "Senior Software Engineer, Backend (PBA - Core)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040404003",
+      "company": "Affirm",
+      "location": "Remote US",
+      "postedAt": "2026-12-18T17:26:49.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "affirm"
+    },
     {
       "title": "Backend Software Engineer, Infrastructure",
       "url": "https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d",
@@ -205,26 +225,6 @@
       "salary": "",
       "ats": "Ashby",
       "board": "snowflake"
-    },
-    {
-      "title": "Senior Software Engineer, Backend (Code Standards)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8230078003",
-      "company": "Affirm",
-      "location": "Remote US",
-      "postedAt": "2026-12-18T21:32:07.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "affirm"
-    },
-    {
-      "title": "Senior Software Engineer, Backend (PBA - Core)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040404003",
-      "company": "Affirm",
-      "location": "Remote US",
-      "postedAt": "2026-12-18T17:26:49.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "affirm"
     }
   ],
   "leadSources": [
