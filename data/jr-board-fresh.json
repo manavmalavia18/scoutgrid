@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-20T17:24:30.580Z",
+  "fetchedAt": "2026-12-20T17:46:18.422Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 4,
+  "jobCount": 3,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -35,8 +35,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 35,
+      "key": "greenhouse:quantifind",
+      "fetched": 11,
       "kept": 0
     },
     {
@@ -45,13 +45,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:quantifind",
-      "fetched": 11,
+      "key": "greenhouse:en-us",
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:en-us",
-      "fetched": 0,
+      "key": "greenhouse:applovin",
+      "fetched": 35,
       "kept": 0
     },
     {
@@ -70,18 +70,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 218,
-      "kept": 2
-    },
-    {
       "key": "ashby:reducto",
       "fetched": 39,
-      "kept": 0
-    },
-    {
-      "key": "ashby:harmonic",
-      "fetched": 13,
       "kept": 0
     },
     {
@@ -92,6 +82,11 @@
     {
       "key": "ashby:langchain",
       "fetched": 101,
+      "kept": 0
+    },
+    {
+      "key": "ashby:harmonic",
+      "fetched": 13,
       "kept": 0
     },
     {
@@ -120,6 +115,11 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:affirm",
+      "fetched": 218,
+      "kept": 1
+    },
+    {
       "key": "ashby:snowflake",
       "fetched": 404,
       "kept": 1
@@ -135,22 +135,17 @@
       "kept": 0
     },
     {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
-      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
       "fetched": 0,
       "kept": 0
     },
@@ -161,6 +156,11 @@
     },
     {
       "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
       "fetched": 0,
       "kept": 0
     },
@@ -177,26 +177,6 @@
   ],
   "jobs": [
     {
-      "title": "Senior Software Engineer, Backend (Code Standards)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8230078003",
-      "company": "Affirm",
-      "location": "Remote US",
-      "postedAt": "2026-12-18T21:32:07.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "affirm"
-    },
-    {
-      "title": "Senior Software Engineer, Backend (PBA - Core)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040404003",
-      "company": "Affirm",
-      "location": "Remote US",
-      "postedAt": "2026-12-18T17:26:49.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "affirm"
-    },
-    {
       "title": "Backend Software Engineer, Infrastructure",
       "url": "https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d",
       "company": "Mercor",
@@ -205,6 +185,16 @@
       "salary": "",
       "ats": "Ashby",
       "board": "mercor"
+    },
+    {
+      "title": "Senior Software Engineer, Backend (Code Standards)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8230078003",
+      "company": "Affirm",
+      "location": "Remote US",
+      "postedAt": "2026-12-18T21:32:07.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "affirm"
     },
     {
       "title": "Principal Software Engineer - Data Lake ",
