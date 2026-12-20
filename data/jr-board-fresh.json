@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-20T16:34:27.358Z",
+  "fetchedAt": "2026-12-20T16:56:26.858Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 5,
+  "jobCount": 4,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -15,13 +15,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 41,
+      "key": "greenhouse:stepstone",
+      "fetched": 65,
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 65,
+      "key": "greenhouse:taketwo",
+      "fetched": 41,
       "kept": 0
     },
     {
@@ -30,18 +30,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 35,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:podium81",
-      "fetched": 73,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:quantifind",
       "fetched": 11,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:applovin",
+      "fetched": 35,
       "kept": 0
     },
     {
@@ -55,13 +50,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:knack-direct-applicants",
-      "fetched": 0,
+      "key": "greenhouse:baselayer",
+      "fetched": 16,
       "kept": 0
     },
     {
-      "key": "greenhouse:baselayer",
-      "fetched": 16,
+      "key": "greenhouse:knack-direct-applicants",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -70,13 +65,18 @@
       "kept": 2
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 388,
-      "kept": 1
+      "key": "greenhouse:podium81",
+      "fetched": 73,
+      "kept": 0
     },
     {
       "key": "ashby:evenup",
       "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "ashby:reducto",
+      "fetched": 39,
       "kept": 0
     },
     {
@@ -85,8 +85,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:reducto",
-      "fetched": 39,
+      "key": "ashby:plaid",
+      "fetched": 129,
       "kept": 0
     },
     {
@@ -105,8 +105,13 @@
       "kept": 0
     },
     {
-      "key": "ashby:plaid",
-      "fetched": 129,
+      "key": "greenhouse:doordashusa",
+      "fetched": 388,
+      "kept": 0
+    },
+    {
+      "key": "ashby:baseten",
+      "fetched": 111,
       "kept": 0
     },
     {
@@ -118,11 +123,6 @@
       "key": "ashby:snowflake",
       "fetched": 404,
       "kept": 1
-    },
-    {
-      "key": "ashby:baseten",
-      "fetched": 111,
-      "kept": 0
     },
     {
       "key": "lever:avivesolutions",
@@ -165,12 +165,12 @@
       "kept": 0
     },
     {
-      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
+      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
+      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
       "fetched": 0,
       "kept": 0
     }
@@ -195,16 +195,6 @@
       "salary": "",
       "ats": "Greenhouse",
       "board": "affirm"
-    },
-    {
-      "title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235",
-      "company": "DoorDash",
-      "location": "Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C.",
-      "postedAt": "2026-12-18T16:56:06.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "doordashusa"
     },
     {
       "title": "Backend Software Engineer, Infrastructure",
