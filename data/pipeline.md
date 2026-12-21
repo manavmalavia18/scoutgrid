@@ -3229,3 +3229,5 @@
 
 - [ ] https://jobs.lever.co/loftorbital/48f12e1f-52a2-4036-a635-71c776b8891c | loftorbital | Backend Engineer - Execution & Insights | San Francisco, CA | posted: 2026-12-21
 - [ ] https://jobs.lever.co/loftorbital/4be1a9f6-127b-4369-9e87-2a4631adc51d | loftorbital | Backend Engineer - Execution & Insights | San Francisco, CA | posted: 2026-12-21
+
+- [ ] https://jobs.ashbyhq.com/runlayer/5286d9d0-792d-4465-954b-ea2cbab6bb7c | runlayer | Applied AI Engineer | Remote (US Timezones) · NYC · New York City · United States · SF · San Fransisco | posted: 2026-12-21
