@@ -3936,4 +3936,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/fullstory/2191dd2e-7e70-4879-a4ef-500d46583c8f | Fullstory | Software Engineer, Backend | Bogotá, Colombia · Remote | posted: 2026-12-21
 - [ ] https://www.dotmatics.com/jobs/apply?gh_jid=4766172005 | Dotmatics | Software Engineer / Luma | Remote - São Paulo, Brazil | posted: 2026-12-21
 
+- [ ] https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Davidson-North-Carolina/XMLNAME-2027-Accelerated-Development-Program---AI---Analytics_JR-7594-1 | Trane Technologies | 2027 Accelerated Development Program – AI & Analytics | 2 Locations | posted: 2026-12-21
+- [ ] https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer--Core-Systems---Platform-Services_R8392 | Symbotic | Software Engineer, Core Systems & Platform Services | USA Wilmington, MA - HQ | posted: 2026-12-21
+
 ## Processed
