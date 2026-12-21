@@ -3947,4 +3947,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210816943 | JPMorgan Chase | Software Engineer II | Palo Alto, CA, United States | posted: 2026-12-21
 - [ ] https://job-boards.greenhouse.io/komodohealth/jobs/8982133002 | Komodo Health | Analytic Product Owner, Marmot Commercial Analytics | United States | posted: 2026-12-21
 
+- [ ] https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-West-Campus-Clayton-Missouri/Data-Analyst--Annual-Giving---University-Advancement_JR99289 | Washington University in St. Louis | Data Analyst, Annual Giving - University Advancement | Washington University (West Campus), Clayton, Missouri | posted: 2026-12-21
+- [ ] https://jobs.lever.co/loftorbital/48f12e1f-52a2-4036-a635-71c776b8891c | Loft Orbital | Backend Engineer - Execution & Insights | San Francisco, CA | posted: 2026-12-21
+- [ ] https://cw.wd1.myworkdayjobs.com/external/job/Client-Site---USA---MO---St-Louis---575-Maryville-Centre-Drive/BI-Analyst_R348063-1 | Cushman & Wakefield | BI Analyst | Client Site - USA - MO - St. Louis - 575 Maryville Centre Drive | posted: 2026-12-21
+- [ ] https://theirc.wd1.myworkdayjobs.com/external_careers/job/New-York-NY-HQ-USA/Nutrition-Data-Analyst_JR00006432 | International Rescue Committee | Nutrition Data Analyst | New York, NY HQ USA | posted: 2026-12-21
+
 ## Processed
