@@ -2715,4 +2715,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/rainforest-pay/29bf40f3-43af-4117-965e-5c3ed022c521 | rainforest-pay | Software Engineer - Risk Team | Atlanta HQ | posted: 2026-12-20
 - [ ] https://jobs.ashbyhq.com/rainforest-pay/d1d92678-033d-45a8-a3b1-e8caecdb5c5a | rainforest-pay | Software Engineer - Experience Team | Atlanta HQ | posted: 2026-12-20
 
+- [ ] https://jobs.ashbyhq.com/fullstory/2191dd2e-7e70-4879-a4ef-500d46583c8f | fullstory | Software Engineer, Backend | Bogotá, Colombia · Remote | posted: 2026-12-21
+
 ## Processed
