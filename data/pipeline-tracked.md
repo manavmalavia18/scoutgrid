@@ -3982,4 +3982,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826 | Symbotic | Software Engineer - Platform | USA Wilmington, MA - HQ | posted: 2026-12-21
 - [ ] https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Durham-North-Carolina-United-States-of-America/Epidemiology-Research-Associate--Injury-Surveillance---Analyrics_R1580832 | IQVIA | Epidemiology Research Associate, Injury Surveillance & Analytics | Durham, North Carolina, United States of America | posted: 2026-12-21
 
+- [ ] https://insmed.wd504.myworkdayjobs.com/external/job/Research-Development-Lab---New-Jersey/Scientist--Scientific-Data-Engineer_R3970 | Insmed | Scientist, Scientific Data Engineer | Research Development Lab - New Jersey | posted: 2026-12-21
+
 ## Processed
