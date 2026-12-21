@@ -3952,4 +3952,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://cw.wd1.myworkdayjobs.com/external/job/Client-Site---USA---MO---St-Louis---575-Maryville-Centre-Drive/BI-Analyst_R348063-1 | Cushman & Wakefield | BI Analyst | Client Site - USA - MO - St. Louis - 575 Maryville Centre Drive | posted: 2026-12-21
 - [ ] https://theirc.wd1.myworkdayjobs.com/external_careers/job/New-York-NY-HQ-USA/Nutrition-Data-Analyst_JR00006432 | International Rescue Committee | Nutrition Data Analyst | New York, NY HQ USA | posted: 2026-12-21
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210725876 | JPMorgan Chase | Software Engineer III - Agentic AI, Java/Python | Jersey City, NJ, United States | posted: 2026-12-21
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/345087 | Oracle | Consulting Software Developer - CCL - Oracle Health | United States | posted: 2026-12-21
+- [ ] https://boards.greenhouse.io/accenturefederalservices/jobs/4737801006?gh_jid=4737801006 | Accenture Federal Services | Database Administrator | Washington, DC | posted: 2026-12-21
+
 ## Processed
