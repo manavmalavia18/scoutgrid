@@ -3956,4 +3956,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/345087 | Oracle | Consulting Software Developer - CCL - Oracle Health | United States | posted: 2026-12-21
 - [ ] https://boards.greenhouse.io/accenturefederalservices/jobs/4737801006?gh_jid=4737801006 | Accenture Federal Services | Database Administrator | Washington, DC | posted: 2026-12-21
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210816752 | JPMorgan Chase | Software Engineer III (Java/React/AWS) | Jersey City, NJ, United States | posted: 2026-12-21
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210819046 | JPMorgan Chase | AWS Software Engineer III - Backend/Java/Python | Jersey City, NJ, United States | posted: 2026-12-21
+- [ ] https://jobs.ashbyhq.com/base-power/3fea4f0f-4ff4-434a-8df7-53dc247a61b4 | BASE | Software Engineer, Backend - Security | Austin, TX | posted: 2026-12-21
+- [ ] https://job-boards.greenhouse.io/navapbc/jobs/4562240009 | Nava | Software Engineer (AWS Connect) | Remote · Remote US | posted: 2026-12-21
+- [ ] https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Machine-Learning-Engineer-II--Remote-_Req201409 | The Home Depot | Machine Learning Engineer II (Remote) | STORE SUPPORT CENTER, ATLANTA - 9090 | posted: 2026-12-21
+
 ## Processed
