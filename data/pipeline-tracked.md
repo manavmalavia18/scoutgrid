@@ -3974,4 +3974,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://interpublic.wd5.myworkdayjobs.com/OMC/job/New-York-New-York-United-States-of-America/Associate--Analytics_R20776 | Interpublic Group | Associate, Analytics | New York, New York, United States of America | posted: 2026-12-21
 - [ ] https://aep.wd1.myworkdayjobs.com/aepcareersite/job/Shreveport-LA/MRO-Data-Analyst_R21513 | American Electric Power | MRO Data Analyst | Shreveport, LA | posted: 2026-12-21
 
+- [ ] https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/Milwaukee-Wisconsin-United-States/Sourcing-Analyst--Advanced-Analytics---AI_R26-9649 | Rockwell Automation | Sourcing Analyst, Advanced Analytics & AI | 2 Locations | posted: 2026-12-21
+- [ ] https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/National-Remote/Enterprise-Data-Analyst---Work-from-Home_R0057039-1 | Health Care Service Corporation | Enterprise Data Analyst - Work from Home | National Remote | posted: 2026-12-21
+- [ ] https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/National-Remote/Analytics-and-Reporting-Consultant_R0055988-2 | Health Care Service Corporation | Analytics and Reporting Consultant | National Remote | posted: 2026-12-21
+- [ ] https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---Chicago/Software-Engineer-I_R0039079-1 | SEI Investments | Software Engineer I | 2 Locations | posted: 2026-12-21
+
 ## Processed
