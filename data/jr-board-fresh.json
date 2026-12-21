@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-21T19:36:42.398Z",
+  "fetchedAt": "2026-12-21T19:59:17.404Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 1,
+  "jobCount": 0,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -12,6 +12,11 @@
     {
       "key": "greenhouse:fieldwire",
       "fetched": 23,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:stepstone",
+      "fetched": 62,
       "kept": 0
     },
     {
@@ -25,8 +30,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 63,
+      "key": "greenhouse:quantifind",
+      "fetched": 11,
       "kept": 0
     },
     {
@@ -35,27 +40,22 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 35,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:affirm",
-      "fetched": 215,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:careers",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:quantifind",
-      "fetched": 11,
+      "key": "greenhouse:applovin",
+      "fetched": 35,
       "kept": 0
     },
     {
       "key": "greenhouse:en-us",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:knack-direct-applicants",
       "fetched": 0,
       "kept": 0
     },
@@ -65,38 +65,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:knack-direct-applicants",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:doordashusa",
-      "fetched": 385,
-      "kept": 0
-    },
-    {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "ashby:evenup",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "ashby:reducto",
-      "fetched": 39,
-      "kept": 0
-    },
-    {
-      "key": "ashby:clark",
-      "fetched": 12,
-      "kept": 0
-    },
-    {
-      "key": "ashby:langchain",
-      "fetched": 100,
+      "key": "ashby:hockeystack",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -110,13 +85,28 @@
       "kept": 0
     },
     {
-      "key": "ashby:mercor",
-      "fetched": 95,
+      "key": "ashby:clark",
+      "fetched": 12,
       "kept": 0
     },
     {
       "key": "ashby:baseten",
       "fetched": 111,
+      "kept": 0
+    },
+    {
+      "key": "ashby:reducto",
+      "fetched": 39,
+      "kept": 0
+    },
+    {
+      "key": "ashby:mercor",
+      "fetched": 95,
+      "kept": 0
+    },
+    {
+      "key": "ashby:langchain",
+      "fetched": 100,
       "kept": 0
     },
     {
@@ -130,22 +120,27 @@
       "kept": 0
     },
     {
-      "key": "lever:zoox",
-      "fetched": 275,
+      "key": "greenhouse:affirm",
+      "fetched": 215,
       "kept": 0
     },
     {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 0,
+      "key": "greenhouse:doordashusa",
+      "fetched": 388,
       "kept": 0
     },
     {
       "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
-      "fetched": 0,
+      "fetched": 20,
       "kept": 0
     },
     {
       "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 40,
+      "kept": 0
+    },
+    {
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
       "fetched": 0,
       "kept": 0
     },
@@ -171,23 +166,16 @@
     },
     {
       "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
-      "fetched": 80,
-      "kept": 1
-    }
-  ],
-  "jobs": [
+      "fetched": 0,
+      "kept": 0
+    },
     {
-      "title": "Senior Software Engineer - Payment Technology",
-      "url": "https://mtb.wd5.myworkdayjobs.com/mtb/job/Buffalo-NY/Senior-Software-Engineer---Payment-Technology_R92711",
-      "company": "M&T Bank",
-      "location": "Buffalo, NY",
-      "postedAt": "2026-12-21T12:00:00.000Z",
-      "salary": "",
-      "ats": "Workday",
-      "board": "mtb",
-      "postedAtSource": "workday-detail"
+      "key": "lever:zoox",
+      "fetched": 275,
+      "kept": 0
     }
   ],
+  "jobs": [],
   "leadSources": [
     "jobright-cache",
     "hiringcafe"
