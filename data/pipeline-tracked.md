@@ -3939,4 +3939,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Davidson-North-Carolina/XMLNAME-2027-Accelerated-Development-Program---AI---Analytics_JR-7594-1 | Trane Technologies | 2027 Accelerated Development Program – AI & Analytics | 2 Locations | posted: 2026-12-21
 - [ ] https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer--Core-Systems---Platform-Services_R8392 | Symbotic | Software Engineer, Core Systems & Platform Services | USA Wilmington, MA - HQ | posted: 2026-12-21
 
+- [ ] https://georgia.wd5.myworkdayjobs.com/tgc/job/Atlanta/Data-Engineer-I_JR0000009528 | Technical College System of Georgia | Data Engineer I | Atlanta | posted: 2026-12-21
+
 ## Processed
