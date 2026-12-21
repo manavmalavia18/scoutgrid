@@ -3933,4 +3933,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/petual/de4c2d25-471a-400b-90e7-c6ac7857799d | Petual | Software Engineer | San Francisco | posted: 2026-12-21
 
+- [ ] https://jobs.ashbyhq.com/fullstory/2191dd2e-7e70-4879-a4ef-500d46583c8f | Fullstory | Software Engineer, Backend | Bogotá, Colombia · Remote | posted: 2026-12-21
+- [ ] https://www.dotmatics.com/jobs/apply?gh_jid=4766172005 | Dotmatics | Software Engineer / Luma | Remote - São Paulo, Brazil | posted: 2026-12-21
+
 ## Processed
