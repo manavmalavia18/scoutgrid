@@ -3962,4 +3962,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/navapbc/jobs/4562240009 | Nava | Software Engineer (AWS Connect) | Remote · Remote US | posted: 2026-12-21
 - [ ] https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Machine-Learning-Engineer-II--Remote-_Req201409 | The Home Depot | Machine Learning Engineer II (Remote) | STORE SUPPORT CENTER, ATLANTA - 9090 | posted: 2026-12-21
 
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4562071009 | GRVTY | Data Engineer | Sterling, Virginia, United States | posted: 2026-12-21
+- [ ] https://job-boards.greenhouse.io/latitude/jobs/8506487 | Latitude AI | Machine Learning Engineer, Perception and Autonomy | Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote | posted: 2026-12-21
+
 ## Processed
