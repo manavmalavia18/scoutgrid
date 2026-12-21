@@ -3941,4 +3941,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://georgia.wd5.myworkdayjobs.com/tgc/job/Atlanta/Data-Engineer-I_JR0000009528 | Technical College System of Georgia | Data Engineer I | Atlanta | posted: 2026-12-21
 
+- [ ] https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821 | Cloudflare | Systems Reliability Engineer (SRE), Edge | Hybrid · Austin, TX · Denver, CO · San Francisco, CA · Seattle, WA | posted: 2026-12-21
+- [ ] https://job-boards.greenhouse.io/grvty/jobs/4561762009 | GRVTY | Systems/Software Engineer — Human Systems Integration & System Safety | Sterling, Virginia, United States | posted: 2026-12-21
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210814647 | JPMorgan Chase | Software Engineer (Java/AWS/Kotlin) | NY, United States | posted: 2026-12-21
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210816943 | JPMorgan Chase | Software Engineer II | Palo Alto, CA, United States | posted: 2026-12-21
+- [ ] https://job-boards.greenhouse.io/komodohealth/jobs/8982133002 | Komodo Health | Analytic Product Owner, Marmot Commercial Analytics | United States | posted: 2026-12-21
+
 ## Processed
