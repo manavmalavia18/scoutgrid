@@ -3979,4 +3979,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://hcsc.wd1.myworkdayjobs.com/hcsc_external/job/National-Remote/Analytics-and-Reporting-Consultant_R0055988-2 | Health Care Service Corporation | Analytics and Reporting Consultant | National Remote | posted: 2026-12-21
 - [ ] https://seic.wd1.myworkdayjobs.com/sei_global_services/job/USA---Chicago/Software-Engineer-I_R0039079-1 | SEI Investments | Software Engineer I | 2 Locations | posted: 2026-12-21
 
+- [ ] https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826 | Symbotic | Software Engineer - Platform | USA Wilmington, MA - HQ | posted: 2026-12-21
+- [ ] https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Durham-North-Carolina-United-States-of-America/Epidemiology-Research-Associate--Injury-Surveillance---Analyrics_R1580832 | IQVIA | Epidemiology Research Associate, Injury Surveillance & Analytics | Durham, North Carolina, United States of America | posted: 2026-12-21
+
 ## Processed
