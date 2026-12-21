@@ -3965,4 +3965,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/grvty/jobs/4562071009 | GRVTY | Data Engineer | Sterling, Virginia, United States | posted: 2026-12-21
 - [ ] https://job-boards.greenhouse.io/latitude/jobs/8506487 | Latitude AI | Machine Learning Engineer, Perception and Autonomy | Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote | posted: 2026-12-21
 
+- [ ] https://job-boards.greenhouse.io/twilio/jobs/8507111 | Twilio | DevOps Engineer (Observability) | Remote - United Kingdom | posted: 2026-12-21
+- [ ] https://jobs.ashbyhq.com/runlayer/5286d9d0-792d-4465-954b-ea2cbab6bb7c | Runlayer | Applied AI Engineer | Remote (US Timezones) · NYC · New York City · United States · SF · San Fransisco | posted: 2026-12-21
+- [ ] https://thales.wd3.myworkdayjobs.com/careers/job/Texas/Data-Analyst_R0351383-1 | Thales | Data Analyst | Texas | posted: 2026-12-21
+
 ## Processed
