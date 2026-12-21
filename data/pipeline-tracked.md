@@ -3931,4 +3931,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-Three-Nationwide-Plaza/Specialist-Software-Engineer---Fullstack_101664 | Nationwide | Specialist Software Engineer - Fullstack | Ohio Columbus Three Nationwide Plaza
 - [ ] https://pwc.wd3.myworkdayjobs.com/us_experienced_careers/job/NY-New-York/Acceleration-Center---Data-Engineer---Python---Experienced-Associate_781435WD | PwC | Acceleration Center - Data Engineer - Python - Experienced Associate | 15 Locations | posted: 2026-12-19
 
+- [ ] https://jobs.ashbyhq.com/petual/de4c2d25-471a-400b-90e7-c6ac7857799d | Petual | Software Engineer | San Francisco | posted: 2026-12-21
+
 ## Processed
