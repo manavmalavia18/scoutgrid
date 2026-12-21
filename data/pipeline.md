@@ -3226,3 +3226,6 @@
 - [ ] https://jobs.ashbyhq.com/verisoul/a9c92b0d-233c-4cb5-a433-4c85e51ac883 | verisoul | Software Engineer, Identity Resolution | Austin | posted: 2026-12-21
 - [ ] https://job-boards.greenhouse.io/andesite/jobs/5329105007 | andesite | Software Engineer - Full Stack | Remote (USA) | posted: 2026-12-21
 - [ ] https://jobs.ashbyhq.com/verdance/85fcae98-519f-4dc9-8999-4b8138c4742d | verdance | DevOps Engineer (Congress) | Washington, DC metro area | posted: 2026-12-20
+
+- [ ] https://jobs.lever.co/loftorbital/48f12e1f-52a2-4036-a635-71c776b8891c | loftorbital | Backend Engineer - Execution & Insights | San Francisco, CA | posted: 2026-12-21
+- [ ] https://jobs.lever.co/loftorbital/4be1a9f6-127b-4369-9e87-2a4631adc51d | loftorbital | Backend Engineer - Execution & Insights | San Francisco, CA | posted: 2026-12-21
