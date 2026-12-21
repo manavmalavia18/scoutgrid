@@ -2721,4 +2721,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/andesite/jobs/5329105007 | andesite | Software Engineer - Full Stack | Remote (USA) | posted: 2026-12-21
 - [ ] https://jobs.ashbyhq.com/verdance/85fcae98-519f-4dc9-8999-4b8138c4742d | verdance | DevOps Engineer (Congress) | Washington, DC metro area | posted: 2026-12-20
 
+- [ ] https://jobs.ashbyhq.com/runlayer/5286d9d0-792d-4465-954b-ea2cbab6bb7c | runlayer | Applied AI Engineer | Remote (US Timezones) · NYC · New York City · United States · SF · San Fransisco | posted: 2026-12-21
+- [ ] https://jobs.lever.co/loftorbital/4be1a9f6-127b-4369-9e87-2a4631adc51d | loftorbital | Backend Engineer - Execution & Insights | San Francisco, CA | posted: 2026-12-21
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5333446007?gh_jid=5333446007 | andurilindustries | Software Engineer | Costa Mesa, California, United States | posted: 2026-12-21
+
 ## Processed
