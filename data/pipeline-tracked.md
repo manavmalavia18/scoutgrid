@@ -3969,4 +3969,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/runlayer/5286d9d0-792d-4465-954b-ea2cbab6bb7c | Runlayer | Applied AI Engineer | Remote (US Timezones) · NYC · New York City · United States · SF · San Fransisco | posted: 2026-12-21
 - [ ] https://thales.wd3.myworkdayjobs.com/careers/job/Texas/Data-Analyst_R0351383-1 | Thales | Data Analyst | Texas | posted: 2026-12-21
 
+- [ ] https://travelers.wd5.myworkdayjobs.com/external/job/GA---Atlanta/Data-Engineer-I--AWS--Databricks-_R-54163 | Travelers | Data Engineer I (AWS, Databricks) | 2 Locations | posted: 2026-12-21
+- [ ] https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/Data-Strategy---Analytics-Specialist_202612-132635-1 | Roche | Data Strategy & Analytics Specialist | South San Francisco | posted: 2026-12-21
+- [ ] https://interpublic.wd5.myworkdayjobs.com/OMC/job/New-York-New-York-United-States-of-America/Associate--Analytics_R20776 | Interpublic Group | Associate, Analytics | New York, New York, United States of America | posted: 2026-12-21
+- [ ] https://aep.wd1.myworkdayjobs.com/aepcareersite/job/Shreveport-LA/MRO-Data-Analyst_R21513 | American Electric Power | MRO Data Analyst | Shreveport, LA | posted: 2026-12-21
+
 ## Processed
