@@ -2717,4 +2717,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/fullstory/2191dd2e-7e70-4879-a4ef-500d46583c8f | fullstory | Software Engineer, Backend | Bogotá, Colombia · Remote | posted: 2026-12-21
 
+- [ ] https://jobs.ashbyhq.com/verisoul/a9c92b0d-233c-4cb5-a433-4c85e51ac883 | verisoul | Software Engineer, Identity Resolution | Austin | posted: 2026-12-21
+- [ ] https://job-boards.greenhouse.io/andesite/jobs/5329105007 | andesite | Software Engineer - Full Stack | Remote (USA) | posted: 2026-12-21
+- [ ] https://jobs.ashbyhq.com/verdance/85fcae98-519f-4dc9-8999-4b8138c4742d | verdance | DevOps Engineer (Congress) | Washington, DC metro area | posted: 2026-12-20
+
 ## Processed
