@@ -4007,4 +4007,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/jobgether/aa8b6997-da1f-4178-aaa3-70302f7f7808 | Jobgether | Software Developer | Virginia | posted: 2026-12-22
 - [ ] https://jobs.lever.co/jobgether/c7d8bef6-0ed2-4ce5-858e-221249bf9434 | Jobgether | Software Engineer, Payment Interfaces | San Francisco Bay Area | posted: 2026-12-22
 
+- [ ] https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States--Madison--1-Exact-Lane/Revenue-Cycle-Systems-and-Analytics-Coordinator-IV_31169688 | Abbott | Revenue Cycle Systems and Analytics Coordinator IV | United States > Madison : 1 Exact Lane | posted: 2026-12-22
+- [ ] https://thales.wd3.myworkdayjobs.com/equest/job/La-Fert-Saint-Aubin/STAGE---Industrie-Digitale---F-H_R0345063 | Thales | STAGE - Data Analyst F/H | La Ferté-Saint-Aubin | posted: 2026-12-22
+- [ ] https://job-boards.greenhouse.io/tailscale/jobs/4766389005 | Tailscale | Software Engineer, Backend | Remote (United States) | posted: 2026-12-22
+
 ## Processed
