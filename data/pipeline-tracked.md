@@ -4048,4 +4048,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335051007?gh_jid=5335051007 | Anduril Industries | Software Engineer, Target Tracking | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335053007?gh_jid=5335053007 | Anduril Industries | Software Engineer, Tracking | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
 
+- [ ] https://jobs.ashbyhq.com/meridianlink/1deaeb67-7eba-4e1f-80be-0ecffd7e6f5e | MeridianLink | Software Engineer (L2)- Tazworks OBS | US Remote | posted: 2026-12-22
+- [ ] https://raymondjames.wd1.myworkdayjobs.com/raymondjamescareers/job/Saint-Petersburg-Florida---United-States/Data-Analyst---Analytics---Insights_R-0014285 | Raymond James Financial | Data Analyst / Analytics & Insights | Saint Petersburg Florida United States | posted: 2026-12-22
+
 ## Processed
