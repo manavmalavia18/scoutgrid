@@ -1660,4 +1660,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://fiserv.wd5.myworkdayjobs.com/ext/job/Berkeley-Heights-New-Jersey/Software-Development-Engineering---Advisor-I_R-10409036 | fiserv | Software Development Engineering - Advisor I | 2 Locations | posted: 2026-12-19
 - [ ] https://fiserv.wd5.myworkdayjobs.com/ext/job/Remote-Georgia/Software-Development-Engineering---Advisor-I_R-10408946 | fiserv | Software Development Engineering - Advisor I | Remote, Georgia | posted: 2026-12-19
 
+- [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/New-York---New-York/Software-Engineering_JR373412 | salesforce | Software Engineer | New York - New York | posted: 2026-12-21
+
 ## Processed
