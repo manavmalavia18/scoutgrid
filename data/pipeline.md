@@ -3242,3 +3242,5 @@
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8234910003 | affirm | Software Engineer I | Remote Canada | posted: 2026-12-22
 - [ ] https://jobs.ashbyhq.com/playpowerlabs/2d4eb20a-ab12-488e-bbdc-e0e2a49850a5 | playpowerlabs | Backend Software Engineer | Fully Remote - India Only | posted: 2026-12-22
 - [ ] https://jobs.ashbyhq.com/joko/2f122a74-c0a5-4836-b851-d296f20626cc | joko | Software Engineer, Full-Stack | Paris · Barcelona · Spain · Remote | posted: 2026-12-22
+
+- [ ] https://jobs.lever.co/jobgether/420a674a-d195-40ee-80ac-010bf2e2f827 | jobgether | Security Software Engineer, Application Security | New York, NY | posted: 2026-12-22
