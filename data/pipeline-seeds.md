@@ -2741,4 +2741,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/jobgether/0593bd53-ea5d-49f9-889e-c2074c74d88f | jobgether | Machine Learning Engineer | San Francisco Bay Area | posted: 2026-12-22
 - [ ] https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8 | braintrust | Software Engineer, Client Infrastructure | Remote · New York City · United States · Seattle · San Francisco | posted: 2026-12-22
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335065007?gh_jid=5335065007 | andurilindustries | Software Engineer, Battlespace Awareness | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335058007?gh_jid=5335058007 | andurilindustries | Scientific Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335053007?gh_jid=5335053007 | andurilindustries | Software Engineer, Tracking | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335051007?gh_jid=5335051007 | andurilindustries | Software Engineer, Target Tracking | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335050007?gh_jid=5335050007 | andurilindustries | Software Engineer, C++ | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335044007?gh_jid=5335044007 | andurilindustries | Scientific Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5334979007?gh_jid=5334979007 | andurilindustries | Software Engineer, Air & Missile Defense | Huntsville, Alabama, United States | posted: 2026-12-22
+- [ ] https://jobs.ashbyhq.com/mudflap/f1b645f3-b214-40d0-88d1-4ca7a5df93ce | mudflap | Software Engineer, Ruby on Rails | San Francisco, CA · Palo Alto, CA · Palo Alto · United States | posted: 2026-12-22
+
 ## Processed
