@@ -3996,4 +3996,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Engineer-II---AI-ML-Engineering_R-1105151 | Verizon | Engineer II - AI/ML Engineering | Irving, Texas | posted: 2026-12-22
 
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017580287 | City of New York | IT - Data Engineer for the Division of HPD Tech | New York City, NY, United States | posted: 2026-12-22
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017580336 | City of New York | SQL Server Database Administrator for the Division of HPDTech (City HAP Program) | New York City, NY, United States | posted: 2026-12-22
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017579931 | City of New York | Deputy Chief of Data Analytics | New York City, NY, United States | posted: 2026-12-22
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8234910003 | Affirm | Software Engineer I | Remote Canada | posted: 2026-12-22
+- [ ] https://harriscomputer.wd3.myworkdayjobs.com/1/job/North-Carolina-United-States/Data-Engineer_R0475576-1 | Harris Computer | Data Engineer | 12 Locations | posted: 2026-12-21
+
 ## Processed
