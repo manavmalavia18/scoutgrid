@@ -4036,4 +4036,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/findanomaly/e7c2911d-6b89-4745-9c30-77ff3a2fd384 | Anomaly | Forward-Deployed Software Engineer | United States · Remote | posted: 2026-12-22
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Redondo-Beach/Front-End-SW-Engineer--Human-Computer-Interface----Level-2-or-3--AHT-_R10264639 | Northrop Grumman | Front-End SW Engineer (Human Computer Interface) - Level 2 or 3 (AHT) | United States-California-Redondo Beach | posted: 2026-12-22
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5334979007?gh_jid=5334979007 | Anduril Industries | Software Engineer, Air & Missile Defense | Huntsville, Alabama, United States | posted: 2026-12-22
+- [ ] https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Business-Data-Analyst_R-10337 | VSP Vision | Business Data Analyst | Remote US | posted: 2026-12-22
+
 ## Processed
