@@ -2725,4 +2725,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/loftorbital/4be1a9f6-127b-4369-9e87-2a4631adc51d | loftorbital | Backend Engineer - Execution & Insights | San Francisco, CA | posted: 2026-12-21
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5333446007?gh_jid=5333446007 | andurilindustries | Software Engineer | Costa Mesa, California, United States | posted: 2026-12-21
 
+- [ ] https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da | braintrust | Software Engineer, Managed Agents | San Francisco · New York City · United States · Seattle | posted: 2026-12-22
+- [ ] https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f | january | Software Engineer | New York City | posted: 2026-12-22
+
 ## Processed
