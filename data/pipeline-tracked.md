@@ -3987,4 +3987,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://travelers.wd5.myworkdayjobs.com/external/job/GA---Atlanta/Software-Engineer-I---Personal-Insurance_R-54117-1 | Travelers | Software Engineer I - Personal Insurance | 4 Locations | posted: 2026-12-21
 - [ ] https://modernatx.wd1.myworkdayjobs.com/m_tx/job/Cambridge-Massachusetts/Software-Engineer--AI---Digital-Finance_R20474 | Moderna | Software Engineer, AI & Digital Finance | Cambridge Massachusetts | posted: 2026-12-21
 
+- [ ] https://careers.withwaymo.com/jobs?gh_jid=8504748 | Waymo | Software Engineer, Motion Control | Mountain View, CA, USA | posted: 2026-12-21
+- [ ] https://jobs.smartrecruiters.com/sbtglobalinc/3743990017575126 | SBT Global | Mid Data Platform Engineer | Plano, TX, United States | posted: 2026-12-22
+- [ ] https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670 | Ashby | Data Engineer | Remote - US · Austin · USA · Los Angeles · Remote - Canada · Canada · Seattle · New York · San Francisco · Vancouver · Denver · Toronto | posted: 2026-12-21
+- [ ] https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da | Braintrust | Software Engineer, Managed Agents | San Francisco · New York City · United States · Seattle | posted: 2026-12-22
+- [ ] https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f | January | Software Engineer | New York City | posted: 2026-12-22
+- [ ] https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/Remote-USA/Software-Development-Engineer--Full-Stack_P752253-1 | Zillow Group | Software Development Engineer, Full Stack | Remote-USA | posted: 2026-12-22
+
 ## Processed
