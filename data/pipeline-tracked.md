@@ -4027,4 +4027,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/Madison-WI/Software-Engineer-Developer-II_JR10017485 | Universities of Wisconsin | Software Engineer/Developer II | University of Wisconsin Madison | posted: 2026-12-22
 - [ ] https://job-boards.greenhouse.io/queracomputinginc/jobs/5518599008 | QuEra Computing | QPU Software Engineer | Boston, MA, USA | posted: 2026-12-22
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210751458 | JPMorgan Chase | Software Engineer III - Java and Cloud | OH, United States | posted: 2026-12-22
+
 ## Processed
