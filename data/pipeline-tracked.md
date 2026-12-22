@@ -3994,4 +3994,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f | January | Software Engineer | New York City | posted: 2026-12-22
 - [ ] https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/Remote-USA/Software-Development-Engineer--Full-Stack_P752253-1 | Zillow Group | Software Development Engineer, Full Stack | Remote-USA | posted: 2026-12-22
 
+- [ ] https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Engineer-II---AI-ML-Engineering_R-1105151 | Verizon | Engineer II - AI/ML Engineering | Irving, Texas | posted: 2026-12-22
+
 ## Processed
