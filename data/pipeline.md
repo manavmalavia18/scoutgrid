@@ -3235,3 +3235,10 @@
 - [ ] https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da | braintrust | Software Engineer, Managed Agents | San Francisco · New York City · United States · Seattle | posted: 2026-12-22
 - [ ] https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f | january | Software Engineer | New York City | posted: 2026-12-22
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5333446007?gh_jid=5333446007 | andurilindustries | Software Engineer | Costa Mesa, California, United States | posted: 2026-12-21
+
+- [ ] https://jobs.lever.co/jobgether/c6ecaabd-5bde-4838-8f36-5bdb06ae4431 | jobgether | React Web Application Developer | Colorado | posted: 2026-12-22
+- [ ] https://jobs.lever.co/jobgether/aa8b6997-da1f-4178-aaa3-70302f7f7808 | jobgether | Software Developer | Virginia | posted: 2026-12-22
+- [ ] https://jobs.lever.co/jobgether/c7d8bef6-0ed2-4ce5-858e-221249bf9434 | jobgether | Software Engineer, Payment Interfaces | San Francisco Bay Area | posted: 2026-12-22
+- [ ] https://job-boards.greenhouse.io/affirm/jobs/8234910003 | affirm | Software Engineer I | Remote Canada | posted: 2026-12-22
+- [ ] https://jobs.ashbyhq.com/playpowerlabs/2d4eb20a-ab12-488e-bbdc-e0e2a49850a5 | playpowerlabs | Backend Software Engineer | Fully Remote - India Only | posted: 2026-12-22
+- [ ] https://jobs.ashbyhq.com/joko/2f122a74-c0a5-4836-b851-d296f20626cc | joko | Software Engineer, Full-Stack | Paris · Barcelona · Spain · Remote | posted: 2026-12-22
