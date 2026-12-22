@@ -3984,4 +3984,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://insmed.wd504.myworkdayjobs.com/external/job/Research-Development-Lab---New-Jersey/Scientist--Scientific-Data-Engineer_R3970 | Insmed | Scientist, Scientific Data Engineer | Research Development Lab - New Jersey | posted: 2026-12-21
 
+- [ ] https://travelers.wd5.myworkdayjobs.com/external/job/GA---Atlanta/Software-Engineer-I---Personal-Insurance_R-54117-1 | Travelers | Software Engineer I - Personal Insurance | 4 Locations | posted: 2026-12-21
+- [ ] https://modernatx.wd1.myworkdayjobs.com/m_tx/job/Cambridge-Massachusetts/Software-Engineer--AI---Digital-Finance_R20474 | Moderna | Software Engineer, AI & Digital Finance | Cambridge Massachusetts | posted: 2026-12-21
+
 ## Processed
