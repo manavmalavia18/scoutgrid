@@ -1,12 +1,22 @@
 {
-  "fetchedAt": "2026-12-22T18:22:02.973Z",
+  "fetchedAt": "2026-12-22T18:43:53.138Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 5,
+  "jobCount": 3,
   "boards": [
     {
       "key": "greenhouse:xai",
       "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:fashionnova",
+      "fetched": 88,
+      "kept": 1
+    },
+    {
+      "key": "greenhouse:fieldwire",
+      "fetched": 24,
       "kept": 0
     },
     {
@@ -15,28 +25,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fieldwire",
-      "fetched": 24,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:applovin",
-      "fetched": 34,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:taketwo",
-      "fetched": 41,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:stepstone",
-      "fetched": 62,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:careers",
-      "fetched": 0,
+      "key": "greenhouse:affirm",
+      "fetched": 211,
       "kept": 0
     },
     {
@@ -45,13 +35,28 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:applovin",
+      "fetched": 34,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:careers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:baselayer",
+      "fetched": 16,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:en-us",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 87,
+      "key": "greenhouse:stepstone",
+      "fetched": 62,
       "kept": 0
     },
     {
@@ -60,8 +65,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:baselayer",
-      "fetched": 16,
+      "key": "greenhouse:taketwo",
+      "fetched": 41,
       "kept": 0
     },
     {
@@ -75,11 +80,6 @@
       "kept": 0
     },
     {
-      "key": "ashby:plaid",
-      "fetched": 127,
-      "kept": 0
-    },
-    {
       "key": "ashby:hockeystack",
       "fetched": 0,
       "kept": 0
@@ -90,13 +90,8 @@
       "kept": 1
     },
     {
-      "key": "ashby:harmonic",
-      "fetched": 13,
-      "kept": 0
-    },
-    {
-      "key": "ashby:baseten",
-      "fetched": 115,
+      "key": "ashby:plaid",
+      "fetched": 127,
       "kept": 0
     },
     {
@@ -105,13 +100,18 @@
       "kept": 0
     },
     {
+      "key": "ashby:harmonic",
+      "fetched": 13,
+      "kept": 0
+    },
+    {
       "key": "ashby:mercor",
       "fetched": 93,
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 211,
+      "key": "ashby:baseten",
+      "fetched": 115,
       "kept": 0
     },
     {
@@ -120,13 +120,13 @@
       "kept": 0
     },
     {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
-      "fetched": 20,
+      "key": "lever:avivesolutions",
+      "fetched": 9,
       "kept": 0
     },
     {
-      "key": "lever:avivesolutions",
-      "fetched": 9,
+      "key": "lever:zoox",
+      "fetched": 279,
       "kept": 0
     },
     {
@@ -135,13 +135,8 @@
       "kept": 1
     },
     {
-      "key": "lever:zoox",
-      "fetched": 281,
-      "kept": 0
-    },
-    {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 40,
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -155,8 +150,13 @@
       "kept": 0
     },
     {
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 20,
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -166,16 +166,26 @@
     },
     {
       "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
-      "fetched": 80,
-      "kept": 1
+      "fetched": 0,
+      "kept": 0
     },
     {
       "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
-      "fetched": 80,
-      "kept": 2
+      "fetched": 0,
+      "kept": 0
     }
   ],
   "jobs": [
+    {
+      "title": "Senior Software Engineer",
+      "url": "https://job-boards.greenhouse.io/fashionnova/jobs/8509627",
+      "company": "Fashion Nova",
+      "location": "Beverly Hills, California, United States",
+      "postedAt": "2026-12-22T18:37:24.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "fashionnova"
+    },
     {
       "title": "Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)",
       "url": "https://jobs.ashbyhq.com/langchain/0c98c423-15aa-4fe7-b1a2-106404b6d0f5",
@@ -195,39 +205,6 @@
       "salary": "",
       "ats": "Greenhouse",
       "board": "doordashusa"
-    },
-    {
-      "title": "Research Manager (Frontier LLM)",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Research-Manager--Frontier-LLM-_JREQ205579-6",
-      "company": "Thomson Reuters",
-      "location": "United States of America Eagan Minnesota",
-      "postedAt": "2026-12-21T12:00:00.000Z",
-      "salary": "",
-      "ats": "Workday",
-      "board": "external_career_site",
-      "postedAtSource": "workday-detail"
-    },
-    {
-      "title": "Lead Full Stack Engineer – .NET, C# & Angular",
-      "url": "https://mtb.wd5.myworkdayjobs.com/mtb/job/Wilmington-DE/Lead-Full-Stack-Engineer---NET--C----Angular_R91417",
-      "company": "M&T Bank",
-      "location": "Wilmington, DE",
-      "postedAt": "2026-12-21T12:00:00.000Z",
-      "salary": "",
-      "ats": "Workday",
-      "board": "mtb",
-      "postedAtSource": "workday-detail"
-    },
-    {
-      "title": "Senior Software Engineer - Payment Technology",
-      "url": "https://mtb.wd5.myworkdayjobs.com/mtb/job/Buffalo-NY/Senior-Software-Engineer---Payment-Technology_R92711",
-      "company": "M&T Bank",
-      "location": "Buffalo, NY",
-      "postedAt": "2026-12-21T12:00:00.000Z",
-      "salary": "",
-      "ats": "Workday",
-      "board": "mtb",
-      "postedAtSource": "workday-detail"
     }
   ],
   "leadSources": [
