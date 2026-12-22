@@ -3244,3 +3244,7 @@
 - [ ] https://jobs.ashbyhq.com/joko/2f122a74-c0a5-4836-b851-d296f20626cc | joko | Software Engineer, Full-Stack | Paris · Barcelona · Spain · Remote | posted: 2026-12-22
 
 - [ ] https://jobs.lever.co/jobgether/420a674a-d195-40ee-80ac-010bf2e2f827 | jobgether | Security Software Engineer, Application Security | New York, NY | posted: 2026-12-22
+
+- [ ] https://jobs.lever.co/jobgether/38801817-eb15-41c4-85c6-915d5a6eaa72 | jobgether | Machine Learning Engineer | Atlanta | posted: 2026-12-22
+- [ ] https://jobs.lever.co/jobgether/164aae42-6f2a-491e-9067-f8d73ac9a68c | jobgether | Machine Learning Engineer | New York, NY | posted: 2026-12-22
+- [ ] https://jobs.lever.co/jobgether/0593bd53-ea5d-49f9-889e-c2074c74d88f | jobgether | Machine Learning Engineer | San Francisco Bay Area | posted: 2026-12-22
