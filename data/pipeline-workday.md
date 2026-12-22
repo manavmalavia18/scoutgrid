@@ -1662,4 +1662,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/New-York---New-York/Software-Engineering_JR373412 | salesforce | Software Engineer | New York - New York | posted: 2026-12-21
 
+- [ ] https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Engineer-II---AI-ML-Engineering_R-1105151 | verizon | Engineer II - AI/ML Engineering | Irving, Texas | posted: 2026-12-22
+
 ## Processed
