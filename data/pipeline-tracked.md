@@ -4056,4 +4056,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://deluxe.wd5.myworkdayjobs.com/usa_can/job/Remote-USA/Technical-Product-Analyst-II_261000WD | Deluxe | Technical Product Analyst II | Remote-USA | posted: 2026-12-22
 
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---Remote-Any-location/AI-Software-Engineer_40569 | Guidehouse | AI Software Engineer | US - Remote (Any location) | posted: 2026-12-22
+- [ ] https://jci.wd5.myworkdayjobs.com/jci/job/New-Freedom-Pennsylvania-United-States-of-America/Associate-AI---Machine-Learning-Engineer_WD30286807 | Johnson Controls | Associate AI / Machine Learning Engineer | New Freedom-Pennsylvania-United States of America | posted: 2026-12-22
+
 ## Processed
