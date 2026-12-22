@@ -3250,3 +3250,5 @@
 - [ ] https://jobs.lever.co/jobgether/0593bd53-ea5d-49f9-889e-c2074c74d88f | jobgether | Machine Learning Engineer | San Francisco Bay Area | posted: 2026-12-22
 
 - [ ] https://jobs.ashbyhq.com/fluidstack/eabc6d0d-c105-469d-8a58-7c05811fece5 | fluidstack | Security Software Engineer, Detection & Response | Austin, TX · New York, NY · New York · United States · San Francisco, CA · San Francsisco · US · U.S. Remote · Seattle, WA · Seattle | posted: 2026-12-22
+
+- [ ] https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8 | braintrust | Software Engineer, Client Infrastructure | Remote · New York City · United States · Seattle · San Francisco | posted: 2026-12-22
