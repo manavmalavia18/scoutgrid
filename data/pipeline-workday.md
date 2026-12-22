@@ -1664,4 +1664,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Engineer-II---AI-ML-Engineering_R-1105151 | verizon | Engineer II - AI/ML Engineering | Irving, Texas | posted: 2026-12-22
 
+- [ ] https://mastercard.wd1.myworkdayjobs.com/corporatecareers/job/OFallon-Missouri/Software-Engineer-II_R-274079-1 | mastercard | Software Engineer II | O'Fallon, Missouri | posted: 2026-12-21
+
 ## Processed
