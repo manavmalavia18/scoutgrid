@@ -3267,3 +3267,6 @@
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335044007?gh_jid=5335044007 | andurilindustries | Scientific Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
 
 - [ ] https://jobs.ashbyhq.com/meridianlink/1deaeb67-7eba-4e1f-80be-0ecffd7e6f5e | meridianlink | Software Engineer (L2)- Tazworks OBS | US Remote | posted: 2026-12-22
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335227007?gh_jid=5335227007 | andurilindustries | Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335226007?gh_jid=5335226007 | andurilindustries | Deployed Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-22
