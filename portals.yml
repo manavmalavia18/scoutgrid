@@ -38188,6 +38188,16 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Ernesta Inc."
+    careers_url: https://job-boards.greenhouse.io/ernesta
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 20 live jobs confirmed)
+  - name: "Mercury"
+    careers_url: https://job-boards.greenhouse.io/mercury
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 59 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
