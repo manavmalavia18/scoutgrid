@@ -3252,3 +3252,5 @@
 - [ ] https://jobs.ashbyhq.com/fluidstack/eabc6d0d-c105-469d-8a58-7c05811fece5 | fluidstack | Security Software Engineer, Detection & Response | Austin, TX · New York, NY · New York · United States · San Francisco, CA · San Francsisco · US · U.S. Remote · Seattle, WA · Seattle | posted: 2026-12-22
 
 - [ ] https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8 | braintrust | Software Engineer, Client Infrastructure | Remote · New York City · United States · Seattle · San Francisco | posted: 2026-12-22
+
+- [ ] https://jobs.ashbyhq.com/mudflap/f1b645f3-b214-40d0-88d1-4ca7a5df93ce | mudflap | Software Engineer, Ruby on Rails | San Francisco, CA · Palo Alto, CA · Palo Alto · United States | posted: 2026-12-22
