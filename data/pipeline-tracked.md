@@ -4054,4 +4054,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210819654 | JPMorgan Chase | Software Engineer III - Java, Springboot and AI | Tampa, FL, United States | posted: 2026-12-22
 - [ ] https://jobs.ashbyhq.com/mercor/de35ed25-a5de-4999-81eb-64778261b99a | MERCOR | Business Intelligence Engineer, Product | New York City | posted: 2026-12-22
 
+- [ ] https://deluxe.wd5.myworkdayjobs.com/usa_can/job/Remote-USA/Technical-Product-Analyst-II_261000WD | Deluxe | Technical Product Analyst II | Remote-USA | posted: 2026-12-22
+
 ## Processed
