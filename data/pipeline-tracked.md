@@ -4051,4 +4051,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/meridianlink/1deaeb67-7eba-4e1f-80be-0ecffd7e6f5e | MeridianLink | Software Engineer (L2)- Tazworks OBS | US Remote | posted: 2026-12-22
 - [ ] https://raymondjames.wd1.myworkdayjobs.com/raymondjamescareers/job/Saint-Petersburg-Florida---United-States/Data-Analyst---Analytics---Insights_R-0014285 | Raymond James Financial | Data Analyst / Analytics & Insights | Saint Petersburg Florida United States | posted: 2026-12-22
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210819654 | JPMorgan Chase | Software Engineer III - Java, Springboot and AI | Tampa, FL, United States | posted: 2026-12-22
+- [ ] https://jobs.ashbyhq.com/mercor/de35ed25-a5de-4999-81eb-64778261b99a | MERCOR | Business Intelligence Engineer, Product | New York City | posted: 2026-12-22
+
 ## Processed
