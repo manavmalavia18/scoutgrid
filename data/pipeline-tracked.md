@@ -4029,4 +4029,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210751458 | JPMorgan Chase | Software Engineer III - Java and Cloud | OH, United States | posted: 2026-12-22
 
+- [ ] https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/73971 | Ford Motor Company | Site Reliability Engineer, CoreOS | Redford, MI, United States | posted: 2026-12-22
+- [ ] https://jobs.ashbyhq.com/trm-labs/36bc605d-12d6-4cb7-a4a9-afd23644a701 | TRM Labs | Software Engineer, Marketing AI & Automation | United States · São Paulo, Brazil · São Paulo · Brazil · Remote | posted: 2026-12-22
+- [ ] https://workday.wd5.myworkdayjobs.com/workday/job/USA-CA-Pleasanton/Legal-AI-Engineer_JR-0112700 | Workday | Legal AI Engineer | USA, CA, Pleasanton | posted: 2026-12-22
+
 ## Processed
