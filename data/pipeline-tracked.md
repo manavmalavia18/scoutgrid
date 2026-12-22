@@ -4039,4 +4039,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5334979007?gh_jid=5334979007 | Anduril Industries | Software Engineer, Air & Missile Defense | Huntsville, Alabama, United States | posted: 2026-12-22
 - [ ] https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Business-Data-Analyst_R-10337 | VSP Vision | Business Data Analyst | Remote US | posted: 2026-12-22
 
+- [ ] https://jobs.ashbyhq.com/Clera/fe817db7-fb86-4ce8-ba72-5a4d8e827207 | Clera | Machine Learning Engineer | United States (Remote) | posted: 2026-12-22
+- [ ] https://jobs.ashbyhq.com/Clera/ef7478e0-78fc-4734-a365-cbf27f3432c5 | Clera | Data Engineer | remote | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335044007?gh_jid=5335044007 | Anduril Industries | Scientific Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335065007?gh_jid=5335065007 | Anduril Industries | Software Engineer, Battlespace Awareness | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335050007?gh_jid=5335050007 | Anduril Industries | Software Engineer, C++ | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335073007?gh_jid=5335073007 | Anduril Industries | Software Engineer, Sensor Fusion | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335051007?gh_jid=5335051007 | Anduril Industries | Software Engineer, Target Tracking | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335053007?gh_jid=5335053007 | Anduril Industries | Software Engineer, Tracking | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+
 ## Processed
