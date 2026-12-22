@@ -4011,4 +4011,13 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://thales.wd3.myworkdayjobs.com/equest/job/La-Fert-Saint-Aubin/STAGE---Industrie-Digitale---F-H_R0345063 | Thales | STAGE - Data Analyst F/H | La Ferté-Saint-Aubin | posted: 2026-12-22
 - [ ] https://job-boards.greenhouse.io/tailscale/jobs/4766389005 | Tailscale | Software Engineer, Backend | Remote (United States) | posted: 2026-12-22
 
+- [ ] https://jobs.ashbyhq.com/fluidstack/eabc6d0d-c105-469d-8a58-7c05811fece5 | Fluidstack | Security Software Engineer, Detection & Response | Austin, TX · New York, NY · New York · United States · San Francisco, CA · San Francsisco · US · U.S. Remote · Seattle, WA · Seattle | posted: 2026-12-22
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Texas-San-Antonio/DevOps-Engineer--Level-2-or-3-_R10265148 | Northrop Grumman | DevOps Engineer (Level 2 or 3) | United States-Texas-San Antonio | posted: 2026-12-22
+- [ ] https://job-boards.greenhouse.io/tailscale/jobs/4766344005 | Tailscale | Software Engineer, Privileged Access Management and Proxies | Remote (United States) | posted: 2026-12-22
+- [ ] https://jobs.lever.co/jobgether/293a4ec2-1ff5-4cf7-aab3-5ed3737581e7 | Jobgether | Educational Data Analyst | Atlanta | posted: 2026-12-22
+- [ ] https://jobs.lever.co/jobgether/0593bd53-ea5d-49f9-889e-c2074c74d88f | Jobgether | Machine Learning Engineer | San Francisco Bay Area | posted: 2026-12-22
+- [ ] https://jobs.lever.co/jobgether/420a674a-d195-40ee-80ac-010bf2e2f827 | Jobgether | Security Software Engineer, Application Security | New York, NY | posted: 2026-12-22
+- [ ] https://unisys.wd5.myworkdayjobs.com/external/job/Remote-PA-United-States-of-America/Monitoring-and-observability---US-region---Software-Engineer_REQ577688-1 | Unisys | Monitoring and observability - US region - Software Engineer | Remote, PA, United States of America | posted: 2026-12-22
+- [ ] https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/Remote-USA/Software-Engineering--Full-Stack_P752268 | Zillow Group | Software Engineering, Full Stack | Remote-USA | posted: 2026-12-21
+
 ## Processed
