@@ -4033,4 +4033,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/trm-labs/36bc605d-12d6-4cb7-a4a9-afd23644a701 | TRM Labs | Software Engineer, Marketing AI & Automation | United States · São Paulo, Brazil · São Paulo · Brazil · Remote | posted: 2026-12-22
 - [ ] https://workday.wd5.myworkdayjobs.com/workday/job/USA-CA-Pleasanton/Legal-AI-Engineer_JR-0112700 | Workday | Legal AI Engineer | USA, CA, Pleasanton | posted: 2026-12-22
 
+- [ ] https://jobs.ashbyhq.com/findanomaly/e7c2911d-6b89-4745-9c30-77ff3a2fd384 | Anomaly | Forward-Deployed Software Engineer | United States · Remote | posted: 2026-12-22
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Redondo-Beach/Front-End-SW-Engineer--Human-Computer-Interface----Level-2-or-3--AHT-_R10264639 | Northrop Grumman | Front-End SW Engineer (Human Computer Interface) - Level 2 or 3 (AHT) | United States-California-Redondo Beach | posted: 2026-12-22
+
 ## Processed
