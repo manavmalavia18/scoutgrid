@@ -3256,3 +3256,12 @@
 - [ ] https://jobs.ashbyhq.com/mudflap/f1b645f3-b214-40d0-88d1-4ca7a5df93ce | mudflap | Software Engineer, Ruby on Rails | San Francisco, CA · Palo Alto, CA · Palo Alto · United States | posted: 2026-12-22
 
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5334979007?gh_jid=5334979007 | andurilindustries | Software Engineer, Air & Missile Defense | Huntsville, Alabama, United States | posted: 2026-12-22
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335073007?gh_jid=5335073007 | andurilindustries | Software Engineer, Sensor Fusion | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335070007?gh_jid=5335070007 | andurilindustries | Software Engineer, C++ | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335065007?gh_jid=5335065007 | andurilindustries | Software Engineer, Battlespace Awareness | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335058007?gh_jid=5335058007 | andurilindustries | Scientific Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335053007?gh_jid=5335053007 | andurilindustries | Software Engineer, Tracking | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335051007?gh_jid=5335051007 | andurilindustries | Software Engineer, Target Tracking | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335050007?gh_jid=5335050007 | andurilindustries | Software Engineer, C++ | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335044007?gh_jid=5335044007 | andurilindustries | Scientific Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-22
