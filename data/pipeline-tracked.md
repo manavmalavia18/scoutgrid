@@ -4002,4 +4002,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/affirm/jobs/8234910003 | Affirm | Software Engineer I | Remote Canada | posted: 2026-12-22
 - [ ] https://harriscomputer.wd3.myworkdayjobs.com/1/job/North-Carolina-United-States/Data-Engineer_R0475576-1 | Harris Computer | Data Engineer | 12 Locations | posted: 2026-12-21
 
+- [ ] https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Software-Engineer---AI-ML-Platform-Engineering_REQ381762-1 | Tmobile | Software Engineer - AI/ML Platform Engineering | 2 Locations | posted: 2026-12-22
+- [ ] https://jobs.lever.co/jobgether/c6ecaabd-5bde-4838-8f36-5bdb06ae4431 | Jobgether | React Web Application Developer | Colorado | posted: 2026-12-22
+- [ ] https://jobs.lever.co/jobgether/aa8b6997-da1f-4178-aaa3-70302f7f7808 | Jobgether | Software Developer | Virginia | posted: 2026-12-22
+- [ ] https://jobs.lever.co/jobgether/c7d8bef6-0ed2-4ce5-858e-221249bf9434 | Jobgether | Software Engineer, Payment Interfaces | San Francisco Bay Area | posted: 2026-12-22
+
 ## Processed
