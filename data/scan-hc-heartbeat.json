@@ -1,23 +1,14 @@
 {
-  "at": "2026-12-22T22:55:41.576Z",
-  "exitCode": 1,
-  "reason": "all_queries_failed",
+  "at": "2026-12-22T23:10:35.863Z",
+  "exitCode": 0,
+  "elapsedSec": 62,
+  "newMatches": 932,
+  "advertised": 715,
+  "pagesFetched": 32,
   "mode": "hiringcafe-saved-search",
-  "queriesTotal": 16,
-  "queriesSkipped": 16,
-  "pagesFetched": 0,
-  "newMatches": 0,
-  "firstBlockedResponse": {
-    "at": "2026-12-22T22:55:39.282Z",
-    "status": 429,
-    "classification": "unknown",
-    "workflowRunId": "51191498569",
-    "headers": {
-      "cf-mitigated": "challenge",
-      "cf-ray": "a6e2b71e58274613-BOS",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Tue, 22 Dec 2026 22:55:39 GMT",
-      "server": "cloudflare"
-    }
-  }
+  "query": "software engineer | software developer | backend engineer | frontend engineer | full stack engineer | full stack developer | platform engineer | devops engineer | site reliability engineer | data engineer | machine learning engineer | mobile engineer | ios engineer | android engineer | qa automation engineer | security engineer",
+  "hours": 96,
+  "truncated": false,
+  "transport": "patchright",
+  "queriesSkipped": 1
 }
