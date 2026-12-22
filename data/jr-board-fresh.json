@@ -1,17 +1,12 @@
 {
-  "fetchedAt": "2026-12-22T15:39:32.746Z",
+  "fetchedAt": "2026-12-22T16:07:10.746Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 4,
+  "jobCount": 2,
   "boards": [
     {
       "key": "greenhouse:xai",
       "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:stepstone",
-      "fetched": 62,
       "kept": 0
     },
     {
@@ -20,13 +15,18 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 87,
+      "key": "greenhouse:taketwo",
+      "fetched": 41,
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 72,
+      "key": "greenhouse:stepstone",
+      "fetched": 62,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:fashionnova",
+      "fetched": 87,
       "kept": 0
     },
     {
@@ -35,8 +35,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:quantifind",
-      "fetched": 11,
+      "key": "greenhouse:affirm",
+      "fetched": 211,
       "kept": 0
     },
     {
@@ -50,13 +50,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 41,
+      "key": "greenhouse:podium81",
+      "fetched": 72,
       "kept": 0
     },
     {
-      "key": "greenhouse:baselayer",
-      "fetched": 16,
+      "key": "greenhouse:quantifind",
+      "fetched": 11,
       "kept": 0
     },
     {
@@ -65,8 +65,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 211,
+      "key": "greenhouse:baselayer",
+      "fetched": 16,
+      "kept": 0
+    },
+    {
+      "key": "ashby:hockeystack",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -75,13 +80,13 @@
       "kept": 0
     },
     {
-      "key": "ashby:reducto",
-      "fetched": 39,
-      "kept": 0
+      "key": "greenhouse:doordashusa",
+      "fetched": 391,
+      "kept": 1
     },
     {
-      "key": "ashby:plaid",
-      "fetched": 126,
+      "key": "ashby:reducto",
+      "fetched": 39,
       "kept": 0
     },
     {
@@ -90,18 +95,8 @@
       "kept": 1
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "ashby:harmonic",
-      "fetched": 13,
-      "kept": 0
-    },
-    {
-      "key": "ashby:clark",
-      "fetched": 12,
+      "key": "ashby:plaid",
+      "fetched": 126,
       "kept": 0
     },
     {
@@ -110,8 +105,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:snowflake",
-      "fetched": 399,
+      "key": "ashby:clark",
+      "fetched": 12,
       "kept": 0
     },
     {
@@ -120,28 +115,13 @@
       "kept": 0
     },
     {
-      "key": "lever:avivesolutions",
-      "fetched": 9,
+      "key": "ashby:harmonic",
+      "fetched": 13,
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 391,
-      "kept": 1
-    },
-    {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 0,
+      "key": "ashby:snowflake",
+      "fetched": 399,
       "kept": 0
     },
     {
@@ -150,8 +130,33 @@
       "kept": 0
     },
     {
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
       "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "lever:avivesolutions",
+      "fetched": 9,
       "kept": 0
     },
     {
@@ -165,27 +170,12 @@
       "kept": 0
     },
     {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
       "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
       "fetched": 0,
       "kept": 0
     }
   ],
   "jobs": [
-    {
-      "title": "Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)",
-      "url": "https://jobs.ashbyhq.com/langchain/0c98c423-15aa-4fe7-b1a2-106404b6d0f5",
-      "company": "LangChain",
-      "location": "New York, NY",
-      "postedAt": "2026-12-21T22:09:01.447Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "langchain"
-    },
     {
       "title": "Senior Software Engineer, Deploy Platform",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8506755",
@@ -197,26 +187,14 @@
       "board": "doordashusa"
     },
     {
-      "title": "Senior Software Engineer II, AVP",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/global/job/Burlington-Massachusetts/Senior-Software-Engineer-II--AVP_R-798973-1",
-      "company": "State Street",
-      "location": "Burlington Massachusetts",
-      "postedAt": "2026-12-22T12:00:00.000Z",
+      "title": "Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)",
+      "url": "https://jobs.ashbyhq.com/langchain/0c98c423-15aa-4fe7-b1a2-106404b6d0f5",
+      "company": "LangChain",
+      "location": "New York, NY",
+      "postedAt": "2026-12-21T22:09:01.447Z",
       "salary": "",
-      "ats": "Workday",
-      "board": "global",
-      "postedAtSource": "workday-detail"
-    },
-    {
-      "title": "Software Engineer, Assistant Vice President",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/Software-Engineer--Assistant-Vice-President_R-802590",
-      "company": "State Street",
-      "location": "Boston, Massachusetts",
-      "postedAt": "2026-12-22T12:00:00.000Z",
-      "salary": "",
-      "ats": "Workday",
-      "board": "global",
-      "postedAtSource": "workday-detail"
+      "ats": "Ashby",
+      "board": "langchain"
     }
   ],
   "leadSources": [
