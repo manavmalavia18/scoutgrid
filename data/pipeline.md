@@ -3254,3 +3254,5 @@
 - [ ] https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8 | braintrust | Software Engineer, Client Infrastructure | Remote · New York City · United States · Seattle · San Francisco | posted: 2026-12-22
 
 - [ ] https://jobs.ashbyhq.com/mudflap/f1b645f3-b214-40d0-88d1-4ca7a5df93ce | mudflap | Software Engineer, Ruby on Rails | San Francisco, CA · Palo Alto, CA · Palo Alto · United States | posted: 2026-12-22
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5334979007?gh_jid=5334979007 | andurilindustries | Software Engineer, Air & Missile Defense | Huntsville, Alabama, United States | posted: 2026-12-22
