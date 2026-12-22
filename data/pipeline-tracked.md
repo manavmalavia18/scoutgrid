@@ -4020,4 +4020,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://unisys.wd5.myworkdayjobs.com/external/job/Remote-PA-United-States-of-America/Monitoring-and-observability---US-region---Software-Engineer_REQ577688-1 | Unisys | Monitoring and observability - US region - Software Engineer | Remote, PA, United States of America | posted: 2026-12-22
 - [ ] https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/Remote-USA/Software-Engineering--Full-Stack_P752268 | Zillow Group | Software Engineering, Full Stack | Remote-USA | posted: 2026-12-21
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210818131 | JPMorgan Chase | Python Software Engineer III | Jersey City, NJ, United States | posted: 2026-12-22
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210818168 | JPMorgan Chase | Backend Software Engineer III - JAVA/Springboot | Chicago, IL, United States | posted: 2026-12-22
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210818776 | JPMorgan Chase | Software Engineer III- Cassandra /AWS/Databricks | Plano, TX, United States | posted: 2026-12-22
+- [ ] https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8 | Braintrust | Software Engineer, Client Infrastructure | Remote · New York City · United States · Seattle · San Francisco | posted: 2026-12-22
+- [ ] https://wisconsin.wd1.myworkdayjobs.com/uw_madison/job/Madison-WI/Software-Engineer-Developer-II_JR10017485 | Universities of Wisconsin | Software Engineer/Developer II | University of Wisconsin Madison | posted: 2026-12-22
+- [ ] https://job-boards.greenhouse.io/queracomputinginc/jobs/5518599008 | QuEra Computing | QPU Software Engineer | Boston, MA, USA | posted: 2026-12-22
+
 ## Processed
