@@ -38243,6 +38243,26 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Sage Care"
+    careers_url: https://jobs.ashbyhq.com/sagecare
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 8 live jobs confirmed)
+  - name: "Stealth Startup"
+    careers_url: https://jobs.ashbyhq.com/stealth-startup
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 4 live jobs confirmed)
+  - name: "US LBM"
+    careers_url: https://job-boards.greenhouse.io/us
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 1 live jobs confirmed)
+  - name: "Wealth.com"
+    careers_url: https://jobs.ashbyhq.com/wealth-com
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 16 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
