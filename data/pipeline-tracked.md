@@ -4096,4 +4096,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://draftkings.wd1.myworkdayjobs.com/campus_career_portal/job/Boston-MA/Data-Science-Engineer--December-2026-and-May-2027-Grads-_JR14959 | DraftKings | Machine Learning Engineer (May 2026 & December 2026 Grads) | Boston, MA | posted: 2026-12-23
 - [ ] https://boards.greenhouse.io/accenturefederalservices/jobs/4738163006?gh_jid=4738163006 | Accenture Federal Services | Data Engineer - Avanade Conversion | Washington, DC | posted: 2026-12-23
 
+- [ ] https://bbinsurance.wd1.myworkdayjobs.com/Careers/job/Remote---Michigan/Power-BI-Developer_R26_0000004490 | Brown & Brown, Inc. | Power BI Developer | Remote - Michigan | posted: 2026-12-23
+- [ ] https://bannerhealth.wd108.myworkdayjobs.com/careers/job/Remote-Arizona/Data---Analytics-Engineer-IV_R4460931 | Banner Health | Data & Analytics Engineer IV | Remote Arizona | posted: 2026-12-23
+- [ ] https://genpt.wd1.myworkdayjobs.com/careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860 | Genuine Parts Company | Software Engineer I | Birmingham, AL, USA | posted: 2026-12-23
+- [ ] https://roguefitness.wd1.myworkdayjobs.com/roguefitness_external_careers/job/Columbus-Ohio/Front-end-Developer_R-103156 | Rogue Fitness | Front-end Developer | Columbus, Ohio
+
 ## Processed
