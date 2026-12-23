@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-23T16:34:47.636Z",
+  "fetchedAt": "2026-12-23T16:56:20.222Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 3,
+  "jobCount": 4,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -15,33 +15,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 41,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:applovin",
-      "fetched": 34,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:stepstone",
       "fetched": 62,
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 72,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:quantifind",
-      "fetched": 10,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:careers",
-      "fetched": 0,
+      "key": "greenhouse:taketwo",
+      "fetched": 41,
       "kept": 0
     },
     {
@@ -50,7 +30,37 @@
       "kept": 1
     },
     {
+      "key": "greenhouse:applovin",
+      "fetched": 34,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:quantifind",
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:podium81",
+      "fetched": 72,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:careers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:en-us",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:baselayer",
+      "fetched": 15,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:knack-direct-applicants",
       "fetched": 0,
       "kept": 0
     },
@@ -60,14 +70,9 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:knack-direct-applicants",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:baselayer",
-      "fetched": 15,
-      "kept": 0
+      "key": "greenhouse:doordashusa",
+      "fetched": 393,
+      "kept": 1
     },
     {
       "key": "ashby:evenup",
@@ -85,11 +90,6 @@
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 100,
-      "kept": 1
-    },
-    {
       "key": "ashby:clark",
       "fetched": 13,
       "kept": 0
@@ -105,9 +105,9 @@
       "kept": 0
     },
     {
-      "key": "ashby:baseten",
-      "fetched": 115,
-      "kept": 0
+      "key": "ashby:langchain",
+      "fetched": 100,
+      "kept": 1
     },
     {
       "key": "ashby:mercor",
@@ -115,14 +115,14 @@
       "kept": 0
     },
     {
-      "key": "ashby:snowflake",
-      "fetched": 401,
+      "key": "ashby:baseten",
+      "fetched": 115,
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 393,
-      "kept": 1
+      "key": "ashby:snowflake",
+      "fetched": 399,
+      "kept": 0
     },
     {
       "key": "lever:avivesolutions",
@@ -133,6 +133,11 @@
       "key": "lever:zoox",
       "fetched": 282,
       "kept": 0
+    },
+    {
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "fetched": 20,
+      "kept": 1
     },
     {
       "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
@@ -146,11 +151,6 @@
     },
     {
       "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 0,
       "kept": 0
     },
@@ -187,6 +187,16 @@
       "board": "fashionnova"
     },
     {
+      "title": "Senior Software Engineer, Deploy Platform",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8506755",
+      "company": "DoorDash",
+      "location": "New York City, NY",
+      "postedAt": "2026-12-22T15:13:53.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "doordashusa"
+    },
+    {
       "title": "Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)",
       "url": "https://jobs.ashbyhq.com/langchain/0c98c423-15aa-4fe7-b1a2-106404b6d0f5",
       "company": "LangChain",
@@ -197,14 +207,15 @@
       "board": "langchain"
     },
     {
-      "title": "Senior Software Engineer, Deploy Platform",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8506755",
-      "company": "DoorDash",
-      "location": "New York City, NY",
-      "postedAt": "2026-12-22T15:13:53.000Z",
+      "title": "Full Stack Data Engineer",
+      "url": "https://accenture.wd103.myworkdayjobs.com/avanadecareers/job/Assago-Via-del-Mulino-11a/Data-Engineering_R00383721",
+      "company": "Avanade",
+      "location": "9 Locations",
+      "postedAt": "2026-12-23T12:00:00.000Z",
       "salary": "",
-      "ats": "Greenhouse",
-      "board": "doordashusa"
+      "ats": "Workday",
+      "board": "avanadecareers",
+      "postedAtSource": "workday-detail"
     }
   ],
   "leadSources": [
