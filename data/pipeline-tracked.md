@@ -4088,4 +4088,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210815992 | JPMorgan Chase | Software Engineer II - Observability Engineer | Tampa, FL, United States | posted: 2026-12-23
 - [ ] https://kemper.wd5.myworkdayjobs.com/kemper_careers/job/Jacksonville-Florida/Full-Stack-Java-Developer_R-26-0039496 | Kemper | Full Stack Java Developer | 4 Locations | posted: 2026-12-23
 
+- [ ] https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5 | Baseten | Frontend Engineer | San Francisco · New York · United States | posted: 2026-12-23
+- [ ] https://myhrabc.wd5.myworkdayjobs.com/global/job/Remote-Pennsylvania/Engineer-I--Full-Stack-Engineering_R2621677-1 | Cencora | Engineer I, Full-Stack Engineering | Remote, Pennsylvania | posted: 2026-12-23
+- [ ] https://wk.wd3.myworkdayjobs.com/external/job/USA---Waltham-MA/Product-Software-Engineer---Cloud-SRE_R0062050 | Wolters Kluwer | Product Software Engineer - Cloud SRE | USA - Waltham, MA | posted: 2026-12-23
+- [ ] https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457 | Viavi Solutions | Software Engineering Co-Op | Bothell, WA USA | posted: 2026-12-23
+
 ## Processed
