@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T17:39:26.248Z",
+  "fetchedAt": "2026-12-23T18:01:49.821Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 3,
@@ -15,14 +15,19 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:taketwo",
+      "fetched": 41,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:stepstone",
       "fetched": 62,
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 41,
-      "kept": 0
+      "key": "greenhouse:fashionnova",
+      "fetched": 88,
+      "kept": 1
     },
     {
       "key": "greenhouse:applovin",
@@ -30,13 +35,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 72,
+      "key": "greenhouse:affirm",
+      "fetched": 203,
       "kept": 0
     },
     {
-      "key": "greenhouse:quantifind",
-      "fetched": 10,
+      "key": "greenhouse:podium81",
+      "fetched": 71,
       "kept": 0
     },
     {
@@ -60,8 +65,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 88,
+      "key": "greenhouse:doordashusa",
+      "fetched": 394,
       "kept": 1
     },
     {
@@ -70,23 +75,13 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:quantifind",
+      "fetched": 10,
+      "kept": 0
+    },
+    {
       "key": "ashby:reducto",
       "fetched": 39,
-      "kept": 0
-    },
-    {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "ashby:plaid",
-      "fetched": 127,
-      "kept": 0
-    },
-    {
-      "key": "ashby:harmonic",
-      "fetched": 13,
       "kept": 0
     },
     {
@@ -95,18 +90,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 203,
-      "kept": 0
-    },
-    {
-      "key": "ashby:mercor",
-      "fetched": 97,
+      "key": "ashby:plaid",
+      "fetched": 127,
       "kept": 0
     },
     {
       "key": "ashby:langchain",
-      "fetched": 100,
+      "fetched": 98,
       "kept": 1
     },
     {
@@ -115,8 +105,28 @@
       "kept": 0
     },
     {
+      "key": "ashby:harmonic",
+      "fetched": 13,
+      "kept": 0
+    },
+    {
+      "key": "ashby:hockeystack",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "ashby:mercor",
+      "fetched": 97,
+      "kept": 0
+    },
+    {
       "key": "ashby:snowflake",
       "fetched": 399,
+      "kept": 0
+    },
+    {
+      "key": "lever:zoox",
+      "fetched": 282,
       "kept": 0
     },
     {
@@ -125,22 +135,12 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 392,
-      "kept": 1
-    },
-    {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
       "fetched": 0,
       "kept": 0
     },
@@ -155,13 +155,8 @@
       "kept": 0
     },
     {
-      "key": "lever:zoox",
-      "fetched": 282,
-      "kept": 0
-    },
-    {
-      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
-      "fetched": 0,
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 20,
       "kept": 0
     },
     {
@@ -171,7 +166,12 @@
     },
     {
       "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
-      "fetched": 20,
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
+      "fetched": 0,
       "kept": 0
     }
   ],
@@ -187,16 +187,6 @@
       "board": "fashionnova"
     },
     {
-      "title": "Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)",
-      "url": "https://jobs.ashbyhq.com/langchain/0c98c423-15aa-4fe7-b1a2-106404b6d0f5",
-      "company": "LangChain",
-      "location": "New York, NY",
-      "postedAt": "2026-12-21T22:09:01.447Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "langchain"
-    },
-    {
       "title": "Senior Software Engineer, Deploy Platform",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8506755",
       "company": "DoorDash",
@@ -205,6 +195,16 @@
       "salary": "",
       "ats": "Greenhouse",
       "board": "doordashusa"
+    },
+    {
+      "title": "Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)",
+      "url": "https://jobs.ashbyhq.com/langchain/0c98c423-15aa-4fe7-b1a2-106404b6d0f5",
+      "company": "LangChain",
+      "location": "New York, NY",
+      "postedAt": "2026-12-21T22:09:01.447Z",
+      "salary": "",
+      "ats": "Ashby",
+      "board": "langchain"
     }
   ],
   "leadSources": [
