@@ -3288,3 +3288,6 @@
 - [ ] https://jobs.ashbyhq.com/pinecone/0996893f-3913-42d9-9554-a12dcb4ec992 | pinecone | Site Reliability Engineer II | New York City | posted: 2026-12-23
 
 - [ ] https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5 | baseten | Frontend Engineer | San Francisco · New York · United States | posted: 2026-12-23
+
+- [ ] https://jobs.ashbyhq.com/brigit/b6fd9d9c-7f4b-4a37-8589-0ba08983a9e1 | brigit | Software Engineer - Fullstack | New York City (Hybrid) | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/brigit/ce751b1c-3d59-4ed9-bd4e-7274ead8b23c | brigit | Software Engineer - Fullstack, US Remote | Remote | posted: 2026-12-23
