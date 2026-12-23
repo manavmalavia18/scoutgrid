@@ -2771,4 +2771,20 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/HighlightTA/2cb44200-03f0-4f12-bcf3-e4bdfbc0e65f | highlightta | Software Engineer | Brazil · Remote | posted: 2026-12-23
 - [ ] https://jobs.ashbyhq.com/HighlightTA/6301e3d2-5194-4f6f-b6e4-04bf9177fc32 | highlightta | Software Engineer | New Zealand · Remote | posted: 2026-12-23
 
+- [ ] https://jobs.ashbyhq.com/g2i/3332adcc-8e94-4bbe-b2ff-11f03f6aa3d2 | g2i | Software Engineer, Navigation and Positioning (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/8054fca5-9fd1-49b6-8ab7-713aaa625670 | g2i | Software Engineer, Medical Devices (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/edfd59f3-9c9d-488b-a8ba-fe1256855988 | g2i | Software Engineer, Robotics and Manufacturing (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/a0ee86b4-898e-4d48-a37f-afa2ed1cfd63 | g2i | Software Engineer, Aerospace (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/55b99f88-ebfd-4738-9dbb-d810f76c04ed | g2i | Software Engineer, Electronic Design Automation (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/9ec38a50-fc93-4cf2-831d-456c6801eafc | g2i | Software Engineer, Bioinformatics (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/795a6ff9-578e-41ef-ae50-c9cd8eafd580 | g2i | Software Engineer, Weather and Climate (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/1ab66f00-5258-444e-a20c-5e2e31dbd288 | g2i | Software Engineer, Quantum Computing (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/14ac8fad-ff91-4031-99d4-523b366c386c | g2i | Software Engineer, Chemistry and Materials Science (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/458f6905-c3bf-470a-a463-0f5337079db4 | g2i | Software Engineer, Physics (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940 | aledade | Software Engineer II- Front End | Remote, United States | posted: 2026-12-23
+- [ ] https://jobs.lever.co/aledade/04cb61d8-73b6-4d9d-bb32-3c93c5f33142 | aledade | Software Engineer II- Backend/Data | Remote, United States | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/brigit/b6fd9d9c-7f4b-4a37-8589-0ba08983a9e1 | brigit | Software Engineer - Fullstack | New York City (Hybrid) | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/brigit/ce751b1c-3d59-4ed9-bd4e-7274ead8b23c | brigit | Software Engineer - Fullstack, US Remote | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5 | baseten | Frontend Engineer | San Francisco · New York · United States | posted: 2026-12-23
+
 ## Processed
