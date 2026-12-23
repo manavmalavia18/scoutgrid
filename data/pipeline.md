@@ -3274,3 +3274,10 @@
 - [ ] https://jobs.lever.co/agile-defense/99792757-d826-4839-9804-5c122653057d | agile-defense | Software Engineering, Platform & DevSecOps - Future Opportunities | Tampa, FL; Hurlburt Field, FL; Homestead, FL; Coronado, CA; Fort Bragg, NC; Fort Lejeune, NC; Honolulu, HI; Oahu, HI; MacDill AFB, FL; Stuttgart, Germany; South Korea (TBD); Colorado Springs, CO | posted: 2026-12-23
 
 - [ ] https://jobs.ashbyhq.com/granted/44592585-7df3-47be-acb5-702569a71aaf | granted | Growth Engineer, Full-Stack | New York City | posted: 2026-12-23
+
+- [ ] https://jobs.ashbyhq.com/g2i/b3c751a5-3274-442b-a853-f344c1626fd1 | g2i | Software Engineer, Networks, Product and Enterprise Systems (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/00a82c37-bac0-44d1-a8e2-d204d2ab07ba | g2i | Software Engineer, Data, Databases and Storage (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/404b0593-e5b3-4457-a7b7-2a92f8ac1913 | g2i | Software Engineer, Systems, Compilers and Runtimes (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/57ae0602-95f2-4a78-80cd-582460f2c7fb | g2i | Software Engineer, Machine Learning and Accelerators (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/e71e8732-d6de-4393-9d57-0af401f40cd9 | g2i | Software Engineer, Graphics, Media and Signal Processing (AI Task Creation) | Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/g2i/2b5e66b3-a7d7-44ab-859b-c35b1f030cc7 | g2i | Software Engineer, Scientific Computing and Simulation (AI Task Creation) | Remote | posted: 2026-12-23
