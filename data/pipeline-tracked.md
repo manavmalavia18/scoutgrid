@@ -4079,4 +4079,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/gmi-cloud/c1c050a6-9f66-46c0-9e92-31847d3a78d7 | GMI Cloud | Site Reliability Engineer (SRE) - K8S/Slurm | Mountain View · Remote | posted: 2026-12-22
 - [ ] https://jobs.ashbyhq.com/gmi-cloud/bb8f6041-8016-43cc-9dfb-d57774b94ecc | GMI Cloud | Site Reliability Engineer, Storage | Mountain View · Remote | posted: 2026-12-22
 
+- [ ] https://job-boards.greenhouse.io/gallup/jobs/4558011009 | Gallup | Full Stack Web Engineer – Client facing (Gallup Access) | San Francisco | posted: 2026-12-23
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/AI-Developer--AI-Engineer_261016616 | Citi | AI Developer/ AI Engineer | Irving Texas United States | posted: 2026-12-23
+
 ## Processed
