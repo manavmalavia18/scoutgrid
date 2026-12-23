@@ -3291,3 +3291,6 @@
 
 - [ ] https://jobs.ashbyhq.com/brigit/b6fd9d9c-7f4b-4a37-8589-0ba08983a9e1 | brigit | Software Engineer - Fullstack | New York City (Hybrid) | posted: 2026-12-23
 - [ ] https://jobs.ashbyhq.com/brigit/ce751b1c-3d59-4ed9-bd4e-7274ead8b23c | brigit | Software Engineer - Fullstack, US Remote | Remote | posted: 2026-12-23
+
+- [ ] https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940 | aledade | Software Engineer II- Front End | Remote, United States | posted: 2026-12-23
+- [ ] https://jobs.lever.co/aledade/04cb61d8-73b6-4d9d-bb32-3c93c5f33142 | aledade | Software Engineer II- Backend/Data | Remote, United States | posted: 2026-12-23
