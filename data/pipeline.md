@@ -3281,3 +3281,6 @@
 - [ ] https://jobs.ashbyhq.com/g2i/57ae0602-95f2-4a78-80cd-582460f2c7fb | g2i | Software Engineer, Machine Learning and Accelerators (AI Task Creation) | Remote | posted: 2026-12-23
 - [ ] https://jobs.ashbyhq.com/g2i/e71e8732-d6de-4393-9d57-0af401f40cd9 | g2i | Software Engineer, Graphics, Media and Signal Processing (AI Task Creation) | Remote | posted: 2026-12-23
 - [ ] https://jobs.ashbyhq.com/g2i/2b5e66b3-a7d7-44ab-859b-c35b1f030cc7 | g2i | Software Engineer, Scientific Computing and Simulation (AI Task Creation) | Remote | posted: 2026-12-23
+
+- [ ] https://jobs.ashbyhq.com/HighlightTA/2cb44200-03f0-4f12-bcf3-e4bdfbc0e65f | highlightta | Software Engineer | Brazil · Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/HighlightTA/6301e3d2-5194-4f6f-b6e4-04bf9177fc32 | highlightta | Software Engineer | New Zealand · Remote | posted: 2026-12-23
