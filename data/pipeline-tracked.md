@@ -4067,4 +4067,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-San-Diego/Software-Engineer---DevOps_R10263967 | Northrop Grumman | Software Engineer - DevOps | 2 Locations | posted: 2026-12-23
 - [ ] https://jobs.ashbyhq.com/sophos/9cda058b-8b04-4214-b2f8-a38794985b64 | Sophos | Graduate Software Developer - IT Services | United Kingdom · Remote | posted: 2026-12-23
 
+- [ ] https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168742839 | Bertelsmann Jobs | Field Data Analyst – Healthcare | Remote | posted: 2026-12-23
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210819477 | JPMorgan Chase | Applied AI/ML, Python, Cloud- Software Engineer II | Jersey City, NJ, United States | posted: 2026-12-23
+- [ ] https://job-boards.greenhouse.io/schonfeld/jobs/8511406 | Schonfeld | Data Analyst | New York, New York, United States | posted: 2026-12-23
+- [ ] https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4551535009 | BETA Technologies | Software Engineer, Digital Operations | South Burlington, Vermont, United States | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/granted/44592585-7df3-47be-acb5-702569a71aaf | Granted | Growth Engineer, Full-Stack | New York City | posted: 2026-12-23
+
 ## Processed
