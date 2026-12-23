@@ -4063,4 +4063,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Site-Reliability-Engineer_R70510 | Motorola Solutions | Site Reliability Engineer | Chicago, IL, More... | posted: 2026-12-22
 
+- [ ] https://snapchat.wd1.myworkdayjobs.com/snap/job/Los-Angeles-California/Software-Engineer--Specs-Lenses-C----Level-4_R0047852-1 | Snap Inc. | Software Engineer, Specs Lenses C++, Level 4 | 4 Locations | posted: 2026-12-23
+- [ ] https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-San-Diego/Software-Engineer---DevOps_R10263967 | Northrop Grumman | Software Engineer - DevOps | 2 Locations | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/sophos/9cda058b-8b04-4214-b2f8-a38794985b64 | Sophos | Graduate Software Developer - IT Services | United Kingdom · Remote | posted: 2026-12-23
+
 ## Processed
