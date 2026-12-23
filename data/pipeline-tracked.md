@@ -4082,4 +4082,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/gallup/jobs/4558011009 | Gallup | Full Stack Web Engineer – Client facing (Gallup Access) | San Francisco | posted: 2026-12-23
 - [ ] https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/AI-Developer--AI-Engineer_261016616 | Citi | AI Developer/ AI Engineer | Irving Texas United States | posted: 2026-12-23
 
+- [ ] https://tmobile.wd1.myworkdayjobs.com/external/job/Frisco-Texas/Software-Engineer--Cloud-Security_REQ384363-2 | Tmobile | Software Engineer, Cloud Security | 2 Locations | posted: 2026-12-23
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/354594 | Oracle | Oracle NetSuite Cash & Treasury - Application Software Engineer 2 | Nashville, TN, United States | posted: 2026-12-23
+
 ## Processed
