@@ -4103,4 +4103,12 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://wexinc.wd5.myworkdayjobs.com/wexinc/job/Seattle-WA/Software-Development-Engineer---Mobility-Engineering_R22779 | WEX | Software Development Engineer — Mobility Engineering | 5 Locations | posted: 2026-12-23
 
+- [ ] https://jobs.ashbyhq.com/saronic/6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b | Saronic Technologies | Robotics Software Engineer - Network | Austin, TX | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/saronic/26fa5cb1-8630-4a66-b22b-e87ae6929a05 | Saronic Technologies | Robotics Software Engineer - Video | Austin, TX | posted: 2026-12-23
+- [ ] https://job-boards.greenhouse.io/axon/jobs/8242781003 | Axon | Full Stack Software Engineer I, Marketplace | New York-Office(27th St) | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/openart/8e6e5f2b-c25f-4690-b442-8e515d960a44 | OpenArt AI | AI Software Engineer | San Carlos, California, USA | posted: 2026-12-23
+- [ ] https://statestreet.wd1.myworkdayjobs.com/equest/job/Boston-Massachusetts/Software-Engineering---Development--Off_R-802570 | State Street | Software Engineering & Development, Off | 2 Locations | posted: 2026-12-23
+- [ ] https://statestreet.wd1.myworkdayjobs.com/equest/job/Boston-Massachusetts/Software-Engineering---Development--AVP_R-802453 | State Street | Software Engineering & Development, AVP | Boston, Massachusetts | posted: 2026-12-23
+- [ ] https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6306281004 | Stoke Space | Vehicle Software Engineer | Kent, Washington | posted: 2026-12-23
+
 ## Processed
