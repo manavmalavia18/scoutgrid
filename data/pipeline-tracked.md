@@ -4073,4 +4073,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4551535009 | BETA Technologies | Software Engineer, Digital Operations | South Burlington, Vermont, United States | posted: 2026-12-23
 - [ ] https://jobs.ashbyhq.com/granted/44592585-7df3-47be-acb5-702569a71aaf | Granted | Growth Engineer, Full-Stack | New York City | posted: 2026-12-23
 
+- [ ] https://jobs.ashbyhq.com/stuut-ai/04251b6f-289a-4b8b-8980-166d9b91d148 | Stuut | Data Engineer | San Francisco · New York City · United States | posted: 2026-12-23
+- [ ] https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Remote-Worker-Location-CO-USA/Software-Engineer_10168022 | The Walt Disney Company | Software Engineer | Remote Worker Location, CO, USA | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/gmi-cloud/f3625075-b45c-4538-8d1b-cb23525e1205 | GMI Cloud | Infra DevOps and Backend Engineer | Mountain View · Remote | posted: 2026-12-22
+- [ ] https://jobs.ashbyhq.com/gmi-cloud/c1c050a6-9f66-46c0-9e92-31847d3a78d7 | GMI Cloud | Site Reliability Engineer (SRE) - K8S/Slurm | Mountain View · Remote | posted: 2026-12-22
+- [ ] https://jobs.ashbyhq.com/gmi-cloud/bb8f6041-8016-43cc-9dfb-d57774b94ecc | GMI Cloud | Site Reliability Engineer, Storage | Mountain View · Remote | posted: 2026-12-22
+
 ## Processed
