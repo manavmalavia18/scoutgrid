@@ -2767,4 +2767,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/g2i/2b5e66b3-a7d7-44ab-859b-c35b1f030cc7 | g2i | Software Engineer, Scientific Computing and Simulation (AI Task Creation) | Remote | posted: 2026-12-23
 - [ ] https://jobs.ashbyhq.com/granted/44592585-7df3-47be-acb5-702569a71aaf | granted | Growth Engineer, Full-Stack | New York City | posted: 2026-12-23
 
+- [ ] https://jobs.ashbyhq.com/pinecone/0996893f-3913-42d9-9554-a12dcb4ec992 | pinecone | Site Reliability Engineer II | New York City | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/HighlightTA/2cb44200-03f0-4f12-bcf3-e4bdfbc0e65f | highlightta | Software Engineer | Brazil · Remote | posted: 2026-12-23
+- [ ] https://jobs.ashbyhq.com/HighlightTA/6301e3d2-5194-4f6f-b6e4-04bf9177fc32 | highlightta | Software Engineer | New Zealand · Remote | posted: 2026-12-23
+
 ## Processed
