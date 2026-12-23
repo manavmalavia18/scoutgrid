@@ -1668,4 +1668,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://independencepetgroup.wd12.myworkdayjobs.com/careers/job/Chicago-IL/Power-Platform-Software-Engineer---Expert_JR103348 | independencepetgroup | Power Platform Software Engineer - Expert | Chicago, IL | posted: 2026-12-23
 
+- [ ] https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Specs-Lenses-C----Level-4_R0047852 | snapchat | Software Engineer, Specs Lenses C++, Level 4 | 4 Locations | posted: 2026-12-23
+
 ## Processed
