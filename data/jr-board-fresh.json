@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T19:07:38.798Z",
+  "fetchedAt": "2026-12-23T19:29:13.279Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 5,
@@ -15,6 +15,11 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:fashionnova",
+      "fetched": 88,
+      "kept": 1
+    },
+    {
       "key": "greenhouse:taketwo",
       "fetched": 41,
       "kept": 0
@@ -25,13 +30,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 88,
-      "kept": 1
-    },
-    {
-      "key": "greenhouse:quantifind",
-      "fetched": 10,
+      "key": "greenhouse:podium81",
+      "fetched": 71,
       "kept": 0
     },
     {
@@ -40,8 +40,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 71,
+      "key": "greenhouse:affirm",
+      "fetched": 203,
       "kept": 0
     },
     {
@@ -50,8 +50,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 203,
+      "key": "greenhouse:quantifind",
+      "fetched": 10,
       "kept": 0
     },
     {
@@ -60,13 +60,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:knack-direct-applicants",
-      "fetched": 0,
+      "key": "greenhouse:baselayer",
+      "fetched": 15,
       "kept": 0
     },
     {
-      "key": "greenhouse:baselayer",
-      "fetched": 15,
+      "key": "greenhouse:knack-direct-applicants",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -90,23 +90,23 @@
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 99,
-      "kept": 1
-    },
-    {
-      "key": "ashby:plaid",
-      "fetched": 126,
-      "kept": 0
-    },
-    {
       "key": "ashby:clark",
       "fetched": 13,
       "kept": 0
     },
     {
+      "key": "ashby:langchain",
+      "fetched": 99,
+      "kept": 1
+    },
+    {
       "key": "ashby:harmonic",
       "fetched": 13,
+      "kept": 0
+    },
+    {
+      "key": "ashby:plaid",
+      "fetched": 126,
       "kept": 0
     },
     {
@@ -116,8 +116,8 @@
     },
     {
       "key": "ashby:baseten",
-      "fetched": 115,
-      "kept": 0
+      "fetched": 116,
+      "kept": 1
     },
     {
       "key": "ashby:snowflake",
@@ -130,18 +130,18 @@
       "kept": 0
     },
     {
-      "key": "workday:kla.wd1.myworkdayjobs.com/search",
-      "fetched": 20,
-      "kept": 1
-    },
-    {
       "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
       "fetched": 20,
       "kept": 0
     },
     {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 0,
+      "key": "lever:zoox",
+      "fetched": 284,
+      "kept": 1
+    },
+    {
+      "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 20,
       "kept": 0
     },
     {
@@ -155,8 +155,8 @@
       "kept": 0
     },
     {
-      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
-      "fetched": 0,
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 20,
       "kept": 0
     },
     {
@@ -170,9 +170,9 @@
       "kept": 0
     },
     {
-      "key": "lever:zoox",
-      "fetched": 284,
-      "kept": 1
+      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
+      "fetched": 20,
+      "kept": 0
     }
   ],
   "jobs": [
@@ -207,15 +207,14 @@
       "board": "langchain"
     },
     {
-      "title": "AI Software Engineer - Operations",
-      "url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/AI-Software-Engineer---Operations_2640067-1",
-      "company": "KLA",
-      "location": "Ann Arbor, MI",
-      "postedAt": "2026-12-22T12:00:00.000Z",
+      "title": "Frontend Engineer",
+      "url": "https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5",
+      "company": "Baseten",
+      "location": "San Francisco · New York · United States",
+      "postedAt": "2026-12-23T19:13:05.727Z",
       "salary": "",
-      "ats": "Workday",
-      "board": "search",
-      "postedAtSource": "workday-detail"
+      "ats": "Ashby",
+      "board": "baseten"
     },
     {
       "title": "Senior Software Engineer - Data Offload",
