@@ -4093,4 +4093,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://wk.wd3.myworkdayjobs.com/external/job/USA---Waltham-MA/Product-Software-Engineer---Cloud-SRE_R0062050 | Wolters Kluwer | Product Software Engineer - Cloud SRE | USA - Waltham, MA | posted: 2026-12-23
 - [ ] https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457 | Viavi Solutions | Software Engineering Co-Op | Bothell, WA USA | posted: 2026-12-23
 
+- [ ] https://draftkings.wd1.myworkdayjobs.com/campus_career_portal/job/Boston-MA/Data-Science-Engineer--December-2026-and-May-2027-Grads-_JR14959 | DraftKings | Machine Learning Engineer (May 2026 & December 2026 Grads) | Boston, MA | posted: 2026-12-23
+- [ ] https://boards.greenhouse.io/accenturefederalservices/jobs/4738163006?gh_jid=4738163006 | Accenture Federal Services | Data Engineer - Avanade Conversion | Washington, DC | posted: 2026-12-23
+
 ## Processed
