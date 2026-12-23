@@ -3305,3 +3305,5 @@
 - [ ] https://jobs.ashbyhq.com/g2i/1ab66f00-5258-444e-a20c-5e2e31dbd288 | g2i | Software Engineer, Quantum Computing (AI Task Creation) | Remote | posted: 2026-12-23
 - [ ] https://jobs.ashbyhq.com/g2i/14ac8fad-ff91-4031-99d4-523b366c386c | g2i | Software Engineer, Chemistry and Materials Science (AI Task Creation) | Remote | posted: 2026-12-23
 - [ ] https://jobs.ashbyhq.com/g2i/458f6905-c3bf-470a-a463-0f5337079db4 | g2i | Software Engineer, Physics (AI Task Creation) | Remote | posted: 2026-12-23
+
+- [ ] https://jobs.ashbyhq.com/betterup/919df0ae-b219-4025-bc81-4a25812e53e7 | betterup | Software Engineer, Automation and Integrations (Legal Technology) | Toronto (Remote) | posted: 2026-12-23
