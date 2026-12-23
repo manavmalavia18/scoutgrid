@@ -3272,3 +3272,5 @@
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335226007?gh_jid=5335226007 | andurilindustries | Deployed Site Reliability Engineer | Waltham, Massachusetts, United States | posted: 2026-12-22
 
 - [ ] https://jobs.lever.co/agile-defense/99792757-d826-4839-9804-5c122653057d | agile-defense | Software Engineering, Platform & DevSecOps - Future Opportunities | Tampa, FL; Hurlburt Field, FL; Homestead, FL; Coronado, CA; Fort Bragg, NC; Fort Lejeune, NC; Honolulu, HI; Oahu, HI; MacDill AFB, FL; Stuttgart, Germany; South Korea (TBD); Colorado Springs, CO | posted: 2026-12-23
+
+- [ ] https://jobs.ashbyhq.com/granted/44592585-7df3-47be-acb5-702569a71aaf | granted | Growth Engineer, Full-Stack | New York City | posted: 2026-12-23
