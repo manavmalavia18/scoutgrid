@@ -4085,4 +4085,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://tmobile.wd1.myworkdayjobs.com/external/job/Frisco-Texas/Software-Engineer--Cloud-Security_REQ384363-2 | Tmobile | Software Engineer, Cloud Security | 2 Locations | posted: 2026-12-23
 - [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/354594 | Oracle | Oracle NetSuite Cash & Treasury - Application Software Engineer 2 | Nashville, TN, United States | posted: 2026-12-23
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210815992 | JPMorgan Chase | Software Engineer II - Observability Engineer | Tampa, FL, United States | posted: 2026-12-23
+- [ ] https://kemper.wd5.myworkdayjobs.com/kemper_careers/job/Jacksonville-Florida/Full-Stack-Java-Developer_R-26-0039496 | Kemper | Full Stack Java Developer | 4 Locations | posted: 2026-12-23
+
 ## Processed
