@@ -4101,4 +4101,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://genpt.wd1.myworkdayjobs.com/careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860 | Genuine Parts Company | Software Engineer I | Birmingham, AL, USA | posted: 2026-12-23
 - [ ] https://roguefitness.wd1.myworkdayjobs.com/roguefitness_external_careers/job/Columbus-Ohio/Front-end-Developer_R-103156 | Rogue Fitness | Front-end Developer | Columbus, Ohio
 
+- [ ] https://wexinc.wd5.myworkdayjobs.com/wexinc/job/Seattle-WA/Software-Development-Engineer---Mobility-Engineering_R22779 | WEX | Software Development Engineer — Mobility Engineering | 5 Locations | posted: 2026-12-23
+
 ## Processed
