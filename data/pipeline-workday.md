@@ -1670,4 +1670,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Specs-Lenses-C----Level-4_R0047852 | snapchat | Software Engineer, Specs Lenses C++, Level 4 | 4 Locations | posted: 2026-12-23
 
+- [ ] https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/Remote/Software-Developer-II--FMxC2_JR100525 | ddcdine | Software Developer II--FMxC2 | Remote | posted: 2026-12-23
+- [ ] https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524 | ddcdine | Junior Software Developer--IMDS CDB/MSM | Remote | posted: 2026-12-23
+
 ## Processed
