@@ -1666,4 +1666,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://mastercard.wd1.myworkdayjobs.com/corporatecareers/job/OFallon-Missouri/Software-Engineer-II_R-274079-1 | mastercard | Software Engineer II | O'Fallon, Missouri | posted: 2026-12-21
 
+- [ ] https://independencepetgroup.wd12.myworkdayjobs.com/careers/job/Chicago-IL/Power-Platform-Software-Engineer---Expert_JR103348 | independencepetgroup | Power Platform Software Engineer - Expert | Chicago, IL | posted: 2026-12-23
+
 ## Processed
