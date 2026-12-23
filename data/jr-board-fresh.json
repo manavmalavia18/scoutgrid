@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T22:17:32.116Z",
+  "fetchedAt": "2026-12-23T22:42:16.836Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 4,
@@ -15,13 +15,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 41,
+      "key": "greenhouse:stepstone",
+      "fetched": 63,
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 63,
+      "key": "greenhouse:taketwo",
+      "fetched": 41,
       "kept": 0
     },
     {
@@ -30,23 +30,23 @@
       "kept": 1
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 34,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:podium81",
       "fetched": 72,
       "kept": 0
     },
     {
-      "key": "greenhouse:careers",
-      "fetched": 0,
+      "key": "greenhouse:applovin",
+      "fetched": 34,
       "kept": 0
     },
     {
       "key": "greenhouse:quantifind",
       "fetched": 10,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:careers",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -70,23 +70,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 393,
-      "kept": 1
-    },
-    {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "ashby:evenup",
       "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "ashby:harmonic",
-      "fetched": 13,
       "kept": 0
     },
     {
@@ -95,13 +80,28 @@
       "kept": 0
     },
     {
-      "key": "ashby:plaid",
-      "fetched": 125,
+      "key": "ashby:hockeystack",
+      "fetched": 0,
       "kept": 0
     },
     {
       "key": "ashby:langchain",
       "fetched": 99,
+      "kept": 0
+    },
+    {
+      "key": "ashby:plaid",
+      "fetched": 125,
+      "kept": 0
+    },
+    {
+      "key": "ashby:harmonic",
+      "fetched": 13,
+      "kept": 0
+    },
+    {
+      "key": "ashby:clark",
+      "fetched": 13,
       "kept": 0
     },
     {
@@ -115,8 +115,8 @@
       "kept": 1
     },
     {
-      "key": "ashby:clark",
-      "fetched": 13,
+      "key": "ashby:snowflake",
+      "fetched": 400,
       "kept": 0
     },
     {
@@ -130,22 +130,17 @@
       "kept": 1
     },
     {
-      "key": "ashby:snowflake",
-      "fetched": 400,
+      "key": "greenhouse:doordashusa",
+      "fetched": 393,
+      "kept": 1
+    },
+    {
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 0,
       "kept": 0
     },
     {
       "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
       "fetched": 0,
       "kept": 0
     },
@@ -156,6 +151,11 @@
     },
     {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 0,
       "kept": 0
     },
@@ -187,16 +187,6 @@
       "board": "fashionnova"
     },
     {
-      "title": "Senior Software Engineer, Deploy Platform",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8506755",
-      "company": "DoorDash",
-      "location": "New York City, NY",
-      "postedAt": "2026-12-22T15:13:53.000Z",
-      "salary": "",
-      "ats": "Greenhouse",
-      "board": "doordashusa"
-    },
-    {
       "title": "Frontend Engineer",
       "url": "https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5",
       "company": "Baseten",
@@ -215,6 +205,16 @@
       "salary": "",
       "ats": "Lever",
       "board": "zoox"
+    },
+    {
+      "title": "Senior Software Engineer, Deploy Platform",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8506755",
+      "company": "DoorDash",
+      "location": "New York City, NY",
+      "postedAt": "2026-12-22T15:13:53.000Z",
+      "salary": "",
+      "ats": "Greenhouse",
+      "board": "doordashusa"
     }
   ],
   "leadSources": [
