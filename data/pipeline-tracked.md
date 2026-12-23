@@ -4061,4 +4061,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/saronic/9b77f584-bca7-4349-bd25-c050e1244df9 | Saronic Technologies | Robotics Software Engineer - Guidance & Controls | Austin, TX | posted: 2026-12-22
 
+- [ ] https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Site-Reliability-Engineer_R70510 | Motorola Solutions | Site Reliability Engineer | Chicago, IL, More... | posted: 2026-12-22
+
 ## Processed
