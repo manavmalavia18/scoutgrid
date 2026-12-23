@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T18:23:55.137Z",
+  "fetchedAt": "2026-12-23T18:45:27.006Z",
   "days": 2,
   "leadCount": 34,
   "jobCount": 4,
@@ -25,18 +25,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 88,
-      "kept": 1
-    },
-    {
       "key": "greenhouse:applovin",
       "fetched": 34,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:careers",
-      "fetched": 0,
       "kept": 0
     },
     {
@@ -50,9 +40,19 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:careers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:en-us",
       "fetched": 0,
       "kept": 0
+    },
+    {
+      "key": "greenhouse:fashionnova",
+      "fetched": 88,
+      "kept": 1
     },
     {
       "key": "greenhouse:knack-direct-applicants",
@@ -70,18 +70,18 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:affirm",
+      "fetched": 203,
+      "kept": 0
+    },
+    {
       "key": "ashby:reducto",
       "fetched": 39,
       "kept": 0
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "ashby:harmonic",
-      "fetched": 13,
+      "key": "ashby:plaid",
+      "fetched": 126,
       "kept": 0
     },
     {
@@ -90,8 +90,18 @@
       "kept": 1
     },
     {
-      "key": "ashby:plaid",
-      "fetched": 127,
+      "key": "ashby:harmonic",
+      "fetched": 13,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:doordashusa",
+      "fetched": 391,
+      "kept": 1
+    },
+    {
+      "key": "ashby:hockeystack",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -100,28 +110,18 @@
       "kept": 0
     },
     {
-      "key": "ashby:baseten",
-      "fetched": 115,
-      "kept": 0
-    },
-    {
       "key": "ashby:mercor",
       "fetched": 97,
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 203,
+      "key": "ashby:baseten",
+      "fetched": 115,
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 393,
-      "kept": 1
-    },
-    {
       "key": "ashby:snowflake",
-      "fetched": 400,
+      "fetched": 401,
       "kept": 0
     },
     {
@@ -131,8 +131,8 @@
     },
     {
       "key": "lever:zoox",
-      "fetched": 282,
-      "kept": 0
+      "fetched": 284,
+      "kept": 1
     },
     {
       "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
@@ -140,8 +140,8 @@
       "kept": 0
     },
     {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 20,
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -155,23 +155,23 @@
       "kept": 0
     },
     {
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
-      "fetched": 80,
-      "kept": 1
-    },
-    {
-      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
-      "fetched": 80,
+      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
-      "fetched": 40,
+      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
+      "fetched": 0,
       "kept": 0
     }
   ],
@@ -207,15 +207,14 @@
       "board": "doordashusa"
     },
     {
-      "title": "Senior Software Engineer II, AVP",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/global/job/Burlington-Massachusetts/Senior-Software-Engineer-II--AVP_R-798973-1",
-      "company": "State Street",
-      "location": "Burlington Massachusetts",
-      "postedAt": "2026-12-22T12:00:00.000Z",
+      "title": "Senior Software Engineer - Data Offload",
+      "url": "https://jobs.lever.co/zoox/902e4cf1-10ca-41fe-abe6-a6494a906ec0",
+      "company": "Zoox",
+      "location": "Foster City, CA",
+      "postedAt": "2026-12-23T18:23:36.708Z",
       "salary": "",
-      "ats": "Workday",
-      "board": "global",
-      "postedAtSource": "workday-detail"
+      "ats": "Lever",
+      "board": "zoox"
     }
   ],
   "leadSources": [
