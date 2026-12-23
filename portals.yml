@@ -38793,6 +38793,26 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "AppFolio"
+    careers_url: https://jobs.ashbyhq.com/appfolio
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 37 live jobs confirmed)
+  - name: "Blitzy"
+    careers_url: https://jobs.ashbyhq.com/blitzy
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 29 live jobs confirmed)
+  - name: "Boom Supersonic"
+    careers_url: https://jobs.ashbyhq.com/boom
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 9 live jobs confirmed)
+  - name: "NexTech Solutions LLC"
+    careers_url: https://jobs.lever.co/nextech
+    provider: lever
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 7 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
