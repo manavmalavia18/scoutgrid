@@ -3286,3 +3286,5 @@
 - [ ] https://jobs.ashbyhq.com/HighlightTA/6301e3d2-5194-4f6f-b6e4-04bf9177fc32 | highlightta | Software Engineer | New Zealand · Remote | posted: 2026-12-23
 
 - [ ] https://jobs.ashbyhq.com/pinecone/0996893f-3913-42d9-9554-a12dcb4ec992 | pinecone | Site Reliability Engineer II | New York City | posted: 2026-12-23
+
+- [ ] https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5 | baseten | Frontend Engineer | San Francisco · New York · United States | posted: 2026-12-23
