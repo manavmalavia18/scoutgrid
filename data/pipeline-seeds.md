@@ -2787,4 +2787,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/brigit/ce751b1c-3d59-4ed9-bd4e-7274ead8b23c | brigit | Software Engineer - Fullstack, US Remote | Remote | posted: 2026-12-23
 - [ ] https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5 | baseten | Frontend Engineer | San Francisco · New York · United States | posted: 2026-12-23
 
+- [ ] https://jobs.ashbyhq.com/betterup/919df0ae-b219-4025-bc81-4a25812e53e7 | betterup | Software Engineer, Automation and Integrations (Legal Technology) | Toronto (Remote) | posted: 2026-12-23
+
 ## Processed
