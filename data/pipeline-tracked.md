@@ -4122,4 +4122,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-DC-Washington/Software-Developer---Mid--Team-09-_R0179062 | Amentum | Software Developer - Mid (Team 09) | US-DC-Washington | posted: 2026-12-23
 - [ ] https://elevancehealth.wd1.myworkdayjobs.com/ant/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/AI-Machine-Learning-Scientist_JR215976 | Elevance Health | AI Machine Learning Scientist | 3 Locations | posted: 2026-12-23
 
+- [ ] https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Irving-Texas/Physical-AI-Engineer_R0000410487 | Caterpillar Inc. | Physical AI Engineer | Irving, Texas | posted: 2026-12-24
+- [ ] https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Nationwide/Associate-Actuary--Analytics-Forecasting_R-440627-1 | Humana | Associate Actuary, Analytics/Forecasting | Remote Nationwide | posted: 2026-12-24
+- [ ] https://job-boards.greenhouse.io/axon/jobs/8242783003 | Axon | Full Stack Software Engineer I, Partner Portal & Admin | New York-Office(27th St) | posted: 2026-12-24
+
 ## Processed
