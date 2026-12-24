@@ -4131,4 +4131,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jj.wd5.myworkdayjobs.com/jj/job/Raritan-New-Jersey-United-States-of-America/AI-Full-Stack-Engineer--FDE_R-116349-1 | Jj | AI Full Stack Engineer- FDE | Raritan, New Jersey, United States of America | posted: 2026-12-23
 - [ ] https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/Software-Engineering---Development--AVP_R-802453-1 | Statestreet | Software Engineering & Development, AVP | Boston, Massachusetts | posted: 2026-12-23
 
+- [ ] https://job-boards.greenhouse.io/vardaspace/jobs/8242982003?gh_jid=8242982003 | Varda Space Industries | Space Flight Software Engineer II, Re-Entry Vehicles | El Segundo, California, United States | posted: 2026-12-24
+- [ ] https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2 | Hewlett Packard Enterprise | Software Engineer I | Sunnyvale, California, United States of America | posted: 2026-12-24
+- [ ] https://jj.wd5.myworkdayjobs.com/displacedemployees/job/Raritan-New-Jersey-United-States-of-America/AI-Full-Stack-Engineer--FDE_R-116349 | Johnson & Johnson | AI Full Stack Engineer- FDE | Raritan, New Jersey, United States of America | posted: 2026-12-23
+
 ## Processed
