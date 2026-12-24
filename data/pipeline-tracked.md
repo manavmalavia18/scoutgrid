@@ -4137,4 +4137,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://broadridge.wd5.myworkdayjobs.com/careers/job/New-York-NY/Professional-Software-Engineer---AI_JR1088443 | Broadridge | Professional Software Engineer - AI | New York, NY | posted: 2026-12-24
 
+- [ ] https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3 | Hpe | Software Engineer I | Sunnyvale, California, United States of America | posted: 2026-12-24
+
 ## Processed
