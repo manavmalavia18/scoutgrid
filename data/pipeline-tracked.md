@@ -4113,4 +4113,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/tailscale/jobs/4766957005 | Tailscale | Software Engineer, Infrastructure & Tooling | Remote (United States) | posted: 2026-12-24
 
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-FL/Data-Analyst-II-Healthcare-Analytics_1676575-1 | Centene Corporation | Data Analyst II Healthcare Analytics | 2 Locations | posted: 2026-12-24
+
 ## Processed
