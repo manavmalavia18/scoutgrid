@@ -3307,3 +3307,5 @@
 - [ ] https://jobs.ashbyhq.com/g2i/458f6905-c3bf-470a-a463-0f5337079db4 | g2i | Software Engineer, Physics (AI Task Creation) | Remote | posted: 2026-12-23
 
 - [ ] https://jobs.ashbyhq.com/betterup/919df0ae-b219-4025-bc81-4a25812e53e7 | betterup | Software Engineer, Automation and Integrations (Legal Technology) | Toronto (Remote) | posted: 2026-12-23
+
+- [ ] https://jobs.lever.co/netomi/3d500423-7cac-4ef0-9834-5f895f03a00e | netomi | SDE II - Backend | Remote - India | posted: 2026-12-24
