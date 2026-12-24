@@ -4126,4 +4126,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Nationwide/Associate-Actuary--Analytics-Forecasting_R-440627-1 | Humana | Associate Actuary, Analytics/Forecasting | Remote Nationwide | posted: 2026-12-24
 - [ ] https://job-boards.greenhouse.io/axon/jobs/8242783003 | Axon | Full Stack Software Engineer I, Partner Portal & Admin | New York-Office(27th St) | posted: 2026-12-24
 
+- [ ] https://q2ebanking.wd5.myworkdayjobs.com/q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161 | Q2 | Software Engineer - Fraud Detection | Cary, North Carolina | posted: 2026-12-24
+
 ## Processed
