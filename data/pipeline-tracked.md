@@ -4115,4 +4115,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-FL/Data-Analyst-II-Healthcare-Analytics_1676575-1 | Centene Corporation | Data Analyst II Healthcare Analytics | 2 Locations | posted: 2026-12-24
 
+- [ ] https://job-boards.greenhouse.io/neweratech/jobs/8974855002 | Neweratech | Data and Analytics Analyst | Remote · North America | posted: 2026-12-24
+- [ ] https://jobs.lever.co/jobgether/ff81233e-7abf-416c-b62d-bf18d5f37e18 | Jobgether | ETL Developer | Atlanta | posted: 2026-12-24
+- [ ] https://jobs.lever.co/jobgether/d6f471f9-5c4d-4080-82af-8a60fbfaa503 | Jobgether | Forensic Regulatory Data Analyst | New York, NY | posted: 2026-12-24
+
 ## Processed
