@@ -4111,4 +4111,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://statestreet.wd1.myworkdayjobs.com/equest/job/Boston-Massachusetts/Software-Engineering---Development--AVP_R-802453 | State Street | Software Engineering & Development, AVP | Boston, Massachusetts | posted: 2026-12-23
 - [ ] https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6306281004 | Stoke Space | Vehicle Software Engineer | Kent, Washington | posted: 2026-12-23
 
+- [ ] https://job-boards.greenhouse.io/tailscale/jobs/4766957005 | Tailscale | Software Engineer, Infrastructure & Tooling | Remote (United States) | posted: 2026-12-24
+
 ## Processed
