@@ -4119,4 +4119,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/jobgether/ff81233e-7abf-416c-b62d-bf18d5f37e18 | Jobgether | ETL Developer | Atlanta | posted: 2026-12-24
 - [ ] https://jobs.lever.co/jobgether/d6f471f9-5c4d-4080-82af-8a60fbfaa503 | Jobgether | Forensic Regulatory Data Analyst | New York, NY | posted: 2026-12-24
 
+- [ ] https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-DC-Washington/Software-Developer---Mid--Team-09-_R0179062 | Amentum | Software Developer - Mid (Team 09) | US-DC-Washington | posted: 2026-12-23
+- [ ] https://elevancehealth.wd1.myworkdayjobs.com/ant/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/AI-Machine-Learning-Scientist_JR215976 | Elevance Health | AI Machine Learning Scientist | 3 Locations | posted: 2026-12-23
+
 ## Processed
