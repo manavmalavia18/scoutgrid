@@ -4135,4 +4135,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2 | Hewlett Packard Enterprise | Software Engineer I | Sunnyvale, California, United States of America | posted: 2026-12-24
 - [ ] https://jj.wd5.myworkdayjobs.com/displacedemployees/job/Raritan-New-Jersey-United-States-of-America/AI-Full-Stack-Engineer--FDE_R-116349 | Johnson & Johnson | AI Full Stack Engineer- FDE | Raritan, New Jersey, United States of America | posted: 2026-12-23
 
+- [ ] https://broadridge.wd5.myworkdayjobs.com/careers/job/New-York-NY/Professional-Software-Engineer---AI_JR1088443 | Broadridge | Professional Software Engineer - AI | New York, NY | posted: 2026-12-24
+
 ## Processed
