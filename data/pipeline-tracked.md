@@ -4128,4 +4128,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://q2ebanking.wd5.myworkdayjobs.com/q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161 | Q2 | Software Engineer - Fraud Detection | Cary, North Carolina | posted: 2026-12-24
 
+- [ ] https://jj.wd5.myworkdayjobs.com/jj/job/Raritan-New-Jersey-United-States-of-America/AI-Full-Stack-Engineer--FDE_R-116349-1 | Jj | AI Full Stack Engineer- FDE | Raritan, New Jersey, United States of America | posted: 2026-12-23
+- [ ] https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/Software-Engineering---Development--AVP_R-802453-1 | Statestreet | Software Engineering & Development, AVP | Boston, Massachusetts | posted: 2026-12-23
+
 ## Processed
