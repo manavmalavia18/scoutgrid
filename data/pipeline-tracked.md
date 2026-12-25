@@ -4141,4 +4141,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://tmobile.wd1.myworkdayjobs.com/alumni/job/Frisco-Texas/Software-Engineer--Cloud-Security_REQ384363-1 | T-Mobile | Software Engineer, Cloud Security | 2 Locations | posted: 2026-12-24
 
+- [ ] https://ms.wd5.myworkdayjobs.com/external/job/Alpharetta-Georgia-United-States-of-America/Site-Reliability-Engineer---Caching-Platforms--Vice-President---Alpharetta--GA--hybrid-_PT-JR047574-1 | Morgan Stanley | Site Reliability Engineer – Caching Platforms, Vice-President / Alpharetta, GA (hybrid) | Alpharetta, Georgia, United States of America | posted: 2026-12-24
+
 ## Processed
