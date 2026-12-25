@@ -1,47 +1,62 @@
 {
-  "fetchedAt": "2026-12-25T07:46:37.941Z",
+  "fetchedAt": "2026-12-25T08:56:57.880Z",
   "days": 2,
-  "leadCount": 33,
-  "jobCount": 3,
+  "leadCount": 32,
+  "jobCount": 0,
   "boards": [
+    {
+      "key": "greenhouse:stepstone",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:fashionnova",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:fieldwire",
+      "fetched": 0,
+      "kept": 0
+    },
     {
       "key": "greenhouse:xai",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:fieldwire",
-      "fetched": 23,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:taketwo",
-      "fetched": 41,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:applovin",
-      "fetched": 34,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:podium81",
-      "fetched": 72,
-      "kept": 0
-    },
-    {
-      "key": "greenhouse:en-us",
       "fetched": 0,
       "kept": 0
     },
     {
       "key": "greenhouse:affirm",
-      "fetched": 202,
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:stepstone",
-      "fetched": 64,
+      "key": "greenhouse:podium81",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:applovin",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:doordashusa",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:quantifind",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:baselayer",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -50,22 +65,27 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:quantifind",
-      "fetched": 10,
+      "key": "ashby:reducto",
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 88,
+      "key": "ashby:harmonic",
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:baselayer",
-      "fetched": 15,
+      "key": "ashby:plaid",
+      "fetched": 0,
       "kept": 0
     },
     {
       "key": "ashby:evenup",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "ashby:langchain",
       "fetched": 0,
       "kept": 0
     },
@@ -75,58 +95,38 @@
       "kept": 0
     },
     {
-      "key": "ashby:langchain",
-      "fetched": 99,
-      "kept": 1
-    },
-    {
-      "key": "ashby:reducto",
-      "fetched": 38,
+      "key": "ashby:snowflake",
+      "fetched": 0,
       "kept": 0
-    },
-    {
-      "key": "ashby:harmonic",
-      "fetched": 13,
-      "kept": 0
-    },
-    {
-      "key": "ashby:plaid",
-      "fetched": 126,
-      "kept": 0
-    },
-    {
-      "key": "ashby:baseten",
-      "fetched": 118,
-      "kept": 1
     },
     {
       "key": "ashby:clark",
-      "fetched": 13,
+      "fetched": 0,
       "kept": 0
     },
     {
       "key": "ashby:mercor",
-      "fetched": 97,
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "ashby:snowflake",
-      "fetched": 399,
-      "kept": 0
-    },
-    {
-      "key": "lever:avivesolutions",
-      "fetched": 10,
+      "key": "ashby:baseten",
+      "fetched": 0,
       "kept": 0
     },
     {
       "key": "lever:zoox",
-      "fetched": 286,
-      "kept": 1
+      "fetched": 0,
+      "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 395,
+      "key": "lever:avivesolutions",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -140,17 +140,12 @@
       "kept": 0
     },
     {
-      "key": "workday:amat.wd1.myworkdayjobs.com/external",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "workday:kla.wd1.myworkdayjobs.com/search",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:amat.wd1.myworkdayjobs.com/external",
       "fetched": 0,
       "kept": 0
     },
@@ -170,38 +165,7 @@
       "kept": 0
     }
   ],
-  "jobs": [
-    {
-      "title": "Senior Software Engineer, Database Reliability ",
-      "url": "https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3",
-      "company": "LangChain",
-      "location": "Remote - Europe · New York, NY · New York · United States",
-      "postedAt": "2026-12-24T06:16:59.425Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "langchain"
-    },
-    {
-      "title": "Frontend Engineer",
-      "url": "https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5",
-      "company": "Baseten",
-      "location": "San Francisco · New York · United States",
-      "postedAt": "2026-12-23T19:13:05.727Z",
-      "salary": "",
-      "ats": "Ashby",
-      "board": "baseten"
-    },
-    {
-      "title": "Senior Software Engineer - Data Offload",
-      "url": "https://jobs.lever.co/zoox/902e4cf1-10ca-41fe-abe6-a6494a906ec0",
-      "company": "Zoox",
-      "location": "Foster City, CA",
-      "postedAt": "2026-12-23T18:23:36.708Z",
-      "salary": "",
-      "ats": "Lever",
-      "board": "zoox"
-    }
-  ],
+  "jobs": [],
   "leadSources": [
     "jobright-cache",
     "hiringcafe"
