@@ -4139,4 +4139,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://hpe.wd5.myworkdayjobs.com/wfmathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3 | Hpe | Software Engineer I | Sunnyvale, California, United States of America | posted: 2026-12-24
 
+- [ ] https://tmobile.wd1.myworkdayjobs.com/alumni/job/Frisco-Texas/Software-Engineer--Cloud-Security_REQ384363-1 | T-Mobile | Software Engineer, Cloud Security | 2 Locations | posted: 2026-12-24
+
 ## Processed
