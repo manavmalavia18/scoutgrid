@@ -2791,4 +2791,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.lever.co/netomi/3d500423-7cac-4ef0-9834-5f895f03a00e | netomi | SDE II - Backend | Remote - India | posted: 2026-12-24
 
+- [ ] https://job-boards.greenhouse.io/queracomputinginc/jobs/5518599008 | queracomputinginc | QPU Software Engineer | Boston, MA, USA | posted: 2026-12-22
+- [ ] https://job-boards.greenhouse.io/latitude/jobs/8506487 | latitude | Machine Learning Engineer, Perception and Autonomy | Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote | posted: 2026-12-21
+- [ ] https://www.dotmatics.com/jobs/apply?gh_jid=4766172005 | dotmatics | Software Engineer / Luma | Remote - São Paulo, Brazil | posted: 2026-12-21
+
 ## Processed
