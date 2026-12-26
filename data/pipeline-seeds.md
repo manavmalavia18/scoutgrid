@@ -2795,4 +2795,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/latitude/jobs/8506487 | latitude | Machine Learning Engineer, Perception and Autonomy | Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote | posted: 2026-12-21
 - [ ] https://www.dotmatics.com/jobs/apply?gh_jid=4766172005 | dotmatics | Software Engineer / Luma | Remote - São Paulo, Brazil | posted: 2026-12-21
 
+- [ ] https://job-boards.greenhouse.io/axon/jobs/8242783003 | axon | Full Stack Software Engineer I, Partner Portal & Admin | New York-Office(27th St) | posted: 2026-12-24
+- [ ] https://job-boards.greenhouse.io/axon/jobs/8242781003 | axon | Full Stack Software Engineer I, Marketplace | New York-Office(27th St) | posted: 2026-12-23
+
 ## Processed
