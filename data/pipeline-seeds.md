@@ -2798,4 +2798,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/axon/jobs/8242783003 | axon | Full Stack Software Engineer I, Partner Portal & Admin | New York-Office(27th St) | posted: 2026-12-24
 - [ ] https://job-boards.greenhouse.io/axon/jobs/8242781003 | axon | Full Stack Software Engineer I, Marketplace | New York-Office(27th St) | posted: 2026-12-23
 
+- [ ] https://jobs.ashbyhq.com/neuroscale/3429ea22-6e60-4e7d-8e78-f7d6f708c995 | neuroscale | Founding Software Engineer | Remote | posted: 2026-12-27
+
 ## Processed
