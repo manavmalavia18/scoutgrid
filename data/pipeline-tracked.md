@@ -4163,4 +4163,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Cyber-Analytics---Decision-Support-Engineer_R0255983 | Booz Allen Hamilton | Cyber Analytics & Decision Support Engineer | Washington, DC | posted: 2026-12-28
 - [ ] https://jci.wd5.myworkdayjobs.com/jci/job/Burlington-Massachusetts-United-States-of-America/Full-Stack-Software-Engineer_WD30286525 | Johnson Controls | Full Stack Software Engineer | Burlington-Massachusetts-United States of America | posted: 2026-12-28
 
+- [ ] https://donaldson.wd115.myworkdayjobs.com/donaldsoncareers/job/Bloomington-MN-USA/Business-Intelligence---CRM-Analyst_JR-28720 | Donaldson Company | Business Intelligence & CRM Analyst | Bloomington, MN (USA) | posted: 2026-12-28
+
 ## Processed
