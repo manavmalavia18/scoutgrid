@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T17:27:21.506Z",
+  "fetchedAt": "2026-12-28T17:43:28.608Z",
   "provider": "hiringcafe",
   "window": "96h",
   "hcDaysRequested": 2,
@@ -19,24 +19,92 @@
     "product analyst"
   ],
   "days": 2,
-  "pagesFetched": 9,
+  "pagesFetched": 10,
   "truncated": false,
   "transport": "patchright",
   "hcTotals": {
     "data analyst": null,
-    "data scientist": null,
+    "data scientist": 0,
     "etl developer": 0,
     "power bi developer": 0,
-    "database administrator": 0,
+    "database administrator": 1,
     "business intelligence engineer": 0,
     "business intelligence analyst": 0,
-    "analytics engineer": 10,
-    "ai ml engineer": 1,
+    "analytics engineer": 16,
+    "ai ml engineer": 2,
     "data warehouse engineer": 0,
     "product analyst": 0
   },
-  "count": 20,
+  "count": 28,
   "jobs": [
+    {
+      "title": "Cyber Defense Research Intern",
+      "url": "https://hiringcafe.com/applyclick/0/m8rixe0189a3q4bd",
+      "company": "Core4ce",
+      "location": "United States",
+      "postedAt": 1798476998000,
+      "salary": "$25/yr",
+      "workplace": "Remote",
+      "commitment": "Internship",
+      "yoe": "",
+      "summary": "Must be enrolled in a University of Hawaii undergraduate or graduate program pursuing a degree in cybersecurity, computer science, IT, engineering, or related field; strong analytical, research, and communication skills.",
+      "tools": [],
+      "company_tagline": "A team of innovators and critical thinkers strengthening national security through applied research and technical projects.",
+      "ats_source": "silkroad",
+      "discoveredAt": "2026-12-28T17:43:28.606Z",
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
+    },
+    {
+      "title": "Manufacturing Process Engineer",
+      "url": "https://hiringcafe.com/applyclick/0/xme8bhtaak49oidu",
+      "company": "New Wire Marine",
+      "location": "North Charleston, South Carolina, United States",
+      "postedAt": 1798476445378,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Relevant manufacturing or process improvement experience; engineering degree preferred; strong technical, analytical, and problem-solving skills; proficiency in Excel; ability to work hands-on with production teams.",
+      "tools": [
+        "Microsoft Excel",
+        "CAD",
+        "CorelDRAW"
+      ],
+      "company_tagline": "A marine manufacturer focused on improving production processes and supporting growth.",
+      "ats_source": "breezy",
+      "discoveredAt": "2026-12-28T17:43:28.606Z",
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
+    },
+    {
+      "title": "AI/ML Engineer - Senior Associate",
+      "url": "https://hiringcafe.com/applyclick/0/i4lfmaeqh9e4tr7d",
+      "company": "JPMorgan Chase",
+      "location": "Jersey City, New Jersey, United States",
+      "postedAt": 1798461853000,
+      "salary": "$138k-$195k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "MS in Computer Science, Statistics, Mathematics, or Machine Learning; 3+ years development experience with 2+ years on AI solutions; experience with LLMs and Python; knowledge of SQL and NoSQL stores; proven leadership and communication skills.",
+      "tools": [
+        "Python",
+        "SQL",
+        "Postgres",
+        "OpenSearch",
+        "Redis",
+        "AWS",
+        "Azure",
+        "Kubernetes",
+        "Next.js",
+        "Svelte",
+        "Go",
+        "Rust"
+      ],
+      "company_tagline": "A global financial services firm offering investment management and private banking solutions.",
+      "ats_source": "oraclecloud",
+      "discoveredAt": "2026-12-28T17:43:28.606Z",
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
+    },
     {
       "title": "BSCS Provisioning Engineer (796046)",
       "url": "https://hiringcafe.com/applyclick/0/ierjr52je880g4km",
@@ -63,7 +131,47 @@
       "company_tagline": "A global company powering networks that connect billions, from 5G to AI-driven automation.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-28T14:11:30.163Z",
-      "lastSeenAt": "2026-12-28T17:27:21.502Z"
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
+    },
+    {
+      "title": "Engineer FB020127",
+      "url": "https://hiringcafe.com/applyclick/0/6f218zgx9j5okg3b",
+      "company": "State of Missouri",
+      "location": "Jefferson City, Missouri, United States",
+      "postedAt": 1798437600000,
+      "salary": "$65k-$78k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "0+ YOE",
+      "summary": "Bachelor's degree in engineering (ABET-accredited); 0-4 years progressive engineering experience; PE registration required for PE position; spreadsheet and word processing experience; strong analytical, writing, and interpersonal skills.",
+      "tools": [
+        "spreadsheets",
+        "word processing"
+      ],
+      "company_tagline": "A state government agency regulating investor-owned utilities and ensuring safe, reliable, and affordable utility services.",
+      "ats_source": "hiretrue",
+      "discoveredAt": "2026-12-28T17:43:28.606Z",
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
+    },
+    {
+      "title": "Engineer IA020127",
+      "url": "https://hiringcafe.com/applyclick/0/tdwvqv6vchc10uet",
+      "company": "State of Missouri",
+      "location": "Jefferson City, Missouri, United States",
+      "postedAt": 1798437600000,
+      "salary": "$65k-$78k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "0+ YOE",
+      "summary": "Bachelor's degree in engineering (ABET-accredited); 0-4 years progressive engineering experience; FE exam preferred; PE registration required for PE position; spreadsheet and word processing skills; strong analytical, writing, and interpersonal skills; ~50% travel including overnight and weekends.",
+      "tools": [
+        "spreadsheets",
+        "word processing"
+      ],
+      "company_tagline": "A state government agency regulating utilities and ensuring safe, reliable utility services for Missourians.",
+      "ats_source": "hiretrue",
+      "discoveredAt": "2026-12-28T17:43:28.606Z",
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
     },
     {
       "title": "AI Solutions Engineer",
@@ -89,7 +197,7 @@
       "company_tagline": "A credit union providing financial services and member-focused banking solutions.",
       "ats_source": "smartrecruiters",
       "discoveredAt": "2026-12-28T14:11:30.163Z",
-      "lastSeenAt": "2026-12-28T17:27:21.502Z"
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
     },
     {
       "title": "Research Engineer – Mechanical Systems & AI-Enabled Engineering",
@@ -111,7 +219,7 @@
       "company_tagline": "A subsidiary of Enpro developing sealing technology and AI-enabled engineering solutions.",
       "ats_source": "pageup",
       "discoveredAt": "2026-12-28T14:11:30.163Z",
-      "lastSeenAt": "2026-12-28T17:27:21.502Z"
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
     },
     {
       "title": "Machine Learning Engineer",
@@ -141,7 +249,75 @@
       "company_tagline": "A data intelligence and growth execution company helping businesses identify high-value audiences and improve performance through proprietary benchmarking.",
       "ats_source": "paylocity",
       "discoveredAt": "2026-12-28T14:08:13.194Z",
-      "lastSeenAt": "2026-12-28T17:27:21.502Z"
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
+    },
+    {
+      "title": "Systems Support Specialist",
+      "url": "https://hiringcafe.com/applyclick/0/kxit4yutqhk77wwt",
+      "company": "ACT Power Services",
+      "location": "Morrisville, North Carolina, United States",
+      "postedAt": 1798416000000,
+      "salary": "$65k-$85k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Bachelor's degree in Information Systems, Computer Science, or related field (or 2+ years experience in lieu); 2+ years application support or business systems administration; SQL, Git, AI tool experience; Microsoft 365 proficiency; portfolio of AI-assisted artifacts.",
+      "tools": [
+        "CRM",
+        "Fiix",
+        "Smartsheet",
+        "Intacct",
+        "Microsoft 365",
+        "Azure",
+        "Databricks",
+        "GitHub",
+        "SQL",
+        "Claude Code",
+        "Claude"
+      ],
+      "company_tagline": "An independent service provider delivering essential services for optimal facility operations, compliance, and safety.",
+      "ats_source": "bamboohr",
+      "discoveredAt": "2026-12-28T17:43:28.606Z",
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
+    },
+    {
+      "title": "Product Engineer",
+      "url": "https://hiringcafe.com/applyclick/0/z1k7j0xpd5dkducu",
+      "company": "Amphenol Corporation",
+      "location": "Yocumtown, Pennsylvania, United States",
+      "postedAt": 1798416000000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "BS/MS in Mechanical, Electrical, or Materials Science Engineering; strong analytical and problem-solving skills; experience with solid modeling tools (Pro/E) and FEA tools a plus; ability to communicate with technical and non-technical people; knowledge of copper alloys and engineering thermoplastics a plus.",
+      "tools": [
+        "Pro/E",
+        "FEA"
+      ],
+      "company_tagline": "A world leader in interconnect solutions for communications, mobile, RF, optics, and commercial electronics markets.",
+      "ats_source": "acquiretm",
+      "discoveredAt": "2026-12-28T17:43:28.606Z",
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
+    },
+    {
+      "title": "Mechanical Application Development Engineer",
+      "url": "https://hiringcafe.com/applyclick/0/csbqvp1sl12m5qny",
+      "company": "Amphenol Corporation",
+      "location": "Yocumtown, Pennsylvania, United States",
+      "postedAt": 1798416000000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "BS in Mechanical Engineering (or Electrical/Electronic Engineering), 2-5 years product development/design experience, experience with high-speed connectors and cable assemblies, strong communication and analytical skills.",
+      "tools": [
+        "Finite Element Analysis (FEA)"
+      ],
+      "company_tagline": "A world leader in interconnect solutions for communications, mobile, RF, optics, and commercial electronics markets.",
+      "ats_source": "acquiretm",
+      "discoveredAt": "2026-12-28T17:43:28.606Z",
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
     },
     {
       "title": "Energy & Sustainability Engineer",
@@ -163,7 +339,7 @@
       "company_tagline": "A leading provider of custom engineered industrial refrigeration and process cooling solutions using natural refrigerants.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-28T14:11:30.163Z",
-      "lastSeenAt": "2026-12-28T17:27:21.502Z"
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
     },
     {
       "title": "Engineer",
@@ -191,7 +367,7 @@
       "company_tagline": "A magazine and media company advancing ideas that matter and sparking global conversation.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-28T14:11:30.163Z",
-      "lastSeenAt": "2026-12-28T17:27:21.502Z"
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
     },
     {
       "title": "Data Engineer",
@@ -211,7 +387,7 @@
       "company_tagline": "A world leader in payments technology connecting consumers, merchants, financial institutions, and government entities across more than 200 countries.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-28T14:08:13.194Z",
-      "lastSeenAt": "2026-12-28T17:27:21.502Z"
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
     },
     {
       "title": "Conversational AI & Member Experience Intern",
@@ -231,7 +407,7 @@
       "company_tagline": "A secure identity platform company making experiences safer and easier through frictionless technology.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-28T14:11:30.163Z",
-      "lastSeenAt": "2026-12-28T17:27:21.502Z"
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
     },
     {
       "title": "Industrial Engineer",
@@ -248,7 +424,7 @@
       "company_tagline": "A global edge-to-cloud company helping organizations connect, protect, analyze, and act on data and applications.",
       "ats_source": "phenompeople",
       "discoveredAt": "2026-12-28T14:11:30.163Z",
-      "lastSeenAt": "2026-12-28T17:27:21.502Z"
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
     },
     {
       "title": "Industrial Engineer",
@@ -271,7 +447,7 @@
       "company_tagline": "A healthcare system advancing the medical field and improving lives through clinical care, education, and research.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-28T14:11:30.163Z",
-      "lastSeenAt": "2026-12-28T17:27:21.502Z"
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
     },
     {
       "title": "IT Engineer",
@@ -291,7 +467,7 @@
       "company_tagline": "A global leader in building technologies and solutions, making buildings smarter, safer, and more sustainable.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-28T14:11:30.163Z",
-      "lastSeenAt": "2026-12-28T17:27:21.502Z"
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
     },
     {
       "title": "Engineering Intern",
@@ -311,7 +487,7 @@
       "company_tagline": "A leading U.S. copper wire supplier for residential, commercial and industrial applications, part of Marmon and Berkshire Hathaway.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-28T14:11:30.163Z",
-      "lastSeenAt": "2026-12-28T17:27:21.502Z"
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
     },
     {
       "title": "Snowflake Technical Specialist",
@@ -472,7 +648,7 @@
       "company_tagline": "A nonprofit family of organizations supporting registered nurses and advancing the nursing profession.",
       "ats_source": "adp",
       "discoveredAt": "2026-12-25T02:38:41.270Z",
-      "lastSeenAt": "2026-12-28T17:27:21.502Z"
+      "lastSeenAt": "2026-12-28T17:43:28.606Z"
     },
     {
       "title": "Interconnection Intern",
