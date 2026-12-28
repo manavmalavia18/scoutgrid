@@ -4153,4 +4153,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Senior-Applied-AI-Engineer---Supply-Chain_R69228-1 | Motorola Solutions | Applied AI Engineer – Supply Chain | Chicago, IL | posted: 2026-12-28
 
+- [ ] https://job-boards.greenhouse.io/boxinc/jobs/8493642 | Boxinc | Software Engineer III, Agent Security | Redwood City, CA, United States | posted: 2026-12-28
+- [ ] https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270 | Washington University in St. Louis | Data Analyst (Part-Time/Remote) - Nephrology | Remote | posted: 2026-12-28
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Product-Analyst--Business-Operations-III_1680555-1 | Centene Corporation | Product Analyst, Business Operations III | Remote-MO | posted: 2026-12-28
+
 ## Processed
