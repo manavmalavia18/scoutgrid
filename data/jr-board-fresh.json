@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-28T21:53:15.929Z",
+  "fetchedAt": "2026-12-28T22:15:29.251Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 1,
+  "jobCount": 0,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -30,11 +30,6 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 72,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:applovin",
       "fetched": 34,
       "kept": 0
@@ -45,8 +40,18 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:podium81",
+      "fetched": 72,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:careers",
       "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:affirm",
+      "fetched": 197,
       "kept": 0
     },
     {
@@ -65,17 +70,17 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 197,
-      "kept": 0
-    },
-    {
-      "key": "ashby:evenup",
-      "fetched": 0,
+      "key": "greenhouse:doordashusa",
+      "fetched": 395,
       "kept": 0
     },
     {
       "key": "ashby:hockeystack",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "ashby:evenup",
       "fetched": 0,
       "kept": 0
     },
@@ -85,8 +90,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:plaid",
-      "fetched": 126,
+      "key": "ashby:clark",
+      "fetched": 13,
       "kept": 0
     },
     {
@@ -95,8 +100,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:clark",
-      "fetched": 13,
+      "key": "ashby:plaid",
+      "fetched": 126,
       "kept": 0
     },
     {
@@ -120,8 +125,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 395,
+      "key": "lever:avivesolutions",
+      "fetched": 10,
       "kept": 0
     },
     {
@@ -130,13 +135,8 @@
       "kept": 0
     },
     {
-      "key": "lever:avivesolutions",
-      "fetched": 10,
-      "kept": 0
-    },
-    {
-      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
-      "fetched": 20,
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 0,
       "kept": 0
     },
     {
@@ -155,39 +155,27 @@
       "kept": 0
     },
     {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
-      "fetched": 20,
-      "kept": 1
-    },
-    {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
-      "fetched": 20,
+      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "fetched": 0,
       "kept": 0
     },
     {
       "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
-      "fetched": 20,
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
+      "fetched": 0,
       "kept": 0
     }
   ],
-  "jobs": [
-    {
-      "title": "Software Engineer",
-      "url": "https://smithfieldfoods.wd1.myworkdayjobs.com/careers/job/Warsaw-NC/Software-Engineer_R-2026-12852-1",
-      "company": "Smithfield Foods",
-      "location": "Warsaw, NC",
-      "postedAt": "2026-12-28T12:00:00.000Z",
-      "salary": "",
-      "ats": "Workday",
-      "board": "careers",
-      "postedAtSource": "workday-detail"
-    }
-  ],
+  "jobs": [],
   "leadSources": [
     "jobright-cache",
     "hiringcafe"
