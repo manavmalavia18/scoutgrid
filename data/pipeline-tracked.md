@@ -4143,4 +4143,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://ms.wd5.myworkdayjobs.com/external/job/Alpharetta-Georgia-United-States-of-America/Site-Reliability-Engineer---Caching-Platforms--Vice-President---Alpharetta--GA--hybrid-_PT-JR047574-1 | Morgan Stanley | Site Reliability Engineer – Caching Platforms, Vice-President / Alpharetta, GA (hybrid) | Alpharetta, Georgia, United States of America | posted: 2026-12-24
 
+- [ ] https://myhrabc.wd5.myworkdayjobs.com/global/job/Remote-Texas/AI-Engineer---GenAI-Application-Development_R2614939 | Cencora | AI Engineer – GenAI Application Development | Remote, Texas | posted: 2026-12-28
+- [ ] https://job-boards.greenhouse.io/judihealth/jobs/5509805008 | Judi Health | Underwriting Data Analyst | Charlotte, North Carolina, United States; Denver, Colorado, United States; New York, New York, United States | posted: 2026-12-28
+
 ## Processed
