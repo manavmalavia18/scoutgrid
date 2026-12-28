@@ -3311,3 +3311,5 @@
 - [ ] https://jobs.lever.co/netomi/3d500423-7cac-4ef0-9834-5f895f03a00e | netomi | SDE II - Backend | Remote - India | posted: 2026-12-24
 
 - [ ] https://jobs.ashbyhq.com/neuroscale/3429ea22-6e60-4e7d-8e78-f7d6f708c995 | neuroscale | Founding Software Engineer | Remote | posted: 2026-12-27
+
+- [ ] https://jobs.ashbyhq.com/openobserve-careers/fce94832-14f0-4ba4-ad8d-50e3a31c3cf8 | openobserve-careers | DevOps Engineer | India · Remote | posted: 2026-12-28
