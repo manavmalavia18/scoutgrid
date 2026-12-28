@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-28T21:31:35.250Z",
+  "fetchedAt": "2026-12-28T21:53:15.929Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 0,
+  "jobCount": 1,
   "boards": [
     {
       "key": "greenhouse:xai",
@@ -15,18 +15,23 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:taketwo",
-      "fetched": 41,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:stepstone",
       "fetched": 62,
       "kept": 0
     },
     {
+      "key": "greenhouse:taketwo",
+      "fetched": 41,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:fashionnova",
       "fetched": 88,
+      "kept": 0
+    },
+    {
+      "key": "greenhouse:podium81",
+      "fetched": 72,
       "kept": 0
     },
     {
@@ -40,11 +45,6 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:podium81",
-      "fetched": 72,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:careers",
       "fetched": 0,
       "kept": 0
@@ -55,13 +55,18 @@
       "kept": 0
     },
     {
+      "key": "greenhouse:baselayer",
+      "fetched": 15,
+      "kept": 0
+    },
+    {
       "key": "greenhouse:knack-direct-applicants",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:baselayer",
-      "fetched": 15,
+      "key": "greenhouse:affirm",
+      "fetched": 197,
       "kept": 0
     },
     {
@@ -70,13 +75,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 395,
+      "key": "ashby:hockeystack",
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "ashby:hockeystack",
-      "fetched": 0,
+      "key": "ashby:reducto",
+      "fetched": 38,
       "kept": 0
     },
     {
@@ -90,8 +95,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:affirm",
-      "fetched": 197,
+      "key": "ashby:clark",
+      "fetched": 13,
       "kept": 0
     },
     {
@@ -100,13 +105,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:clark",
-      "fetched": 13,
-      "kept": 0
-    },
-    {
-      "key": "ashby:reducto",
-      "fetched": 38,
+      "key": "ashby:mercor",
+      "fetched": 97,
       "kept": 0
     },
     {
@@ -120,8 +120,8 @@
       "kept": 0
     },
     {
-      "key": "ashby:mercor",
-      "fetched": 97,
+      "key": "greenhouse:doordashusa",
+      "fetched": 395,
       "kept": 0
     },
     {
@@ -130,18 +130,13 @@
       "kept": 0
     },
     {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
       "key": "lever:avivesolutions",
       "fetched": 10,
       "kept": 0
     },
     {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
-      "fetched": 0,
+      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "fetched": 20,
       "kept": 0
     },
     {
@@ -155,27 +150,44 @@
       "kept": 0
     },
     {
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 20,
+      "kept": 1
+    },
+    {
       "key": "workday:amat.wd1.myworkdayjobs.com/external",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
-      "fetched": 0,
+      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
+      "fetched": 20,
       "kept": 0
     },
     {
       "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
-      "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
-      "fetched": 0,
+      "fetched": 20,
       "kept": 0
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "title": "Software Engineer",
+      "url": "https://smithfieldfoods.wd1.myworkdayjobs.com/careers/job/Warsaw-NC/Software-Engineer_R-2026-12852-1",
+      "company": "Smithfield Foods",
+      "location": "Warsaw, NC",
+      "postedAt": "2026-12-28T12:00:00.000Z",
+      "salary": "",
+      "ats": "Workday",
+      "board": "careers",
+      "postedAtSource": "workday-detail"
+    }
+  ],
   "leadSources": [
     "jobright-cache",
     "hiringcafe"
