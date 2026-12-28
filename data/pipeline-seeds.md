@@ -2802,4 +2802,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/openobserve-careers/fce94832-14f0-4ba4-ad8d-50e3a31c3cf8 | openobserve-careers | DevOps Engineer | India · Remote | posted: 2026-12-28
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5338885007?gh_jid=5338885007 | andurilindustries | Production Software Engineer, Radar Systems | Fort Collins, Colorado, United States | posted: 2026-12-28
+- [ ] https://jobs.ashbyhq.com/oscilar/cd2e794c-d18d-4a5a-b30b-3781677e6161 | oscilar | Software Engineer, GTM Systems | Remote | posted: 2026-12-28
+
 ## Processed
