@@ -4160,4 +4160,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Full-Stack-AI-Software-Engineer_R-1105023 | Verizon | Full Stack AI Software Engineer | 3 Locations | posted: 2026-12-28
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5338885007?gh_jid=5338885007 | Anduril Industries | Production Software Engineer, Radar Systems | Fort Collins, Colorado, United States | posted: 2026-12-28
 
+- [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Cyber-Analytics---Decision-Support-Engineer_R0255983 | Booz Allen Hamilton | Cyber Analytics & Decision Support Engineer | Washington, DC | posted: 2026-12-28
+- [ ] https://jci.wd5.myworkdayjobs.com/jci/job/Burlington-Massachusetts-United-States-of-America/Full-Stack-Software-Engineer_WD30286525 | Johnson Controls | Full Stack Software Engineer | Burlington-Massachusetts-United States of America | posted: 2026-12-28
+
 ## Processed
