@@ -4151,4 +4151,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/verkada/jobs/5328023007 | Verkada | Backend Engineer - Intercom | San Mateo, CA United States | posted: 2026-12-28
 - [ ] https://www.orioninc.com/careers/job/?gh_jid=4738392006 | Orion Innovation | DevOps engineer | Columbus, Ohio, United States | posted: 2026-12-28
 
+- [ ] https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Senior-Applied-AI-Engineer---Supply-Chain_R69228-1 | Motorola Solutions | Applied AI Engineer – Supply Chain | Chicago, IL | posted: 2026-12-28
+
 ## Processed
