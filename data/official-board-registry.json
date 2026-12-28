@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T16:11:11.405Z",
-  "boardCount": 3177,
-  "candidateCount": 34,
+  "generatedAt": "2026-12-28T16:58:34.021Z",
+  "boardCount": 3179,
+  "candidateCount": 36,
   "acceptedCount": 3143,
-  "alreadyTrackedCount": 3173,
+  "alreadyTrackedCount": 3174,
   "boards": [
     {
       "key": "ashby:1five",
@@ -77007,6 +77007,30 @@
       }
     },
     {
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "ats": "workday",
+      "slug": "careers",
+      "boardUrl": "https://smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "companyClaims": [
+        "Smithfield Foods"
+      ],
+      "sources": [
+        {
+          "source": "jobright",
+          "sampleJobUrl": "https://smithfieldfoods.wd1.myworkdayjobs.com/careers/job/Warsaw-NC/Software-Engineer_R-2026-12852-1",
+          "firstSeenAt": "2026-12-28T16:40:33.502Z",
+          "lastSeenAt": "2026-12-28T16:40:33.502Z"
+        }
+      ],
+      "firstSeenAt": "2026-12-28T16:40:33.502Z",
+      "lastSeenAt": "2026-12-28T16:40:33.502Z",
+      "state": "accepted",
+      "alreadyTracked": false,
+      "verification": {
+        "status": "not_checked"
+      }
+    },
+    {
       "key": "workday:smithnephew.wd5.myworkdayjobs.com/external",
       "ats": "workday",
       "slug": "external",
@@ -77566,6 +77590,30 @@
       "firstSeenAt": "2026-11-04T00:21:41.044Z",
       "lastSeenAt": "2026-12-02T21:27:03.009Z",
       "state": "accepted",
+      "alreadyTracked": true,
+      "verification": {
+        "status": "not_checked"
+      }
+    },
+    {
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "ats": "workday",
+      "slug": "global",
+      "boardUrl": "https://statestreet.wd1.myworkdayjobs.com/global",
+      "companyClaims": [
+        "State Street"
+      ],
+      "sources": [
+        {
+          "source": "jobright",
+          "sampleJobUrl": "https://statestreet.wd1.myworkdayjobs.com/global/job/Quincy-Massachusetts/VP---Sr-Application-Developer_R-789687",
+          "firstSeenAt": "2026-12-28T16:40:33.502Z",
+          "lastSeenAt": "2026-12-28T16:40:33.502Z"
+        }
+      ],
+      "firstSeenAt": "2026-12-28T16:40:33.502Z",
+      "lastSeenAt": "2026-12-28T16:40:33.502Z",
+      "state": "candidate",
       "alreadyTracked": true,
       "verification": {
         "status": "not_checked"
