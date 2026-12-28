@@ -4165,4 +4165,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://donaldson.wd115.myworkdayjobs.com/donaldsoncareers/job/Bloomington-MN-USA/Business-Intelligence---CRM-Analyst_JR-28720 | Donaldson Company | Business Intelligence & CRM Analyst | Bloomington, MN (USA) | posted: 2026-12-28
 
+- [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Cyber-Data-Engineer_R0255982 | Booz Allen Hamilton | Cyber Data Engineer | 2 Locations | posted: 2026-12-28
+- [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---Remote-Any-location/AI-ML-Software-Engineer--FWA---Anomaly-_47577 | Guidehouse | AI/ML Software Engineer (FWA - Anomaly) | US - Remote (Any location) | posted: 2026-12-28
+
 ## Processed
