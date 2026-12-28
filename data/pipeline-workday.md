@@ -1673,4 +1673,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/Remote/Software-Developer-II--FMxC2_JR100525 | ddcdine | Software Developer II--FMxC2 | Remote | posted: 2026-12-23
 - [ ] https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/Remote/Junior-Software-Developer--IMDS-CDB-MSM_JR100524 | ddcdine | Junior Software Developer--IMDS CDB/MSM | Remote | posted: 2026-12-23
 
+- [ ] https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Full-Stack-AI-Software-Engineer_R-1105023 | verizon | Full Stack AI Software Engineer | 3 Locations | posted: 2026-12-28
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-stack-Engineer-4--Java--Scala--AWS-_R1001303-1 | capitalone | Full-stack Engineer 4 (Java, Scala, AWS) | 2 Locations | posted: 2026-12-28
+
 ## Processed
