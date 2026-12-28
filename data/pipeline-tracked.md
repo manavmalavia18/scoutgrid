@@ -4168,4 +4168,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Cyber-Data-Engineer_R0255982 | Booz Allen Hamilton | Cyber Data Engineer | 2 Locations | posted: 2026-12-28
 - [ ] https://guidehouse.wd1.myworkdayjobs.com/external/job/US---Remote-Any-location/AI-ML-Software-Engineer--FWA---Anomaly-_47577 | Guidehouse | AI/ML Software Engineer (FWA - Anomaly) | US - Remote (Any location) | posted: 2026-12-28
 
+- [ ] https://job-boards.greenhouse.io/roo/jobs/5520900008 | Roo | Software Engineer II | Remote · Remote US | posted: 2026-12-28
+- [ ] https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/CCAR-Data-Analyst_2626482 | CIBC | CCAR Data Analyst | Chicago, IL | posted: 2026-12-28
+
 ## Processed
