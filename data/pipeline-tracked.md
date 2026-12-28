@@ -4146,4 +4146,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://myhrabc.wd5.myworkdayjobs.com/global/job/Remote-Texas/AI-Engineer---GenAI-Application-Development_R2614939 | Cencora | AI Engineer – GenAI Application Development | Remote, Texas | posted: 2026-12-28
 - [ ] https://job-boards.greenhouse.io/judihealth/jobs/5509805008 | Judi Health | Underwriting Data Analyst | Charlotte, North Carolina, United States; Denver, Colorado, United States; New York, New York, United States | posted: 2026-12-28
 
+- [ ] https://jobs.ashbyhq.com/oscilar/cd2e794c-d18d-4a5a-b30b-3781677e6161 | Oscilar | Software Engineer, GTM Systems | Remote | posted: 2026-12-28
+- [ ] https://boards.greenhouse.io/parallel/jobs/5338688007?gh_jid=5338688007 | Parallel Systems | Software Engineer II, Real-Time Systems (Rust/C++) | Los Angeles, CA | posted: 2026-12-28
+- [ ] https://job-boards.greenhouse.io/verkada/jobs/5328023007 | Verkada | Backend Engineer - Intercom | San Mateo, CA United States | posted: 2026-12-28
+- [ ] https://www.orioninc.com/careers/job/?gh_jid=4738392006 | Orion Innovation | DevOps engineer | Columbus, Ohio, United States | posted: 2026-12-28
+
 ## Processed
