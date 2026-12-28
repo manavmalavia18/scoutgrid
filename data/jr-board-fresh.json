@@ -1,9 +1,14 @@
 {
-  "fetchedAt": "2026-12-28T15:59:44.576Z",
+  "fetchedAt": "2026-12-28T16:19:08.795Z",
   "days": 2,
   "leadCount": 34,
-  "jobCount": 2,
+  "jobCount": 0,
   "boards": [
+    {
+      "key": "greenhouse:xai",
+      "fetched": 0,
+      "kept": 0
+    },
     {
       "key": "greenhouse:fieldwire",
       "fetched": 23,
@@ -20,8 +25,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:applovin",
-      "fetched": 34,
+      "key": "greenhouse:fashionnova",
+      "fetched": 88,
       "kept": 0
     },
     {
@@ -30,18 +35,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:xai",
-      "fetched": 0,
-      "kept": 0
-    },
-    {
       "key": "greenhouse:quantifind",
       "fetched": 10,
       "kept": 0
     },
     {
-      "key": "greenhouse:fashionnova",
-      "fetched": 88,
+      "key": "greenhouse:applovin",
+      "fetched": 34,
       "kept": 0
     },
     {
@@ -55,13 +55,13 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:baselayer",
-      "fetched": 15,
+      "key": "greenhouse:knack-direct-applicants",
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "greenhouse:knack-direct-applicants",
-      "fetched": 0,
+      "key": "greenhouse:baselayer",
+      "fetched": 15,
       "kept": 0
     },
     {
@@ -70,18 +70,8 @@
       "kept": 0
     },
     {
-      "key": "greenhouse:doordashusa",
-      "fetched": 394,
-      "kept": 0
-    },
-    {
       "key": "ashby:reducto",
       "fetched": 38,
-      "kept": 0
-    },
-    {
-      "key": "ashby:langchain",
-      "fetched": 100,
       "kept": 0
     },
     {
@@ -90,23 +80,28 @@
       "kept": 0
     },
     {
-      "key": "ashby:harmonic",
-      "fetched": 13,
-      "kept": 0
-    },
-    {
       "key": "ashby:hockeystack",
       "fetched": 0,
       "kept": 0
     },
     {
-      "key": "ashby:clark",
+      "key": "ashby:langchain",
+      "fetched": 100,
+      "kept": 0
+    },
+    {
+      "key": "ashby:harmonic",
       "fetched": 13,
       "kept": 0
     },
     {
       "key": "ashby:baseten",
       "fetched": 118,
+      "kept": 0
+    },
+    {
+      "key": "ashby:clark",
+      "fetched": 13,
       "kept": 0
     },
     {
@@ -120,7 +115,7 @@
       "kept": 0
     },
     {
-      "key": "ashby:snowflake",
+      "key": "greenhouse:doordashusa",
       "fetched": 395,
       "kept": 0
     },
@@ -130,22 +125,22 @@
       "kept": 0
     },
     {
+      "key": "ashby:snowflake",
+      "fetched": 393,
+      "kept": 0
+    },
+    {
       "key": "lever:zoox",
       "fetched": 284,
       "kept": 0
     },
     {
-      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
-      "fetched": 20,
+      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "fetched": 0,
       "kept": 0
     },
     {
-      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
-      "fetched": 20,
-      "kept": 2
-    },
-    {
-      "key": "workday:smithfieldfoods.wd1.myworkdayjobs.com/careers",
+      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
       "fetched": 0,
       "kept": 0
     },
@@ -155,12 +150,7 @@
       "kept": 0
     },
     {
-      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
-      "fetched": 20,
-      "kept": 0
-    },
-    {
-      "key": "workday:statestreet.wd1.myworkdayjobs.com/global",
+      "key": "workday:accenture.wd103.myworkdayjobs.com/avanadecareers",
       "fetched": 0,
       "kept": 0
     },
@@ -170,35 +160,22 @@
       "kept": 0
     },
     {
+      "key": "workday:relx.wd3.myworkdayjobs.com/elsevierjobs",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "key": "workday:thomsonreuters.wd5.myworkdayjobs.com/external_career_site",
+      "fetched": 0,
+      "kept": 0
+    },
+    {
       "key": "workday:mtb.wd5.myworkdayjobs.com/mtb",
       "fetched": 0,
       "kept": 0
     }
   ],
-  "jobs": [
-    {
-      "title": "Director, Software Engineering - CoCounsel Legal",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Director--Software-Engineering---CoCounsel-Legal_JREQ205738",
-      "company": "Thomson Reuters",
-      "location": "United States of America Eagan Minnesota",
-      "postedAt": "2026-12-28T12:00:00.000Z",
-      "salary": "",
-      "ats": "Workday",
-      "board": "external_career_site",
-      "postedAtSource": "workday-detail"
-    },
-    {
-      "title": "Staff Software Engineer II",
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Staff-Software-Engineer-II_JREQ205670",
-      "company": "Thomson Reuters",
-      "location": "United States of America Eagan Minnesota",
-      "postedAt": "2026-12-28T12:00:00.000Z",
-      "salary": "",
-      "ats": "Workday",
-      "board": "external_career_site",
-      "postedAtSource": "workday-detail"
-    }
-  ],
+  "jobs": [],
   "leadSources": [
     "jobright-cache",
     "hiringcafe"
