@@ -4157,4 +4157,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270 | Washington University in St. Louis | Data Analyst (Part-Time/Remote) - Nephrology | Remote | posted: 2026-12-28
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Product-Analyst--Business-Operations-III_1680555-1 | Centene Corporation | Product Analyst, Business Operations III | Remote-MO | posted: 2026-12-28
 
+- [ ] https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/Full-Stack-AI-Software-Engineer_R-1105023 | Verizon | Full Stack AI Software Engineer | 3 Locations | posted: 2026-12-28
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5338885007?gh_jid=5338885007 | Anduril Industries | Production Software Engineer, Radar Systems | Fort Collins, Colorado, United States | posted: 2026-12-28
+
 ## Processed
