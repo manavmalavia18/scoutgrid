@@ -2805,4 +2805,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5338885007?gh_jid=5338885007 | andurilindustries | Production Software Engineer, Radar Systems | Fort Collins, Colorado, United States | posted: 2026-12-28
 - [ ] https://jobs.ashbyhq.com/oscilar/cd2e794c-d18d-4a5a-b30b-3781677e6161 | oscilar | Software Engineer, GTM Systems | Remote | posted: 2026-12-28
 
+- [ ] https://jobs.ashbyhq.com/kin/a9d64a00-76b3-446a-a23f-a745d55b306b | kin | Software Engineer, AI Engineering | Remote | posted: 2026-12-29
+
 ## Processed
