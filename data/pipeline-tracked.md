@@ -4180,4 +4180,15 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-TX/IT-Data-Analyst-II_1677973-1 | Centene Corporation | IT Data Analyst II | Remote-TX | posted: 2026-12-28
 - [ ] https://jobs.lever.co/jobgether/869e690e-7d87-401a-9926-110236f64f14 | Jobgether | Spatial ETL and Database Developer | Tennessee | posted: 2026-12-29
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210802087 | JPMorgan Chase | Software Engineer III Payments Platform | Tampa, FL, United States | posted: 2026-12-29
+- [ ] https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Seattle-WA/Software-Development-Engineer-2--Cloud-Infrastructure_R-085470 | Rocket Companies | Software Development Engineer 2, Cloud Infrastructure | Seattle, WA | posted: 2026-12-29
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Intermediate-Agentic-AI-Engineer--C11-_261016587 | Citi | Intermediate Agentic AI Engineer (C11) | 2 Locations | posted: 2026-12-29
+- [ ] https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Agentic-AI-Engineer--AVP-_261019216 | Citi | Agentic AI Engineer (AVP) | 2 Locations | posted: 2026-12-29
+- [ ] https://job-boards.greenhouse.io/telnyx54/jobs/8244967003 | Telnyx | Network Platform Engineer (Remote) | United States | posted: 2026-12-29
+- [ ] https://job-boards.greenhouse.io/verkada/jobs/5331670007 | Verkada | Analytics Engineer | San Mateo, CA United States | posted: 2026-12-29
+- [ ] https://boards.greenhouse.io/accenturefederalservices/jobs/4714104006?gh_jid=4714104006 | Accenture Federal Services | Analytics FDI Design / Developer 2 | Washington, DC | posted: 2026-12-29
+- [ ] https://boards.greenhouse.io/accenturefederalservices/jobs/4737345006?gh_jid=4737345006 | Accenture Federal Services | Google Analytics Subject Matter Expert | Washington, DC | posted: 2026-12-29
+- [ ] https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/Remote---URY/DevOps-Engineer_JR103038 | Vertex Inc. | DevOps Engineer | Remote URY | posted: 2026-12-29
+- [ ] https://mobility.wd503.myworkdayjobs.com/mobility/job/California-US/Data-Analyst_325930 | S&P Global Inc. | Data Analyst | California, US | posted: 2026-12-29
+
 ## Processed
