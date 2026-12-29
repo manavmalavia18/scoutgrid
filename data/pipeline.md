@@ -3319,3 +3319,5 @@
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5338885007?gh_jid=5338885007 | andurilindustries | Production Software Engineer, Radar Systems | Fort Collins, Colorado, United States | posted: 2026-12-28
 
 - [ ] https://jobs.ashbyhq.com/kin/a9d64a00-76b3-446a-a23f-a745d55b306b | kin | Software Engineer, AI Engineering | Remote | posted: 2026-12-29
+
+- [ ] https://boards.greenhouse.io/abacusinsights/jobs/8999106002?gh_jid=8999106002 | abacusinsights | DevOps Engineer (Azure) | United States | posted: 2026-12-29
