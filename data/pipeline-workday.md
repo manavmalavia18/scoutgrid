@@ -1678,4 +1678,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://nelnet.wd1.myworkdayjobs.com/mynelnet/job/Remote/IT-Software-Engineer_R23515 | nelnet | IT Software Engineer | Remote | posted: 2026-12-29
 
+- [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-stack-Engineer-4_R1008001-1 | capitalone | Full-stack Engineer 4 | 2 Locations | posted: 2026-12-29
+
 ## Processed
