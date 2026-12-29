@@ -39743,6 +39743,21 @@ tracked_companies:
     provider: workday
     enabled: true
     notes: auto-discovered from linkedin
+  - name: "Allied Solutions LLC"
+    careers_url: https://job-boards.greenhouse.io/allied
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 2 live jobs confirmed)
+  - name: "Cribl"
+    careers_url: https://jobs.ashbyhq.com/cribl
+    provider: ashby
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 65 live jobs confirmed)
+  - name: "Thrive Market"
+    careers_url: https://job-boards.greenhouse.io/thrivemarket
+    provider: greenhouse
+    enabled: true
+    notes: auto-discovered via company-name board probe (LinkedIn lead, 19 live jobs confirmed)
 job_boards:
   - name: Hiring Cafe — US SE (entry/mid, last 4 days)
     provider: hiringcafe
