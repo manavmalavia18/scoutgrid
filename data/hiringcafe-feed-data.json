@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T22:13:49.744Z",
+  "fetchedAt": "2026-12-29T15:22:01.957Z",
   "provider": "hiringcafe",
   "window": "96h",
   "hcDaysRequested": 2,
@@ -19,24 +19,373 @@
     "product analyst"
   ],
   "days": 2,
-  "pagesFetched": 9,
+  "pagesFetched": 5,
   "truncated": false,
   "transport": "patchright",
   "hcTotals": {
     "data analyst": null,
-    "data scientist": null,
-    "etl developer": 1,
-    "power bi developer": 1,
-    "database administrator": 6,
-    "business intelligence engineer": 0,
-    "business intelligence analyst": 0,
-    "analytics engineer": 33,
-    "ai ml engineer": 3,
-    "data warehouse engineer": 0,
-    "product analyst": 3
+    "data scientist": 0,
+    "etl developer": 3,
+    "power bi developer": 5,
+    "database administrator": 16,
+    "business intelligence engineer": 1,
+    "business intelligence analyst": null,
+    "analytics engineer": null,
+    "ai ml engineer": null,
+    "data warehouse engineer": null,
+    "product analyst": null
   },
-  "count": 61,
+  "count": 81,
   "jobs": [
+    {
+      "title": "Data Engineer",
+      "url": "https://hiringcafe.com/applyclick/0/oaniiio8sb9fsi0l",
+      "company": "U-Haul",
+      "location": "Phoenix, Arizona, United States",
+      "postedAt": 1798545600000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "3+ years data engineering experience including 2+ years with Azure Databricks, Spark, or Delta Lake; expert SQL and strong Python/PySpark; data modeling and pipeline experience; BS or MS in related field.",
+      "tools": [
+        "Databricks",
+        "Spark SQL",
+        "PySpark",
+        "Structured Streaming",
+        "Databricks Workflows",
+        "Unity Catalog",
+        "Lakeflow Connect",
+        "Fivetran",
+        "dbt",
+        "Kafka",
+        "Azure Event Hubs",
+        "Git"
+      ],
+      "company_tagline": "A do-it-yourself moving and storage company serving households since 1945.",
+      "ats_source": "adhoc",
+      "discoveredAt": "2026-12-29T15:11:45.949Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "Default Template (ADAMA)",
+      "url": "https://hiringcafe.com/applyclick/0/gjot571oiu971yka",
+      "company": "ADAMA",
+      "location": "Texas or Tifton",
+      "postedAt": 1798542656917,
+      "salary": "",
+      "workplace": "Remote",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "Bachelor's degree required (Computer Science, Finance, Business Administration preferred); 3+ years business experience; 2+ years Power BI/Tableau; proven Power Apps and Power Automate; strong SQL; troubleshooting and communication skills.",
+      "tools": [
+        "Microsoft Power Apps",
+        "Microsoft Power Automate",
+        "SQL",
+        "Microsoft Power BI",
+        "Tableau",
+        "Python",
+        "Microsoft SharePoint",
+        "Microsoft Teams",
+        "Microsoft Outlook",
+        "Microsoft Excel"
+      ],
+      "company_tagline": "A global leader in crop protection delivering practical solutions that help farmers grow.",
+      "ats_source": "smartrecruiters",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "Systems and Database Administrator I",
+      "url": "https://hiringcafe.com/applyclick/0/rx73judx1t8egvli",
+      "company": "Fairbanks North Star Borough School District",
+      "location": "Fairbanks, Alaska, United States",
+      "postedAt": 1798534800000,
+      "salary": "$72k-$80k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "High school diploma or equivalent; 3+ years technology support experience; 2+ years help desk or call center experience; Mac OS and MS Windows; valid Alaska driver's license; ability to access military installations; sound reinforcement and presentation management skills.",
+      "tools": [
+        "Google Admin Console",
+        "AlphaCard",
+        "Filewave",
+        "Enterprise Resource Planning (ERP)",
+        "TimeClock Plus",
+        "Frontline",
+        "ParentSquare",
+        "ticketing systems",
+        "Mac OS",
+        "MS Windows",
+        "PowerSchool",
+        "Tyler"
+      ],
+      "company_tagline": "A school district providing education and technology support services.",
+      "ats_source": "redroverk12",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "Software Engineer, Machine Learning",
+      "url": "https://hiringcafe.com/applyclick/0/eak171ot4tensuov",
+      "company": "Meta",
+      "location": "New York City, New York, United States",
+      "postedAt": 1798517746805,
+      "salary": "$197k-$209k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Bachelor's degree in Computer Science, Computer Software, Computer Engineering, Applied Sciences, Mathematics, Physics, or related field plus 24 months of experience in the job offered or a computer-related occupation, including machine learning frameworks, distributed systems, and programming languages.",
+      "tools": [
+        "PyTorch",
+        "MXNet",
+        "TensorFlow",
+        "Hadoop",
+        "HBase",
+        "Pig",
+        "MapReduce",
+        "Sawzall",
+        "Bigtable",
+        "Spark",
+        "C",
+        "C++"
+      ],
+      "company_tagline": "A technology company that builds technologies to help people connect, find communities, and grow businesses.",
+      "ats_source": "adhoc",
+      "discoveredAt": "2026-12-29T15:11:45.949Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "Systems Administrator/IT",
+      "url": "https://hiringcafe.com/applyclick/0/fnexpsunnsdhdgwv",
+      "company": "Keto Chow",
+      "location": "Draper, Utah, United States",
+      "postedAt": 1798508927192,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "3+ years systems administration or IT operations; hands-on Microsoft Dynamics 365 Business Central implementation/administration; experience managing software implementation projects; ERP process knowledge; Microsoft 365 or Google Workspace administration; strong troubleshooting and communication.",
+      "tools": [
+        "Microsoft Dynamics 365 Business Central",
+        "Microsoft 365",
+        "Google Workspace",
+        "Shopify",
+        "Amazon Seller Central",
+        "Target Plus",
+        "EDI",
+        "Power Automate",
+        "Power BI",
+        "SQL",
+        "ShipStation",
+        "API"
+      ],
+      "company_tagline": "A family-founded nutrition company creating low-carb meal-replacement shakes, electrolytes, and related products.",
+      "ats_source": "gusto",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "Industrial Digitalization & Data Engineer",
+      "url": "https://hiringcafe.com/applyclick/0/9262sfu1uxrwk8rc",
+      "company": "Superior Essex",
+      "location": "Brownwood, Texas, United States",
+      "postedAt": 1798500740797,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "",
+      "summary": "Expertise in database development, data analytics, SQL, Python, C#, JavaScript, Linux, and dashboard platforms like Power BI, Tableau, or Ignition.",
+      "tools": [
+        "SQL",
+        "Python",
+        "C#",
+        "JavaScript",
+        "Linux",
+        "Power BI",
+        "Tableau",
+        "Ignition"
+      ],
+      "company_tagline": "A manufacturing company focused on digitalization and data engineering.",
+      "ats_source": "adprecruiting",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "Encompass LOS Developer / Systems Administrator (Freelance)",
+      "url": "https://hiringcafe.com/applyclick/0/1a3wtugffu0yppbk",
+      "company": "Associated Mortgage Bankers",
+      "location": "Pleasanton or United States",
+      "postedAt": 1798499960991,
+      "salary": "",
+      "workplace": "Remote",
+      "commitment": "Contract",
+      "yoe": "3+ YOE",
+      "summary": "3-5 years Encompass development and administration; C#, .NET, JavaScript; Encompass SDK, Developer Connect, REST APIs, webhooks; SQL, XML, JSON, MISMO; mortgage lending operations; independent problem-solving.",
+      "tools": [
+        "Encompass",
+        "C#",
+        ".NET",
+        "JavaScript",
+        "Encompass SDK",
+        "Developer Connect",
+        "REST APIs",
+        "webhooks",
+        "SQL",
+        "XML",
+        "JSON",
+        "MISMO"
+      ],
+      "company_tagline": "A mortgage banking company leveraging technology to improve loan origination and operational efficiency.",
+      "ats_source": "adp",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "IT Systems Administrator, Yardi Specialist",
+      "url": "https://hiringcafe.com/applyclick/0/swvzwquzn2zmzu8u",
+      "company": "Cogir Real Estate",
+      "location": "Scottsdale, Arizona, United States",
+      "postedAt": 1798499804000,
+      "salary": "$65k-$80k/yr",
+      "workplace": "Hybrid",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "3+ years systems administration, 2+ years Yardi administration, strong Microsoft 365 and Entra ID knowledge, troubleshooting and documentation skills.",
+      "tools": [
+        "Yardi",
+        "Voyager",
+        "Microsoft 365",
+        "Entra ID",
+        "SharePoint",
+        "Intune",
+        "DSSI",
+        "SQL"
+      ],
+      "company_tagline": "A senior living company overseeing a network of communities across 13 states, focused on exceptional care and team growth.",
+      "ats_source": "paylocity",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "PowerBI Developer",
+      "url": "https://hiringcafe.com/applyclick/0/l5r9dpg5y8wfnr0k",
+      "company": "Tata Consultancy Services",
+      "location": "Allen, Texas, United States",
+      "postedAt": 1798499568376,
+      "salary": "$100k-$120k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "4+ YOE",
+      "summary": "Degree in relevant discipline or equivalent experience; experience with SQL, Alteryx, Power BI, Power Automate, AWS Glue; familiarity with ETL processes; experience in security, cybersecurity, IAM, risk, or compliance environments.",
+      "tools": [
+        "SQL",
+        "Alteryx",
+        "Power BI",
+        "Power Automate",
+        "AWS Glue"
+      ],
+      "company_tagline": "A global IT services and consulting company.",
+      "ats_source": "adhoc",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "ERP ADMINISTRATOR",
+      "url": "https://hiringcafe.com/applyclick/0/qz8ttthk8cco6qmk",
+      "company": "Century Arms",
+      "location": "West Palm Beach, Florida, United States",
+      "postedAt": 1798499503291,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "Bachelor's degree in information systems, business, or related field (equivalent experience accepted); 3+ years administering a manufacturing/distribution ERP (Epicor, NetSuite, SAP, or similar); SQL and ERP reporting tools; ability to lift 20 lbs; occasional domestic travel.",
+      "tools": [
+        "Epicor",
+        "NetSuite",
+        "SAP",
+        "SQL",
+        "Crystal Reports",
+        "EDI"
+      ],
+      "company_tagline": "A manufacturing and distribution company specializing in firearms and related products.",
+      "ats_source": "adp",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "Business Automation Developer",
+      "url": "https://hiringcafe.com/applyclick/0/y339ryggcfullty1",
+      "company": "Anchor Ingredients",
+      "location": "Fargo or Vernon or Charleston or Minneapolis",
+      "postedAt": 1798499292011,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "2+ years in business automation, BI, or systems integration; 1+ year with Power BI, Power Query, or Azure Logic Apps; SQL proficiency; familiarity with APIs, data modeling, and ERP systems; strong communication and troubleshooting skills.",
+      "tools": [
+        "Power BI",
+        "Power Query",
+        "Azure Logic Apps",
+        "SQL",
+        "Microsoft Dynamics Business Central"
+      ],
+      "company_tagline": "A customer-centric farm-to-food partner delivering premium ingredients and value-added services to the food and pet food industries.",
+      "ats_source": "adp",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "Enterprise Systems Administrator",
+      "url": "https://hiringcafe.com/applyclick/0/omu46ppftgludko8",
+      "company": "Anchor Ingredients",
+      "location": "Fargo, North Dakota, United States",
+      "postedAt": 1798499291959,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "2+ years ERP or business application support or report development preferred; working knowledge of SQL and relational databases; experience developing and maintaining reports; ability to troubleshoot, test, and document system changes.",
+      "tools": [
+        "Microsoft Dynamics Business Central",
+        "Microsoft Dynamics NAV",
+        "SQL",
+        "SSRS"
+      ],
+      "company_tagline": "A customer-centric farm-to-food partner delivering premium ingredients and value-added services to the food and pet food industries.",
+      "ats_source": "adp",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "data engineer II, Cloud FinOps & Cost Analytics (Seattle, WA)",
+      "url": "https://hiringcafe.com/applyclick/0/a2fu5p51q2ps25ty",
+      "company": "Starbucks",
+      "location": "Seattle, Washington, United States",
+      "postedAt": 1798490411000,
+      "salary": "$104k-$173k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Bachelor's degree in computer science, MIS, or related field or equivalent experience; 2+ years professional software development; strong Python and SQL; experience with Databricks, Spark, or Delta Lake; Azure or AWS data services, Git, CI/CD.",
+      "tools": [
+        "Databricks",
+        "SQL",
+        "Delta Lake",
+        "Python",
+        "Azure",
+        "AWS",
+        "Git",
+        "CI/CD",
+        "Spark"
+      ],
+      "company_tagline": "A coffee company known for developing leaders and fostering connection through its products and services.",
+      "ats_source": "eightfold",
+      "discoveredAt": "2026-12-29T15:11:45.949Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
     {
       "title": "Power Delivery Engineering Intern",
       "url": "https://hiringcafe.com/applyclick/0/afrbkmdi5qftmxf6",
@@ -133,7 +482,7 @@
       "company_tagline": "A public agency managing transportation infrastructure and tolling systems.",
       "ats_source": "ttcportals",
       "discoveredAt": "2026-12-28T18:13:41.238Z",
-      "lastSeenAt": "2026-12-28T22:13:49.742Z"
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
     },
     {
       "title": "Cyber Defense Research Intern",
@@ -175,7 +524,7 @@
       "company_tagline": "A leading provider of intelligent security and managed services solutions for residential, commercial, and enterprise customers across North America.",
       "ats_source": "ultipro",
       "discoveredAt": "2026-12-28T18:13:41.238Z",
-      "lastSeenAt": "2026-12-28T22:13:49.742Z"
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
     },
     {
       "title": "GTM AI Engineer",
@@ -203,7 +552,7 @@
       "company_tagline": "A company that empowers physical operations with AI-driven tools for safety, productivity, and profitability.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-28T19:42:51.054Z",
-      "lastSeenAt": "2026-12-28T22:13:49.742Z"
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
     },
     {
       "title": "Manufacturing Process Engineer",
@@ -254,7 +603,7 @@
       "company_tagline": "A provider of multiemployer benefits administration technology solutions serving the Taft-Hartley community.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-28T19:27:46.967Z",
-      "lastSeenAt": "2026-12-28T22:13:49.742Z"
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
     },
     {
       "title": "Intern, Electrical Engineering",
@@ -305,7 +654,7 @@
       "company_tagline": "A provider of multiemployer benefits administration technology solutions serving the Taft-Hartley community.",
       "ats_source": "grnhse",
       "discoveredAt": "2026-12-28T19:27:46.967Z",
-      "lastSeenAt": "2026-12-28T22:13:49.742Z"
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
     },
     {
       "title": "Software Engineer - CRM (Open to hiring at the Senior Software Engineer level)",
@@ -406,6 +755,33 @@
       "lastSeenAt": "2026-12-28T22:13:49.742Z"
     },
     {
+      "title": "data engineer II, Cloud FinOps & Cost Analytics (Seattle, WA)",
+      "url": "https://hiringcafe.com/applyclick/0/ltns8po7zp86i4pf",
+      "company": "Starbucks",
+      "location": "Seattle, Washington, United States",
+      "postedAt": 1798459200000,
+      "salary": "$104k-$173k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Bachelor's degree in computer science or related field or equivalent experience; 2+ years software development; strong Python and SQL; experience with Databricks, Spark or Delta Lake; Azure or AWS data services; Git and CI/CD.",
+      "tools": [
+        "Databricks",
+        "SQL",
+        "Python",
+        "Delta Lake",
+        "Spark",
+        "Azure",
+        "AWS",
+        "Git",
+        "CI/CD"
+      ],
+      "company_tagline": "A global coffee company known for its coffeehouses and connection-focused culture.",
+      "ats_source": "taleo_careersection",
+      "discoveredAt": "2026-12-29T15:11:45.949Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
       "title": "SAP Functional Analyst & Infrastructure Administrator II",
       "url": "https://hiringcafe.com/applyclick/0/2oq4a6sizzu56uiw",
       "company": "Regal Rexnord",
@@ -432,7 +808,7 @@
       "company_tagline": "A global industrial manufacturer providing sustainable solutions that power, transmit, and control motion.",
       "ats_source": "adhoc",
       "discoveredAt": "2026-12-28T19:13:08.417Z",
-      "lastSeenAt": "2026-12-28T22:13:49.742Z"
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
     },
     {
       "title": "Junior Full Stack Engineer",
@@ -504,7 +880,7 @@
       "company_tagline": "A health plan and managed care organization serving members.",
       "ats_source": "dayforce",
       "discoveredAt": "2026-12-28T19:28:12.368Z",
-      "lastSeenAt": "2026-12-28T22:13:49.742Z"
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
     },
     {
       "title": "Engineer FB020127",
@@ -644,7 +1020,187 @@
       "company_tagline": "A data intelligence and growth execution company helping businesses identify high-value audiences and improve performance through proprietary benchmarking.",
       "ats_source": "paylocity",
       "discoveredAt": "2026-12-28T14:08:13.194Z",
-      "lastSeenAt": "2026-12-28T22:13:49.742Z"
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "Junior Database Developer",
+      "url": "https://hiringcafe.com/applyclick/0/k6lfuqotxe2a6tmq",
+      "company": "Toccata",
+      "location": "Boca Raton, Florida, United States",
+      "postedAt": 1798416000000,
+      "salary": "$65k-$85k/yr",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "1+ YOE",
+      "summary": "Bachelor's degree in Computer Science, Information Systems, IT or related field; 1-3 years database engineering/development experience; strong Microsoft SQL Server and T-SQL; SQL query writing; ETL and BI concepts; analytical and problem-solving skills.",
+      "tools": [
+        "Microsoft SQL Server",
+        "T-SQL",
+        "SSRS"
+      ],
+      "company_tagline": "A payment-processing company seeking a junior database developer to support its operations team.",
+      "ats_source": "isolvedhire",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "Cloud Database Administrator - FT - Days - DIO",
+      "url": "https://hiringcafe.com/applyclick/0/p1uzkwnbkx1mgwje",
+      "company": "Memorial Healthcare System",
+      "location": "Miramar, Florida, United States",
+      "postedAt": 1798416000000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "2+ YOE",
+      "summary": "Bachelor's in Information Technology or related field; 2+ years database management experience with SSRS, SSIS, AlwaysOn; critical thinking and minimal supervision; background screening and drug testing.",
+      "tools": [
+        "SSRS",
+        "SSIS",
+        "AlwaysOn"
+      ],
+      "company_tagline": "A healthcare system dedicated to improving health, well-being, and quality of life for the people entrusted to its care.",
+      "ats_source": "workday",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "Business Systems Analyst",
+      "url": "https://hiringcafe.com/applyclick/0/dzjifvh1o32cq3br",
+      "company": "Norwegian Cruise Line Holdings",
+      "location": "Miami, Florida, United States",
+      "postedAt": 1798416000000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "1+ YOE",
+      "summary": "Associate's degree in IT, business administration, computer science, or related field required; Bachelor's preferred; 1-3 years business analysis or systems analysis experience; Microsoft Office proficiency; SQL and ITIL preferred.",
+      "tools": [
+        "Microsoft Office",
+        "Microsoft Excel",
+        "Microsoft Word",
+        "Microsoft Visio",
+        "Microsoft Project",
+        "SQL"
+      ],
+      "company_tagline": "A leading global cruise company operating Norwegian Cruise Line, Oceania Cruises, and Regent Seven Seas Cruises brands.",
+      "ats_source": "workday",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "Application Development Build Engineer – Smartsheet Platform",
+      "url": "https://hiringcafe.com/applyclick/0/nrhf85ezthiwjs2g",
+      "company": "Amphenol Corporation",
+      "location": "Etters, Pennsylvania, United States",
+      "postedAt": 1798416000000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "Bachelor's degree in Computer Science, Information Systems, Engineering, Business or related field preferred; 3+ years Smartsheet solution development, administration or support experience; advanced Smartsheet knowledge; experience with Control Center and data/automation/integration tools.",
+      "tools": [
+        "Smartsheet",
+        "Control Center",
+        "Data Shuttle",
+        "DataMesh",
+        "Dynamic View",
+        "Bridge",
+        "Pivot App",
+        "API",
+        "Power Automate",
+        "Python",
+        "JavaScript",
+        "SQL"
+      ],
+      "company_tagline": "A manufacturer of electrical, electronic and fiber optic connectors and interconnect systems.",
+      "ats_source": "acquiretm",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "Automation Engineer",
+      "url": "https://hiringcafe.com/applyclick/0/t4294jy74c3jk1bq",
+      "company": "Amphenol Corporation",
+      "location": "Raleigh, North Carolina, United States",
+      "postedAt": 1798416000000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "BS in Information Systems, Computer Science, Engineering, Business Analytics, Automation or related field; 3-7+ years building workflow automations, integrations, low-code/no-code apps, or API-connected solutions; experience with Microsoft Power Platform, Power Automate, Power Apps, Dataverse, SharePoint, Teams, Azure ",
+      "tools": [
+        "Microsoft Power Automate",
+        "Power Apps",
+        "Logic Apps",
+        "Dataverse",
+        "SharePoint",
+        "Teams",
+        "APIs",
+        "scripts",
+        "Azure Logic Apps",
+        "Azure Functions",
+        "SQL",
+        "Python"
+      ],
+      "company_tagline": "A world leader in interconnect solutions for communications, mobile, RF, optics, and commercial electronics markets.",
+      "ats_source": "acquiretm",
+      "discoveredAt": "2026-12-29T15:22:01.954Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "AI Engineer",
+      "url": "https://hiringcafe.com/applyclick/0/nas9i64v96i6168e",
+      "company": "Amphenol Corporation",
+      "location": "Nashua, New Hampshire, United States",
+      "postedAt": 1798416000000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "Bachelor's degree in Data Analytics, Information Systems, Computer Science, Engineering or related field; 3-5+ years Python experience; experience integrating software with engineering applications via APIs; familiarity with AI platforms and data visualization.",
+      "tools": [
+        "Python",
+        "C#",
+        "C++",
+        "MATLAB",
+        "ANSYS",
+        "HFSS",
+        "CST",
+        "Creo",
+        "SolidWorks"
+      ],
+      "company_tagline": "A global leader in high-speed, high-bandwidth interconnect solutions supporting technology companies across AI/ML infrastructure and computing platforms.",
+      "ats_source": "acquiretm",
+      "discoveredAt": "2026-12-29T15:11:45.949Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
+    },
+    {
+      "title": "AI Engineer",
+      "url": "https://hiringcafe.com/applyclick/0/hei7xpdikfpoohwn",
+      "company": "Amphenol Corporation",
+      "location": "Nashua, New Hampshire, United States",
+      "postedAt": 1798416000000,
+      "salary": "",
+      "workplace": "Onsite",
+      "commitment": "Full Time",
+      "yoe": "3+ YOE",
+      "summary": "Bachelor's degree in Data Analytics, Information Systems, Computer Science, Engineering or related field; 3-5+ years Python experience; experience with APIs, engineering applications (ANSYS, HFSS, CST, MATLAB, Creo, SolidWorks), AI platforms, and data visualization.",
+      "tools": [
+        "Python",
+        "C#",
+        "C++",
+        "MATLAB",
+        "ANSYS",
+        "HFSS",
+        "CST",
+        "Creo",
+        "SolidWorks"
+      ],
+      "company_tagline": "A global leader in high-speed, high-bandwidth interconnect solutions supporting the world's largest technology companies.",
+      "ats_source": "acquiretm",
+      "discoveredAt": "2026-12-29T15:11:45.949Z",
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
     },
     {
       "title": "Business Analyst - Associate",
@@ -674,7 +1230,7 @@
       "company_tagline": "A top-tier global financial group offering banking, leasing, securities, credit cards, and consumer finance.",
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-28T19:28:12.368Z",
-      "lastSeenAt": "2026-12-28T22:13:49.742Z"
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
     },
     {
       "title": "Industrial Engineer, Labor Management",
@@ -764,7 +1320,7 @@
       "company_tagline": "A leading 3PL provider focused on innovation, safety, and continuous improvement in the supply chain industry.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-28T18:27:46.598Z",
-      "lastSeenAt": "2026-12-28T22:13:49.742Z"
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
     },
     {
       "title": "SAP Functional Analyst & Infrastructure Administrator II",
@@ -943,7 +1499,7 @@
       "company_tagline": "A health education center committed to improving health in western North Carolina through innovative education and compassionate healthcare.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-28T18:13:41.238Z",
-      "lastSeenAt": "2026-12-28T22:13:49.742Z"
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
     },
     {
       "title": "Process Engineer",
@@ -1101,7 +1657,7 @@
       "company_tagline": "An independent service provider delivering essential services for optimal facility operations, compliance, and safety.",
       "ats_source": "bamboohr",
       "discoveredAt": "2026-12-28T17:43:28.606Z",
-      "lastSeenAt": "2026-12-28T22:13:49.742Z"
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
     },
     {
       "title": "Product Engineer",
@@ -1210,7 +1766,7 @@
       "company_tagline": "A world leader in payments technology connecting consumers, merchants, financial institutions, and government entities across more than 200 countries.",
       "ats_source": "workday",
       "discoveredAt": "2026-12-28T14:08:13.194Z",
-      "lastSeenAt": "2026-12-28T22:13:49.742Z"
+      "lastSeenAt": "2026-12-29T15:22:01.954Z"
     },
     {
       "title": "Conversational AI & Member Experience Intern",
@@ -1418,30 +1974,6 @@
       "ats_source": "successfactors",
       "discoveredAt": "2026-12-25T20:42:53.466Z",
       "lastSeenAt": "2026-12-25T20:42:53.466Z"
-    },
-    {
-      "title": "Senior Geographic Information System Analyst (Data Analytics & Business Intelligence [DBI] Dept., Unclassified Position) *Hybrid Role*",
-      "url": "https://hiringcafe.com/applyclick/0/fssdu5i3c8a24bvt",
-      "company": "City of Dallas",
-      "location": "Dallas, Texas, United States",
-      "postedAt": 1798156800000,
-      "salary": "$64k-$80k/yr",
-      "workplace": "Hybrid",
-      "commitment": "Full Time",
-      "yoe": "3+ YOE",
-      "summary": "Bachelor's degree in GIS, Geography, Computer Science, Planning or Engineering; 3 years GIS management/design/implementation experience; mastery of ESRI ArcGIS Desktop/Server, .Net, JavaScript, database design; equivalencies accepted.",
-      "tools": [
-        "ESRI ArcGIS Desktop",
-        "ESRI ArcGIS Server",
-        "SQL Server",
-        "Oracle",
-        ".NET",
-        "JavaScript"
-      ],
-      "company_tagline": "One of the largest employers in the DFW Metroplex, offering growth opportunities and a chance to make a difference in the community.",
-      "ats_source": "workday",
-      "discoveredAt": "2026-12-25T16:59:35.250Z",
-      "lastSeenAt": "2026-12-26T05:04:48.476Z"
     }
   ]
 }
