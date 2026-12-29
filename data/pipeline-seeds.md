@@ -2807,4 +2807,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/kin/a9d64a00-76b3-446a-a23f-a745d55b306b | kin | Software Engineer, AI Engineering | Remote | posted: 2026-12-29
 
+- [ ] https://jobs.ashbyhq.com/Payscale/be974743-d293-4f64-a6fb-e5804c0201e0 | payscale | Software Engineer II | Remote-United States | posted: 2026-12-29
+- [ ] https://jobs.ashbyhq.com/astra/34527903-a744-4039-a43d-0d2272866e56 | astra | Backend Engineer | Remote - US Only | posted: 2026-12-29
+
 ## Processed
