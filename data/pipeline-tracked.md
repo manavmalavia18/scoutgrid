@@ -4171,4 +4171,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/roo/jobs/5520900008 | Roo | Software Engineer II | Remote · Remote US | posted: 2026-12-28
 - [ ] https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/CCAR-Data-Analyst_2626482 | CIBC | CCAR Data Analyst | Chicago, IL | posted: 2026-12-28
 
+- [ ] https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Remote/System-Software-Engineer_JR2032388 | NVIDIA | System Software Engineer | US, CA, Remote | posted: 2026-12-29
+- [ ] https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Web-Development-Engineer_JR-023871 | Palo Alto Networks | AI Engineer – Digital Experience & Web Automation (Marketing Org) | Office - USA - CA - Headquarters | posted: 2026-12-29
+- [ ] https://jobs.ashbyhq.com/meow/d877b189-6f43-4e4e-ac89-54936b57dac8 | Meow | Software Engineer | New York City | posted: 2026-12-28
+- [ ] https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8 | Meow | Software Engineer - December 2026 Graduates | New York City | posted: 2026-12-28
+
 ## Processed
