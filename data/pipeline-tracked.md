@@ -4176,4 +4176,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/meow/d877b189-6f43-4e4e-ac89-54936b57dac8 | Meow | Software Engineer | New York City | posted: 2026-12-28
 - [ ] https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8 | Meow | Software Engineer - December 2026 Graduates | New York City | posted: 2026-12-28
 
+- [ ] https://jobs.smartrecruiters.com/thewonderfulcompany/744000169219869 | The Wonderful Company | Data analyst | Martínez de la Torre, Ver., mx | posted: 2026-12-29
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-TX/IT-Data-Analyst-II_1677973-1 | Centene Corporation | IT Data Analyst II | Remote-TX | posted: 2026-12-28
+- [ ] https://jobs.lever.co/jobgether/869e690e-7d87-401a-9926-110236f64f14 | Jobgether | Spatial ETL and Database Developer | Tennessee | posted: 2026-12-29
+
 ## Processed
