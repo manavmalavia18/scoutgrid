@@ -4191,4 +4191,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/Remote---URY/DevOps-Engineer_JR103038 | Vertex Inc. | DevOps Engineer | Remote URY | posted: 2026-12-29
 - [ ] https://mobility.wd503.myworkdayjobs.com/mobility/job/California-US/Data-Analyst_325930 | S&P Global Inc. | Data Analyst | California, US | posted: 2026-12-29
 
+- [ ] https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4571783009 | Industrial Electric Manufacturing | Analytics Business Partner | Jacksonville, Florida, United States | posted: 2026-12-29
+- [ ] https://www.esri.com/careers/5317763007?gh_jid=5317763007 | Esri | Application Developer - JavaScript | Vienna, Virginia, United States | posted: 2026-12-29
+- [ ] https://jobs.ashbyhq.com/Payscale/be974743-d293-4f64-a6fb-e5804c0201e0 | Payscale | Software Engineer II | Remote-United States | posted: 2026-12-29
+
 ## Processed
