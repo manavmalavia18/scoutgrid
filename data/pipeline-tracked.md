@@ -4195,4 +4195,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.esri.com/careers/5317763007?gh_jid=5317763007 | Esri | Application Developer - JavaScript | Vienna, Virginia, United States | posted: 2026-12-29
 - [ ] https://jobs.ashbyhq.com/Payscale/be974743-d293-4f64-a6fb-e5804c0201e0 | Payscale | Software Engineer II | Remote-United States | posted: 2026-12-29
 
+- [ ] https://job-boards.greenhouse.io/obsidiansecurity/jobs/5521532008 | Obsidian Security | Data Engineer - Data Infrastructure | Palo Alto, California, USA | posted: 2026-12-29
+
 ## Processed
