@@ -1680,4 +1680,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://capitalone.wd12.myworkdayjobs.com/capital_one/job/New-York-NY/Full-stack-Engineer-4_R1008001-1 | capitalone | Full-stack Engineer 4 | 2 Locations | posted: 2026-12-29
 
+- [ ] https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Seattle-WA/Software-Development-Engineer-2--Cloud-Infrastructure_R-085470 | quickenloans | Software Development Engineer 2, Cloud Infrastructure | Seattle, WA | posted: 2026-12-29
+
 ## Processed
