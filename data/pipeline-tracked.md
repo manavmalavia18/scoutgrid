@@ -4204,4 +4204,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://wgu.wd5.myworkdayjobs.com/external/job/United-States/XMLNAME--1099--Subject-Matter-Experts---Bachelor-of-Science--Data-Analytics-and-Applied-AI_JR-026978 | Western Governors University | (1099) Subject Matter Experts - Bachelor of Science, Data Analytics and Applied AI | United States | posted: 2026-12-30
 
+- [ ] https://uhaul.wd1.myworkdayjobs.com/uhauljobs/job/Phoenix-Arizona/Data-Engineer_R261758 | Uhaul | Data Engineer | Phoenix, Arizona | posted: 2026-12-29
+- [ ] https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080 | Robinhood | Backend Software Engineer, Credit Cards & Banking | Bellevue, WA; Menlo Park, CA; New York, NY | posted: 2026-12-30
+- [ ] https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b | Harper | Platform Engineer | San Francisco | posted: 2026-12-30
+
 ## Processed
