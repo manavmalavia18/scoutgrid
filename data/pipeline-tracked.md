@@ -4197,4 +4197,9 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/obsidiansecurity/jobs/5521532008 | Obsidian Security | Data Engineer - Data Infrastructure | Palo Alto, California, USA | posted: 2026-12-29
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5340398007?gh_jid=5340398007 | Anduril Industries | DevOps Engineer | Fort Collins, Colorado, United States | posted: 2026-12-30
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5340397007?gh_jid=5340397007 | Anduril Industries | DevOps Engineer, Radar | Fort Collins, Colorado, United States | posted: 2026-12-30
+- [ ] https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/Remote-United-States/Software-Engineer_R2026-0514 | Bonterra | Software Engineer | Remote, United States | posted: 2026-12-30
+- [ ] https://cooley.wd1.myworkdayjobs.com/innovation/job/San-Francisco/Data-Engineer_Req5338 | Cooley | Data Engineer | 12 Locations | posted: 2026-12-30
+
 ## Processed
