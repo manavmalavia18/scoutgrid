@@ -2810,4 +2810,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/Payscale/be974743-d293-4f64-a6fb-e5804c0201e0 | payscale | Software Engineer II | Remote-United States | posted: 2026-12-29
 - [ ] https://jobs.ashbyhq.com/astra/34527903-a744-4039-a43d-0d2272866e56 | astra | Backend Engineer | Remote - US Only | posted: 2026-12-29
 
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5340398007?gh_jid=5340398007 | andurilindustries | DevOps Engineer | Fort Collins, Colorado, United States | posted: 2026-12-30
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5340397007?gh_jid=5340397007 | andurilindustries | DevOps Engineer, Radar | Fort Collins, Colorado, United States | posted: 2026-12-30
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5340368007?gh_jid=5340368007 | andurilindustries | Field Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | posted: 2026-12-30
+
 ## Processed
