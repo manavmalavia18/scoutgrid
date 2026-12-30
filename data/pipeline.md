@@ -3329,3 +3329,5 @@
 
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5340398007?gh_jid=5340398007 | andurilindustries | DevOps Engineer | Fort Collins, Colorado, United States | posted: 2026-12-30
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5340397007?gh_jid=5340397007 | andurilindustries | DevOps Engineer, Radar | Fort Collins, Colorado, United States | posted: 2026-12-30
+
+- [ ] https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b | harperinsure | Platform Engineer | San Francisco | posted: 2026-12-30
