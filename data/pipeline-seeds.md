@@ -2816,4 +2816,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b | harperinsure | Platform Engineer | San Francisco | posted: 2026-12-30
 
+- [ ] https://jobs.ashbyhq.com/resend/7d39bce5-f081-43e9-b89b-198b91e4f02a | resend | Backend Engineer, Trust and Safety | Europe · Remote | posted: 2026-12-30
+- [ ] https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119 | resend | Backend Engineer, Trust and Safety | Americas · Remote | posted: 2026-12-30
+
 ## Processed
