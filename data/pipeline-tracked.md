@@ -4202,4 +4202,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/Remote-United-States/Software-Engineer_R2026-0514 | Bonterra | Software Engineer | Remote, United States | posted: 2026-12-30
 - [ ] https://cooley.wd1.myworkdayjobs.com/innovation/job/San-Francisco/Data-Engineer_Req5338 | Cooley | Data Engineer | 12 Locations | posted: 2026-12-30
 
+- [ ] https://wgu.wd5.myworkdayjobs.com/external/job/United-States/XMLNAME--1099--Subject-Matter-Experts---Bachelor-of-Science--Data-Analytics-and-Applied-AI_JR-026978 | Western Governors University | (1099) Subject Matter Experts - Bachelor of Science, Data Analytics and Applied AI | United States | posted: 2026-12-30
+
 ## Processed
