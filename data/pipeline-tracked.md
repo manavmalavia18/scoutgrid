@@ -4208,4 +4208,14 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080 | Robinhood | Backend Software Engineer, Credit Cards & Banking | Bellevue, WA; Menlo Park, CA; New York, NY | posted: 2026-12-30
 - [ ] https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b | Harper | Platform Engineer | San Francisco | posted: 2026-12-30
 
+- [ ] https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/210816458 | JPMorgan Chase | Software Engineer III - Java, AI, AWS | GA, United States | posted: 2026-12-30
+- [ ] https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/requisitions/preview/355446 | Oracle | Software Developer | Austin, TX, United States | posted: 2026-12-30
+- [ ] https://jobs.ashbyhq.com/eightsleep/e23f8002-ffc8-49b6-b44e-2f14f27b6159 | Eight Sleep | Data Engineer | San Francisco, CA or New York, NY | posted: 2026-12-30
+- [ ] https://jobs.ashbyhq.com/horizon3ai/17176038-68a7-458d-a5ed-17ed3b883060 | Horizon3.ai | Software Engineer, Partner Integrations | Remote, US | posted: 2026-12-30
+- [ ] https://jobs.ashbyhq.com/kaizenlabs/fea8a38f-0f22-47d6-bbf9-a72ef6bb215c | Kaizen Labs | Software Engineer, Applied AI | New York, NY | posted: 2026-12-30
+- [ ] https://thejacksonlaboratory.wd503.myworkdayjobs.com/external_jax/job/Farmington-Connecticut/Software-Engineer-IV_JR006480 | The Jackson Laboratory | Software Engineer IV | 2 Locations | posted: 2026-12-30
+- [ ] https://wk.wd3.myworkdayjobs.com/external/job/USA---Chicago-IL-West-Adams-St/Business-Analyst--Research---Analytics_R0061926 | Wolters Kluwer | Business Analyst -Research & Analytics | USA - Chicago, IL, West Adams St | posted: 2026-12-30
+- [ ] https://jobs.ashbyhq.com/leantechniques/44977c7b-5296-459f-bdb4-eaf01ce0fd31 | Lean TECHniques | Data Engineer | Remote | posted: 2026-12-30
+- [ ] https://job-boards.greenhouse.io/imanage/jobs/4548546009 | iManage | Software Engineer (Test Automation) | Chicago, United States | posted: 2026-12-30
+
 ## Processed
