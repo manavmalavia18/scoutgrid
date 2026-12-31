@@ -2821,4 +2821,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/kaizenlabs/fea8a38f-0f22-47d6-bbf9-a72ef6bb215c | kaizenlabs | Software Engineer, Applied AI | New York, NY | posted: 2026-12-30
 
+- [ ] https://jobs.lever.co/jobgether/d2790a8f-b4a0-48d6-9dca-5db555fe1d11 | jobgether | Software Developer/Software Engineer in Test | Indiana | posted: 2026-12-31
+
 ## Processed
