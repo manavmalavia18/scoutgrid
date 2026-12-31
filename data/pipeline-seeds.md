@@ -2819,4 +2819,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/resend/7d39bce5-f081-43e9-b89b-198b91e4f02a | resend | Backend Engineer, Trust and Safety | Europe · Remote | posted: 2026-12-30
 - [ ] https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119 | resend | Backend Engineer, Trust and Safety | Americas · Remote | posted: 2026-12-30
 
+- [ ] https://jobs.ashbyhq.com/kaizenlabs/fea8a38f-0f22-47d6-bbf9-a72ef6bb215c | kaizenlabs | Software Engineer, Applied AI | New York, NY | posted: 2026-12-30
+
 ## Processed
