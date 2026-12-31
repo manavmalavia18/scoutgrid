@@ -4222,4 +4222,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://relx.wd3.myworkdayjobs.com/risksolutions/job/USA---Mclean-VA-Greensboro-Station/Data-Analyst-III_R123000 | RELX | Data Analyst III | USA - Mclean, VA (Greensboro Station) | posted: 2026-12-30
 
+- [ ] https://jobs.ashbyhq.com/meridianlink/eed9da6e-bfb9-443c-a06e-a70c3c3ab8d4 | MeridianLink | Data Analytics Consultant | US Remote | posted: 2026-12-31
+- [ ] https://jobs.ashbyhq.com/meridianlink/45fc3e3a-475c-49d9-ab81-6468b8231eff | MeridianLink | Software Engineer II - Java | US Remote | posted: 2026-12-31
+- [ ] https://job-boards.greenhouse.io/bpcs/jobs/8523434 | Blueprint Technologies | Applications Engineer (Analytics Solutions Focus) | Remote · Remote | posted: 2026-12-31
+- [ ] https://jobs.lever.co/jobgether/d2790a8f-b4a0-48d6-9dca-5db555fe1d11 | Jobgether | Software Developer/Software Engineer in Test | Indiana | posted: 2026-12-31
+- [ ] https://aah.wd115.myworkdayjobs.com/external/job/Remote/Workday-Software-Engineer_R293201 | Advocate Health | Workday Software Engineer | Remote | posted: 2026-12-31
+
 ## Processed
