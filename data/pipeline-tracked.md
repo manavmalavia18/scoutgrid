@@ -4218,4 +4218,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/leantechniques/44977c7b-5296-459f-bdb4-eaf01ce0fd31 | Lean TECHniques | Data Engineer | Remote | posted: 2026-12-30
 - [ ] https://job-boards.greenhouse.io/imanage/jobs/4548546009 | iManage | Software Engineer (Test Automation) | Chicago, United States | posted: 2026-12-30
 
+- [ ] https://wgu.wd5.myworkdayjobs.com/external/job/United-States/XMLNAME--1099--Subject-Matter-Expert---Digital-Twins-and-Industrial-Analytics_JR-026986 | Western Governors University | (1099) Subject Matter Expert - Digital Twins and Industrial Analytics | United States | posted: 2026-12-31
+
 ## Processed
