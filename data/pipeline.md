@@ -3338,3 +3338,5 @@
 
 - [ ] https://jobs.ashbyhq.com/meridianlink/45fc3e3a-475c-49d9-ab81-6468b8231eff | meridianlink | Software Engineer II - Java | US Remote | posted: 2026-12-31
 - [ ] https://jobs.lever.co/jobgether/d2790a8f-b4a0-48d6-9dca-5db555fe1d11 | jobgether | Software Developer/Software Engineer in Test | Indiana | posted: 2026-12-31
+
+- [ ] https://jobs.ashbyhq.com/hudu/042ca3d3-1826-44ab-bbec-d34514728eeb | hudu | DevOps Engineer | United States · Remote | posted: 2026-12-31
