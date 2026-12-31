@@ -3340,3 +3340,7 @@
 - [ ] https://jobs.lever.co/jobgether/d2790a8f-b4a0-48d6-9dca-5db555fe1d11 | jobgether | Software Developer/Software Engineer in Test | Indiana | posted: 2026-12-31
 
 - [ ] https://jobs.ashbyhq.com/hudu/042ca3d3-1826-44ab-bbec-d34514728eeb | hudu | DevOps Engineer | United States · Remote | posted: 2026-12-31
+
+- [ ] https://www.akunacapital.com/careers/job/8521673/?gh_jid=8521673 | akunacapital | Software Engineer - Data Engineering | Chicago, IL | posted: 2026-12-31
+- [ ] https://www.akunacapital.com/careers/job/8521669/?gh_jid=8521669 | akunacapital | Software Engineer - C++, Trading Strategies | Chicago, IL | posted: 2026-12-31
+- [ ] https://www.akunacapital.com/careers/job/8521561/?gh_jid=8521561 | akunacapital | Software Engineer - C++ | Chicago, IL | posted: 2026-12-31
