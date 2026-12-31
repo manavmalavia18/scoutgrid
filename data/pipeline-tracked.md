@@ -4220,4 +4220,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://wgu.wd5.myworkdayjobs.com/external/job/United-States/XMLNAME--1099--Subject-Matter-Expert---Digital-Twins-and-Industrial-Analytics_JR-026986 | Western Governors University | (1099) Subject Matter Expert - Digital Twins and Industrial Analytics | United States | posted: 2026-12-31
 
+- [ ] https://relx.wd3.myworkdayjobs.com/risksolutions/job/USA---Mclean-VA-Greensboro-Station/Data-Analyst-III_R123000 | RELX | Data Analyst III | USA - Mclean, VA (Greensboro Station) | posted: 2026-12-30
+
 ## Processed
