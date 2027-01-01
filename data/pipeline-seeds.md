@@ -2826,4 +2826,8 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/hudu/042ca3d3-1826-44ab-bbec-d34514728eeb | hudu | DevOps Engineer | United States · Remote | posted: 2026-12-31
 - [ ] https://jobs.ashbyhq.com/meridianlink/45fc3e3a-475c-49d9-ab81-6468b8231eff | meridianlink | Software Engineer II - Java | US Remote | posted: 2026-12-31
 
+- [ ] https://www.akunacapital.com/careers/job/8521673/?gh_jid=8521673 | akunacapital | Software Engineer - Data Engineering | Chicago, IL | posted: 2026-12-31
+- [ ] https://www.akunacapital.com/careers/job/8521669/?gh_jid=8521669 | akunacapital | Software Engineer - C++, Trading Strategies | Chicago, IL | posted: 2026-12-31
+- [ ] https://www.akunacapital.com/careers/job/8521561/?gh_jid=8521561 | akunacapital | Software Engineer - C++ | Chicago, IL | posted: 2026-12-31
+
 ## Processed
