@@ -4233,4 +4233,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/IDM-Data-Analyst_Req201933 | The Home Depot | IDM Data Analyst | STORE SUPPORT CENTER, ATLANTA - 9090 | posted: 2026-12-31
 - [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Supervisor--Coding-Analytics_1680851-1 | Centene Corporation | Supervisor, Coding Analytics | Remote-MO | posted: 2027-01-01
 
+- [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017682976 | City of New York | Exemptions Data Analyst | New York City, NY, United States | posted: 2027-01-01
+
 ## Processed
