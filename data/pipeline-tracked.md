@@ -4228,4 +4228,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.lever.co/jobgether/d2790a8f-b4a0-48d6-9dca-5db555fe1d11 | Jobgether | Software Developer/Software Engineer in Test | Indiana | posted: 2026-12-31
 - [ ] https://aah.wd115.myworkdayjobs.com/external/job/Remote/Workday-Software-Engineer_R293201 | Advocate Health | Workday Software Engineer | Remote | posted: 2026-12-31
 
+- [ ] https://comcast.wd115.myworkdayjobs.com/comcast_careers/job/IL---Chicago-350-N-Orleans-St-1300N/Software-Engineer--GoLang----2-Days-ONSITE---Chicago--IL---FreeWheel_R444249 | Comcast | Software Engineer (GoLang) - 2 Days ONSITE - Chicago, IL - FreeWheel | IL - Chicago, 350 N. Orleans St 1300N | posted: 2027-01-01
+
 ## Processed
