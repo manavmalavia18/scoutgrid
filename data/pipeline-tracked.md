@@ -4230,4 +4230,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://comcast.wd115.myworkdayjobs.com/comcast_careers/job/IL---Chicago-350-N-Orleans-St-1300N/Software-Engineer--GoLang----2-Days-ONSITE---Chicago--IL---FreeWheel_R444249 | Comcast | Software Engineer (GoLang) - 2 Days ONSITE - Chicago, IL - FreeWheel | IL - Chicago, 350 N. Orleans St 1300N | posted: 2027-01-01
 
+- [ ] https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/IDM-Data-Analyst_Req201933 | The Home Depot | IDM Data Analyst | STORE SUPPORT CENTER, ATLANTA - 9090 | posted: 2026-12-31
+- [ ] https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Supervisor--Coding-Analytics_1680851-1 | Centene Corporation | Supervisor, Coding Analytics | Remote-MO | posted: 2027-01-01
+
 ## Processed
