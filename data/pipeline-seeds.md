@@ -2830,4 +2830,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://www.akunacapital.com/careers/job/8521669/?gh_jid=8521669 | akunacapital | Software Engineer - C++, Trading Strategies | Chicago, IL | posted: 2026-12-31
 - [ ] https://www.akunacapital.com/careers/job/8521561/?gh_jid=8521561 | akunacapital | Software Engineer - C++ | Chicago, IL | posted: 2026-12-31
 
+- [ ] https://jobs.ashbyhq.com/EliseAI/d0f56380-d10a-4774-a6f0-5c6edadf72ce | eliseai | Software Engineer (Full Stack and Mobile) | New York City · San Francisco · United States | posted: 2027-01-01
+
 ## Processed
