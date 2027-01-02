@@ -4235,4 +4235,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.smartrecruiters.com/cityofnewyork/3743990017682976 | City of New York | Exemptions Data Analyst | New York City, NY, United States | posted: 2027-01-01
 
+- [ ] https://jobs.ashbyhq.com/EliseAI/d0f56380-d10a-4774-a6f0-5c6edadf72ce | EliseAI | Software Engineer (Full Stack and Mobile) | New York City · San Francisco · United States | posted: 2027-01-01
+
 ## Processed
